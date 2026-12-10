@@ -6,3 +6,4 @@ __pycache__/
 .ruff_cache/
 # raw data and LLM cache are committed on purpose for reproducibility; ignore only scratch
 data/scratch/
+.vscode/

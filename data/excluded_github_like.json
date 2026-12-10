@@ -1,0 +1,548 @@
+[
+ {
+  "hn_id": 50605607,
+  "title": "Show HN: UltraIterator – Fractal Exhibition Android App",
+  "field": "url",
+  "url": "https://danwills.github.io/ultraiterator/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50607087,
+  "title": "Show HN: Interactive Rubik's Cube in the browser – one-shot DeepSeek flash",
+  "field": "url",
+  "url": "https://asamarts.github.io/deeprubik/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50607087,
+  "title": "Show HN: Interactive Rubik's Cube in the browser – one-shot DeepSeek flash",
+  "field": "story_text",
+  "url": "https://github.com/asamarts/deeprubik",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50608905,
+  "title": "Show HN: PromptShield – Local reversible secret/PII redactor for LLM prompts",
+  "field": "url",
+  "url": "https://hxu129.github.io/scholarcraft-tools/promptshield/index.html",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50610486,
+  "title": "Show HN: First Trillion $ per month Startup is here (parody)",
+  "field": "url",
+  "url": "https://tusharsrivastava.github.io/infiverse/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50610687,
+  "title": "Show HN: How 80s C64 games made 3 voices sound like a band – now with a tracker",
+  "field": "url",
+  "url": "https://ddecoene.github.io/WebSidTracker/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50611330,
+  "title": "Show HN: Carpe – Frame-accurate clip vault extension for YouTube",
+  "field": "story_text",
+  "url": "https://github.com/ferhatwi/carpe",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50611593,
+  "title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
+  "field": "url",
+  "url": "https://chszlab.github.io/AgenticAlgorithmEngineering/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50611914,
+  "title": "Show HN: I built Maeto, an SRv6 SD-WAN from scratch on Linux that you can break",
+  "field": "story_text",
+  "url": "https://github.com/saphalpdyl/Maeto",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50611914,
+  "title": "Show HN: I built Maeto, an SRv6 SD-WAN from scratch on Linux that you can break",
+  "field": "story_text",
+  "url": "https://github.com/saphalpdyl/Maeto#faqs",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50613712,
+  "title": "Show HN: Interactive map of Mars with \"Streets\" view",
+  "field": "url",
+  "url": "https://anvaka.github.io/mars/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50614568,
+  "title": "Show HN: 11 Three.js towns to practise 9 languages, live voice and open chat",
+  "field": "story_text",
+  "url": "https://github.com/nyblnet/maido-community",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50614754,
+  "title": "Show HN: Find your location from the background noise of aircraft flying over",
+  "field": "story_text",
+  "url": "https://github.com/vandorena/findme",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50616164,
+  "title": "Show HN: Ding – Toast notifications that morph instead of stacking",
+  "field": "story_text",
+  "url": "https://github.com/YusufCeng1z/ding",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50616304,
+  "title": "Show HN: TTLM, a language model running on a computer with no CPU",
+  "field": "url",
+  "url": "https://storagebits.github.io/ttlm/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50619518,
+  "title": "Show HN: C# 15 on a Commodore 64 [video]",
+  "field": "story_text",
+  "url": "https://github.com/OnurGumus/zero-csharp",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50623005,
+  "title": "Show HN: A narrated map tour of the events leading up to the Texas Revolution",
+  "field": "story_text",
+  "url": "https://github.com/mapbox/storytelling",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50623232,
+  "title": "Show HN: Synth Patch Hero",
+  "field": "url",
+  "url": "https://swarkentin.github.io/synth-patch-hero/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50624148,
+  "title": "Show HN: DossierQL, a Game for Learning GraphQL",
+  "field": "story_text",
+  "url": "https://github.com/jaysonvirissimo/dossierql",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50624651,
+  "title": "Show HN: Eznix – UI for NixOS, Nix-Darwin and home-manager",
+  "field": "url",
+  "url": "https://kalken.github.io//ezblog/#eznix",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50628070,
+  "title": "Show HN: Ditching Markdown for an interactive AI Agent guide in pure HTML",
+  "field": "url",
+  "url": "https://qufei1993.github.io/ai-agent-guide/en/index.html",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50628286,
+  "title": "Show HN: status: an emoji and your status, built with SvelteKit and Claude",
+  "field": "story_text",
+  "url": "https://github.com/feedmypixel/principles",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50628606,
+  "title": "Show HN: Compile PHP to WebAssembly and run Symfony apps in the browser",
+  "field": "url",
+  "url": "https://lyrixx.github.io/php-wasm-builder/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50628954,
+  "title": "Show HN: DeltaOS Gym – Linux/eBPF coding tasks graded by proofs and kernel tests",
+  "field": "url",
+  "url": "https://zozo123.github.io/deltaos-gym/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50630132,
+  "title": "Show HN: QuakeC Studio, the IDE I've been promising in my .plan since 1998",
+  "field": "story_text",
+  "url": "https://github.com/quakecstudio/editor",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50636151,
+  "title": "Show HN: AgentDE, small and native macOS app for agent-heavy dev work",
+  "field": "url",
+  "url": "https://agentde.github.io/agentde/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50637192,
+  "title": "Show HN: Zpup – tiny 3D scene format made for LLMs to write",
+  "field": "url",
+  "url": "https://rxolve.github.io/zpup/game/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50637192,
+  "title": "Show HN: Zpup – tiny 3D scene format made for LLMs to write",
+  "field": "story_text",
+  "url": "https://github.com/rxolve/zpup",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50639328,
+  "title": "Show HN: Mime – dictation that reads your lips not sound",
+  "field": "url",
+  "url": "https://24mjihad.github.io/Mime/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50640914,
+  "title": "Show HN: Ashen Hold – a browser vale on a globe that orbits its star",
+  "field": "url",
+  "url": "https://blakelapierre.github.io/meridian/hold/play/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50641838,
+  "title": "Show HN: Zork! A D&D-style, text-based adventure game",
+  "field": "url",
+  "url": "https://sid2364.github.io/zork/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50641921,
+  "title": "Show HN: Rethink Phone: experiments with an agent running on a rooted Android",
+  "field": "story_text",
+  "url": "https://github.com/gauravtiwari5050/rethink",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50642145,
+  "title": "Show HN: Longyan, a Chinese popup dictionary that picks meanings from context",
+  "field": "story_text",
+  "url": "https://github.com/mapuchuu/longyan-reader",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50642762,
+  "title": "Show HN: Cyber, every hack in one place and does my code share the same flaw?",
+  "field": "story_text",
+  "url": "https://github.com/askgina/cyber",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50642976,
+  "title": "Show HN: Rocketcrab Nova – vibe code a little game, play with friends instantly",
+  "field": "story_text",
+  "url": "https://github.com/tannerkrewson/rocketcrab",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50645349,
+  "title": "Show HN: I make open-source flight test stand",
+  "field": "url",
+  "url": "https://crocone.github.io/flying-test/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50645376,
+  "title": "Show HN: Dualayer Hierarchy Standard (DHS) – Zero-FHS Layout for Musl and Glibc",
+  "field": "story_text",
+  "url": "https://github.com/Zainium-Dynamics",
+  "reason": "user or organisation page, no repository"
+ },
+ {
+  "hn_id": 50648189,
+  "title": "Show HN: HN topics bar chart race, I use HTML-in-Canvas 3D(need Chrome 157+)",
+  "field": "url",
+  "url": "https://iantpe.github.io/hn-topic-race/?cat=langHist",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50652560,
+  "title": "Show HN: Anthropic and OpenAI Math Tracker",
+  "field": "url",
+  "url": "https://bedolpab.github.io/antoai-math/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50652560,
+  "title": "Show HN: Anthropic and OpenAI Math Tracker",
+  "field": "story_text",
+  "url": "https://github.com/bedolpab/antoai-math",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50655285,
+  "title": "Show HN: Evalkit for Improving Your Agents",
+  "field": "url",
+  "url": "https://inferedge-ai.github.io/evalkit/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50655993,
+  "title": "Show HN: Nbody 3D Solar System and Milky Way in WebGL (+many Uncatalogued TNOs)",
+  "field": "url",
+  "url": "https://foaktee.github.io/rubin-euclid-discovery/eyes_3d/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50656036,
+  "title": "Show HN: Three Linux VMs in a browser tab, each running a different browser",
+  "field": "url",
+  "url": "https://michidk.github.io/sidebyside/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50656884,
+  "title": "Show HN: I posted a read-later-to-paper app here in 2020. Here's what happened",
+  "field": "story_text",
+  "url": "https://github.com/scrapinghub/article-extraction-benchmark",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50657424,
+  "title": "Show HN: Real-time lights and shadows in CSS 3D, no runtime JavaScript",
+  "field": "url",
+  "url": "https://k-adam.github.io/CSS3D-Renderer/demos/lights-out/index.html",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50657669,
+  "title": "Show HN: Walk out onto a dock in CSS 3D, no runtime JavaScript (scroll to walk)",
+  "field": "url",
+  "url": "https://k-adam.github.io/CSS3D-Renderer/demos/still-water/index.html",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50658574,
+  "title": "Show HN: Pocket Garden – 150 plus web games in a virtual console",
+  "field": "url",
+  "url": "https://triptych.github.io/web-games-andrew/console/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50659437,
+  "title": "Show HN: Décor does HTML widgets for the Mac (you know, like in the old days)",
+  "field": "url",
+  "url": "https://stgm.github.io/decor/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50661971,
+  "title": "Show HN: EarthCiv – Civ-style maps of real countries, on one world map",
+  "field": "story_text",
+  "url": "https://github.com/earthciv/earthciv",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50662528,
+  "title": "Show HN: An interactive map of the Riemann Hypothesis proof",
+  "field": "url",
+  "url": "https://longbinlai.github.io/riemann-atlas/?lang=en&step=reflection&view=overview",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50665405,
+  "title": "Show HN: Gerber 3D – view, compare and fab-check PCB files in the browser",
+  "field": "url",
+  "url": "https://wespeakenglish.github.io/VisualGerber/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50667340,
+  "title": "Show HN: Clacketier – Cherry MX sounds for any macOS terminal",
+  "field": "story_text",
+  "url": "https://github.com/vipulgupta2048/clacketier",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50668715,
+  "title": "Show HN: GPT Plays Civilization",
+  "field": "story_text",
+  "url": "https://github.com/varchasgopalaswamy/unciv-ai",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50668715,
+  "title": "Show HN: GPT Plays Civilization",
+  "field": "story_text",
+  "url": "https://github.com/yairm210/Unciv",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50668765,
+  "title": "Show HN: SoundEtch, an open source podcast/media editor for the desktop browser",
+  "field": "story_text",
+  "url": "https://github.com/Rikorose/DeepFilterNet",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50668765,
+  "title": "Show HN: SoundEtch, an open source podcast/media editor for the desktop browser",
+  "field": "story_text",
+  "url": "https://github.com/bfbsoundetch/SoundEtch",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50669394,
+  "title": "Show HN: Clam – Type plain English in Bash and an agent does it, no prefix",
+  "field": "story_text",
+  "url": "https://github.com/dh1011/clam",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50669647,
+  "title": "Show HN: Games Fair, a collection of puzzles and games, all platforms, in Rust",
+  "field": "url",
+  "url": "https://games-fair.github.io/Games-Fair/en/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50669647,
+  "title": "Show HN: Games Fair, a collection of puzzles and games, all platforms, in Rust",
+  "field": "story_text",
+  "url": "https://github.com/Games-Fair/Games-Fair",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50670977,
+  "title": "Show HN: A free browser backgammon club, gnubg's net under the hood",
+  "field": "story_text",
+  "url": "https://github.com/ile/the-velvet-point",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50673473,
+  "title": "Show HN: Calcurio",
+  "field": "url",
+  "url": "https://eternityforest.github.io/calcurio/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50675517,
+  "title": "Show HN: unLAB.run – homelab in a tab using unkernel",
+  "field": "story_text",
+  "url": "https://github.com/gregbell/unlab",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50676755,
+  "title": "Show HN: Svelto, a Language-Agnostic Svelte",
+  "field": "url",
+  "url": "https://lumiumai.github.io/svelto/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50677091,
+  "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+  "field": "url",
+  "url": "https://scriptor-pro.github.io/luciole-mono/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50678252,
+  "title": "Show HN: Analyze Postgres migration locks in the browser, with a real Postgres",
+  "field": "url",
+  "url": "https://orf.github.io/locksmith/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50678488,
+  "title": "Show HN: Yonmoku, 3D four in a row with gravity for iPhone",
+  "field": "url",
+  "url": "https://jjfisherdev.github.io/yonmoku-site/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50678533,
+  "title": "Show HN: Using Claude and Codex to beat the original Netflix Prize challenge",
+  "field": "url",
+  "url": "https://mquan.github.io/netflix_challenge/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50678533,
+  "title": "Show HN: Using Claude and Codex to beat the original Netflix Prize challenge",
+  "field": "story_text",
+  "url": "https://github.com/mquan/netflix_challenge",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50679833,
+  "title": "Show HN: Canopy – an open canvas for coding agents",
+  "field": "url",
+  "url": "https://krishnapthm.github.io/canopy/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50680335,
+  "title": "Show HN: Rivulet – A local-first, open-source RSS reader for Android",
+  "field": "url",
+  "url": "https://mohamedwazeemjassir.github.io/Rivulet/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50687058,
+  "title": "Show HN: I built my own DAW so Friends, Agents and I can jam together",
+  "field": "url",
+  "url": "https://ramigb.github.io/ramiwebdaw/",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50687607,
+  "title": "Show HN: Overdrive, an agent and terminal multiplexer in beta",
+  "field": "url",
+  "url": "https://on-overdrive.github.io",
+  "reason": "github.io page"
+ },
+ {
+  "hn_id": 50688754,
+  "title": "Show HN: M3llo – voice, streams and a crew feed. Rust/C++, 80MB RAM",
+  "field": "story_text",
+  "url": "https://github.com/mollohq/m3llo",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50689201,
+  "title": "Show HN: DungeonSlash – A procedural roguelike dungeon crawler in the browser",
+  "field": "story_text",
+  "url": "https://github.com/noghartt/dungeonslash",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50690132,
+  "title": "Show HN: Learn Japanese kanji by understanding their parts",
+  "field": "story_text",
+  "url": "https://github.com/stared/vibe-japanese",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50690132,
+  "title": "Show HN: Learn Japanese kanji by understanding their parts",
+  "field": "story_text",
+  "url": "https://github.com/stared/kanly",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50690132,
+  "title": "Show HN: Learn Japanese kanji by understanding their parts",
+  "field": "story_text",
+  "url": "https://github.com/stared/kanly-inkplate",
+  "reason": "repo link in text, but the post's url points elsewhere"
+ },
+ {
+  "hn_id": 50690794,
+  "title": "Show HN: ChessTopia – Polytopia-like strategy, chess puzzles conquer the map",
+  "field": "url",
+  "url": "https://lusob.github.io/chesstopia/",
+  "reason": "github.io page"
+ }
+]

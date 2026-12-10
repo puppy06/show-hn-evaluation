@@ -1,0 +1,20 @@
+{
+ "queried_at": "2026-12-10T16:47:21+00:00",
+ "n_slices": 28,
+ "max_slice_hits": 97,
+ "show_hn_posts": 1028,
+ "posts_with_null_url": 19,
+ "titles_not_starting_show_hn": [],
+ "github_linked_posts": 327,
+ "linked_via_url": 323,
+ "linked_via_story_text": 4,
+ "unique_repos_by_name": 325,
+ "excluded_links": 78,
+ "excluded_by_reason": {
+  "github.io page": 42,
+  "repo link in text, but the post's url points elsewhere": 35,
+  "user or organisation page, no repository": 1
+ },
+ "firebase_checked": 20,
+ "firebase_with_problems": 0
+}

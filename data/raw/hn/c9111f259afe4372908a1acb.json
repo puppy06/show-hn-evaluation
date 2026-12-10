@@ -1,0 +1,1 @@
+{"url": "https://hacker-news.firebaseio.com/v0/item/50627669.json", "params": null, "fetched_at": "2026-12-10T16:47:21+00:00", "data": {"by": "clementbtc", "descendants": 0, "id": 50627669, "score": 1, "time": 1795525805, "title": "Show HN: TypePrompt transpiles prompt templates to native API in 8 languages", "type": "story", "url": "https://github.com/gepheum/typeprompt"}}

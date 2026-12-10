@@ -1,6 +1,7 @@
 """Deterministic GitHub repo URL parsing. Pure functions, fully unit-tested."""
 from __future__ import annotations
 
+import html
 import re
 from urllib.parse import urlparse
 
@@ -11,11 +12,55 @@ RESERVED_OWNERS = {
     "sponsors", "orgs", "topics", "features", "marketplace", "settings", "about", "pricing",
     "enterprise", "collections", "trending", "explore", "apps", "login", "join", "security",
     "notifications", "issues", "pulls", "search", "events", "readme", "customer-stories",
-    "new", "codespaces", "contact", "site", "login", "resources", "solutions", "why-github",
+    "new", "codespaces", "contact", "site", "resources", "solutions", "why-github",
+    "user-attachments",
 }
 
-_REPO_NAME = re.compile(r"^[A-Za-z0-9_.-]+$")
-_STORY_TEXT_LINK = re.compile(r"https?://(?:www\.)?github\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", re.I)
+_NAME = re.compile(r"^[A-Za-z0-9_.-]+$")
+_LINK = re.compile(r"https?://[^\s\"'<>]+", re.IGNORECASE)
+_TRAILING_PUNCT = ".,;:!?)]}*_`"
+# HN shortens long link text with "...", so keep the href and drop the anchor text.
+_ANCHOR = re.compile(r"<a\s[^>]*?href=\"([^\"]*)\"[^>]*>.*?</a>", re.IGNORECASE | re.DOTALL)
+
+
+def _host(url: str) -> str:
+    try:
+        return (urlparse(url.strip()).hostname or "").lower()
+    except ValueError:
+        return ""
+
+
+def is_github_like(url: str | None) -> bool:
+    """True for any GitHub-owned host (repo pages, gists, Pages sites, raw files)."""
+    h = _host(url or "")
+    return h in GITHUB_HOSTS or h.endswith((".github.com", ".github.io", ".githubusercontent.com")) or h == "github.io"
+
+
+def classify_github_url(url: str | None) -> tuple[tuple[str, str] | None, str | None]:
+    """Return ((owner, repo), None) for a repo URL, else (None, reason it is rejected)."""
+    if not url:
+        return None, "empty url"
+    host = _host(url)
+    if host == "gist.github.com":
+        return None, "gist"
+    if host == "github.io" or host.endswith(".github.io"):
+        return None, "github.io page"
+    if host not in GITHUB_HOSTS:
+        return None, "not github.com"
+    parts = [s for s in urlparse(url.strip()).path.split("/") if s]
+    if not parts:
+        return None, "github.com home page"
+    owner = parts[0]
+    if owner.lower() in RESERVED_OWNERS:
+        return None, f"reserved path /{owner.lower()}"
+    if len(parts) < 2:
+        return None, "user or organisation page, no repository"
+    repo = parts[1]
+    if repo.lower().endswith(".git"):
+        repo = repo[:-4]
+    if repo in ("", ".", "..") or not _NAME.match(owner) or not _NAME.match(repo):
+        return None, "invalid owner or repository name"
+    return (owner, repo), None
 
 
 def parse_github_repo(url: str | None) -> tuple[str, str] | None:
@@ -24,25 +69,7 @@ def parse_github_repo(url: str | None) -> tuple[str, str] | None:
     Accepts subpaths (/tree/main, /blob/..., /releases, /issues) and a trailing .git.
     Rejects gists, github.io, org/user-only URLs, and reserved paths.
     """
-    if not url:
-        return None
-    try:
-        p = urlparse(url.strip())
-    except ValueError:
-        return None
-    if (p.hostname or "").lower() not in GITHUB_HOSTS:
-        return None
-    parts = [s for s in p.path.split("/") if s]
-    if len(parts) < 2:
-        return None
-    owner, repo = parts[0], parts[1]
-    if owner.lower() in RESERVED_OWNERS:
-        return None
-    if repo.lower().endswith(".git"):
-        repo = repo[:-4]
-    if not repo or not _REPO_NAME.match(owner) or not _REPO_NAME.match(repo):
-        return None
-    return owner, repo
+    return classify_github_url(url)[0]
 
 
 def repo_key(owner: str, repo: str) -> str:
@@ -50,12 +77,23 @@ def repo_key(owner: str, repo: str) -> str:
     return f"{owner}/{repo}".lower()
 
 
+def github_links_in_text(text: str | None) -> list[str]:
+    """All GitHub-owned links in HN story_text (which is HTML with escaped slashes), in order, unique."""
+    if not text:
+        return []
+    out: list[str] = []
+    plain = _ANCHOR.sub(r" \1 ", text)
+    for m in _LINK.finditer(html.unescape(plain)):
+        url = m.group(0).rstrip(_TRAILING_PUNCT)
+        if is_github_like(url) and url not in out:
+            out.append(url)
+    return out
+
+
 def find_repo_in_text(text: str | None) -> tuple[str, str] | None:
     """Secondary source: first GitHub repo link inside a post's story_text (flag link_source='story_text')."""
-    if not text:
-        return None
-    for m in _STORY_TEXT_LINK.finditer(text):
-        parsed = parse_github_repo(m.group(0))
+    for url in github_links_in_text(text):
+        parsed = parse_github_repo(url)
         if parsed:
             return parsed
     return None
