@@ -1,0 +1,97 @@
+{
+ "repo": "robertodf99/fde-toolkit",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:41+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "robertodf99/fde-toolkit",
+  "signals": {
+   "days_since_launch": 11,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 15,
+   "stars_total": 23,
+   "forks_total": 1,
+   "new_stars_since_launch": 14,
+   "new_stars_first_48h": 4,
+   "first_48h_share_of_new_stars_percent": 29,
+   "stars_per_day_after_first_48h": 1.11,
+   "commits_before_launch": 107,
+   "commits_after_launch": 176,
+   "commits_after_first_48h": 149,
+   "active_days_after_launch": 10,
+   "active_days_after_first_48h": 9,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 12,
+   "releases_after_launch": 3,
+   "momentum_score": 43,
+   "momentum_rank_percentile": 70,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Multi Agent Orchestration Setup",
+   "repo_description": "Environment agnostic set of tools to improve your way of working integrating agents",
+   "readme_excerpt": "# FDE Toolkit\n\nAn environment-agnostic set of packages for working with agents. Keep the shared\nstandard simple and add the configuration that suits each project.\n\nSetting up with an agent? Point it to [INSTALL.md](INSTALL.md).\nAdding or changing packages? See [PLAYBOOK.md](PLAYBOOK.md).\n\n## Packages\n\n- [Agent Workflow](packages/agent-workflow/): a shared way of working with agents in Claude Code and Codex through Herdr Core.\n- [Hook Me Up](packages/hook-me-up/): answer Claude Code and Codex CLI from native macOS notifications.\n- [PRD Twin](packages/prd-twin/): map requirements and capabilities to an offline architecture graph, local read-only flow chat and SQLite index.\n\nEach package's README links its usage guide video, where it has one.\n\n## Why this toolkit\n\nThe kit's main goal, and its biggest benefit, is being environment-agnostic: it runs\nin any TUI or desktop app, with no vendor lock-in for models or harness. Rather than\na plugin built for one set of tools, it defines a reusable interface for working with\nagents: one way of working and one way to answer them, whatever you run them in.\n\n- **Any TUI or desktop app.** Work from Terminal, iTerm2, Ghostty, VS Code, Cursor,\n  Herdr or whatever hosts your agent session.\n- **No harness lock-in.** The same `agent-workflow` skill and roles work with Claude Code\n  and Codex, with Herdr Core for orchestration. Hook Me Up answers both CLIs.\n- **No model lock-in.** Each role's model is a setting, not part of the method, so\n  you can switch models without changing how you work.\n\n## License\n\n[MIT](LICENSE).\n",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Merge pull request #48 from robertodf99/fix/prd-twin-served-areas",
+    "fix(prd-twin): clarify cloud repairs and stale views",
+    "fix(prd-twin): clarify area updates and server reuse",
+    "fix(prd-twin): always deliver areas and the served view",
+    "docs(prd-twin): rewrite README as a user guide with screenshots",
+    "Merge pull request #46 from robertodf99/feat/prd-twin-flow-chat",
+    "fix(prd-twin): make the agent icon the model picker",
+    "fix(prd-twin): use the official OpenAI Blossom in chat",
+    "feat(prd-twin): use the one-line flow chat composer",
+    "feat(prd-twin): enable installed Codex for flow chat",
+    "fix(prd-twin): simplify answer cards and composer focus",
+    "fix(prd-twin): use the official Claude symbol in flow chat",
+    "fix(prd-twin): scope agent working directories and model overrides",
+    "fix(prd-twin): expose unavailable model reasons to keyboard users",
+    "fix(prd-twin): preserve server validation reasons in chat"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A solo-authored toolkit of agent-workflow packages for Claude Code and Codex: orchestration roles, macOS notification replies, and a requirements-to-architecture graph tool.\",\"problem_solved\":\"Gives developers using coding agents a shared, vendor-neutral way to orchestrate them, answer them from notifications, and map product requirements to architecture.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Development is steady: many commits after the first 48 hours across nearly every day since launch, plus three post-launch releases. But there is one commit author, zero outside people filing issues or pull requests, and only a handful of stars, so there is no sign of real users yet.\",\"key_risks\":[\"No outside issues, pull requests or contributors, so independent adoption is unproven\",\"Single maintainer; commit volume reflects solo activity, not community uptake\",\"Crowded, fast-moving agent-tooling space where Claude Code and Codex may absorb these features\",\"Tiny launch footprint (almost no HN engagement), so discovery is limited\"],\"durability_argument\":\"The author is clearly committed, shipping and documenting continuously, so the project will likely persist. Whether it becomes more than a personal toolkit depends on attracting users, which has not yet happened.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 3607,
+    "output_tokens": 459,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A solo-authored toolkit of agent-workflow packages for Claude Code and Codex: orchestration roles, macOS notification replies, and a requirements-to-architecture graph tool.",
+  "problem_solved": "Gives developers using coding agents a shared, vendor-neutral way to orchestrate them, answer them from notifications, and map product requirements to architecture.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "Development is steady: many commits after the first 48 hours across nearly every day since launch, plus three post-launch releases. But there is one commit author, zero outside people filing issues or pull requests, and only a handful of stars, so there is no sign of real users yet.",
+  "key_risks": [
+   "No outside issues, pull requests or contributors, so independent adoption is unproven",
+   "Single maintainer; commit volume reflects solo activity, not community uptake",
+   "Crowded, fast-moving agent-tooling space where Claude Code and Codex may absorb these features",
+   "Tiny launch footprint (almost no HN engagement), so discovery is limited"
+  ],
+  "durability_argument": "The author is clearly committed, shipping and documenting continuously, so the project will likely persist. Whether it becomes more than a personal toolkit depends on attracting users, which has not yet happened.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

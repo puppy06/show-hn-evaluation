@@ -1,0 +1,85 @@
+{
+ "repo": "sunilgentyala/aegis-integrity",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:21+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "sunilgentyala/aegis-integrity",
+  "signals": {
+   "days_since_launch": 11,
+   "hn_points": 2,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 0,
+   "stars_total": 13,
+   "forks_total": 7,
+   "new_stars_since_launch": 10,
+   "new_stars_first_48h": 2,
+   "first_48h_share_of_new_stars_percent": 20,
+   "stars_per_day_after_first_48h": 0.89,
+   "commits_before_launch": 94,
+   "commits_after_launch": 3,
+   "commits_after_first_48h": 3,
+   "active_days_after_launch": 3,
+   "active_days_after_first_48h": 3,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 2,
+   "top_contributor_share_percent": 99,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 18,
+   "releases_after_launch": 0,
+   "momentum_score": 40,
+   "momentum_rank_percentile": 67,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Aegis, a local-first checker for invented citations in manuscripts",
+   "repo_description": "Free, local-first academic integrity checker and MCP server: citation hallucination detection, AI-text and plagiarism signals, venue guideline checks (IEEE, ACM, Elsevier). Documents never leave your machine.",
+   "readme_excerpt": "# AEGIS Academic Integrity Checker\n\n<!-- mcp-name: io.github.sunilgentyala/aegis-integrity -->\n\n**Catch invented citations, AI-text signals and self-plagiarism in a manuscript before a reviewer does. Free, local-first, and bias-aware for non-native English writers.**\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/version-3.5.2-blue?style=for-the-badge\" alt=\"Version\">\n  <img src=\"https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-brightgreen?style=for-the-badge\" alt=\"Python\">\n  <img src=\"https://img.shields.io/badge/license-AGPL--3.0-blue?style=for-the-badge\" alt=\"License\">\n  <img src=\"https://img.shields.io/badge/local-first-orange?style=for-the-badge\" alt=\"Local-first\">\n  <img src=\"https://img.shields.io/badge/ESL%20calibration-experimental-purple?style=for-the-badge\" alt=\"ESL calibration, experimental\">\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/sunilgentyala/aegis-integrity/actions/workflows/tests.yml\"><img src=\"https://github.com/sunilgentyala/aegis-integrity/actions/workflows/tests.yml/badge.svg\" alt=\"Tests\"></a>\n  <a href=\"https://github.com/sunilgentyala/aegis-integrity/actions/workflows/codeql.yml\"><img src=\"https://github.com/sunilgentyala/aegis-integrity/actions/workflows/codeql.yml/badge.svg\" alt=\"CodeQL\"></a>\n  <a href=\"https://pypi.org/project/aegis-integrity/\"><img src=\"https://badgen.net/pypi/v/aegis-integrity\" alt=\"PyPI\"></a>\n  <a href=\"SECURITY.md\"><img src=\"https://img.shields.io/badge/security-policy-blue\" alt=\"Security policy\"></a>\n  <a href=\"https://mcprush.com/sunilgentyala/aegis-academic-integrity-checker-mcp\"><img src=\"https://img.shields.io/badge/mcprush-verified%20publisher%20%C2%B7%20grade%20A-brightgreen\" alt=\"mcprush verified publisher, grade A\"></a>\n  <a href=\"https://glama.ai/mcp/servers/sunilgentyala/aegis-integrity\"><img src=\"https://glama.ai/mcp/servers/sunilgentyala/aegis-integrity/badges/score.svg\" alt=\"sunilgentyala/aegis-integrity MCP server on Glama\"></a>\n</p>\n\n<p align=\"center\">\n  <img src=\"docs/demo/demo.gif\" alt=\"AEGIS analysing a paper from the terminal: two invented DOIs are flagged as hallucinated citations\" width=\"860\">\n</p>\n<p align=\"center\"><sub>Real CLI output on a synthetic sample paper (<code>docs/demo/sample_paper.txt</code>). Both DOIs in it are invented, and AEGIS flags them.</sub></p>\n\n### Try it in 60 seconds\n\n```bash\npip install aegis-integrity\ncurl -O https://raw.githubusercontent.com/sunilgentyala/aegis-integrity/main/docs/demo/sample_paper.txt\naegis analyze sample_paper.txt --no-ai --no-semantic --no-stylometric --no-self-plagiarism\n```\n\nThe sample paper cites invented DOIs, so you should see at least one hallucinated citation flagged (exact results depend on what Crossref returns when you run it). Then run it on your own paper: `aegis analyze paper.pdf --html report.html`. Add `--offline` to make no network calls. For the browser app, Claude Code and Claude Desktop, see [Get Started](#get-started).\n\n> **Open-source, local-first academic integrity analysis.**\n> Documents are processed entirely on your own hardware and never uploaded anywhere. Online checks may send reference metadata (titles, authors, DOIs) to Crossref/DataCite/OpenAlex, and the publisher duplicate-title check sends the paper's own title to Crossref. `aegis analyze --offline` (or the web app's Private/offline mode) makes no such calls.\n> Analyzes plagiarism, AI-generated content, citation hallucinations, ghostwriting, predatory references, and essay mill patterns in a s",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "README: serve dynamic badges from badgen.net (shields.io timing out)",
+    "README: add optional 'Using AEGIS? Tell us' links (#12)",
+    "deps: raise floors for five Python deps, keep mcp<2 and bibtexparser<2 (#9)"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A local-first Python CLI, web app and MCP server that checks manuscripts for invented citations, AI-text signals, self-plagiarism and venue guideline compliance.\",\"problem_solved\":\"Helps researchers, especially non-native English writers, catch hallucinated references and integrity issues before submitting to reviewers, without uploading documents anywhere.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Solo author (top contributor holds 99% of commits) kept committing after launch on three separate days, and there are 18 releases, but no outside issues, pull requests or contributors appeared. Stars trickle in (about 0.89 per day after the first 48 hours), yet no stranger engagement is visible.\",\"key_risks\":[\"No outside issues, pull requests or contributors, so real user adoption is unproven\",\"Only 3 commits after launch, all from one author, mostly README and dependency maintenance\",\"No releases after launch despite 18 earlier ones\",\"Detection accuracy claims (AI-text, ESL calibration) are experimental and unverified\"],\"durability_argument\":\"Clear niche, solid packaging (PyPI, CI, CodeQL, MCP registry listings) and steady star trickle suggest it may persist as a maintained solo project. Without outside users or contributors, long-term momentum depends entirely on the author.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4529,
+    "output_tokens": 479,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A local-first Python CLI, web app and MCP server that checks manuscripts for invented citations, AI-text signals, self-plagiarism and venue guideline compliance.",
+  "problem_solved": "Helps researchers, especially non-native English writers, catch hallucinated references and integrity issues before submitting to reviewers, without uploading documents anywhere.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Solo author (top contributor holds 99% of commits) kept committing after launch on three separate days, and there are 18 releases, but no outside issues, pull requests or contributors appeared. Stars trickle in (about 0.89 per day after the first 48 hours), yet no stranger engagement is visible.",
+  "key_risks": [
+   "No outside issues, pull requests or contributors, so real user adoption is unproven",
+   "Only 3 commits after launch, all from one author, mostly README and dependency maintenance",
+   "No releases after launch despite 18 earlier ones",
+   "Detection accuracy claims (AI-text, ESL calibration) are experimental and unverified"
+  ],
+  "durability_argument": "Clear niche, solid packaging (PyPI, CI, CodeQL, MCP registry listings) and steady star trickle suggest it may persist as a maintained solo project. Without outside users or contributors, long-term momentum depends entirely on the author.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

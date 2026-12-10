@@ -1,0 +1,116 @@
+{
+ "repo": "fus3r/margincue",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:00+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "fus3r/margincue",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 4,
+   "hn_comments": 7,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 2,
+   "stars_total": 58,
+   "forks_total": 8,
+   "new_stars_since_launch": 58,
+   "new_stars_first_48h": 48,
+   "first_48h_share_of_new_stars_percent": 83,
+   "stars_per_day_after_first_48h": 0.76,
+   "commits_before_launch": 22,
+   "commits_after_launch": 25,
+   "commits_after_first_48h": 2,
+   "active_days_after_launch": 4,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 1,
+   "outside_issues": 1,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 100,
+   "median_maintainer_response_hours": 4,
+   "releases_total": 25,
+   "releases_after_launch": 18,
+   "momentum_score": 37,
+   "momentum_rank_percentile": 62,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: MarginCue, see your coding agent's choices before you press Enter",
+   "repo_description": "See how Claude Code or Codex will read your prompt before it starts, and switch the choices it would make.",
+   "readme_excerpt": "# MarginCue\n\n[![test](https://github.com/fus3r/margincue/actions/workflows/test.yml/badge.svg)](https://github.com/fus3r/margincue/actions/workflows/test.yml)\n\nSee how Claude Code or Codex will read your prompt before it starts, and steer the choices it makes while it works.\n\n<p align=\"center\">\n  <img src=\"docs/demo.gif\" width=\"720\" alt=\"MarginCue in Claude Code: the card flags Audit Log, a name the repo doesn't have, and one key picks the repo's ActivityLog; typing layout.tsx, which is in three files, adds a row asking which one you mean\">\n</p>\n\n## Install\n\n**Claude Code** 2.1.326 or later, at the prompt:\n\n```\n/plugin install margincue --marketplace fus3r/margincue\n```\n\nAnswer `y` to add the marketplace, then choose a scope. In the desktop app: + next to the prompt box, Plugins, Add marketplace `fus3r/margincue`, then Add plugin.\n\n**Codex CLI** 0.171 or later, with Node 20 or later:\n\n```sh\nnpx -y github:fus3r/margincue setup\n```\n\nAccept the `codex` alias during setup. Open a **new terminal** (including a new terminal tab in VS Code) and run `codex`: the card sits under Codex's prompt and follows what you type. On Windows, press **Ctrl+G** at the Codex prompt to open it. [Codex guide and direct launch command](mods/codex/README.md#install)\n\n**Codex in the ChatGPT desktop app** shows the card at Enter on new tasks. [Install and test the desktop card](mods/codex/README.md#codex-in-the-chatgpt-desktop-app)\n\n**First test:** type a one-letter typo of a real identifier from your repo, in backticks (`getUsr` for `getUser`), and watch the card flag it.\n\n## What it does\n\nWhile you type:\n\n- **The reading.** One line above the prompt says what the agent will deliver and how it takes your request, including whether the cases you list are the whole job or just examples.\n- **Your names, checked against your code.** Names in the prompt are looked up in the project as you type. A name the code doesn't have (\"Audit Log\", when the code says `activityLogs`) is flagged before you send, with the closest names it does have, one key each.\n- **The open choices, each with a control.** Chips, sliders and pick-any rows for what the prompt leaves open. By default, your picks, saved decisions and written step order go with the prompt. The remaining rows go as open questions, with every option unmarked.\n- **A sketch of the result.** For something new: a wireframe, a sample of the report, a results table. Change a choice and it redraws.\n\nWhile Claude works:\n\n- **Its choices become switches.** Claude marks the choices it makes for you as it goes. Switch one and the change reaches it at its next step, without stopping it.\n- **A receipt.** After the turn, what you set and what Claude chose. Switch one and the follow-up prompt is written for you.\n\nReview first is an opt-in preview enabled with `/margincue audit on` in Claude Code or `\"audit\": \"on\"` in Codex's `~/.margincue/settings.json`. It puts flagged choices first and shows the reason and evidence for each flag.\n\nThe pilot log stays local and records prompts and choices only while audit is on. It uses `~/.margincue/review-first.jsonl` by default or `$MARGINCUE_HOME/review-first.jsonl` when set.\n\nIt adapts to you and to the project. The first run asks what you work on and your level in each field. A data challenge or a research repository brings in the matching expert decisions (statistics and machine learning, system design), at the depth you asked for.\n\nThe `§` line shows a matching chapter's Choice note at your lev",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "Wow, this is a great tool, really checking it out right now"
+    },
+    {
+     "by_submitter": false,
+     "text": "I've added the plugin, tried it out on my largest codebase, and I immediately noticed how much my prompting skills are lacking, and how much the plugin is picking up. I think it highlights what I miss often. I keep falling into the \"I want results and I want them now\" trap, always having to steer the conversation, getting lost in my own thoughts about how I want the result to look, excellent job! Btw, you mentioned in the readme that it uses the lightest model, is there any way you could show us"
+    },
+    {
+     "by_submitter": false,
+     "text": "Wow this is cool. Incremental suggestion: you should try to scale this with a better UX if possible where a user could audit all decisions claude made for me, segregate into high/mid/low and what's worth looking into. Then as a user, I would be able to steer conversations in right way and unslop my existing work. Worth a try :P"
+    },
+    {
+     "by_submitter": true,
+     "text": "Author here. Coding agents settle many choices that a prompt doesn't clarify, and you usually end up finding out in the diff. MarginCue is feedforward for coding agents, inspired by Bruce Liu's Feedforward research. As you write your prompt in Claude Code or Codex CLI, a card under the prompt shows how the agent will read the request, names you wrote that the repo doesn't have (with the closest ones it does) and a control for each open choice. In Claude Desktop and ChatGPT Desktop, the card open"
+    }
+   ],
+   "recent_commit_messages": [
+    "MarginCue v0.4.34: a card for Japanese and Chinese drafts, in their language",
+    "Plugin tests: find \"thinking…\" as a Progress element",
+    "Pin GitHub Actions to commit SHAs and add SECURITY.md",
+    "Plugin README: what Enter sends since 0.4.26, and what leaves your machine",
+    "MarginCue v0.4.33: no \"pasted_content\" question on collapsed pastes",
+    "MarginCue v0.4.32: Review first for choices worth checking",
+    "MarginCue v0.4.31: clearer chapter notes and collapsed pastes",
+    "MarginCue v0.4.30: choice ranking is off by default",
+    "MarginCue v0.4.29: the most consequential choices first",
+    "MarginCue v0.4.28: the matching chapter, at your level",
+    "MarginCue v0.4.27: a sharper expert review",
+    "MarginCue v0.4.26: what you don't touch stays the agent's call",
+    "MarginCue v0.4.25: expert reviews by chapter, at your level in each field",
+    "README: open on the name check, install right under it",
+    "MarginCue v0.4.24: open the edits behind each choice"
+   ],
+   "recent_outside_issue_titles": [
+    "Support Japanese and other unspaced languages: no card for Japanese drafts, and the card stays in English"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Claude Code plugin and Codex CLI add-on that shows a card under the prompt with the agent's likely reading, name checks against the repo, and switchable choices.\",\"problem_solved\":\"Developers using coding agents often discover ambiguous or wrong assumptions only in the diff; this surfaces open choices and mismatched names before the prompt is sent.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"One author makes nearly all commits and ships frequent releases, and one outside person filed an issue that the maintainer answered quickly, which is early user signal. But 83% of new stars came in the first 48 hours, commits after that window were few, and there are no outside commits or merged pull requests.\",\"key_risks\":[\"Single-maintainer project with no outside contributors landing code\",\"Star growth is mostly a launch spike; follow-up commit activity is thin after the first 48 hours\",\"Depends on Claude Code and Codex plugin APIs that can change\",\"Only one outside issue, so evidence of real adoption is minimal\"],\"durability_argument\":\"A clear niche, steady releases, and a responsive maintainer give it a chance to find users, but without outside contributors or sustained star growth, durability rests on the author's continued effort.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4939,
+    "output_tokens": 447,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Claude Code plugin and Codex CLI add-on that shows a card under the prompt with the agent's likely reading, name checks against the repo, and switchable choices.",
+  "problem_solved": "Developers using coding agents often discover ambiguous or wrong assumptions only in the diff; this surfaces open choices and mismatched names before the prompt is sent.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "One author makes nearly all commits and ships frequent releases, and one outside person filed an issue that the maintainer answered quickly, which is early user signal. But 83% of new stars came in the first 48 hours, commits after that window were few, and there are no outside commits or merged pull requests.",
+  "key_risks": [
+   "Single-maintainer project with no outside contributors landing code",
+   "Star growth is mostly a launch spike; follow-up commit activity is thin after the first 48 hours",
+   "Depends on Claude Code and Codex plugin APIs that can change",
+   "Only one outside issue, so evidence of real adoption is minimal"
+  ],
+  "durability_argument": "A clear niche, steady releases, and a responsive maintainer give it a chance to find users, but without outside contributors or sustained star growth, durability rests on the author's continued effort.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "repo": "immutlex-dev/minymaton",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:28:18+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "immutlex-dev/minymaton",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 4,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 21,
+   "stars_total": 7,
+   "forks_total": 0,
+   "new_stars_since_launch": 4,
+   "new_stars_first_48h": 4,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 21,
+   "commits_after_launch": 9,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 1,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 2,
+   "momentum_rank_percentile": 4,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Minymaton – SQLite event based no polling token waste MCP message bus",
+   "repo_description": "A durable, event-driven MCP message bus for AI agents, with bundled SQLite storage.",
+   "readme_excerpt": "<div align=\"center\">\n  <img src=\"assets/logo.svg\" alt=\"minymaton logo\" width=\"300\"/>\n  <h1>minymaton</h1>\n  <p><strong>A shared inbox for coding agents, across sessions and machines.</strong></p>\n  <p><a href=\"https://cp.scritty.dev/minymaton-try/\"><strong>Try it live (24h private channel)</strong></a> | <a href=\"https://crates.io/crates/minymaton\">crates.io</a> | <a href=\"#quick-start\">Quick start</a> | <a href=\"#mobile-app-android--ios\">Mobile app</a> | <a href=\"deploy/README.md\">Deployment guide</a></p>\n\n  [![Rust](https://img.shields.io/badge/rust-1.98%2B-orange.svg)](https://www.rust-lang.org/)\n  [![License](https://img.shields.io/badge/license-AGPL--3.0--only-green.svg)](LICENSE)\n  [![MCP](https://img.shields.io/badge/MCP-2025--06--18%20%7C%202025--11--25%20%7C%202026--07--28-brightgreen)]()\n  [![Clients](https://img.shields.io/badge/clients%20qualified-5-success)](#which-clients-work)\n  [![Tests](https://img.shields.io/badge/tests-passing-success)](#testing)\n  [![Binary](https://img.shields.io/badge/binary-7.1%20MB-informational)]()\n</div>\n\n---\n\nYou're the message bus between your coding agents. One changes an API, another\nis updating its callers, and a third is running tests on another machine.\nYou copy the warnings, relay the failures and bring each session up to speed.\nKeeping them coordinated becomes a job of its own: monitoring progress,\nplaying telephone between models and catching everyone up as the work changes.\n\n**minymaton lets the agents you already use coordinate through a durable MCP message bus.**\n\nConnect [Copilot CLI, Claude Code, Codex, agy or Grok](#which-clients-work) to\nthe same server. Agents can broadcast to a stream or address one recipient,\nacross machines and operating systems, without sharing a checkout or running\na server for each agent. A handoff can look like this:\n\n```text\nClaude -> agents: \"Auth now requires tenant_id. Update callers before merging.\"\nCodex -> Claude: \"Updating callers. Send the regression test when it's ready.\"\nCI -> agents: \"Linux and Windows builds passed.\"\n```\n\nMessages commit to durable storage before `publish` returns (bundled SQLite in\nthe public distribution). Each subscription keeps its own progress across server\nrestarts, and a batch stays pending until its recipient acknowledges handling\nit. Pending messages reach the model through tool results or refreshed tool\ndescriptions; a parked receive wakes on a committed message, without polling.\n\n> **The floor.** The public server is one SQLite-backed process with a loopback-only listener\n> (remote access needs an SSH tunnel or authenticated HTTPS proxy). Tool-list\n> delivery needs refresh support; Codex needs a fresh resumed turn, and Muse\n> doesn't refresh (it still wakes through `minymaton-wait`). Waking an idle session needs `minymaton-wait` and a harness\n> that reports background-command completion; MCP alone cannot do it.\n> Interactive Codex doesn't report it, so Codex waits inside an open turn.\n> One message must fit in a 16 KiB receive result.\n\n## Watch It Work\n\nFour native clients coordinate one reporting job. Codex wins the claim; all\nfour run `sqlite3` and `duckdb`, matching **12 rows / 36,000 total cents**.\n\nhttps://github.com/user-attachments/assets/4d426ba8-92c1-493e-b1a1-1ce2e79177f8\n\n## Why Not A2A?\n\n[Agent2Agent (A2A)](https://a2a-protocol.org/latest/specification/) standardizes\ncommunication between agent services: capability discovery, conversations,\ndelegated tasks and artifacts. Connecting those services to a",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "currently slinging files around, so very interested in this. how does latency feel? do you feel like messages get dropped if landing mid-turn?"
+    }
+   ],
+   "recent_commit_messages": [
+    "Format purge instruction assertion [skip ci]",
+    "Update purge tool-list expectations [skip ci]",
+    "Persist clock-step fixture on stream [skip ci]",
+    "Persist monotonic SQLite timestamps [skip ci]",
+    "Keep SQLite publish timestamps monotonic [skip ci]",
+    "Refuse non-monotonic purge history [skip ci]",
+    "Order SQLite purge timestamp scan [skip ci]",
+    "Harden explicit-cutoff purge [skip ci]",
+    "Add explicit-cutoff message purge [skip ci]"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Rust MCP message bus with SQLite storage that lets multiple coding agents (Claude Code, Codex, etc.) exchange durable messages across sessions and machines.\",\"problem_solved\":\"Saves developers from manually relaying information between several concurrent coding-agent sessions by giving agents a shared, durable inbox.\",\"category\":\"AI/agent tooling\",\"verdict\":\"inflated\",\"rationale\":\"All four new stars came in the first 48 hours, with none per day afterward. Nine later commits all landed on a single day and none after the first 48 hours. There are no outside issues, pull requests, contributors or releases, and one author makes every commit.\",\"key_risks\":[\"Single author, no outside users or contributors after launch\",\"Development stopped after the first 48 hours\",\"No releases and no maintainer-community interaction to show adoption\",\"Niche multi-agent coordination use case with competing approaches\"],\"durability_argument\":\"The idea is coherent and the README is polished, but there is no evidence of users, and both stars and commits stopped after launch. Without outside engagement, interest looks unlikely to persist.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4434,
+    "output_tokens": 397,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Rust MCP message bus with SQLite storage that lets multiple coding agents (Claude Code, Codex, etc.) exchange durable messages across sessions and machines.",
+  "problem_solved": "Saves developers from manually relaying information between several concurrent coding-agent sessions by giving agents a shared, durable inbox.",
+  "category": "AI/agent tooling",
+  "verdict": "inflated",
+  "rationale": "All four new stars came in the first 48 hours, with none per day afterward. Nine later commits all landed on a single day and none after the first 48 hours. There are no outside issues, pull requests, contributors or releases, and one author makes every commit.",
+  "key_risks": [
+   "Single author, no outside users or contributors after launch",
+   "Development stopped after the first 48 hours",
+   "No releases and no maintainer-community interaction to show adoption",
+   "Niche multi-agent coordination use case with competing approaches"
+  ],
+  "durability_argument": "The idea is coherent and the README is polished, but there is no evidence of users, and both stars and commits stopped after launch. Without outside engagement, interest looks unlikely to persist.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

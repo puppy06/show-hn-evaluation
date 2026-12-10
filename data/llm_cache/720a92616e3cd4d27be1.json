@@ -1,0 +1,83 @@
+{
+ "repo": "YasserShkeir/glossbeam-open",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:25+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "YasserShkeir/glossbeam-open",
+  "signals": {
+   "days_since_launch": 13,
+   "hn_points": 8,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 0,
+   "stars_total": 6,
+   "forks_total": 1,
+   "new_stars_since_launch": 5,
+   "new_stars_first_48h": 5,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 4,
+   "commits_after_launch": 1,
+   "commits_after_first_48h": 1,
+   "active_days_after_launch": 1,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 17,
+   "momentum_rank_percentile": 28,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Glossbeam – Highlight text on your Mac to see an explanation beside it",
+   "repo_description": "Glossbeam open edition: select text on your Mac and the answer opens beside it. Your own Anthropic or OpenAI key, or your ChatGPT plan.",
+   "readme_excerpt": "# Glossbeam\n\nA Mac app that explains whatever you are reading. Select text in any app and the explanation opens right beside it. No copying, no pasting, no second tab.\n\n<p align=\"center\"><img src=\"images/demo.gif\" width=\"720\" alt=\"A document called Field notes. A sentence about compound interest is selected, and the answer opens beside it with a worked example. A follow-up typed into the answer, What about after 10 years?, gets its own answer underneath.\"></p>\n\nThis is the open edition: the whole Mac app, with nothing locked. You bring your own model.\n\n**Don't want to build it?** The official app downloads ready to open, with the answers included: [glossbeam.com/download](https://www.glossbeam.com/download).\n\n[Website](https://www.glossbeam.com) · [X](https://x.com/getglossbeam) · [Instagram](https://www.instagram.com/getglossbeam/) · [LinkedIn](https://www.linkedin.com/company/glossbeam/) · [Reddit](https://www.reddit.com/user/Glossbeam/)\n\n## What it looks like\n\n<p><img src=\"images/balloon-code.png\" width=\"384\" alt=\"The answer beside three lines of JavaScript: numbered steps, the code itself, and the result, The total value of in-stock items.\"></p>\n\nCode explained step by step, with what it returns at the end.\n\n<p><img src=\"images/balloon-translate.png\" width=\"384\" alt=\"A sentence of business French, selected, with its English translation underneath.\"></p>\n\nTranslate turns a selected sentence into your language.\n\n<p><img src=\"images/settings-answers.png\" width=\"500\" alt=\"Glossbeam Settings, Answers tab: Answer with is set to My Anthropic API key, with the key saved in the Keychain, and the model (Sonnet 5.5), depth and answer style below.\"></p>\n\nSettings, where you choose what answers: your Anthropic key, your OpenAI key or your ChatGPT plan.\n\n<p><img src=\"images/history-map.png\" width=\"700\" alt=\"Glossbeam History, Map view: past answers listed on the left with their topics, and on the right a map joining answers that share a topic, such as Programming, Closures and Memory.\"></p>\n\nHistory keeps every answer on your Mac, filed under topics; the map joins the ones that share a topic.\n\n## What it answers with\n\n| Choice | What you need |\n|---|---|\n| Your own Anthropic API key | A key from platform.claude.com |\n| Your own OpenAI API key | A key from platform.openai.com |\n| Your ChatGPT plan | A ChatGPT Go, Plus, Pro or Business plan ([OpenAI's list](https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites)). Choose **Continue with ChatGPT**; answers count against your plan's usage |\n\nAnimated explanations are drawn by Claude only. With an OpenAI choice the animation controls step aside and say so.\n\nYour text goes straight from your Mac to the provider you chose. There is no Glossbeam server in between, and no account to make.\n\n## Build it\n\nYou need:\n\n- a Mac on macOS 14 or later;\n- Xcode. This release was built with Xcode 27.2 (27B52); an older Xcode may not have every API it uses;\n- [XcodeGen](https://github.com/yonaskolb/XcodeGen), which makes the Xcode project from `project.yml`. This release was built with XcodeGen 2.46.0. Install it with `brew install xcodegen`, or download it from its releases page.\n\nThen:\n\n```sh\nxcodegen generate\nopen Glossbeam.xcodeproj\n```\n\nBuild and run the **Glossbeam** scheme. It appears in the menu bar.\n\nXcode's Run makes a **Debug** build. For a **Release** build, the kind you would keep in Applications:\n\n```sh\nxcodebuild -project Glossbeam.xcodeproj -scheme Glossbeam -confi",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Open edition: the review's should-fix list"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A native macOS menu-bar app that explains selected text in any app beside it, using the user's own Anthropic or OpenAI key or ChatGPT plan.\",\"problem_solved\":\"Removes the copy-paste and tab-switching friction when readers want a quick AI explanation, translation, or code walkthrough of text on their Mac.\",\"category\":\"end-user application\",\"verdict\":\"inflated\",\"rationale\":\"All five new stars arrived in the first 48 hours, with none per day since. Only one commit, by the sole author, landed after launch, and no outside person has opened an issue or pull request. The Hacker News post got few points and no comments.\",\"key_risks\":[\"No outside users or contributors, so real adoption is unproven\",\"Single-author project with one post-launch commit and no releases\",\"Open edition is a funnel for a commercial app, so open-source investment may stay minimal\",\"Crowded category of AI text-explainer tools with a build-from-source barrier (Xcode, XcodeGen)\"],\"durability_argument\":\"The product is a real, polished app with a clear user, but the open repo shows a one-day spike and no sign of community pull. Durability depends on the commercial product, not this repository.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4143,
+    "output_tokens": 421,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A native macOS menu-bar app that explains selected text in any app beside it, using the user's own Anthropic or OpenAI key or ChatGPT plan.",
+  "problem_solved": "Removes the copy-paste and tab-switching friction when readers want a quick AI explanation, translation, or code walkthrough of text on their Mac.",
+  "category": "end-user application",
+  "verdict": "inflated",
+  "rationale": "All five new stars arrived in the first 48 hours, with none per day since. Only one commit, by the sole author, landed after launch, and no outside person has opened an issue or pull request. The Hacker News post got few points and no comments.",
+  "key_risks": [
+   "No outside users or contributors, so real adoption is unproven",
+   "Single-author project with one post-launch commit and no releases",
+   "Open edition is a funnel for a commercial app, so open-source investment may stay minimal",
+   "Crowded category of AI text-explainer tools with a build-from-source barrier (Xcode, XcodeGen)"
+  ],
+  "durability_argument": "The product is a real, polished app with a clear user, but the open repo shows a one-day spike and no sign of community pull. Durability depends on the commercial product, not this repository.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "repo": "GenesisAgentInfra/genesis",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:08+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "GenesisAgentInfra/genesis",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 14,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 18,
+   "stars_total": 93,
+   "forks_total": 11,
+   "new_stars_since_launch": 41,
+   "new_stars_first_48h": 24,
+   "first_48h_share_of_new_stars_percent": 59,
+   "stars_per_day_after_first_48h": 1.17,
+   "commits_before_launch": 146,
+   "commits_after_launch": 12,
+   "commits_after_first_48h": 9,
+   "active_days_after_launch": 6,
+   "active_days_after_first_48h": 4,
+   "commit_authors_after_launch": 2,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 2,
+   "top_contributor_share_percent": 65,
+   "outside_people": 1,
+   "outside_issues": 3,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 0,
+   "median_maintainer_response_hours": null,
+   "releases_total": 1,
+   "releases_after_launch": 0,
+   "momentum_score": 53,
+   "momentum_rank_percentile": 79,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Genesis Map – Visualize your agent's changes. See where they can break",
+   "repo_description": "Turn your codebase into a business flow map and see which of your coding agent's changes are untested or risky. Genesis Map is a local CLI and skill for change impact analysis with Claude Code, Codex and other agents. Supports Python, TypeScript and most common languages.",
+   "readme_excerpt": "<p align=\"center\">\n  <img src=\"assets/readme/favicon.svg\" alt=\"Genesis icon\" width=\"52\" height=\"52\" align=\"middle\">&nbsp;&nbsp;\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/readme/wordmark-dark.svg\">\n    <img src=\"assets/readme/wordmark-light.svg\" alt=\"Genesis\" width=\"240\" align=\"middle\">\n  </picture>\n</p>\n\n<h1 align=\"center\">Visualize your agent's changes.<br>See where they can break.</h1>\n\n<p align=\"center\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square\" alt=\"License: Apache-2.0\"></a>\n  <a href=\"https://github.com/GenesisAgentInfra/genesis/stargazers\"><img src=\"https://img.shields.io/github/stars/GenesisAgentInfra/genesis?style=flat-square\" alt=\"GitHub stars\"></a>\n  <a href=\"https://discord.gg/gvMxA4X7bv\"><img src=\"https://img.shields.io/badge/Discord-Join-5865F2?style=flat-square&amp;logo=discord&amp;logoColor=white\" alt=\"Join the Genesis Discord\"></a>\n  <a href=\"https://linux.do/\"><img src=\"https://img.shields.io/badge/LINUX_DO-Community-F0B90B?style=flat-square\" alt=\"LINUX DO community\"></a>\n</p>\n\n<p align=\"center\"><strong>English</strong> &nbsp;·&nbsp; <a href=\"README.zh-CN.md\">简体中文</a></p>\n\nhttps://github.com/user-attachments/assets/673a3f9d-603c-4bcb-b20b-f152d53aa128\n\nGenesis turns your codebase into a business flow map and shows which of your agent's\nchanges are untested or risky. It runs as a skill inside Claude Code and Codex, and\nworks on projects in Python, TypeScript, JavaScript, Go, Java, Rust and most other\ncommon languages. Python gets the most accurate results.\n\n## Benchmark\n\nWe gave Claude Code and Codex 10 recent commits from 5 open-source Python projects and\nasked what a user would ask: what does this commit change, could it break anything, and\ndo the tests cover it? Each agent answered every commit three times on its own and three\ntimes with Genesis. Every answer was scored against a reference answer built from the\ncode and its tests before the runs.\n\n<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/readme/benchmark-dark.svg\">\n    <img src=\"assets/readme/benchmark-light.svg\" width=\"860\" alt=\"Four measures for Claude Code and Codex, without and with Genesis. Correct test-coverage verdicts: 79% to 88% and 76% to 80%. Changes tests run but would not catch, flagged by the answer: 8% to 38% and 4% to 23%. Affected entry points named: 32% to 47% and 15% to 24%. Raised risks that are real: 44% to 64% and 54% to 72%.\">\n  </picture>\n</p>\n\nWith Genesis:\n\n- **Changes that tests run but would not catch are flagged about five times as often.**\n  A test runs such a change but would still pass if it broke, like the 🟡 stock change\n  in the example below. Claude Code flagged 8% of them on its own and 38% with Genesis.\n  Codex flagged 4% and 23%.\n- **False alarms drop to about a third, and real risks hold steady.** So more of the\n  risks an answer raises are real: 64% instead of 44% for Claude Code, 72% instead of 54%\n  for Codex.\n- **More of the entry points a change affects are named**: the routes, tools and\n  commands that reach the changed code. Claude Code went from 32% to 47%, Codex from 15%\n  to 24%.\n\n|  | Claude Code | + Genesis | Codex | + Genesis |\n| --- | ---: | ---: | ---: | ---: |\n| **Do the tests cover it?** |  |  |  |  |\n| Correct test-coverage verdicts | 79% | **88%** | 76% | **80%** |\n| Changes tests run but would not catch, flagged | 8% | **38%** | 4% | **23%** |\n| &nbsp;&nbsp;The sa",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "Nice work! That's very cool. I haven't had any of these problems -- I avoid them by running swarms of antagonistic agents to pressure test my app(s) in a high-dimensional way. I suffered from \"all is well\" maybe 5-6 months ago, before I got proactive about measuring code quality, cyclomatic complexity, test coverage, etc. I actually want to know as little as possible about how my app actually works (besides architecture) because my own knowledge is a limit on the scale + complexity of the code."
+    }
+   ],
+   "recent_commit_messages": [
+    "Merge pull request #54 from GenesisAgentInfra/fix/agent-change-edge-cases",
+    "Fix map reviews for whitespace edits, renames, and empty heads",
+    "Merge pull request #53 from GenesisAgentInfra/fix/static-coverage-contradictions",
+    "Reject statically contradicted Python coverage checks",
+    "Merge pull request #51 from GenesisAgentInfra/fix/coverage-assessment-evidence",
+    "Require source-backed evidence for covered assessments",
+    "Merge pull request #50 from GenesisAgentInfra/fix/viewer-readable-steps",
+    "Check rendered map readability in Chromium",
+    "Fit map cards to their text and frame small diagrams at reading size",
+    "Merge pull request #49 from GenesisAgentInfra/docs/linuxdo-community",
+    "docs: link the LINUX DO community from both READMEs",
+    "Link the Genesis Discord feedback channel from both READMEs"
+   ],
+   "recent_outside_issue_titles": [
+    "Review cannot start after deleting the last source file",
+    "Agent engine reports zero changes for a renamed source file",
+    "Agent engine drops whitespace changes inside string literals"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A local CLI and agent skill that maps a codebase into business flows and flags which coding-agent changes are untested or risky.\",\"problem_solved\":\"Helps developers using Claude Code or Codex see the impact of agent-made changes and spot test gaps they would otherwise miss.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Development continued after launch (12 commits across six active days, with recent fixes), and one outside person filed three real bug reports. But no outside pull requests, no maintainer responses to those issues, and most new stars came in the first 48 hours. Early, modest traction.\",\"key_risks\":[\"Maintainer response rate to outside issues is zero, which may discourage the few early users\",\"Only two commit authors and no outside contributors; development is essentially a small core team\",\"Launch drew little discussion (one comment, modest points) and about 59% of new stars came in the first 48 hours\",\"Headline benchmark is self-run on a small sample (10 commits, 5 projects) and not independently verified\"],\"durability_argument\":\"A clear use case for the growing agent-coding workflow and steady post-launch fixes suggest it may persist. Durability depends on engaging the first outside users and broadening contribution beyond the core team.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5026,
+    "output_tokens": 445,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A local CLI and agent skill that maps a codebase into business flows and flags which coding-agent changes are untested or risky.",
+  "problem_solved": "Helps developers using Claude Code or Codex see the impact of agent-made changes and spot test gaps they would otherwise miss.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "Development continued after launch (12 commits across six active days, with recent fixes), and one outside person filed three real bug reports. But no outside pull requests, no maintainer responses to those issues, and most new stars came in the first 48 hours. Early, modest traction.",
+  "key_risks": [
+   "Maintainer response rate to outside issues is zero, which may discourage the few early users",
+   "Only two commit authors and no outside contributors; development is essentially a small core team",
+   "Launch drew little discussion (one comment, modest points) and about 59% of new stars came in the first 48 hours",
+   "Headline benchmark is self-run on a small sample (10 commits, 5 projects) and not independently verified"
+  ],
+  "durability_argument": "A clear use case for the growing agent-coding workflow and steady post-launch fixes suggest it may persist. Durability depends on engaging the first outside users and broadening contribution beyond the core team.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

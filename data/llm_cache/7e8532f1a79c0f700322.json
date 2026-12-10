@@ -1,0 +1,99 @@
+{
+ "repo": "vitali84/pdf-to-csv-table-extactor",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:09+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "vitali84/pdf-to-csv-table-extactor",
+  "signals": {
+   "days_since_launch": 12,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 2867,
+   "stars_total": 146,
+   "forks_total": 50,
+   "new_stars_since_launch": 7,
+   "new_stars_first_48h": 1,
+   "first_48h_share_of_new_stars_percent": 14,
+   "stars_per_day_after_first_48h": 0.59,
+   "commits_before_launch": 7,
+   "commits_after_launch": 25,
+   "commits_after_first_48h": 15,
+   "active_days_after_launch": 8,
+   "active_days_after_first_48h": 6,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 9,
+   "releases_after_launch": 8,
+   "momentum_score": 35,
+   "momentum_rank_percentile": 59,
+   "inflation_flags": [
+    "old_project_repost"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Offline Python table extractor for digital and scanned PDFs",
+   "repo_description": "100% local Python PDF & image table extractor to schema-matched CSVs, Markdown, JSON & DataFrames — OpenCV + PDFium text fast path + RapidOCR (CPU/CUDA/ROCm, zero OS binaries).",
+   "readme_excerpt": "# pdf-to-csv-table-extractor\n\n[![PyPI](https://img.shields.io/pypi/v/pdf-to-csv-table-extractor)](https://pypi.org/project/pdf-to-csv-table-extractor/)\n[![Python](https://img.shields.io/pypi/pyversions/pdf-to-csv-table-extractor)](https://pypi.org/project/pdf-to-csv-table-extractor/)\n[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/vitali84/pdf-to-csv-table-extactor/blob/master/LICENSE)\n[![CI](https://github.com/vitali84/pdf-to-csv-table-extactor/actions/workflows/ci.yml/badge.svg)](https://github.com/vitali84/pdf-to-csv-table-extactor/actions/workflows/ci.yml)\n\nLocal Python library and CLI for extracting tables from digital PDFs, scanned PDFs, and images into CSV, JSON, Markdown, or DataFrames. No Java, Ghostscript, Poppler, or Tesseract required.\n\nDigital pages read word boxes directly from the PDF text layer via `pypdfium2`. Scanned pages, images, Bates-stamped hybrid PDFs, and broken font maps fall back to OpenCV grid detection and local RapidOCR (ONNX Runtime). Matching tables across pages merge into one CSV (whether headers repeat or not); unrelated tables stay in separate files.\n\nA free browser frontend built on this package runs at [tablecsv.com](https://tablecsv.com), with technical notes on the implementation at [tablecsv.com/blog](https://tablecsv.com/blog).\n\n## Install\n\nRequires Python 3.11–3.14 on Linux, macOS, or Windows.\n\n```bash\npip install pdf-to-csv-table-extractor\n\n# Optional: needed for Arabic, Persian, or Urdu OCR (installs python-bidi; not needed for Hebrew)\npip install \"pdf-to-csv-table-extractor[rtl]\"\n\n# Or run once without installing\nuvx --from pdf-to-csv-table-extractor pdf2csv-tables extract document.pdf -o output/\n```\n\n<details>\n<summary>Install from a git clone</summary>\n\n```bash\ngit clone https://github.com/vitali84/pdf-to-csv-table-extactor.git\ncd pdf-to-csv-table-extactor\nuv sync   # or: pip install .\n```\n\n</details>\n\n## Quick Start\n\n```bash\n# Digital PDF, scanned PDF, image, or folder of images\npdf2csv-tables extract report.pdf -o output/\n\n# European Excel CSV (semicolon delimiter, dot-decimal normalization, UTF-8 BOM)\npdf2csv-tables extract rechnung.pdf --delimiter \";\" --normalize-numbers european --utf8-bom -o output/\n```\n\n```python\nfrom pdf_table_extractor import extract_tables\n\nresult = extract_tables(\"report.pdf\")\nfor table in result:\n    print(table.slug, table.headers, f\"rows={len(table)}\", f\"pages={table.page_numbers}\")\n    table.to_csv(f\"output/{table.slug}.csv\")\n    records = table.to_records()  # list[dict[str, str]]\n    markdown = table.to_markdown()  # GFM table\n```\n\nOnce the OCR models you need are cached (or pre-installed with `pdf2csv-tables languages install`), extraction runs offline with no network access.\n\n## Pipeline Overview\n\n```text\n  Input: PDF / Image(s) / Folder / PIL.Image / bytes\n                   │\n                   ▼\n   1. Streaming loader (pypdfium2 raster + native text boxes, or PIL w/ EXIF & 3200px cap)\n                   │\n                   ▼   [Bounded in-flight window via --workers / -j / PDF2CSV_WORKERS]\n   2. Preprocessing (auto-deskew, optional denoise; 90°/180°/270° auto-rotate + re-deskew on scans)\n                   │\n                   ▼\n   3. OpenCV table detector (bordered grids, horizontal merges, sub-rows, borderless)\n                   │\n          ┌────────┴────────────────────────────┐\n          ▼ (--text-source auto: digital PDF)   ▼ (scans / images / --text-source ocr)\n   3a. Native PDF text layer             3b.",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "style(docs): format Python code block in README.md with ruff",
+    "docs: tighten README, Read the Docs pages, and changelog copy and fix CLI/API reference gaps",
+    "docs: link comparison table to tablecsv.com/compare and image-to-csv",
+    "Release v1.0.8: fix colored-column dividers, photo/chart false positives, partial super-headers, and border-straddling t",
+    "docs: add multi-sheet Excel (.xlsx) export recipe via pandas",
+    "Release v1.0.7: CSV delimiters, global/EU number formats, per-page scan auto-rotation, photo downscaling, and OCR verifi",
+    "Fix Windows NTFS same-tick pack cache invalidation in _packs_mtime_signature",
+    "Update v1.0.6 CPU and ROCm GPU benchmarks and benchmark script",
+    "Release v1.0.6: accuracy-safe OCR & digital speedups, streaming debug overlays, and thread-safe PDFium preflight",
+    "Release v1.0.5: auto OCR language detection, built-in RTL Hebrew, and E2E fixtures",
+    "test: use cross-platform _load_font helper in Adaptive Det / Selective Rec tests",
+    "Release v1.0.4: Adaptive Det + Selective Rec, GPU benchmarks, and Round 2 fixes",
+    "fix: resolve all High, Medium, and Low code review findings",
+    "fix(opencv): walk nested cgroup v2 paths and keep ORT threads monotonic",
+    "perf(opencv): respect container cgroup CPU quotas for ORT threads and workers"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A local Python library and CLI that extracts tables from digital PDFs, scans, and images into CSV, JSON, Markdown, or DataFrames using OpenCV, PDFium, and RapidOCR.\",\"problem_solved\":\"Lets users pull structured tables out of PDFs and scans offline, without Java, Ghostscript, Poppler, or Tesseract installs.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Steady solo development continued after launch (25 commits, 8 releases, activity on 6 days beyond the first 48 hours), but there are no outside issues, pull requests, or contributors, and only a handful of new stars. The repo is also an old project reposted, and HN gave it minimal traction.\",\"key_risks\":[\"No outside users or contributors visible; adoption is unproven\",\"Single maintainer, so durability depends on one person\",\"Old project repost: total stars and forks were not earned by this launch\",\"Crowded space of PDF table extractors, and the author also promotes a related site\"],\"durability_argument\":\"Consistent releases and a real, packaged tool on PyPI with CI suggest the author will keep maintaining it. But with almost no new stars and no external engagement, growth beyond the author is unproven.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4854,
+    "output_tokens": 445,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A local Python library and CLI that extracts tables from digital PDFs, scans, and images into CSV, JSON, Markdown, or DataFrames using OpenCV, PDFium, and RapidOCR.",
+  "problem_solved": "Lets users pull structured tables out of PDFs and scans offline, without Java, Ghostscript, Poppler, or Tesseract installs.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Steady solo development continued after launch (25 commits, 8 releases, activity on 6 days beyond the first 48 hours), but there are no outside issues, pull requests, or contributors, and only a handful of new stars. The repo is also an old project reposted, and HN gave it minimal traction.",
+  "key_risks": [
+   "No outside users or contributors visible; adoption is unproven",
+   "Single maintainer, so durability depends on one person",
+   "Old project repost: total stars and forks were not earned by this launch",
+   "Crowded space of PDF table extractors, and the author also promotes a related site"
+  ],
+  "durability_argument": "Consistent releases and a real, packaged tool on PyPI with CI suggest the author will keep maintaining it. But with almost no new stars and no external engagement, growth beyond the author is unproven.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

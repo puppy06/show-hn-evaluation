@@ -1,0 +1,83 @@
+{
+ "repo": "eoleedi/cowl",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:48+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "eoleedi/cowl",
+  "signals": {
+   "days_since_launch": 12,
+   "hn_points": 4,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 0,
+   "stars_total": 4,
+   "forks_total": 0,
+   "new_stars_since_launch": 4,
+   "new_stars_first_48h": 1,
+   "first_48h_share_of_new_stars_percent": 25,
+   "stars_per_day_after_first_48h": 0.3,
+   "commits_before_launch": 12,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 2,
+   "releases_after_launch": 0,
+   "momentum_score": 10,
+   "momentum_rank_percentile": 17,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Cowl – Hide unwanted monitor audio outputs on macOS",
+   "repo_description": "Hide unwanted monitor audio outputs from your Mac's audio menu",
+   "readme_excerpt": "<p align=\"center\">\n  <img src=\"app/Assets/app-icon.png\" width=\"128\" height=\"128\" alt=\"Cowl app icon: a cowled figure with its face hidden in shadow\">\n</p>\n\n<h1 align=\"center\">Cowl</h1>\n\n<p align=\"center\">Hide unwanted monitor audio outputs from your Mac's audio menu</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/eoleedi/cowl/releases/latest\"><img src=\"https://img.shields.io/github/v/release/eoleedi/cowl?label=version\" alt=\"Latest release version\"></a>\n  <img src=\"https://img.shields.io/badge/Apple_Silicon-arm64-black?logo=apple&logoColor=white\" alt=\"Apple Silicon arm64\">\n  <img src=\"https://img.shields.io/badge/macOS-13%2B-black?logo=apple&logoColor=white\" alt=\"macOS 13 or later\">\n  <a href=\"https://buymeacoffee.com/eoleedi\"><img src=\"https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?logo=buymeacoffee&logoColor=000\" alt=\"Buy Me a Coffee\"></a>\n</p>\n\nCowl hides unwanted monitor audio outputs from your Mac's audio menu. Choose which monitors to hide, and Cowl reapplies your settings when they reconnect.\nIt leaves built-in speakers, USB audio devices, and Bluetooth audio alone.\n\n> Cowl is experimental. It uses private macOS APIs and temporary EDID overrides, which may briefly make your screen flicker. Some monitors, docks, adapters, and macOS versions are unsupported, so Cowl may not remove the audio output. It does not change monitor firmware.\n\n## Installation\n\n### Menu-bar app\n\nTo install with Homebrew:\n\n```sh\nbrew install --cask eoleedi/tap/cowl\nopen -a Cowl\n```\n\nOr download the app from [Releases](https://github.com/eoleedi/cowl/releases).\n\n### Command-line service\n\nTo run Cowl as a background service without the menu-bar app:\n\n```sh\nbrew install --formula eoleedi/tap/cowl\ncowl --setup\ncowl --check\nbrew services start cowl\n```\n\nTo change monitors, run `cowl --setup` again, then `brew services restart cowl`.\nTo stop and disable automatic startup, run `brew services stop cowl`.\nSee `cowl --help` for all CLI options.\n\n## How it works\n\nCowl requests a temporary override of a selected monitor's EDID, the capabilities it advertises to macOS, with audio capabilities removed. The watcher reapplies the override when the monitor reconnects. When stopped gracefully, it requests factory EDID behavior. Cowl does not mute an output, reroute audio, or install a virtual audio driver.\n\n- Monitors with the same exact EDID name share a setting.\n- Run only one watcher: the app or the service. Stop the service before enabling the\n  app. Quit the app and disable Launch at Login before switching to the service.\n- Do not run another EDID override tool at the same time.\n- Restoration requests factory behavior, not a previous override from another tool.\n\n## Troubleshooting\n\nIf the audio output is still visible, check that you selected the correct monitor, then try reconnecting it. Some display paths do not expose the required APIs. If macOS restricts the private APIs, signing alone may not resolve the problem.\n\nIf the screen looks wrong or audio does not return, pause or quit Cowl (or stop the service), then disconnect and reconnect the monitor.\n\nIf another watcher is running, use either Cowl's app or its Homebrew service.\nFor an older installation, also stop `hide-monitor-audio` before enabling Cowl.\n\n| Data                       | Location                                                     |\n| -------------------------- | ------------------------------------------------------------ |\n| Shared app/CLI preferences | `~/.config/cowl/config.json`        ",
+   "top_hn_comments": [],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A macOS menu-bar app and CLI service that uses private APIs and temporary EDID overrides to hide selected monitor audio outputs from the system audio menu.\",\"problem_solved\":\"Mac users with external monitors get cluttered audio output menus full of unwanted monitor speakers and want them hidden.\",\"category\":\"end-user application\",\"verdict\":\"inflated\",\"rationale\":\"No commits landed after launch and active days after the spike are zero. There are no outside issues, pull requests or contributors, with a single author owning all commits. HN gave 4 points and no comments, and total stars are only 4, so there is little attention to sustain.\",\"key_risks\":[\"No development since launch; maintainer may have moved on\",\"Relies on private macOS APIs and EDID overrides that Apple could break in any update\",\"Zero outside users filing issues or pull requests, so real adoption is unproven\",\"Single contributor holds all commits\"],\"durability_argument\":\"The niche need is real, but with no post-launch activity, no community and fragile private-API dependence, sustained interest looks unlikely without renewed maintainer effort.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4120,
+    "output_tokens": 393,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A macOS menu-bar app and CLI service that uses private APIs and temporary EDID overrides to hide selected monitor audio outputs from the system audio menu.",
+  "problem_solved": "Mac users with external monitors get cluttered audio output menus full of unwanted monitor speakers and want them hidden.",
+  "category": "end-user application",
+  "verdict": "inflated",
+  "rationale": "No commits landed after launch and active days after the spike are zero. There are no outside issues, pull requests or contributors, with a single author owning all commits. HN gave 4 points and no comments, and total stars are only 4, so there is little attention to sustain.",
+  "key_risks": [
+   "No development since launch; maintainer may have moved on",
+   "Relies on private macOS APIs and EDID overrides that Apple could break in any update",
+   "Zero outside users filing issues or pull requests, so real adoption is unproven",
+   "Single contributor holds all commits"
+  ],
+  "durability_argument": "The niche need is real, but with no post-launch activity, no community and fragile private-API dependence, sustained interest looks unlikely without renewed maintainer effort.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

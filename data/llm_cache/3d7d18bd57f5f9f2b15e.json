@@ -1,0 +1,83 @@
+{
+ "repo": "vim4all/VimCommander",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:44+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "vim4all/VimCommander",
+  "signals": {
+   "days_since_launch": 11,
+   "hn_points": 4,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 47,
+   "stars_total": 8,
+   "forks_total": 0,
+   "new_stars_since_launch": 8,
+   "new_stars_first_48h": 6,
+   "first_48h_share_of_new_stars_percent": 75,
+   "stars_per_day_after_first_48h": 0.22,
+   "commits_before_launch": 37,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 4,
+   "releases_after_launch": 0,
+   "momentum_score": 11,
+   "momentum_rank_percentile": 19,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: VimCommander – A two-pane file manager you drive with Vim keys",
+   "repo_description": "Two-pane graphical file manager driven with vim keys — Total Commander layout, vifm/vim keyboard, drag and drop",
+   "readme_excerpt": "<div align=\"center\">\n\n# VimCommander\n\n**A two-pane graphical file manager you drive with vim keys.**\n\nTotal Commander's layout · vim's keyboard · previews for everything from code to linker maps and 3D models\n\n[![Release](https://img.shields.io/github/v/release/vim4all/VimCommander?style=flat-square&color=89b4fa&labelColor=1e1e2e)](https://github.com/vim4all/VimCommander/releases/latest)\n[![Tests](https://img.shields.io/github/actions/workflow/status/vim4all/VimCommander/tests.yml?branch=main&style=flat-square&label=tests&labelColor=1e1e2e)](https://github.com/vim4all/VimCommander/actions/workflows/tests.yml)\n[![License: MIT](https://img.shields.io/badge/license-MIT-a6e3a1?style=flat-square&labelColor=1e1e2e)](LICENSE)\n[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-f9e2af?style=flat-square&labelColor=1e1e2e&logo=python&logoColor=f9e2af)](#installation)\n[![Qt 6](https://img.shields.io/badge/Qt-PySide6-a6e3a1?style=flat-square&labelColor=1e1e2e&logo=qt&logoColor=a6e3a1)](https://doc.qt.io/qtforpython-6/)\n[![Platforms](https://img.shields.io/badge/Windows%20·%20macOS%20·%20Linux-cba6f7?style=flat-square&labelColor=1e1e2e)](#installation)\n[![Catppuccin](https://img.shields.io/badge/themes-Catppuccin-f5c2e7?style=flat-square&labelColor=1e1e2e)](#colors)\n\n[**Download**](https://github.com/vim4all/VimCommander/releases/latest) ·\n[Screenshots](#screenshots) ·\n[Quick start](#quick-start) ·\n[Cheat sheet](#cheat-sheet) ·\n[Key reference](#key-reference) ·\n[Configuration](#configuration)\n\n![VimCommander in Catppuccin Mocha: moving through a firmware project with j, l and h while quick view shows a folder graph, a linker map, a scope capture as a plot, a 3D model and a README](docs/demo.gif)\n\n</div>\n\n## Why VimCommander?\n\nTerminal file managers (vifm, ranger, yazi) have the keys but live in a terminal. Desktop ones (Total Commander, Explorer, Finder) have the windows but want the mouse. VimCommander is both: a normal desktop window with drag and drop and real previews, where **every action is a vim key or a `:` command**.\n\n- **Your vim muscle memory just works**: `j`/`k`, `gg`/`G`, `yy`/`p`, `dd`, counts, visual mode, registers, macros, marks, `.` to repeat, `u` to undo, `:s/old/new/`, `:g/pattern/cmd`.\n- **See inside files without opening them**: `Ctrl-q` turns the other pane into a live preview of code, images, PDFs, Markdown, CSV plots, JSON trees, Jupyter notebooks, firmware memory maps, STM32CubeMX projects and 3D models.\n- **Safe**: deletes go to the trash, and `u` undoes copies, moves, renames and deletes, even after a restart.\n- **One config file**, hot-reloaded, with four [Catppuccin](https://catppuccin.com) themes built in.\n\n## Features\n\n<table>\n<tr>\n<td width=\"50%\" valign=\"top\">\n\n**⌨️ Vim at the core**\n- Normal and visual mode, counts, operators with motions (`yj`, `d3j`, `gUj`)\n- Registers (`\"ayy`, `\"+p`), macros (`qa…q`, `@a`), marks, jump list\n- `:map` / `:noremap` with `<leader>`, a vimcommanderrc, `langmap` for Cyrillic layouts\n- [Which-key](#which-key-and-command-palette) hints and a [command palette](#which-key-and-command-palette)\n\n**📁 Files**\n- Two panes with tabs, Total Commander's `F5` / `F6`, a [copy queue](#jobs-and-the-copy-queue)\n- [Bulk rename](#bulk-rename) in your editor, rename patterns, `Ctrl-a` on numbers in names\n- [Zip files](#zip-files) as folders, [PDF tools](#pdf-tools), checksums, [folder rules](#folder-rules)\n- [Shelf](#shelf), [drag and drop](#drag-and-drop) both ways, a [launch bar](#launch-bar)\n",
+   "top_hn_comments": [],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A cross-platform desktop two-pane file manager built with Python and Qt, driven by vim-style keys and offering rich file previews.\",\"problem_solved\":\"Gives vim users a graphical file manager with drag and drop and previews, instead of choosing between terminal tools and mouse-driven desktop ones.\",\"category\":\"end-user application\",\"verdict\":\"inflated\",\"rationale\":\"No commits landed after launch and none after the first 48 hours. There are no outside issues, pull requests or contributors, and one author wrote everything. Most of the few new stars came in the first two days. The Hacker News post got only a handful of points and no comments.\",\"key_risks\":[\"Development stopped entirely after the Show HN post\",\"No outside users or contributors have appeared\",\"Very small star count, mostly from the launch spike\",\"Crowded space with established alternatives such as vifm, ranger and yazi\"],\"durability_argument\":\"Without post-launch development or any outside engagement, interest is unlikely to last. The README and 37 pre-launch commits show real effort, but nothing yet shows adoption.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4324,
+    "output_tokens": 385,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A cross-platform desktop two-pane file manager built with Python and Qt, driven by vim-style keys and offering rich file previews.",
+  "problem_solved": "Gives vim users a graphical file manager with drag and drop and previews, instead of choosing between terminal tools and mouse-driven desktop ones.",
+  "category": "end-user application",
+  "verdict": "inflated",
+  "rationale": "No commits landed after launch and none after the first 48 hours. There are no outside issues, pull requests or contributors, and one author wrote everything. Most of the few new stars came in the first two days. The Hacker News post got only a handful of points and no comments.",
+  "key_risks": [
+   "Development stopped entirely after the Show HN post",
+   "No outside users or contributors have appeared",
+   "Very small star count, mostly from the launch spike",
+   "Crowded space with established alternatives such as vifm, ranger and yazi"
+  ],
+  "durability_argument": "Without post-launch development or any outside engagement, interest is unlikely to last. The README and 37 pre-launch commits show real effort, but nothing yet shows adoption.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

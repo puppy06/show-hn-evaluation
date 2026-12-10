@@ -1,0 +1,85 @@
+{
+ "repo": "Hash-7777/HashCortX",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:16+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "Hash-7777/HashCortX",
+  "signals": {
+   "days_since_launch": 11,
+   "hn_points": 2,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 197,
+   "stars_total": 201,
+   "forks_total": 20,
+   "new_stars_since_launch": 14,
+   "new_stars_first_48h": 9,
+   "first_48h_share_of_new_stars_percent": 64,
+   "stars_per_day_after_first_48h": 0.55,
+   "commits_before_launch": 1024,
+   "commits_after_launch": 3,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 7,
+   "releases_after_launch": 0,
+   "momentum_score": 20,
+   "momentum_rank_percentile": 32,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: HashCortx just hit the 7th trending repo on all languages in October",
+   "repo_description": "A local-first AI workspace : multi provider chat, a Full Harness in Hashcoder agent, 3D models, ERPs, and multi-agent swarms in one native desktop app. No backend. No telemetry. No account. MIT-licensed.",
+   "readme_excerpt": "<div align=\"center\">\n\n<img src=\"src-tauri/icons/[email]\" width=\"104\" alt=\"HashCortx\">\n\n# HashCortx\n\n### Every AI model. One desktop. Nothing leaves without you.\n\nChat, a coding agent, agent teams, a 3D CAD forge and an ERP builder,<br>\non your keys and your machine. No backend, no telemetry, no account.\n\n**In the making since 1 May 2026.**\n\n<a href=\"https://github.com/Hash-7777/HashCortX/releases/latest\"><img alt=\"Download\" src=\"https://img.shields.io/badge/Download-238636?style=flat-square&logo=apple&logoColor=ffffff\"></a>\n<a href=\"https://hashcortx.com\"><img alt=\"Website\" src=\"https://img.shields.io/badge/Website-373e47?style=flat-square&logo=googlechrome&logoColor=e8eaed\"></a>\n<a href=\"https://youtu.be/p-D_RkB2_3Y\"><img alt=\"Watch the 4.5 film\" src=\"https://img.shields.io/badge/4.5%20film-373e47?style=flat-square&logo=youtube&logoColor=e8eaed\"></a>\n<a href=\"https://youtu.be/SikkYufPbD4\"><img alt=\"Watch the HashNotch film\" src=\"https://img.shields.io/badge/HashNotch%20film-373e47?style=flat-square&logo=youtube&logoColor=e8eaed\"></a>\n<a href=\"https://github.com/Hash-7777/HashCortX/wiki\"><img alt=\"Wiki\" src=\"https://img.shields.io/badge/Wiki-373e47?style=flat-square&logo=github&logoColor=e8eaed\"></a>\n<a href=\"https://news.ycombinator.com/item?id=50536100\"><img alt=\"Discuss on Hacker News\" src=\"https://img.shields.io/badge/Hacker%20News-ff6600?style=flat-square&logo=ycombinator&logoColor=ffffff\"></a>\n<a href=\"https://github.com/Hash-7777/HashCortX/discussions\"><img alt=\"Discussions\" src=\"https://img.shields.io/badge/Discussions-373e47?style=flat-square&logo=github&logoColor=e8eaed\"></a>\n\n<a href=\"https://github.com/Hash-7777/HashCortX/actions/workflows/ci.yml\"><img alt=\"CI\" src=\"https://github.com/Hash-7777/HashCortX/actions/workflows/ci.yml/badge.svg\"></a>\n<img alt=\"MIT\" src=\"https://img.shields.io/badge/MIT-2d333b?style=flat-square\">\n<img alt=\"macOS Apple Silicon\" src=\"https://img.shields.io/badge/macOS%20Apple%20Silicon-2d333b?style=flat-square&logo=apple&logoColor=c9d1d9\">\n<img alt=\"Windows 10\" src=\"https://img.shields.io/badge/Windows%2010-2d333b?style=flat-square&logo=windows&logoColor=c9d1d9\">\n<img alt=\"Built with Tauri v2\" src=\"https://img.shields.io/badge/Tauri%20v2-2d333b?style=flat-square&logo=tauri&logoColor=c9d1d9\">\n<img alt=\"Version 4.5.0\" src=\"https://img.shields.io/badge/v4.5.0-2d333b?style=flat-square\">\n<a href=\"https://github.com/Hash-7777/HashCortX/releases\"><img alt=\"Total downloads\" src=\"https://img.shields.io/github/downloads/Hash-7777/HashCortX/total?style=flat-square&label=downloads&color=2d333b&labelColor=2d333b&logo=github&logoColor=c9d1d9\"></a>\n\n<br>\n\n<a href=\"https://trendshift.io/repositories/36185?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-36185\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"docs/assets/trending-flames.svg\" width=\"250\" height=\"104\" alt=\"\"></a><br>\n<a href=\"https://trendshift.io/repositories/36185?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-36185\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/36185/daily\" alt=\"HashCortX on Trendshift, repository of the day across all programming languages\" width=\"250\" height=\"55\"/></a><br>\n<img src=\"docs/assets/trending-caption.svg\" width=\"250\" height=\"40\" alt=\"Trending across all programming languages\">\n\n</div>\n\n<br>\n\n<table>\n<tr><td width=\"28%\" valign=\"top\"><b>Nothing phones home</b></td><td valign=\"top\">No analy",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Narrow the README's film section to the 4.5 film and its companion app's film",
+    "Feature the 4.5 film in the README and point its Hacker News badge at the 4.5 discussion",
+    "Show a live total-downloads count beside the version badge in the README"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A local-first Tauri desktop app bundling multi-provider AI chat, a coding agent, multi-agent swarms, 3D CAD and an ERP builder, using the user's own keys.\",\"problem_solved\":\"Gives users one privacy-focused desktop workspace for many AI models and agent workflows without a backend, account or telemetry.\",\"category\":\"end-user application\",\"verdict\":\"inflated\",\"rationale\":\"No outside person has opened an issue or pull request, there is a single author, and no commits landed after the first 48 hours. Only a handful of new stars arrived since launch, most of them in the first 48 hours. The Hacker News post drew two points and no comments. The only recent commits edit README badges.\",\"key_risks\":[\"Zero outside issues, pull requests or contributors, so no independent evidence of real users\",\"Development essentially stopped after launch; the only commits are README promotion edits\",\"Heavy promotional framing (trending badges, films) with no discussion or community uptake\",\"Broad scope (chat, CAD, ERP, swarms) from one author may be hard to sustain\"],\"durability_argument\":\"A large pre-launch history and seven releases show real solo effort, but post-launch activity is purely promotional and no community has formed. Without outside users or continued development, interest is unlikely to last.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4806,
+    "output_tokens": 458,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A local-first Tauri desktop app bundling multi-provider AI chat, a coding agent, multi-agent swarms, 3D CAD and an ERP builder, using the user's own keys.",
+  "problem_solved": "Gives users one privacy-focused desktop workspace for many AI models and agent workflows without a backend, account or telemetry.",
+  "category": "end-user application",
+  "verdict": "inflated",
+  "rationale": "No outside person has opened an issue or pull request, there is a single author, and no commits landed after the first 48 hours. Only a handful of new stars arrived since launch, most of them in the first 48 hours. The Hacker News post drew two points and no comments. The only recent commits edit README badges.",
+  "key_risks": [
+   "Zero outside issues, pull requests or contributors, so no independent evidence of real users",
+   "Development essentially stopped after launch; the only commits are README promotion edits",
+   "Heavy promotional framing (trending badges, films) with no discussion or community uptake",
+   "Broad scope (chat, CAD, ERP, swarms) from one author may be hard to sustain"
+  ],
+  "durability_argument": "A large pre-launch history and seven releases show real solo effort, but post-launch activity is purely promotional and no community has formed. Without outside users or continued development, interest is unlikely to last.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

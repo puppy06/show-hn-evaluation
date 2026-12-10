@@ -1,0 +1,83 @@
+{
+ "repo": "Nekidev/dyncord",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:28:17+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "Nekidev/dyncord",
+  "signals": {
+   "days_since_launch": 11,
+   "hn_points": 2,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 264,
+   "stars_total": 11,
+   "forks_total": 1,
+   "new_stars_since_launch": 0,
+   "new_stars_first_48h": 0,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 87,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 12,
+   "releases_after_launch": 0,
+   "momentum_score": 3,
+   "momentum_rank_percentile": 5,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Axum-like Discord bots library in Rust",
+   "repo_description": "A high-level, ergonomic, batteries-included Discord bot library for Rust. WIP. ",
+   "readme_excerpt": "# Dyncord\n\n[Discord Server](https://discord.gg/S79Xn5rCU7) ·\n[GitHub Repository](https://github.com/Nekidev/dyncord) · [Documentation](https://docs.rs/dyncord)\n\nDyncord is a Rust library for building Discord bots with an axum-like API.\n\nTwilight is a Rust library for interacting with the Discord API. It however does not provide a\nhigh-level API and utilities to build bots, so you have to build your own framework on top of\nit. Dyncord is a library that provides those high-level APIs and utilities to build bots,\nhiding the low-level details of the Discord API to provide a more pleasant DX for Discord bot\ndevelopers.\n\nWhy \"dyncord\"? Because I expected it to use a lot of `dyn` internally. Ironically, it ended up\nusing very little `dyn`.\n\n# Quick Overview\n\nA minimal bot using Dyncord looks like this:\n\n```rust\nuse dyncord::{Bot, Intents};\nuse dyncord::commands::Command;\nuse dyncord::commands::prefixed::context::PrefixedContext;\n\n#[tokio::main]\nasync fn main() {\n    let bot = Bot::new(())\n        .intents(Intents::GUILD_MESSAGES)\n        .intents(Intents::MESSAGE_CONTENT)\n        .with_prefix(\">\")\n        .command(Command::prefixed(\"hello\", hello));\n\n    bot.run(\"your-token\").await.unwrap();\n}\n\nasync fn hello(ctx: PrefixedContext) {\n    ctx.send(\"Hello, world!\").await.unwrap();\n}\n```\n\nThen on Discord, just send `>hello` in a channel the bot has access to and it will reply with\n`Hello, world!`.\n\nTaking arguments is simple. Just add them to the handler function:\n\n```rust\nasync fn hello(ctx: PrefixedContext, name: String) {\n    ctx.send(format!(\"Hello, {name}!\")).await.unwrap();\n}\n```\n\n# Installation\n\nInstalling is simple. Just add `dyncord` to your `Cargo.toml`:\n\n```sh\ncargo add dyncord\n```\n\nYou'll also need a runtime to run the bot. We only support `tokio` for now, so add it to your\n`Cargo.toml` as well:\n\n```sh\ncargo add tokio -F full\n```\n\n# Quick Start\n\nTo start with, create a [`Bot`] instance with [`Bot::new()`](Bot::new). The only argument it\ntakes is the bot's state, which can be any type you want (`Send + Sync + Clone`). For this\nexample, we'll just use `()`. We'll also use `.` as the bot's prefix.\n\n```rust\n#[tokio::main]\nasync fn main() {\n    let bot = Bot::new(()).with_prefix(\".\");\n}\n```\n\nGreat! Now we have a bot instance, let's just add our bot's token and get it to run.\n\n```rust\nbot.run(\"token\").await.unwrap();\n```\n\nCheck Discord and you'll see your bot has come online. Well done! Now, let's add a command to\nour bot.\n\nCommand handlers are simple to define. The simplest form of a command handler is an async\nfunction that takes a [`PrefixedContext`](commands::prefixed::context::PrefixedContext) as its only\nargument. For example:\n\n```rust\nasync fn ping(ctx: PrefixedContext) {\n    ctx.send(\"pong\").await.unwrap();\n}\n```\n\nTo add that command to our bot, we just need to create a command through the\n[`Command`](commands::Command) builder and pass it to the bot's [`command`](Bot::command)\nmethod:\n\n```rust\nlet bot = Bot::new(()).with_prefix(\".\").command(Command::prefixed(\"ping\", ping));\n```\n\n`\"ping\"` is the command's name, used to invoke the command. So in this case, sending `.ping` in\na channel the bot has access to will trigger the command and make the bot reply with `pong`.\n\nFor message commands to run properly, the bot needs to have the `MESSAGE_CONTENT` intent\nenabled and any intents required to receive messages. For example, `GUILD_MESSAGES` for\nmessages sent in servers.\n\nLet's add those to our bot:\n\n```rust\nlet bot = Bot::new(())\n    .int",
+   "top_hn_comments": [],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Rust library offering an axum-like, high-level API for building Discord bots on top of Twilight, with prefixed commands and typed handler arguments.\",\"problem_solved\":\"Rust developers building Discord bots otherwise have to write their own framework over the low-level Twilight API; this offers ergonomic handlers and utilities.\",\"category\":\"infrastructure or library\",\"verdict\":\"inflated\",\"rationale\":\"Zero commits, zero new stars and no outside issues or pull requests since the Show HN post. The post got 2 points and no comments. The project has a decent pre-launch history (87 commits, 12 releases), but no follow-through or outside users after launch.\",\"key_risks\":[\"No development activity since launch; the author may have paused work\",\"No outside users, issues, or contributors; single-author project\",\"Self-described WIP, and only the tokio runtime is supported\",\"Crowded niche with established Rust Discord libraries\"],\"durability_argument\":\"Pre-launch effort was real, but there is no sign of adoption or continued development after launch, so near-term momentum looks absent. It could resume if the author returns, but the evidence shows nothing yet.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4185,
+    "output_tokens": 407,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Rust library offering an axum-like, high-level API for building Discord bots on top of Twilight, with prefixed commands and typed handler arguments.",
+  "problem_solved": "Rust developers building Discord bots otherwise have to write their own framework over the low-level Twilight API; this offers ergonomic handlers and utilities.",
+  "category": "infrastructure or library",
+  "verdict": "inflated",
+  "rationale": "Zero commits, zero new stars and no outside issues or pull requests since the Show HN post. The post got 2 points and no comments. The project has a decent pre-launch history (87 commits, 12 releases), but no follow-through or outside users after launch.",
+  "key_risks": [
+   "No development activity since launch; the author may have paused work",
+   "No outside users, issues, or contributors; single-author project",
+   "Self-described WIP, and only the tokio runtime is supported",
+   "Crowded niche with established Rust Discord libraries"
+  ],
+  "durability_argument": "Pre-launch effort was real, but there is no sign of adoption or continued development after launch, so near-term momentum looks absent. It could resume if the author returns, but the evidence shows nothing yet.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

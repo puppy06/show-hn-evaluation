@@ -1,0 +1,115 @@
+{
+ "repo": "click6067-ship-it/token-tv",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:26+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "click6067-ship-it/token-tv",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 58,
+   "hn_comments": 8,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 54,
+   "stars_total": 212,
+   "forks_total": 23,
+   "new_stars_since_launch": 110,
+   "new_stars_first_48h": 62,
+   "first_48h_share_of_new_stars_percent": 56,
+   "stars_per_day_after_first_48h": 3.66,
+   "commits_before_launch": 68,
+   "commits_after_launch": 9,
+   "commits_after_first_48h": 9,
+   "active_days_after_launch": 3,
+   "active_days_after_first_48h": 3,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 3,
+   "top_contributor_share_percent": 90,
+   "outside_people": 2,
+   "outside_issues": 1,
+   "outside_pull_requests": 1,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 100,
+   "median_maintainer_response_hours": 73,
+   "releases_total": 13,
+   "releases_after_launch": 1,
+   "momentum_score": 49,
+   "momentum_rank_percentile": 76,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Turned a $5 AliExpress clock into a desk Clawd pet(+usage)",
+   "repo_description": "Turn a ~$5 AliExpress clock into pixel pets for Claude Code and Codex. They react to your agents and keep your usage limits in sight. No firmware flashing.",
+   "readme_excerpt": "<h1 align=\"center\">TokenTV</h1>\n<p align=\"center\">\n  <a href=\"https://github.com/click6067-ship-it/token-tv/releases/latest\"><img alt=\"Release\" src=\"https://img.shields.io/github/v/release/click6067-ship-it/token-tv\"></a>\n  <a href=\"https://github.com/click6067-ship-it/token-tv/blob/main/LICENSE\"><img alt=\"License: MIT\" src=\"https://img.shields.io/badge/license-MIT-blue\"></a>\n  <a href=\"https://hackaday.com/2026/10/06/smalltv-hacking-with-surprisingly-little-fuss/\"><img alt=\"Featured on Hackaday\" src=\"https://img.shields.io/badge/featured%20on-Hackaday-1a1a1a\"></a>\n  <a href=\"https://github.com/steipete/CodexBar#desk-display\"><img alt=\"Listed in CodexBar\" src=\"https://img.shields.io/badge/listed%20in-CodexBar-555555\"></a>\n</p>\n\n<p align=\"center\"><a href=\"https://click6067-ship-it.github.io/token-tv/collection/\"><img src=\"https://raw.githubusercontent.com/click6067-ship-it/token-tv/main/docs/images/real-reactions.gif\" width=\"360\" alt=\"A real TokenTV clock playing sample scenes at 2.5x speed: Clawd goes on trial when Claude runs rm -rf, a ghost floats by when it deletes a file, it turns its back when you swear and raises a hand when Claude needs permission; then the usage limits\"></a></p>\n\nTurn a ~$5 AliExpress clock (GeekMagic SmallTV) into pixel pets for Claude Code and Codex. They react to your agents and keep your usage limits in sight. No firmware flashing. [Which clock to buy](https://github.com/click6067-ship-it/token-tv/blob/main/docs/hardware-compatibility.md#buying-a-clock)\n\n**See every scene:** [the collection](https://click6067-ship-it.github.io/token-tv/collection/), a few still sealed.  \n**Try it:** [live demo](https://click6067-ship-it.github.io/token-tv/) or `npx token-tv demo`, no clock or login needed.  \n**Set it up:** `npx token-tv start` (or `uvx token-tv start`) on a computer that stays on. It finds the clock on your Wi-Fi and your signed-in tools. Or tell your AI *\"Set up TokenTV for me\"* ([AGENTS.md](https://github.com/click6067-ship-it/token-tv/blob/main/AGENTS.md)).\n\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/click6067-ship-it/token-tv/main/docs/images/real-photos.jpg\" width=\"600\" alt=\"Digital, Sci-Fi HUD, Neon and Arcade on the real clock\"></p>\n\n**Claude Code mode:** Clawd raises a hand when Claude needs you, holds court over risky commands and sulks when you shout ([set it up](https://github.com/click6067-ship-it/token-tv/blob/main/docs/claude-code-mod.md)).  \n**Arcade:** the bots get busy while you code. Codex rains code on its garden, Grok fuels its rocket, and Copilot and Anti join in.\n\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/click6067-ship-it/token-tv/main/docs/images/highlight-claude.gif\" width=\"150\" alt=\"Clawd breakdancing\"> <img src=\"https://raw.githubusercontent.com/click6067-ship-it/token-tv/main/docs/images/highlight-codex.gif\" width=\"150\" alt=\"The Codex cloud raining code on its flowers\"> <img src=\"https://raw.githubusercontent.com/click6067-ship-it/token-tv/main/docs/images/highlight-grok.gif\" width=\"150\" alt=\"Grok's rocket losing a side booster\"> <img src=\"https://raw.githubusercontent.com/click6067-ship-it/token-tv/main/docs/images/highlight-copilot.gif\" width=\"150\" alt=\"Copilot drawing a heart in the sky\"> <img src=\"https://raw.githubusercontent.com/click6067-ship-it/token-tv/main/docs/images/highlight-anti.gif\" width=\"150\" alt=\"Anti floating in zero gravity\"></p>\n\n**Secret scenes:** some only at certain hours, some almost never.\n\n*Cuteness is a feature.* I",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "This is so darn cute. I never thought I'd need an AliExpress clock."
+    },
+    {
+     "by_submitter": false,
+     "text": "Really cool! Where are you finding it for $5 though, the cheapest I'm seeing is €12,49. Perhaps that's Aliexpress' conservative duties estimated priced in"
+    },
+    {
+     "by_submitter": false,
+     "text": "This thing costs at least 3 times that amount ($15) and it also has WiFi in it which means stuff is being sent to China. Thanks but no thanks. I am amazed they can build stuff this cheap."
+    },
+    {
+     "by_submitter": true,
+     "text": "Thanks for the kind words, everyone.... This started as a just-for-fun project, so I'm really happy people liked it. Happy to answer any questions about the hardware or setup!!"
+    },
+    {
+     "by_submitter": false,
+     "text": "Added the device to my cart and it's ~$5 price is a bundle deal. Normally outside of the new customer promo it's $20-$35. It's an Ali bait and switch with the $5 price you're touting. GeekMagic has the same device for sale at $22 and you don't have to buy three things like Ali does to get the $5 device."
+    }
+   ],
+   "recent_commit_messages": [
+    "Docs: LINUX Unplugged 696 talked about TokenTV, and nimmo made an LCARS theme and a Nix flake",
+    "Docs: where TokenTV has been written about since October, and which clock to buy up front",
+    "Mod tests: the one-pass guard allows 300 ms, for Claude Code 2.1.339's mods without a JIT (#19)",
+    "Release 0.6.3: the SmallTV-Ultra checks each picture it saves",
+    "Docs: SmallTV-Ultra on Ultra-V9.0.40 works (#16, @yosser)",
+    "Merge pull request #17 from click6067-ship-it/fix/plugin-strict-check",
+    "Mod tests: a call that never reached Claude Code counts as no time, said in the code",
+    "Plugin: the strict check passes again on Claude Code 2.1.326 and later",
+    "Merge pull request #14 from okalentiev/fix/ultra-upload-readback"
+   ],
+   "recent_outside_issue_titles": [
+    "SmallTV-Ultra",
+    "Show a stale and a missing reading in the demo"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A tool that drives a cheap GeekMagic SmallTV clock to show animated pixel pets reacting to Claude Code and Codex activity and displaying usage limits.\",\"problem_solved\":\"Gives developers a playful desk display of AI-agent status and usage limits without flashing firmware.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Stars keep trickling in after launch (a steady daily rate beyond the first 48 hours) and 13 releases show maintenance, with credited outside input and press mentions. But one author wrote about 90 percent of commits, only 2 outsiders engaged, and the one outside PR was not merged.\",\"key_risks\":[\"Niche, novelty use case tied to specific cheap hardware and fast-changing Claude Code/Codex internals\",\"Single-maintainer dependence; no outside commits landed after launch\",\"Only a small number of outside people have engaged, so real adoption is unproven\",\"HN comments focused on the $5 price claim, which commenters disputed\"],\"durability_argument\":\"Steady releases, responsive maintenance and some outside hardware reports suggest it may persist as a hobbyist niche. It depends on one maintainer keeping up with upstream tool changes, and the novelty could fade.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5212,
+    "output_tokens": 454,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A tool that drives a cheap GeekMagic SmallTV clock to show animated pixel pets reacting to Claude Code and Codex activity and displaying usage limits.",
+  "problem_solved": "Gives developers a playful desk display of AI-agent status and usage limits without flashing firmware.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "Stars keep trickling in after launch (a steady daily rate beyond the first 48 hours) and 13 releases show maintenance, with credited outside input and press mentions. But one author wrote about 90 percent of commits, only 2 outsiders engaged, and the one outside PR was not merged.",
+  "key_risks": [
+   "Niche, novelty use case tied to specific cheap hardware and fast-changing Claude Code/Codex internals",
+   "Single-maintainer dependence; no outside commits landed after launch",
+   "Only a small number of outside people have engaged, so real adoption is unproven",
+   "HN comments focused on the $5 price claim, which commenters disputed"
+  ],
+  "durability_argument": "Steady releases, responsive maintenance and some outside hardware reports suggest it may persist as a hobbyist niche. It depends on one maintainer keeping up with upstream tool changes, and the novelty could fade.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

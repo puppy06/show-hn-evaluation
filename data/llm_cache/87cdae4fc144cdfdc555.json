@@ -1,0 +1,97 @@
+{
+ "repo": "Keshav-Madhav/tidewall",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:55+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "Keshav-Madhav/tidewall",
+  "signals": {
+   "days_since_launch": 12,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 11,
+   "stars_total": 10,
+   "forks_total": 0,
+   "new_stars_since_launch": 5,
+   "new_stars_first_48h": 2,
+   "first_48h_share_of_new_stars_percent": 40,
+   "stars_per_day_after_first_48h": 0.29,
+   "commits_before_launch": 167,
+   "commits_after_launch": 150,
+   "commits_after_first_48h": 143,
+   "active_days_after_launch": 8,
+   "active_days_after_first_48h": 6,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 28,
+   "releases_after_launch": 5,
+   "momentum_score": 38,
+   "momentum_rank_percentile": 65,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Tidewall – A wallpaper that makes room for your windows (Mac, Windows)",
+   "repo_description": "A live wallpaper for macOS that flows around your windows. 13 themes: a model railway, an inked archipelago, tonight's sky, a museum wall…",
+   "readme_excerpt": "<p align=\"center\"><img src=\"assets/icon-1024.png\" width=\"148\" alt=\"\"></p>\n\n<h1 align=\"center\">Tidewall</h1>\n\n<p align=\"center\">A live wallpaper for macOS and Windows that flows around your windows.<br>\nMove a window and the world grows, parts and settles around it.</p>\n\nhttps://github.com/user-attachments/assets/c33c186e-0f5f-4735-90ab-21153e9e83ce\n\n<p align=\"center\"><a href=\"https://github.com/Keshav-Madhav/tidewall/releases/latest\"><b>Download Tidewall</b></a> · free for macOS 14+ and Windows 10 & 11 · <a href=\"https://tidewall.keshav-madhav.com/\">Website</a> · <a href=\"https://youtu.be/b_LKcSKWK3M\">Trailer on YouTube</a></p>\n\n<p align=\"center\"><img src=\"docs/app.png\" width=\"860\" alt=\"The Tidewall window: a live preview of Model Railway on your own desktop, with the wall gallery below\"></p>\n\nMost live wallpapers are a video playing behind everything. Tidewall's walls are *places* that know where your\nwindows are: they become islands on an inked map, towns on a model railway, flowerbeds in a garden plan, framed\npaintings on a museum wall. Drag a window and the world re-arranges itself around it, smoothly, in real time.\n\n<p align=\"center\"><img src=\"docs/themes.jpg\" width=\"860\" alt=\"Sixteen walls\"></p>\n\n## Walls\n\n| Wall | What it is | Cost |\n|---|---|---|\n| **Model Railway** | a toy railway diorama: windows become towns, trains run between them, cars wait at the level crossings | very low |\n| **Garden Plan** | a landscape architect's planting plan: windows become flowerbeds, gardeners tend the paths | very low |\n| **Marauders** | an enchanted castle plan on parchment; footprints follow your cursor | very low |\n| **Gallery** | a museum wall: every window hangs in a real frame with a brass label, among public-domain masterpieces | none |\n| **Ink Map** | a pen-and-ink archipelago; a little boat sails to your cursor | very low |\n| **Celestial Atlas** | tonight's real sky over your city, as an antique star chart; windows are black holes | none |\n| **Courtyard** | a sunlit Mediterranean courtyard from above; your windows cast real shadows from your own sun, the moon and lanterns light it at night, and after dark your pointer is a little light of its own | low |\n| **Snowfall** | a painted moonlit valley; snow settles on the tops of your windows | low |\n| **Lava Lamp** | soft-body wax with real buoyancy, heat and coalescence, in nine colourways | low |\n| **Wind Map** | live surface wind over your country (or any other) on hand-inked relief, following day and night | medium |\n| **Koi Reef** | a sunlit lagoon that grows and recedes around your windows; koi and reef fish | medium |\n| **Wind Tunnel** | a real fluid simulation: smoke streams past museum-scanned models, and around your windows | high |\n| **Meadow**, **Beach** | painted landscapes that part around your windows | medium to high |\n| **Circuit Board** | a real printed circuit board: windows become chips, and an autorouter wires every part on the board to them, never crossing, re-routing as you move | low |\n| **Marble Run** | an engineer's drawing of a working marble machine: screw and wheel lifts, spirals, jumps, funnels and chimes fill the room round your windows, and rebuild as you move them | low |\n\n**Several displays are one world.** Show a wall on more than one display and it becomes one continuous scene: trains\nrun, koi swim and boats sail from screen to screen; one garden, one castle plan, one sea of islands, one long museum\nwall. Every wall but Courtyard, Lava Lamp, Wind Tunnel, C",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Release 1.6.2",
+    "CI: every action on its Node 24 release, pinned by commit",
+    "Marble Run: green and orange papers (white lines), as asked",
+    "Marble Run: a choice of paper (blueprint, whiteprint, sepia, graphite)",
+    "Windows: an update that doesn't come up is taken back, as on the Mac",
+    "Wind Map: the six territories on the map but not in the region list can be picked",
+    "Estate: the lettering no longer blinks out on a resolution change",
+    "Release 1.6.1",
+    "Windows: quitting no longer crashes when a delayed redraw lands after the desktop icons were let go",
+    "Smoothness: Gallery's reference (its motion is CSS; the frame loop barely runs, on 1.6.0 too)",
+    "CHANGELOG: 1.6.1",
+    "Merge fix/walls-b: Wind Map, Wind Tunnel and Circuit Board fixes",
+    "Circuit Board: the settle no longer stalls a frame, what it changes fades, and the router does less",
+    "Merge fix/windows-host: Windows host bugs, parity with the Mac, signed update feeds",
+    "Windows: Explorer restarting makes the walls again once, not twice"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A free live-wallpaper app for macOS and Windows with themed scenes that rearrange themselves around open windows, built and released almost entirely by a single developer.\",\"problem_solved\":\"Gives desktop users an interactive, window-aware animated wallpaper instead of a passive looping video behind their windows.\",\"category\":\"end-user application\",\"verdict\":\"mixed\",\"rationale\":\"Solo development is strong and sustained: 150 commits after launch, five releases, activity on six days after the first 48 hours. But no outside issues, pull requests or contributors exist, a single commit author, only a few new stars, and no HN discussion. Real polish, but no independent adoption evidence yet.\",\"key_risks\":[\"No outside users have filed issues or pull requests, so real adoption is unverified\",\"Single maintainer; all commits come from one author, so bus-factor risk is total\",\"Tiny audience signal: very few stars after launch and a Show HN with essentially no engagement\",\"Cross-platform graphics-heavy app may be costly to maintain across OS updates\"],\"durability_argument\":\"The developer clearly keeps shipping, with frequent releases, signed update feeds and platform-parity fixes, so the project is unlikely to be abandoned soon. Without visible users or contributors, the longer-term pull depends on whether the polish finds an audience outside the launch.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4559,
+    "output_tokens": 475,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A free live-wallpaper app for macOS and Windows with themed scenes that rearrange themselves around open windows, built and released almost entirely by a single developer.",
+  "problem_solved": "Gives desktop users an interactive, window-aware animated wallpaper instead of a passive looping video behind their windows.",
+  "category": "end-user application",
+  "verdict": "mixed",
+  "rationale": "Solo development is strong and sustained: 150 commits after launch, five releases, activity on six days after the first 48 hours. But no outside issues, pull requests or contributors exist, a single commit author, only a few new stars, and no HN discussion. Real polish, but no independent adoption evidence yet.",
+  "key_risks": [
+   "No outside users have filed issues or pull requests, so real adoption is unverified",
+   "Single maintainer; all commits come from one author, so bus-factor risk is total",
+   "Tiny audience signal: very few stars after launch and a Show HN with essentially no engagement",
+   "Cross-platform graphics-heavy app may be costly to maintain across OS updates"
+  ],
+  "durability_argument": "The developer clearly keeps shipping, with frequent releases, signed update feeds and platform-parity fixes, so the project is unlikely to be abandoned soon. Without visible users or contributors, the longer-term pull depends on whether the polish finds an audience outside the launch.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

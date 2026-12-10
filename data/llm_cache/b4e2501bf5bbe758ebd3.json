@@ -1,0 +1,96 @@
+{
+ "repo": "natsu0529/mac-alpha-zero",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:07+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "natsu0529/mac-alpha-zero",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 4,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 6,
+   "stars_total": 0,
+   "forks_total": 0,
+   "new_stars_since_launch": 0,
+   "new_stars_first_48h": 0,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 36,
+   "commits_after_launch": 9,
+   "commits_after_first_48h": 9,
+   "active_days_after_launch": 3,
+   "active_days_after_first_48h": 3,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 3,
+   "releases_after_launch": 2,
+   "momentum_score": 21,
+   "momentum_rank_percentile": 35,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: One hour of AlphaZero-style Othello training on only one MacBook Air",
+   "repo_description": "AlphaZero-style self-play training on your Mac: batched MCTS and Gumbel AlphaZero on MLX. One night on an M5 beats Edax level 4 at Othello.",
+   "readme_excerpt": "# mac-alpha-zero\n\n**AlphaZero-style self-play training that runs end to end on your Mac.** A game-agnostic library for batched MCTS and Gumbel AlphaZero on [MLX](https://github.com/ml-explore/mlx), built for Apple Silicon.\n\n![Animated Othello game: the agent trained for one night plays black and beats Edax level 5, 36–28](docs/othello-edax-level5-win.gif)\n\n```sh\nuvx mac-alpha-zero play othello\n```\n\nPlay the agent from the GIF in your terminal on an Apple Silicon Mac with [uv](https://docs.astral.sh/uv/). In the GIF it plays black against Edax 4.6 level 5 with 512 simulations per move, after six random opening moves, and wins 36–28 ([game record](benchmarks/data/othello/edax-level5-game.json)). The command searches 32 simulations per move by default. Pass `--simulations 512` for the GIF's setting.\n\n- **One night on one Mac.** Trained from scratch for 8 hours on an M5, the Othello agent beats Edax level 4 (0.735 over 100 games) and scores just above even against level 5 (0.573 over 200) at 512 simulations per move. [Results](#one-night-of-othello-training)\n- **Faster search than mctx on a Mac.** With a network at every leaf, from batch 64 up, batched search with fused Metal kernels runs 2.3–3.2× faster than [mctx](https://github.com/google-deepmind/mctx) on the CPU and 3.6–4.4× faster than mctx on the Mac GPU. [Benchmark](#search-speed)\n- **Bring your own game.** A game supplies batched rules and an observation encoding. Search, self-play and training stay the same. The [tutorial](docs/custom-game.md) adds tic-tac-toe in one file and trains it in three minutes to draw every game against perfect play.\n\n> **Status: alpha.** Self-play training runs end to end for Connect4 and Othello. The API is still evolving. Milestones and every measurement so far are in [ROADMAP.md](ROADMAP.md).\n\n## Install the Python library\n\nOn an Apple Silicon Mac, install [mac-alpha-zero from PyPI](https://pypi.org/project/mac-alpha-zero/) in your project's Python environment.\n\n```sh\npython -m pip install mac-alpha-zero\n```\n\nWith uv, run `uv add mac-alpha-zero`. Import the package as `mac_alpha_zero`:\n\n```python\nfrom mac_alpha_zero import games\n\ngame = games.Othello()\n```\n\n## Quickstart\n\nOn an Apple Silicon Mac with [uv](https://docs.astral.sh/uv/):\n\n```bash\ngit clone https://github.com/natsu0529/mac-alpha-zero.git\ncd mac-alpha-zero\nuv run python examples/train_connect4.py --minutes 10\n```\n\nThis trains a Connect4 agent from scratch and prints, every few iterations, how it fares against a random player and against rollout MCTS, with and without search.\n\nFor Othello, build [Edax](https://github.com/abulmo/edax-reversi) once so the agent is scored against it while training:\n\n```bash\nscripts/build_edax.sh\nuv run python examples/train_othello.py --minutes 60\nuv run python examples/train_othello.py --minutes 60 --resume   # continue the same run\n```\n\nWeights, the replay buffer and a score log go to `checkpoints/`.\n\n<a id=\"play-a-saved-othello-agent\"></a>\n\n### Play the pretrained Othello agent\n\nTo play the released agent on an Apple Silicon Mac, run:\n\n```sh\nuvx mac-alpha-zero play othello\n```\n\nOn first use, this downloads the 1.25 MB [v0.1.2 weights](https://github.com/natsu0529/mac-alpha-zero/releases/tag/v0.1.2) to `~/.cache/mac-alpha-zero/` and checks their SHA-256. They come from the [8-hour run](ROADMAP.md#one-night-of-othello-training). Version 0.1.1 played the two-hour weights, which stay on the [v0.1.0 release](https://github.com/natsu0529/mac-alpha-zero/releases/ta",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "점점 소형화 기기에도 도입이 가능해지겠네요.."
+    }
+   ],
+   "recent_commit_messages": [
+    "Add a tutorial that adds tic-tac-toe in one file and trains it (#45)",
+    "Put the try-it command and the one-night result on the README's first screen (#44)",
+    "Make the one-night Othello agent the default for play othello (#43)",
+    "Record one night of Othello training against Edax levels 1-5 (#42)",
+    "Play the released Othello agent with one command (#41)",
+    "Add a one-command Apple Silicon report for quickstarts and search speed (#35)",
+    "Add reference chess rules checked against published perft counts (#34)",
+    "Point the ROADMAP's launch write-ups at the open issue #30 (#33)",
+    "Record mctx on jax-metal and the awake Othello reruns (#32)"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Python library for AlphaZero-style self-play training with batched MCTS and Gumbel AlphaZero on MLX, targeting Apple Silicon, with Connect4 and Othello examples.\",\"problem_solved\":\"Lets hobbyists and researchers train and run AlphaZero-style game agents locally on a Mac without cloud GPUs.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Solo author keeps shipping: nine commits across three active days after the first 48 hours and two releases after launch. But there are zero stars, zero forks, and no outside issues, pull requests or contributors, so no independent adoption yet.\",\"key_risks\":[\"No outside users, issues or contributors two weeks after launch\",\"Zero stars and forks despite the Show HN post\",\"Single maintainer; niche audience limited to Apple Silicon owners\",\"Alpha API still evolving\"],\"durability_argument\":\"Steady solo development, releases and measured benchmarks suggest the author will continue. Without any external pickup, durability rests on one person's interest and a narrow Apple Silicon niche.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4462,
+    "output_tokens": 401,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Python library for AlphaZero-style self-play training with batched MCTS and Gumbel AlphaZero on MLX, targeting Apple Silicon, with Connect4 and Othello examples.",
+  "problem_solved": "Lets hobbyists and researchers train and run AlphaZero-style game agents locally on a Mac without cloud GPUs.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Solo author keeps shipping: nine commits across three active days after the first 48 hours and two releases after launch. But there are zero stars, zero forks, and no outside issues, pull requests or contributors, so no independent adoption yet.",
+  "key_risks": [
+   "No outside users, issues or contributors two weeks after launch",
+   "Zero stars and forks despite the Show HN post",
+   "Single maintainer; niche audience limited to Apple Silicon owners",
+   "Alpha API still evolving"
+  ],
+  "durability_argument": "Steady solo development, releases and measured benchmarks suggest the author will continue. Without any external pickup, durability rests on one person's interest and a narrow Apple Silicon niche.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

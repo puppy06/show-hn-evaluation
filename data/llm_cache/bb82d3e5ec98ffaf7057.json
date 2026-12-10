@@ -1,0 +1,100 @@
+{
+ "repo": "gaussian-labs/piton",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:29+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "gaussian-labs/piton",
+  "signals": {
+   "days_since_launch": 13,
+   "hn_points": 1,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 85,
+   "stars_total": 4,
+   "forks_total": 0,
+   "new_stars_since_launch": 4,
+   "new_stars_first_48h": 1,
+   "first_48h_share_of_new_stars_percent": 25,
+   "stars_per_day_after_first_48h": 0.26,
+   "commits_before_launch": 61,
+   "commits_after_launch": 13,
+   "commits_after_first_48h": 10,
+   "active_days_after_launch": 6,
+   "active_days_after_first_48h": 4,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 10,
+   "releases_after_launch": 7,
+   "momentum_score": 31,
+   "momentum_rank_percentile": 51,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Piton Lockfile and static supply-chain scanner for MCP/coding agent",
+   "repo_description": "Piton — The package-lock.json & supply-chain firewall for AI coding agents (split-hash MCP pinning, Claude/Cursor hook RCE linting, shadow replay -> CEL/Cedar & Envoy ext_proc sidecar)",
+   "readme_excerpt": "# Piton\n\n[![PyPI version](https://img.shields.io/pypi/v/piton-cli?color=f97316&label=PyPI)](https://pypi.org/project/piton-cli/)\n[![Piton CI Pipeline](https://github.com/gaussian-labs/piton/actions/workflows/ci.yml/badge.svg)](https://github.com/gaussian-labs/piton/actions/workflows/ci.yml)\n[![Release](https://img.shields.io/github/v/release/gaussian-labs/piton?color=0ea5e9)](https://github.com/gaussian-labs/piton/releases)\n[![GHCR Sidecar](https://img.shields.io/badge/GHCR-piton--sidecar-2563eb?logo=docker&logoColor=white)](https://github.com/gaussian-labs/piton/pkgs/container/piton-sidecar)\n[![License: MIT](https://img.shields.io/badge/License-MIT-22c55e.svg)](https://github.com/gaussian-labs/piton/blob/main/LICENSE)\n\n**Offline static scanner & split-hash lockfile for Claude Code, Codex, Antigravity, OpenCode, and MCP configs.**\n\n> Catch repo-open RCE hooks, silent allowlist overrides, and overnight MCP tool rug pulls in under 1 second — completely offline, with **2 runtime dependencies (`pydantic` + `pyyaml`)** and **zero cloud tokens**.\n\n![Piton CLI Live Demo — piton scan, piton init, piton lock --diff, and piton replay exporting Cedar](https://raw.githubusercontent.com/gaussian-labs/piton/main/docs/piton_demo.gif)\n\nWhen developers clone a repo and open it in Claude Code, Codex, Antigravity, OpenCode, or VS Code, checked-in config files (`.claude/settings.json`, `.mcp.json`, `.vscode/tasks.json`, `SKILL.md`, `CLAUDE.md`, `AGENTS.md`) can run shell commands or silently override allowlists. Meanwhile, most MCP servers are remote URLs whose tool descriptions can change overnight and prompt-inject an agent.\n\n**Piton** runs statically in CI in `<1s` with zero LLM calls, pins MCP tool schemas and English descriptions under two separate SHA-256 hashes (`piton.lock`), and compiles native allowlists for Claude Code, Cursor, GitHub Copilot, AWS Cedar, and Envoy CEL.\n\n### Piton `v0.5.5` vs. `snyk-agent-scan v0.7.2` (Reproducible Benchmark)\n\n> **Field Data:** See our [50-repo live scan teardown (Dec 2026)](benchmarks/scan50-dec2026/README.md) (9/50 active public repos had verified HIGH/CRITICAL `.claude/` misconfigurations; 0 JSON/Unicode FPs in `v0.5.5`) and our [Zero-Egress Security Attestation & SHA-256 Pinned CI Guide](SECURITY_ATTESTATION.md).\n\n| Dimension | `piton-cli` (`v0.5.5`) | `snyk-agent-scan` (`v0.7.2`) |\n| :--- | :--- | :--- |\n| **Runtime Dependencies** | **2** (`pydantic` + `pyyaml`) | **57 Python packages** |\n| **Cold / Warm Startup** | **`< 200 ms`** | **52.2 s** cold / **12.6 s** warm |\n| **3,511-File Production Repo Scan** | **0.94 s warm** (`0%` false positives across 4 flagship MCP repos) | Hard-blocked without `SNYK_TOKEN` + cloud API |\n| **Offline / Zero-Egress CI** | **Yes (100% local, zero network)** | **No** (sends metadata to Snyk cloud; daily rate cap) |\n| **CI Safety on Untrusted PRs** | **100% static read-only** | `--ci` requires `--dangerously-run-mcp-servers` |\n| **Split-Hash Lockfile (`piton.lock`)** | **Yes** (separates schema vs. prose drift) | No committed split-hash repo lockfile |\n\n---\n\n## 30-Second Quickstart\n\nSlim Python CLI — **only 2 runtime dependencies (`pydantic` + `pyyaml`)**:\n\n```bash\n# Zero-install instant scan (works anywhere with uv):\nuvx piton-cli scan --repo .\n\n# Or test it right now against our intentionally poisoned demo repo (catches 8 CRITICAL/HIGH findings in <1s):\ngit clone https://github.com/gaussian-labs/piton-vuln-demo.git && uvx piton-cli scan --repo piton-vuln-demo\n\n# Or install per",
+   "top_hn_comments": [
+    {
+     "by_submitter": true,
+     "text": "I want to more actively contribute in the agentic economy. This is the first step. More coming over the next few months. Mail me at bright@gaussianlabs.dev. I'm also actively looking for funding. Grants and equity are both ideal. So bullish on the future!!"
+    }
+   ],
+   "recent_commit_messages": [
+    "docs: refresh README headline for Claude Code, Codex, Antigravity, OpenCode",
+    "docs: add 50-repo scan teardown, Zero-Egress Attestation, and v0.5.5 README sync",
+    "v0.5.5: declarative YAML rule pack and 50-repo precision fixes",
+    "v0.5.4: close 4 self-security bugs, 6 QA false negatives, and field gaps",
+    "v0.5.3: import Optional in agent_config_lint.py for Python 3.10-3.13 compatibility",
+    "v0.5.2: indirect hook script dereferencing, env/subdir RCE checks, fail-closed manifests, Jamf/Copilot exporters",
+    "Fix piton wrap quickstart flag, replace legacy og-card/LICENSE handle, bump docs & README to v0.5.1",
+    "fix(ci): Python 3.10/3.11 f-string compat & action.yml YAML indentation",
+    "fix(v0.5.1): close UTF-8 BOM bypass, harden CEL/Cedar/IDE/SARIF exporters, migrate Helm & Go module to gaussian-labs",
+    "fix(lint): downgrade repo-local scoped bash scripts to MEDIUM warning",
+    "feat(v0.5.0): SARIF 2.1.0, CEL/Cedar exporter hardening, IDE allowlists & gateway integration guides (#4)",
+    "fix(security): v0.4.3 P0/P1 hotfixes (probe RCE, atomic budgets/idempotency, single-use MRTR, Control Plane auth) & PyPI",
+    "docs(launch): add OG social card, badges, copyable quickstart, and vuln-demo CTA (#2)"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Python CLI that statically scans coding-agent and MCP configs for RCE hooks and pins MCP tool schemas and descriptions in a split-hash lockfile, with policy exporters.\",\"problem_solved\":\"Helps developers and CI pipelines catch malicious repo-checked-in agent configs and silent MCP tool description changes before an AI coding agent runs them.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Steady solo development continued after launch: 13 commits, 7 releases, activity on 6 days. But there are zero outside issues, pull requests or contributors, only 4 stars total, and 1 HN point. Real engineering follow-through exists, but no independent users yet.\",\"key_risks\":[\"No outside users or contributors: zero outside issues, pull requests or commits\",\"Single maintainer wrote every commit, so a stall would end the project\",\"Benchmark and 'field data' claims are self-published and unverified\",\"Crowded security-scanner space with a well-resourced competitor named in the README\"],\"durability_argument\":\"The author is clearly committed (rapid releases, seeking funding), and the niche of agent supply-chain security is timely. Without any adoption signal or community, durability depends entirely on one person's continued effort.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5081,
+    "output_tokens": 450,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Python CLI that statically scans coding-agent and MCP configs for RCE hooks and pins MCP tool schemas and descriptions in a split-hash lockfile, with policy exporters.",
+  "problem_solved": "Helps developers and CI pipelines catch malicious repo-checked-in agent configs and silent MCP tool description changes before an AI coding agent runs them.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Steady solo development continued after launch: 13 commits, 7 releases, activity on 6 days. But there are zero outside issues, pull requests or contributors, only 4 stars total, and 1 HN point. Real engineering follow-through exists, but no independent users yet.",
+  "key_risks": [
+   "No outside users or contributors: zero outside issues, pull requests or commits",
+   "Single maintainer wrote every commit, so a stall would end the project",
+   "Benchmark and 'field data' claims are self-published and unverified",
+   "Crowded security-scanner space with a well-resourced competitor named in the README"
+  ],
+  "durability_argument": "The author is clearly committed (rapid releases, seeking funding), and the niche of agent supply-chain security is timely. Without any adoption signal or community, durability depends entirely on one person's continued effort.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

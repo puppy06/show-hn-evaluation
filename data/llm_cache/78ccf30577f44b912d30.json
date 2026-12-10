@@ -1,0 +1,104 @@
+{
+ "repo": "dotenc/dotenc",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:49+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "dotenc/dotenc",
+  "signals": {
+   "days_since_launch": 13,
+   "hn_points": 3,
+   "hn_comments": 2,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 608,
+   "stars_total": 9,
+   "forks_total": 0,
+   "new_stars_since_launch": 7,
+   "new_stars_first_48h": 6,
+   "first_48h_share_of_new_stars_percent": 86,
+   "stars_per_day_after_first_48h": 0.09,
+   "commits_before_launch": 260,
+   "commits_after_launch": 15,
+   "commits_after_first_48h": 15,
+   "active_days_after_launch": 5,
+   "active_days_after_first_48h": 5,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 48,
+   "releases_after_launch": 5,
+   "momentum_score": 28,
+   "momentum_rank_percentile": 44,
+   "inflation_flags": [
+    "old_project_repost"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: dotenc – Git-native encrypted environments powered by your SSH keys",
+   "repo_description": "🔐 Git-native encrypted environments powered by your SSH keys",
+   "readme_excerpt": "# ![dotenc — animated terminal demo showing a Node.js app, dotenc env edit development in nano, and dotenc dev injecting the encrypted greeting](https://raw.githubusercontent.com/dotenc/dotenc/main/assets/demos/quickstart.webp)\n\n[![NPM Version][npm-image]][npm-url]\n[![Github License][license-image]](https://github.com/dotenc/dotenc/blob/main/LICENSE)\n[![NPM Downloads][downloads-image]][npm-url]\n[![CI][ci-image]][ci-url]\n[![Codecov][codecov-image]][codecov-url]\n\n🔐 Git-native encrypted environments powered by your SSH keys\n\n## Features\n\n- 🔒 Uses the battle-tested AES-256-GCM encryption algorithm\n- 🔑 Uses your existing SSH keys - no extra key management\n- 🚀 Secure command running with on-the-fly decryption\n- ✍️ Easy and secure environment variable editing\n- 🌍 Supports multiple and extensible environments\n- 👤 Personal encrypted environments per developer\n- 🔄 Automatic data key rotation on edits and access changes\n- 🔍 Readable local Git diffs and redacted pull-request reviews\n- 🛡️ Supports both RSA and Ed25519 SSH keys\n\n## Getting Started\n\nUpgrade your local CLI and editor integration before the first v3 save or migration. **Before committing your first v3 file, upgrade every teammate and every CI and deployment environment to CLI 0.16.0 or later.** If you use the [GitHub diff action](https://dotenc.org/docs/ci/github-actions/#redacted-pull-request-diffs), update its pin to a revision that reads v3 before committing. Older CLIs cannot open v3. New environments use v3, and saving a change to an existing v2 file upgrades it automatically.\n\n```bash\ndotenc init --name alice  # pick your SSH key and create personal.alice\ndotenc env edit personal.alice  # add your personal secrets\ndotenc dev npm start   # run with your encrypted env\n```\n\nEncrypted `.env.personal.alice.enc` committed.\nNo external services.\nUses your existing SSH keys.\nDone.\n\n## Installation\n\n```bash\ncurl -fsSL https://dotenc.org/install.sh | sh\n```\n\nThe installer selects a supported package manager for your system. To review\nthe script first or install manually with APT, RPM, APK, AUR, Homebrew, Scoop,\nnpm, a standalone binary, or an OCI image, see the\n[installation guide](https://dotenc.org/docs/getting-started/installation/).\nThe npm CLI requires Node.js 22 or newer. For the December 2026 Node security\nfixes, use at least 22.24.0, 24.24.0, or 26.15.0 in the respective release line.\n\n## AI agents\n\n[![dotenc on skills.sh](https://skills.sh/b/dotenc/skills)](https://skills.sh/dotenc/skills/dotenc)\n\nInstall the [dotenc plugin for ChatGPT and Codex](https://chatgpt.com/plugins/plugins_6aadd5946b548191b0d1af681782b0a8).\nIt includes the dotenc skill. With the CLI installed and an authorized SSH\nidentity available in your project, try asking “Check this project with dotenc doctor.”\n\nFor Claude Code, Cursor, OpenCode, and other compatible agents, install the\n[standalone dotenc skill](https://skills.sh/dotenc/skills/dotenc):\n\n```bash\nnpx skills add dotenc/skills --skill dotenc\n```\n\n<a id=\"table-of-contents\"></a>\n\n## Documentation\n\n**[Read the dotenc documentation](https://dotenc.org/docs/)**\n\n| Start with | Guide |\n| --- | --- |\n| Your first encrypted environment | [Quick start](https://dotenc.org/docs/getting-started/quickstart/) |\n| Everyday development | [Personal profiles](https://dotenc.org/docs/guides/development/) |\n| Production and CI | [Run commands](https://dotenc.org/docs/guides/run/) · [CI/CD](https://dotenc.org/docs/ci/overview/) |\n| Working with others | [Teams](https://doten",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "So similar to SOPS, but more streamlined. Nice!"
+    }
+   ],
+   "recent_commit_messages": [
+    "fix(cli): ship Node security baseline and guard public PEM parsing (#86)",
+    "fix(docs): deploy patched 0.16.1 documentation build (#84)",
+    "fix(security): patch docs and demo build dependencies (#83)",
+    "Fix nested-folder auth grant and revoke in CLI 0.16.1 (#82)",
+    "Track only Linux repository publications as deployments (#81)",
+    "Release CLI 0.16.0 with a breaking environment format change (#80)",
+    "Use stable UUIDs for encrypted environment renames (#79)",
+    "Serve documentation theme scripts and syntax colors under the production CSP (#78)",
+    "Add searchable Starlight docs on GitHub Pages (#56)",
+    "Accept OpenSSH public keys in dotenc key add (#76)",
+    "Align diff action pins with the published wrapper (#77)",
+    "Move VS Code extension publishing out of the monorepo (#74)",
+    "Limit CLI update checks to interactive dev sessions (#72)",
+    "fix(cli): bound legacy public-key hints and clear key buffers (#71)",
+    "fix(security): refresh Debian packages and demo Electron (#70)"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A CLI that encrypts per-environment .env files with AES-256-GCM using developers' existing SSH keys, so encrypted secrets can be committed to Git.\",\"problem_solved\":\"Lets developers and teams share and version environment secrets in Git without a separate secrets service or extra key management.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Solo maintainer shows steady post-launch development (15 commits across 5 active days after the first 48 hours, 5 releases, 48 total), but no outside issues, pull requests or contributors, and only 9 total stars. The old_project_repost flag applies; attention was minimal (3 HN points).\",\"key_risks\":[\"No outside users or contributors visible after launch\",\"Single maintainer, 100% of commits\",\"Crowded space with established tools like SOPS and dotenv-vault\",\"Breaking format change (v3) may create friction for any existing users\"],\"durability_argument\":\"The maintainer is clearly committed, with frequent releases and docs, packaging and security work over a long history. Without evidence of outside adoption, durability depends on one person, and traction is near zero.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4606,
+    "output_tokens": 406,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A CLI that encrypts per-environment .env files with AES-256-GCM using developers' existing SSH keys, so encrypted secrets can be committed to Git.",
+  "problem_solved": "Lets developers and teams share and version environment secrets in Git without a separate secrets service or extra key management.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Solo maintainer shows steady post-launch development (15 commits across 5 active days after the first 48 hours, 5 releases, 48 total), but no outside issues, pull requests or contributors, and only 9 total stars. The old_project_repost flag applies; attention was minimal (3 HN points).",
+  "key_risks": [
+   "No outside users or contributors visible after launch",
+   "Single maintainer, 100% of commits",
+   "Crowded space with established tools like SOPS and dotenv-vault",
+   "Breaking format change (v3) may create friction for any existing users"
+  ],
+  "durability_argument": "The maintainer is clearly committed, with frequent releases and docs, packaging and security work over a long history. Without evidence of outside adoption, durability depends on one person, and traction is near zero.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

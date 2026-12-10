@@ -1,0 +1,117 @@
+{
+ "repo": "taladb/taladb",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:02+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "taladb/taladb",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 3,
+   "hn_comments": 2,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 243,
+   "stars_total": 104,
+   "forks_total": 11,
+   "new_stars_since_launch": 21,
+   "new_stars_first_48h": 11,
+   "first_48h_share_of_new_stars_percent": 52,
+   "stars_per_day_after_first_48h": 0.65,
+   "commits_before_launch": 585,
+   "commits_after_launch": 46,
+   "commits_after_first_48h": 46,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 2,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 54,
+   "releases_after_launch": 1,
+   "momentum_score": 37,
+   "momentum_rank_percentile": 63,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: TalaDB – An embedded document and vector database that runs anywhere",
+   "repo_description": "TalaDB - An open-source embedded vector and document database for building local-first AI applications.",
+   "readme_excerpt": "<p align=\"center\">\n  <a href=\"https://taladb.dev\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/public/logo-dark.svg\">\n      <img src=\"docs/public/logo.svg\" alt=\"TalaDB\" width=\"300\">\n    </picture>\n  </a>\n</p>\n\n<p align=\"center\">\n  <strong>One database. Everywhere your app runs.</strong><br>\n  An embedded document and vector database with a Rust core,<br>\n  for browser, server and mobile apps.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://www.npmjs.com/package/taladb\"><img src=\"https://img.shields.io/npm/v/taladb?label=npm&color=3157D9\" alt=\"npm version\"></a>\n  <a href=\"https://crates.io/crates/taladb\"><img src=\"https://img.shields.io/crates/v/taladb?color=3157D9\" alt=\"crates.io version\"></a>\n  <a href=\"https://github.com/taladb/taladb/actions/workflows/ci.yml\"><img src=\"https://github.com/taladb/taladb/actions/workflows/ci.yml/badge.svg?branch=main\" alt=\"CI status\"></a>\n  <a href=\"#license\"><img src=\"https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-3157D9\" alt=\"License: MIT OR Apache-2.0\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://taladb.dev\"><strong>Documentation</strong></a> ·\n  <a href=\"https://taladb.dev/introduction\">Get started</a> ·\n  <a href=\"https://demo-web.taladb.dev/\">Web demo</a> ·\n  <a href=\"https://github.com/taladb/taladb/releases\">Changelog</a>\n</p>\n\n---\n\nTalaDB stores JSON documents and their vector embeddings in one embedded engine. You\nquery them with MongoDB-style filters, secondary indexes, and vector, full-text and\nhybrid search, all inside your app process. There is no server to run and no cloud\nround-trip. The same Rust core runs in the browser, on Node.js, and in React Native,\nAndroid, iOS and macOS apps.\n\n## Quickstart\n\nBrowser example. Node.js uses `@taladb/node` and React Native uses\n`@taladb/react-native` with the same code. Kotlin, Swift and Rust are covered under\n[Platforms](#platforms).\n\n```bash\npnpm add taladb @taladb/web\n```\n\n```ts\nimport { openDB } from 'taladb'\n\nconst db = await openDB('app.db') // OPFS in the browser, a file elsewhere\nconst articles = db.collection('articles')\n\nawait articles.createVectorIndex('embedding', { dimensions: 384 })\nawait articles.insert({\n  title: 'How to reset your password',\n  locale: 'en',\n  embedding: await embed('How to reset your password'), // any embedding model\n})\n\n// Structured query\nconst english = await articles.find({ locale: 'en' })\n\n// Filter on metadata first, then rank the matches by similarity\nconst similar = await articles.findNearest('embedding', await embed('forgot my login'), 5, {\n  locale: 'en',\n})\n```\n\nBrowser apps also need a small bundler setup (cross-origin isolation headers for the\nOPFS worker). See the [browser guide](https://taladb.dev/guide/web#vite-setup).\n\n## Architecture\n\n<p align=\"center\">\n  <img src=\".github/assets/architecture.svg\" width=\"900\" alt=\"Diagram: six platform packages (browser, Node.js, React Native, Android, iOS and macOS, Rust) bind to one Rust engine, which stores data with redb: files on native platforms, OPFS in the browser with an IndexedDB fallback.\">\n</p>\n\nEach platform has a thin binding over the `taladb` crate: WebAssembly in the browser,\nnapi-rs on Node.js, and the C FFI behind React Native (JSI), Kotlin (JNI) and Swift.\nFilters, indexes and search behave the same everywhere. Storage and API style follow\neach platform's conventions. More in [Introduction](https://taladb.dev/introduction#architecture-overview).\n\n## Capabilities\n\n- **Documents and queries.** Collecti",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "Nice job! Will take a look"
+    },
+    {
+     "by_submitter": false,
+     "text": "This is really cool! Could be very useful for local-first projects."
+    }
+   ],
+   "recent_commit_messages": [
+    "Merge pull request #168 from taladb/release/v0.13.4",
+    "Merge branch 'main' into release/v0.13.4",
+    "docs(changelog): date 0.13.4 and condense its notes",
+    "Merge pull request #167 from taladb/release/v0.13.4-rc",
+    "docs(changelog): 0.13.4 performance, compatibility and known limitations",
+    "fix(web): say that a reopen after an OPFS failure discarded unflushed writes",
+    "ci(release): make a re-run publish only the bytes that were checked",
+    "ci(release): publish the npm tarballs the preflight checked",
+    "chore(release): 0.13.4",
+    "Merge pull request #166 from taladb/fix/v0134-m4f-release-validation",
+    "ci(release): fix preflight review findings",
+    "fix(release): accept the docs badge that reads package.json in sync-version",
+    "test(web): pair webhook timestamps with their own insert",
+    "ci: run the Rust core and FFI tests on Windows; five-binary check on dispatch",
+    "ci(release): check every artifact before anything is published"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An embedded document and vector database with a Rust core, bindings for browser, Node.js, React Native, Android and iOS, MongoDB-style queries, and full-text and vector search.\",\"problem_solved\":\"Gives local-first and on-device AI apps a single in-process store for documents and embeddings without running a server or calling the cloud.\",\"category\":\"infrastructure or library\",\"verdict\":\"mixed\",\"rationale\":\"Development is real: 46 commits and a release after launch, 54 releases total, over 500 commits before launch. But all of it is one author, active on only 2 days after launch. There are no outside issues, pull requests or contributors, and about half of new stars came in the first 48 hours.\",\"key_risks\":[\"Single maintainer (100% of commits), so a bus-factor and burnout risk\",\"No outside issues, pull requests or contributors, so independent usage is unproven\",\"Crowded space of embedded vector databases (SQLite extensions, LanceDB, etc.)\",\"Post-launch commits cluster on only 2 days, mostly release and CI chores\"],\"durability_argument\":\"The author has shipped steadily for months and the project is technically substantive, so it will likely persist. Durable adoption is unproven until strangers file issues or send pull requests.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4818,
+    "output_tokens": 444,
+    "stop_reason": "end_turn"
+   },
+   "problems": [
+    "these numbers are not in the dossier: 500. Quote exactly or use words"
+   ]
+  },
+  {
+   "response": "{\"what_it_is\":\"An embedded document and vector database with a Rust core, bindings for browser, Node.js, React Native, Android and iOS, MongoDB-style queries, and full-text and vector search.\",\"problem_solved\":\"Gives local-first and on-device AI apps a single in-process store for documents and embeddings without running a server or calling the cloud.\",\"category\":\"infrastructure or library\",\"verdict\":\"mixed\",\"rationale\":\"Development is real: 46 commits and a release after launch, 54 releases total, and 585 commits before launch. But all of it is one author, active on only 2 days after launch. There are no outside issues, pull requests or contributors, and 52% of new stars came in the first 48 hours.\",\"key_risks\":[\"Single maintainer (100% of commits), so a bus-factor and burnout risk\",\"No outside issues, pull requests or contributors, so independent usage is unproven\",\"Crowded space of embedded vector databases (SQLite extensions, LanceDB, etc.)\",\"Post-launch commits cluster on only 2 days, mostly release and CI chores\"],\"durability_argument\":\"The author has shipped steadily for months and the project is technically substantive, so it will likely persist. Durable adoption is unproven until strangers file issues or send pull requests.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5303,
+    "output_tokens": 445,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "fixed_on_retry",
+ "result": {
+  "what_it_is": "An embedded document and vector database with a Rust core, bindings for browser, Node.js, React Native, Android and iOS, MongoDB-style queries, and full-text and vector search.",
+  "problem_solved": "Gives local-first and on-device AI apps a single in-process store for documents and embeddings without running a server or calling the cloud.",
+  "category": "infrastructure or library",
+  "verdict": "mixed",
+  "rationale": "Development is real: 46 commits and a release after launch, 54 releases total, and 585 commits before launch. But all of it is one author, active on only 2 days after launch. There are no outside issues, pull requests or contributors, and 52% of new stars came in the first 48 hours.",
+  "key_risks": [
+   "Single maintainer (100% of commits), so a bus-factor and burnout risk",
+   "No outside issues, pull requests or contributors, so independent usage is unproven",
+   "Crowded space of embedded vector databases (SQLite extensions, LanceDB, etc.)",
+   "Post-launch commits cluster on only 2 days, mostly release and CI chores"
+  ],
+  "durability_argument": "The author has shipped steadily for months and the project is technically substantive, so it will likely persist. Durable adoption is unproven until strangers file issues or send pull requests.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

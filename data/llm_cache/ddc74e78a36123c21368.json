@@ -1,0 +1,88 @@
+{
+ "repo": "Digisensus/digisensus-recorder",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:26+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "Digisensus/digisensus-recorder",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 57,
+   "stars_total": 20,
+   "forks_total": 1,
+   "new_stars_since_launch": 2,
+   "new_stars_first_48h": 2,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 18,
+   "commits_after_launch": 6,
+   "commits_after_first_48h": 6,
+   "active_days_after_launch": 1,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 7,
+   "releases_after_launch": 1,
+   "momentum_score": 17,
+   "momentum_rank_percentile": 27,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Call / meeting recorder for Mac. open source local models or free cloud",
+   "repo_description": "Free, open source call recorder and bot-free AI meeting note taker for Mac: record Zoom, Meet, Teams, FaceTime, WhatsApp and phone calls, get transcripts and meeting notes.",
+   "readme_excerpt": "# Digisensus Recorder: free call recorder and AI meeting notes for Mac\n\n**A free, open source call recorder and bot-free AI meeting note taker for Mac.** Record Zoom, Google Meet, Microsoft Teams, FaceTime, WhatsApp and phone calls with no bot joining the meeting, then get transcripts that show who said what and AI meeting notes with the decisions and next steps. In a meeting with several participants each speaker is told apart, and you can give them names.\n\nRecordings stay on your Mac. An open source alternative to Granola, Otter.ai and Fireflies, made by [Digisensus.com](https://digisensus.com). Digisensus Recorder is also available [for Windows](https://github.com/Digisensus/digisensus-recorder-windows).\n\n![Digisensus Recorder, a call recorder for Mac: a day of recorded calls with AI meeting notes for a Google Meet call](docs/screenshots/main-day.png)\n\n<table>\n  <tr>\n    <td><img src=\"docs/screenshots/main-transcript.png\" alt=\"Call transcript on Mac that shows who said what, split into you and them, with timestamps\"></td>\n    <td><img src=\"docs/screenshots/main-all.png\" alt=\"All recorded Zoom, Meet, Teams and phone calls, filtered by app and tag, with a searchable transcript archive\"></td>\n  </tr>\n  <tr>\n    <td align=\"center\">Transcripts that show who said what</td>\n    <td align=\"center\">Every call in one place, searchable</td>\n  </tr>\n</table>\n\n<table>\n  <tr>\n    <td><img src=\"docs/screenshots/decisions.png\" alt=\"Decisions from a call, each with who suggested it, who agreed and a link to the moment in the recording\"></td>\n    <td><img src=\"docs/screenshots/action-items.png\" alt=\"Action items from a call as a checklist with owner and due date, filtered by you or them, ready to send to Reminders, Things or OmniFocus\"></td>\n  </tr>\n  <tr>\n    <td align=\"center\">Decisions, with who suggested and who agreed</td>\n    <td align=\"center\">Action items to tick off or send to your to-do app</td>\n  </tr>\n</table>\n\n<table>\n  <tr>\n    <td><img src=\"docs/screenshots/speakers.png\" alt=\"Meeting transcript with several participants: each speaker is identified, Anna is named and Speaker 2 is being given a name\"></td>\n    <td><img src=\"docs/screenshots/transcript-search.png\" alt=\"Search inside a call transcript: three matches highlighted, with the speakers' names beside each line\"></td>\n  </tr>\n  <tr>\n    <td align=\"center\">Meetings: every speaker told apart, with names you set</td>\n    <td align=\"center\">Search inside a transcript</td>\n  </tr>\n</table>\n\n<table>\n  <tr>\n    <td><img src=\"docs/screenshots/language.png\" alt=\"Choose your language: the call recorder in 25 languages, including English, Deutsch, Español, Français, Lietuvių, Polski, Русский, 日本語 and 简体中文\"></td>\n    <td><img src=\"docs/screenshots/onboarding.png\" alt=\"Record any call on your Mac: iPhone calls, FaceTime, WhatsApp, Zoom, Google Meet, Teams and Slack\"></td>\n  </tr>\n  <tr>\n    <td align=\"center\">In 25 languages</td>\n    <td align=\"center\">Works with the apps you call from</td>\n  </tr>\n</table>\n\n<p align=\"center\"><img src=\"docs/screenshots/menu-bar.png\" alt=\"Menu bar call recorder with auto-record and recent calls\" width=\"300\"><br>One click from the menu bar</p>\n\n**[Download for Mac](https://recorder.digisensus.com/download)** (macOS 15 Sequoia or later). The app is signed and notarized by Apple and keeps itself up to date. Or install it with [Homebrew](https://brew.sh):\n\n```sh\nbrew install --cask digisensus/tap/digisensus-recorder\n```\n\n## See it in action\n\n**Set up in about a minu",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Homebrew cask: the app needs Apple silicon",
+    "Digisensus Recorder 1.6.0",
+    "Free transcripts on the first 3 calls with no sign-up, and the 100 languages",
+    "Calendar: weekday names that never repeat",
+    "Homebrew: the app knows when Homebrew installed it, and a script writes the cask",
+    "README: link to Digisensus Recorder for Windows"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A free, open source macOS app that records calls and meetings without a bot, producing speaker-labeled transcripts and AI notes, made by a company as an alternative to Granola and Otter.\",\"problem_solved\":\"Lets Mac users record and transcribe Zoom, Meet, Teams and phone calls locally with meeting notes, avoiding paid, bot-based note-taker services.\",\"category\":\"end-user application\",\"verdict\":\"mixed\",\"rationale\":\"Development continues (several commits and a release after launch, seven releases total), but all on a single day by one author. Zero outside issues or pull requests, and both new stars came in the first 48 hours. Attention was minimal, so it is not inflated.\",\"key_risks\":[\"No outside users have filed issues or pull requests after launch\",\"Single author; all post-launch work happened on one day\",\"Star growth stopped after the first 48 hours\",\"Likely a company funnel to a hosted free-cloud tier, so open-source community uptake is uncertain\"],\"durability_argument\":\"A real company backs a polished, actively released product with a Windows sibling, so maintenance will likely continue. But there is no sign of community adoption or contribution yet.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4575,
+    "output_tokens": 417,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A free, open source macOS app that records calls and meetings without a bot, producing speaker-labeled transcripts and AI notes, made by a company as an alternative to Granola and Otter.",
+  "problem_solved": "Lets Mac users record and transcribe Zoom, Meet, Teams and phone calls locally with meeting notes, avoiding paid, bot-based note-taker services.",
+  "category": "end-user application",
+  "verdict": "mixed",
+  "rationale": "Development continues (several commits and a release after launch, seven releases total), but all on a single day by one author. Zero outside issues or pull requests, and both new stars came in the first 48 hours. Attention was minimal, so it is not inflated.",
+  "key_risks": [
+   "No outside users have filed issues or pull requests after launch",
+   "Single author; all post-launch work happened on one day",
+   "Star growth stopped after the first 48 hours",
+   "Likely a company funnel to a hosted free-cloud tier, so open-source community uptake is uncertain"
+  ],
+  "durability_argument": "A real company backs a polished, actively released product with a Windows sibling, so maintenance will likely continue. But there is no sign of community adoption or contribution yet.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

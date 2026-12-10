@@ -1,0 +1,94 @@
+{
+ "repo": "fragmede/spelunkr-tv",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:57+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "fragmede/spelunkr-tv",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 3,
+   "hn_comments": 2,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 0,
+   "stars_total": 4,
+   "forks_total": 0,
+   "new_stars_since_launch": 4,
+   "new_stars_first_48h": 3,
+   "first_48h_share_of_new_stars_percent": 75,
+   "stars_per_day_after_first_48h": 0.07,
+   "commits_before_launch": 2,
+   "commits_after_launch": 3,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 1,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 7,
+   "momentum_rank_percentile": 14,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Splunkr-TV AppleTV App",
+   "repo_description": "Unofficial native Apple TV client for spelunkr.tv, built with SwiftUI and AVKit. GPL-3.0-or-later.",
+   "readme_excerpt": "# Spelunkr for Apple TV\n\nA native, unofficial tvOS frontend for [spelunkr.tv](https://spelunkr.tv/): cable TV, but weirder.\n\nLicensed under [GPL-3.0-or-later](LICENSE).\n\nBrowse the real channel lineup, join whatever is on now, and keep watching as the broadcast rolls into the next program. The app uses SwiftUI for the guide and Apple's AVKit player for Internet Archive video. No account, API key, backend, or third-party runtime dependency is required.\n\n![Spelunkr guide running in the Apple TV simulator](docs/screenshots/guide.png)\n\n## Features\n\n- Remote-friendly channel guide with program artwork, current/next programs, and categories.\n- Search by channel, program, description, or channel number.\n- Favorites saved on the Apple TV.\n- Native video controls, channel switching, and a Return to live action.\n- The site's synchronized scheduling, including trimmed recordings, station breaks, up-next cards, and period advertisements.\n- Timed station-break text and music, plus slideshow-channel audio overlays with track attribution.\n- Explicit loading/retry states and the website's backup catalog when the primary host is unavailable.\n- VoiceOver labels, clear focus outlines, and Reduce Motion support.\n\n## Run\n\n1. Open `SpelunkrTV.xcodeproj` in Xcode with the tvOS platform installed (Xcode 16.4 or later).\n2. Select the **SpelunkrTV** scheme and an Apple TV simulator, then Run.\n3. To run on your Apple TV, sign in to an Apple Account belonging to **OnePatchDown, LLC** in Xcode Settings → Apple Accounts. Automatic signing is configured for that team (`THSJJN6KNN`). Pair the TV in Xcode and select it as the destination. Other developers should select their own team. The repository does not contain signing credentials.\n\nMinimum deployment target: **tvOS 18.0**. Swift 6 language mode and complete concurrency checking are enabled. The checked-in Xcode project is ready to open; XcodeGen is only needed after changing `project.yml`:\n\n```sh\nxcodegen generate\n```\n\nOn this development Mac, Xcode 26.3 and the tvOS 26.2 platform are installed in `/Applications/Xcode_26.3.app`. The original simulator checks used Xcode 16.4 and tvOS 18.5 in `/Applications/Xcode.app`; that installation remains available. To build with the current toolchain explicitly:\n\n```sh\nDEVELOPER_DIR=/Applications/Xcode_26.3.app/Contents/Developer xcodebuild \\\n  -project SpelunkrTV.xcodeproj -scheme SpelunkrTV \\\n  -destination 'generic/platform=tvOS Simulator' \\\n  -derivedDataPath build/DerivedData26 build CODE_SIGNING_ALLOWED=NO\n```\n\n## Signing and distribution\n\nThe XcodeGen source and checked-in project select OnePatchDown, LLC (`THSJJN6KNN`) for automatic signing. The bundle identifier is `net.onepatchdown.spelunkrtv`. Xcode needs a signed-in account with access to this team and permission to create provisioning profiles. If Apple reports **PLA Update available**, the team's Account Holder must accept the current Developer Program License Agreement on the Apple Developer website before provisioning can continue.\n\nSee the [App Store listing draft](docs/app-store/listing.md), [privacy policy](docs/PRIVACY.md), and [support page](docs/SUPPORT.md).\n\nOn the Apple TV, open Settings → Remotes and Devices → Remote App and Devices. With the Mac on the same network, open Xcode's Devices and Simulators window, select the TV, click Pair, and enter the code shown on the television. Then select the TV as the project's run destination.\n\nRun a device build before the first archive so Xcode can register th",
+   "top_hn_comments": [
+    {
+     "by_submitter": true,
+     "text": "This is working on my Apple TV, so if you've got your own developer account you can just build this and run it on there."
+    },
+    {
+     "by_submitter": false,
+     "text": "Can/will you release it on the App store?"
+    }
+   ],
+   "recent_commit_messages": [
+    "Add wide tvOS Top Shelf art for App Store delivery",
+    "Record verified App Store distribution export",
+    "Prepare Spelunkr for tvOS App Store submission"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An unofficial native tvOS client, built with SwiftUI and AVKit, that browses and plays the spelunkr.tv channel lineup on Apple TV.\",\"problem_solved\":\"Lets Apple TV owners watch spelunkr.tv's synchronized retro-style channels natively with a remote-friendly guide instead of a browser.\",\"category\":\"end-user application\",\"verdict\":\"inflated\",\"rationale\":\"Only a handful of stars, most arriving in the first 48 hours, and no commits after that window. There are no outside issues, pull requests, contributors or releases, and a single author, so there is no sign of adoption beyond the launch.\",\"key_risks\":[\"No development after the first 48 hours; all post-launch commits fell on one day\",\"No outside users or contributors; single author\",\"Hard to run for non-developers; requires Xcode and signing, App Store release unconfirmed\",\"Depends on a third-party website and an unofficial client of it\"],\"durability_argument\":\"A niche single-author app with no later activity and no external users is unlikely to sustain interest unless an App Store release broadens its audience. That would help the app, not necessarily the repository.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4165,
+    "output_tokens": 409,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An unofficial native tvOS client, built with SwiftUI and AVKit, that browses and plays the spelunkr.tv channel lineup on Apple TV.",
+  "problem_solved": "Lets Apple TV owners watch spelunkr.tv's synchronized retro-style channels natively with a remote-friendly guide instead of a browser.",
+  "category": "end-user application",
+  "verdict": "inflated",
+  "rationale": "Only a handful of stars, most arriving in the first 48 hours, and no commits after that window. There are no outside issues, pull requests, contributors or releases, and a single author, so there is no sign of adoption beyond the launch.",
+  "key_risks": [
+   "No development after the first 48 hours; all post-launch commits fell on one day",
+   "No outside users or contributors; single author",
+   "Hard to run for non-developers; requires Xcode and signing, App Store release unconfirmed",
+   "Depends on a third-party website and an unofficial client of it"
+  ],
+  "durability_argument": "A niche single-author app with no later activity and no external users is unlikely to sustain interest unless an App Store release broadens its audience. That would help the app, not necessarily the repository.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

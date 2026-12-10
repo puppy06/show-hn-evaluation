@@ -1,0 +1,89 @@
+{
+ "repo": "Orcaryn/Apargon",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:03+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "Orcaryn/Apargon",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 32,
+   "stars_total": 18,
+   "forks_total": 0,
+   "new_stars_since_launch": 16,
+   "new_stars_first_48h": 12,
+   "first_48h_share_of_new_stars_percent": 75,
+   "stars_per_day_after_first_48h": 0.31,
+   "commits_before_launch": 156,
+   "commits_after_launch": 7,
+   "commits_after_first_48h": 6,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 8,
+   "releases_after_launch": 1,
+   "momentum_score": 23,
+   "momentum_rank_percentile": 37,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Apargon – Open-Source Claude \"Install as App\" for Any AI",
+   "repo_description": "Create desktop apps with any AI, for macOS, Windows, and Linux.",
+   "readme_excerpt": "# Apargon\n\nCreate desktop apps with any AI, for macOS, Windows, and Linux.\n\n1. Describe your app to any coding agent and ask for a papp (Personal App).\n2. Double-click the `.papp` file.\n3. Approve the permissions.\n4. It runs.\n\nEach app is a single HTML file on your disk, without a build step, accounts, or cloud services.\n\nApargon works like a reverse browser: apps can read your local files, and stay offline unless you allow a site.\n\nWith one file, you can have:\n\n- **Your own daily apps:** an email client locked to your mail server, a personal finance tracker over your bank exports with no internet at all, a Markdown notes app over a folder you own, or an order or inbox tracker.\n- **Native desktop tools:** a focus timer in the menu bar, a floating window on a global shortcut, or a folder organizer that runs at login and sends notifications.\n- **A desk for your scripts and agents:** drop a `.papp` file beside any folder of Markdown, data, or media to review drafts, play local renders, run `ffmpeg` or `git`, and write your decisions back to disk.\n- **Software for one afternoon:** a photo culler, or a side-by-side reviewer for a batch of files or AI rewrites. Use it until the folder is empty, then delete the file.\n\nBecause every app is an HTML file on your disk, it's malleable software too: open it, change anything you want, save, and the window reloads.\n\n## Install\n\nmacOS and Ubuntu 24.04:\n\n```sh\ncurl -fsSL https://apargon.com/install.sh | sh\n```\n\nHomebrew (macOS):\n\n```sh\nbrew trust --cask orcaryn/tap/apargon\nbrew install --cask orcaryn/tap/apargon\n```\n\nInstallers for macOS (`.dmg`), Ubuntu 24.04 (`.deb`), and Windows (`.exe`) are on the [latest release](https://github.com/Orcaryn/Apargon/releases/latest).\n\nDouble-click a `.papp` file to open it, or run `open notes.papp` (macOS) or `apargon notes.papp` (Linux).\n\n## Build with an agent\n\nApargon offers to install the agent skill ([`skills/papp/SKILL.md`](skills/papp/SKILL.md)) on first run. To install it manually:\n\n```sh\nfor dir in ~/.claude/skills/papp ~/.agents/skills/papp; do\n  mkdir -p \"$dir\"\n  curl -fsSL https://apargon.com/.well-known/agent-skills/papp/SKILL.md -o \"$dir/SKILL.md\"\ndone\n```\n\n## Example\n\n```html\n<!doctype html>\n<meta charset=\"utf-8\">\n<meta name=\"papp-id\" content=\"4f2c9a1e-7b3d-4c58-9e21-0a6d8f3b5c77\">\n<title>Notes</title>\n<textarea id=\"text\"></textarea>\n<button id=\"save\">Save</button>\n<script type=\"module\">\n  const text = document.getElementById('text');\n  const save = document.getElementById('save');\n  const file = `${papp.folder}/notes.txt`;\n  text.value = (await papp.exists(file)) ? await papp.readFile(file) : '';\n  save.onclick = () => papp.writeFile(file, text.value);\n</script>\n```\n\n## Capabilities\n\nWithout permission tags, a `.papp` file opens immediately. It can read your local disks, write to its own folder, open file pickers, store OS-sealed secrets, set a custom icon, native menus, and tray icon, print, and live-reload on save, with no network.\n\n`<meta>` tags in `<head>` unlock more, one capability at a time. One folder or one CLI tool doesn't give the app your other files or the internet.\n\n- **Window and desktop:** frameless, transparent, always-on-top, click-through, and screen-share-private windows, notifications, sound, global shortcuts, running in the background, and starting at login.\n- **Files, programs, and devices:** write access to specific folders, CLI tools (`git`, `ffmpeg`, scripts) running inside the same sandbox and network fence, Unix sockets, cl",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Release 0.9.0",
+    "Show papp-net sites in frames, keep each papp's console in a log, and hold the popup's yes for half a second",
+    "Electron 45.5, and newer dev tools",
+    "Windows: name MXC's BaseContainer, and stay on MXC 1.0.1",
+    "Draw an icon for a papp without a favicon",
+    "Tray: a template icon that macOS recolors",
+    "README: shorten intro"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An Electron-based desktop runtime that opens single-file HTML apps (.papp) with a permission sandbox, so AI coding agents can generate local desktop apps.\",\"problem_solved\":\"Lets people turn AI-generated HTML into sandboxed, offline-capable desktop apps without build steps, accounts, or cloud services.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Steady solo development continues (seven commits after launch, one release since, eight releases total), but there are no outside issues, pull requests, or contributors. Stars are 75% first-48-hours, and the Show HN got 1 point and no comments, so there is no evidence of real users yet.\",\"key_risks\":[\"No outside users, issues, or pull requests after launch\",\"Single-author project with one contributor\",\"Star growth is a launch spike with a slow trickle afterward\",\"Crowded space; large platforms (Claude, ChatGPT) could offer similar native features\"],\"durability_argument\":\"The author is actively shipping releases and the concept is coherent, so development will probably continue. Without any external adoption or discussion, community-driven durability is unproven.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4284,
+    "output_tokens": 409,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An Electron-based desktop runtime that opens single-file HTML apps (.papp) with a permission sandbox, so AI coding agents can generate local desktop apps.",
+  "problem_solved": "Lets people turn AI-generated HTML into sandboxed, offline-capable desktop apps without build steps, accounts, or cloud services.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Steady solo development continues (seven commits after launch, one release since, eight releases total), but there are no outside issues, pull requests, or contributors. Stars are 75% first-48-hours, and the Show HN got 1 point and no comments, so there is no evidence of real users yet.",
+  "key_risks": [
+   "No outside users, issues, or pull requests after launch",
+   "Single-author project with one contributor",
+   "Star growth is a launch spike with a slow trickle afterward",
+   "Crowded space; large platforms (Claude, ChatGPT) could offer similar native features"
+  ],
+  "durability_argument": "The author is actively shipping releases and the concept is coherent, so development will probably continue. Without any external adoption or discussion, community-driven durability is unproven.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

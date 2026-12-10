@@ -1,0 +1,104 @@
+{
+ "repo": "Drums-Labs/drumsd",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:29:58+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "Drums-Labs/drumsd",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 28,
+   "stars_total": 373,
+   "forks_total": 18,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 20.49,
+   "commits_before_launch": 328,
+   "commits_after_launch": 28,
+   "commits_after_first_48h": 28,
+   "active_days_after_launch": 5,
+   "active_days_after_first_48h": 5,
+   "commit_authors_after_launch": 2,
+   "outside_contributors_with_commits": 1,
+   "contributors_total": 3,
+   "top_contributor_share_percent": 97,
+   "outside_people": 1,
+   "outside_issues": 0,
+   "outside_pull_requests": 4,
+   "outside_pull_requests_merged": 4,
+   "maintainer_response_rate_percent": 100,
+   "median_maintainer_response_hours": 8,
+   "releases_total": 2,
+   "releases_after_launch": 0,
+   "momentum_score": 74,
+   "momentum_rank_percentile": 91,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Fork Linux desktops in 139ms for computer-use agent training",
+   "repo_description": "Host daemon for the Drums shared runtime: many isolated Linux desktops per server, with CRIU restore, fork and reset, for computer-use RL",
+   "readme_excerpt": "# drumsd\n\n[![CI](https://github.com/Drums-Labs/drumsd/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Drums-Labs/drumsd/actions/workflows/ci.yml)\n\ndrumsd runs hundreds of isolated Linux desktops on one server for training and evaluating computer-use agents. It's\nthe host daemon behind [Drums](https://drums.run), and you can run it on your own machine.\n\nMost setups boot one VM per desktop. drumsd boots the desktop once, checkpoints it with\n[CRIU](https://github.com/Drums-Labs/drums-criu), and restores each environment from that checkpoint into its own\nnamespaces, cgroup and copy-on-write root. Creating, resetting or forking a desktop is a restore, not a boot, so\nChrome or LibreOffice come back where they were in seconds and the environments share the image's memory. Every\nepisode carries a validity verdict, so a reward from a broken desktop never reaches your trainer.\n\n## Requirements\n\nA fresh Ubuntu 24.04 x86_64 host with cgroup v2, 16 vCPU, 32 GiB RAM, a 150 GiB disk, and outbound HTTPS during the\ninstall. More detail, and how many environments fit: [docs/host-requirements.md](docs/host-requirements.md).\n\n## Install\n\nDownload `drums-release-<commit>.tar.gz` from the [releases page](https://github.com/Drums-Labs/drumsd/releases),\nthen on the host:\n\n```bash\ntar xzf drums-release-*.tar.gz\ncd drums-release-*/\nsudo ./install.sh\n```\n\nIt takes 7 to 15 minutes and is safe to run again. Every input is pinned and checked, and the first mismatch stops\nthe install. When it finishes, the API listens on `http://127.0.0.1:7070` and the token is in `/etc/drums/token`\n(root only). Options such as `--remote` and `--port` are in [docs/install.md](docs/install.md).\n\n## First episode\n\nFrom your laptop, open a tunnel (`ssh -L 7070:127.0.0.1:7070 your-host`) and install the SDK:\n\n```bash\npip install drums-sdk\nexport DRUMS_URL=http://127.0.0.1:7070\nexport DRUMS_TOKEN=$(ssh your-host sudo cat /etc/drums/token)\n```\n\nThen create a desktop on an OSWorld task, act, fork the state into four copies and score each one:\n\n```python\nimport drums\n\nwith drums.connect() as client:\n    with client.create(task=\"e0df059f\") as env:          # an OSWorld task id\n        env.wait_valid()                                 # every gate of this episode passed\n        env.step(\"pyautogui.hotkey('ctrl', 'alt', 't')\")  # pyautogui code, or an action dict\n        with env.fork(4, keep_state=False) as kids:      # 4 independent copies of this state\n            for k in kids:\n                r = k.verify(strict=False)               # the task's checker plus the validity verdict\n                print(k.id, r.score, r.valid)\n```\n\nOnly train on rewards where `valid` is `True`. A longer loop that can't leak environments is\n[examples/rl_loop.py](examples/rl_loop.py).\n\n## Docs\n\n- [How it works](docs/architecture.md): checkpoints, template servers, slots, what a reset does, crash recovery\n- [Validity](docs/validity.md) and [reward audit](docs/reward-audit.md): the gates on every episode and the checks on every reward\n- [Custom tasks](docs/custom-tasks.md): your own setup steps, apps, data and Python checkers\n- [Configuration](docs/configuration.md): every field of `/etc/drums/drumsd.json`\n- [HTTP API](docs/api.md): routes and limits; the schema is [api/openapi.json](api/openapi.json)\n- [Lifecycle](docs/lifecycle.md): leases, cleanup and records\n- SDK and hosted docs: [console.drums.run/docs](https://console.drums.run/docs)\n\n## Security\n\nDesktops run in a hardened profile by de",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Merge pull request #51 from Drums-Labs/docs/shorter-readme",
+    "Shorten the README; move configuration and API reference to docs/",
+    "Merge pull request #49 from Drums-Labs/release/cosign-v3",
+    "release: sign with cosign 3 and verify its bundle with cosign 3 or 2.4+",
+    "Merge pull request #48 from Drums-Labs/osw/fetch-checked-address",
+    "osw: fetch a task's download URLs from checked public addresses only",
+    "Merge pull request #37 from Drums-Labs/isolation/two-agent-and-noisy-neighbor",
+    "Merge pull request #46 from ixchio/fix/ops-finish-without-client",
+    "Merge pull request #36 from Drums-Labs/dependabot/cargo/cargo-minor-and-patch-13a8cf604d",
+    "api: requests that change an env run to their end without their client",
+    "Merge pull request #45 from ixchio/fix/checker-timeout-is-an-error",
+    "osw: a checker that catches its own timeout is still a timeout error",
+    "Merge pull request #44 from ixchio/fix/oom-verdict-on-read",
+    "Merge main (#43) and keep both CHANGELOG entries",
+    "Merge pull request #43 from ixchio/fix/pool-cancelled-create"
+   ],
+   "recent_outside_issue_titles": [
+    "api: requests that change an env run to their end without their client",
+    "osw: a checker that catches its own timeout is still a timeout error",
+    "Verdict reads (gates, refresh, wait_valid) catch OOM kills since the last step",
+    "drums-pool: a create whose client gives up no longer jams the queue"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Rust host daemon that restores many isolated Linux desktops from CRIU checkpoints on one server, for training and evaluating computer-use AI agents.\",\"problem_solved\":\"Lets RL researchers create, fork and reset many desktop environments quickly without booting a VM per environment, with validity checks on rewards.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Development continued after launch (28 commits across 5 active days, 2 authors) and one outside contributor landed 4 merged pull requests with 100% maintainer response. But one author makes 97% of commits, there are no outside issues, no releases after launch, and only 1 HN point.\",\"key_risks\":[\"One outside contributor so far; adoption beyond them is unproven\",\"No releases since launch; installs need a dedicated 16 vCPU Ubuntu host, which limits casual users\",\"Launch star spike is unknown due to missing history, so star totals are hard to interpret\",\"Product is the backend of a commercial hosted service, so open-source community engagement may stay limited\"],\"durability_argument\":\"A real technical niche (fast checkpoint-restore forking for agent RL) with a responsive maintainer and active merging suggests continued development. Durable adoption depends on more outside users appearing beyond a single contributor.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4713,
+    "output_tokens": 465,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Rust host daemon that restores many isolated Linux desktops from CRIU checkpoints on one server, for training and evaluating computer-use AI agents.",
+  "problem_solved": "Lets RL researchers create, fork and reset many desktop environments quickly without booting a VM per environment, with validity checks on rewards.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "Development continued after launch (28 commits across 5 active days, 2 authors) and one outside contributor landed 4 merged pull requests with 100% maintainer response. But one author makes 97% of commits, there are no outside issues, no releases after launch, and only 1 HN point.",
+  "key_risks": [
+   "One outside contributor so far; adoption beyond them is unproven",
+   "No releases since launch; installs need a dedicated 16 vCPU Ubuntu host, which limits casual users",
+   "Launch star spike is unknown due to missing history, so star totals are hard to interpret",
+   "Product is the backend of a commercial hosted service, so open-source community engagement may stay limited"
+  ],
+  "durability_argument": "A real technical niche (fast checkpoint-restore forking for agent RL) with a responsive maintainer and active merging suggests continued development. Durable adoption depends on more outside users appearing beyond a single contributor.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

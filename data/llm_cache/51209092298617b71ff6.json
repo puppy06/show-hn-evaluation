@@ -1,0 +1,124 @@
+{
+ "repo": "icons8/hub",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:24:28+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "icons8/hub",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 2,
+   "hn_comments": 2,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 6,
+   "stars_total": 120,
+   "forks_total": 19,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 3.38,
+   "commits_before_launch": 6,
+   "commits_after_launch": 784,
+   "commits_after_first_48h": 781,
+   "active_days_after_launch": 15,
+   "active_days_after_first_48h": 12,
+   "commit_authors_after_launch": 10,
+   "outside_contributors_with_commits": 9,
+   "contributors_total": 10,
+   "top_contributor_share_percent": 85,
+   "outside_people": 16,
+   "outside_issues": 10,
+   "outside_pull_requests": 18,
+   "outside_pull_requests_merged": 3,
+   "maintainer_response_rate_percent": 96,
+   "median_maintainer_response_hours": 6,
+   "releases_total": 10,
+   "releases_after_launch": 5,
+   "momentum_score": 88,
+   "momentum_rank_percentile": 98,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Hub, an open-source coordinator for Claude Code and Codex sessions",
+   "repo_description": "Hub: run 100 Claude Code or Codex sessions like 5",
+   "readme_excerpt": "<h1 align=\"center\"><img src=\"media/brand/hub-logo.png\" alt=\"Hub logo\" width=\"44\" align=\"absmiddle\">&nbsp;Hub</h1>\n\n<p align=\"center\">\n  <b>Run 100 Claude Code or Codex sessions like 5.</b><br>\n  The hub keeps them in order, hands the work out and brings you only the decisions, in your browser or in Telegram.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://www.producthunt.com/products/hub-20\"><img src=\"https://api.producthunt.com/widgets/embed-image/v1/top-post-badge.svg?post_id=1329592&amp;theme=light&amp;period=weekly\" alt=\"Hub - #1 Product of the Week on Product Hunt\" width=\"250\" height=\"54\"></a>\n</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/license-Apache--2.0-green\" alt=\"License: Apache-2.0\">\n  <img src=\"https://img.shields.io/badge/macOS%20%7C%20Linux%20%7C%20Windows-lightgrey\" alt=\"Platforms: macOS, Linux, Windows\">\n  <img src=\"https://img.shields.io/badge/python-3.12%2B%20%C2%B7%20stdlib%20only-blue\" alt=\"Python 3.12 or newer, standard library only\">\n</p>\n\n<p align=\"center\">\n  <a href=\"#quick-start\"><b>Quick start</b></a> ·\n  <a href=\"#why-a-hub\">Why</a> ·\n  <a href=\"#what-you-get\">Features</a> ·\n  <a href=\"#how-it-works\">How it works</a> ·\n  <a href=\"#faq\">FAQ</a> ·\n  <a href=\"SECURITY.md\">Security</a> ·\n  <a href=\"CHANGES.md\">Changelog</a>\n</p>\n\n<p align=\"center\">\n  <img src=\"media/hero.png\" alt=\"Hub in a browser and on an iPhone: a list of agents and sessions on the left; in the chat a question card asks whether to publish a new page subtitle, with three answer buttons\" width=\"900\">\n</p>\n\n> **Experimental, and honest about it.** The hub drives [Claude Code](https://claude.com/claude-code) or\n> [Codex](https://github.com/openai/codex) sessions (it brings its own copy of the program; you sign in to your Claude\n> account, or to Codex) with no prompt per action, so treat it like a shell on your machine. It runs on your computer or your own\n> server, and nothing is sent anywhere you did not turn on. Not affiliated with Anthropic. Read [SECURITY.md](SECURITY.md) before you run it anywhere that matters.\n\n## Quick start\n\nThe usual way is one line in a terminal:\n\n```sh\ncurl -fsSL https://icons8.github.io/hub/install.sh | bash     # macOS 13.5+, Linux (glibc 2.28+)\nirm https://icons8.github.io/hub/install.ps1 | iex             # Windows 10/11, in PowerShell\n```\n\nA team's own build has its own line, with the team's build key in it: take that whole line from your team's chat.\n\nNothing has to be installed first and no administrator rights are needed, except on Linux without git: there the line\ninstalls it through the system's package manager with `sudo`, so use an account that has `sudo` or install git first.\nThe line puts the hub's own environment (Python, Node, gh; on macOS and Windows git too, downloaded from its builder's\nrelease while it installs), the hub's code, its service and the `hub` command into your user folder, then opens the\npage. ffmpeg comes when voice or video first needs it. The hub installs Claude Code and a browser for agents itself; what is left for you is\n\"Sign in to Claude\" on the band above the page. To work on Codex instead, choose \"Sign in to Codex\" there: the hub\nrestarts on Codex and installs its CLI by itself ([Codex](#codex)). See [One path](#one-path) for updates and your own edits.\n\nOr ask your agent to do it. Open Claude Code or Codex in any folder and paste:\n\n```text\nInstall Hub for me with its one-line installer. On macOS or Linux run:\ncurl -fsSL https://icons8.github.io/hub/install.sh | ",
+   "top_hn_comments": [
+    {
+     "by_submitter": true,
+     "text": "Also here is a comparison with similar tools: https://usehub.dev/compare/"
+    },
+    {
+     "by_submitter": false,
+     "text": "Nice work, an open-source coordinator for Claude Code and Codex sessions is a problem I've been working on too. I built Beep ( https://github.com/flashmind-labs/beep ), a small open-source ADE that runs Claude Code, Codex, OpenCode, and Pi across your machines. It uses encrypted p2p over iroh (QUIC), has no accounts or intermediate servers, and can sync projects in a Syncthing-compatible way while using your own subscriptions."
+    }
+   ],
+   "recent_commit_messages": [
+    "Release metadata: contributors",
+    "Review round 2: the lead's new rules fold by the core that wrote them (lead_tools=2); only a tool the lead was told to g",
+    "Review: a dropped tool waits for the lead's word through a bring-up; an earlier core's hub layout folds by its rules; ba",
+    "CHANGES: items merged after the 12-09 release move under 12-10; the stream's first-byte term grows (20, 40, 60 s)",
+    "Merge main into the PR #100 transfer branch",
+    "Merge main into the PR #100 transfer branch",
+    "Merge main (PR #104, the message menu) into the PR #103 branch",
+    "Merge branch 'main' into task/hub-dev-pr104",
+    "Merge main (PR #101, Android keyboard) into the PR #103 branch",
+    "Merge branch 'main' into task/hub-dev-pr104",
+    "Merge main into PR #101 branch",
+    "Merge main into the PR #100 transfer branch",
+    "Phone app (Android): the keyboard padding measures the screen only with the keyboard up (review)",
+    "Phone app (Android): the page is padded by what the keyboard covers on the screen, whichever view the phone resized",
+    "Phone app (Android): the keyboard's height is taken off the page once, not twice"
+   ],
+   "recent_outside_issue_titles": [
+    "[Feature]: Clean — own message: time and actions under the bubble's corner",
+    "[Feature]: /diff in Files — review an agent's changes with batched comments",
+    "Page: fold the wait-strip's open questions into a counter with arrows, keep the cards",
+    "Three bugs (1.13.0–1.14.0): backlog lock deadlock on `--content -`, revive drops a direction lead, copy cleanup never re",
+    "Question card: a chosen option pressed again is taken back",
+    "hub task run: unborn local HEAD gives the executor an empty orphan branch (or fails) even when origin/main has commits",
+    "Spec: one place that says what an engine can (Claude Code, Codex), and a host that can run both",
+    "tools discover/import: find MCP servers added inside a project",
+    "coach: sign-in and limit failures are not a specialist's fault",
+    "Watch: the steps question backs off after a model failure, as the line model does",
+    "Session header: buttons no longer blink under the mouse while snapshots arrive",
+    "Plugin API 1.44: hub.cardAt(node), the card a link in a text leads to",
+    "Clean: the \"working\" dots no longer keep the renderer and GPU busy (stepped sprite)",
+    "Safari: the session feed drifts while reading above the bottom of a working session",
+    "Card links, finished: number in the text, ring in Clean, own setting heading"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An open-source, Apache-2.0 coordinator that runs many Claude Code or Codex agent sessions, surfacing only decisions to the user via browser or Telegram.\",\"problem_solved\":\"Helps developers manage and supervise large numbers of parallel AI coding agent sessions without watching each one.\",\"category\":\"AI/agent tooling\",\"verdict\":\"genuine\",\"rationale\":\"Sixteen outside people filed issues and pull requests after launch, nine outside contributors landed commits, and three outside pull requests were merged. Development continued across 12 active days after the first 48 hours, with five releases since launch and a 96% maintainer response rate.\",\"key_risks\":[\"One author accounts for 85% of commits, and the very high commit volume may include agent-generated or merge noise\",\"Several issue and pull request titles read like maintainer-style specs, so some 'outside' activity may be semi-internal or team-adjacent\",\"Launch spike is unknown due to star history gap, and the HN reception was minimal\",\"Depends on fast-moving Claude Code and Codex interfaces and competes with similar tools\"],\"durability_argument\":\"Steady releases, rapid maintainer responses, and multiple outside contributors suggest an active, supported project with real users. Ongoing relevance depends on staying compatible with evolving Claude Code and Codex tooling.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5495,
+    "output_tokens": 477,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An open-source, Apache-2.0 coordinator that runs many Claude Code or Codex agent sessions, surfacing only decisions to the user via browser or Telegram.",
+  "problem_solved": "Helps developers manage and supervise large numbers of parallel AI coding agent sessions without watching each one.",
+  "category": "AI/agent tooling",
+  "verdict": "genuine",
+  "rationale": "Sixteen outside people filed issues and pull requests after launch, nine outside contributors landed commits, and three outside pull requests were merged. Development continued across 12 active days after the first 48 hours, with five releases since launch and a 96% maintainer response rate.",
+  "key_risks": [
+   "One author accounts for 85% of commits, and the very high commit volume may include agent-generated or merge noise",
+   "Several issue and pull request titles read like maintainer-style specs, so some 'outside' activity may be semi-internal or team-adjacent",
+   "Launch spike is unknown due to star history gap, and the HN reception was minimal",
+   "Depends on fast-moving Claude Code and Codex interfaces and competes with similar tools"
+  ],
+  "durability_argument": "Steady releases, rapid maintainer responses, and multiple outside contributors suggest an active, supported project with real users. Ongoing relevance depends on staying compatible with evolving Claude Code and Codex tooling.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

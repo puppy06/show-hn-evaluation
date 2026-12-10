@@ -1,0 +1,87 @@
+{
+ "repo": "mario12358/telesma",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:39+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "mario12358/telesma",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 3,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 34,
+   "stars_total": 4,
+   "forks_total": 1,
+   "new_stars_since_launch": 3,
+   "new_stars_first_48h": 2,
+   "first_48h_share_of_new_stars_percent": 67,
+   "stars_per_day_after_first_48h": 0.08,
+   "commits_before_launch": 26,
+   "commits_after_launch": 5,
+   "commits_after_first_48h": 4,
+   "active_days_after_launch": 4,
+   "active_days_after_first_48h": 3,
+   "commit_authors_after_launch": 3,
+   "outside_contributors_with_commits": 1,
+   "contributors_total": 2,
+   "top_contributor_share_percent": 94,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 15,
+   "releases_after_launch": 3,
+   "momentum_score": 44,
+   "momentum_rank_percentile": 71,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Telesma – an autonomous development loop for Claude Code",
+   "repo_description": "Describe it. It builds it.",
+   "readme_excerpt": "<h1 align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/telesma-logo-dark.svg\">\n    <img alt=\"Telesma\" src=\"docs/assets/telesma-logo-light.svg\" width=\"520\">\n  </picture>\n</h1>\n\n<p align=\"center\">\n  <b>Describe it. It builds it.</b><br>\n  From a written specification — or the code you already have — to tested, committed code, in one continuous Claude Code session.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/mario12358/telesma/actions/workflows/test.yml\"><img alt=\"Tests\" src=\"https://github.com/mario12358/telesma/actions/workflows/test.yml/badge.svg\"></a>\n  <a href=\"https://github.com/mario12358/telesma/releases\"><img alt=\"Release\" src=\"https://img.shields.io/github/v/release/mario12358/telesma\"></a>\n  <a href=\"LICENSE\"><img alt=\"License: MIT\" src=\"https://img.shields.io/badge/License-MIT-blue.svg\"></a>\n  <img alt=\"Runs on Claude Code\" src=\"https://img.shields.io/badge/runs%20on-Claude%20Code-d97757\">\n</p>\n\n<p align=\"center\">\n  <a href=\"#quick-start\"><b>Developer quick start</b></a> ·\n  <a href=\"#existing-code-adopt-it\"><b>Existing code?</b></a> ·\n  <a href=\"#not-a-programmer-start-here\"><b>Not a programmer?</b></a> ·\n  <a href=\"SHOWCASE.md\"><b>Showcase</b></a> ·\n  <a href=\"#faq\"><b>FAQ</b></a> ·\n  <a href=\"#documentation\"><b>Docs</b></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"docs/assets/demo.gif\"><img alt=\"Telesma in two minutes: a Flutter photo viewer from a written specification to the first committed task\" src=\"docs/assets/demo.gif\" width=\"960\"></a>\n</p>\n<p align=\"center\"><sub>\n  Two minutes, one take, four starts of the same command: the folder is made, the specification goes in, the wizard asks its questions,\n  Claude reads the spec and asks its own, the plan is generated, the loop builds and commits the first task.\n  Everything the model does in between is cut.\n  <a href=\"https://github.com/user-attachments/assets/435fbb66-5fc6-4e22-830b-affe86857179\">Watch it as a video</a>.\n</sub></p>\n\n**Telesma is an autonomous development loop for [Claude Code](https://docs.anthropic.com/en/docs/claude-code).**\nPut a specification into `telesma/spec/`, answer the questions Telesma asks about it, and it turns\nthe spec into a plan and works through that plan task by task — implement, test, commit, report,\nnext — until the plan is done. **Code that already exists** gets the same treatment:\n`telesma --adopt` records a test baseline, mines the git history and describes the system module\nby module before anything is planned — [see below](#existing-code-adopt-it).\n\nIt builds on the [Ralph loop](https://ghuntley.com/ralph/) technique — run an agent in a loop over\na plan until the plan is done — and adds what a real project needs around it: a clarification\nphase, contracts in the plan, state that survives compaction, quality checks and releases. Used\nin production for over a year before its public release, on projects of up to about two thousand\nplanned tasks. The name is Greek: _télesma_, \"completion, accomplishment\" — the word \"talisman\"\ncomes from it.\n\n```mermaid\nflowchart LR\n    spec[\"telesma/spec/<br/>your specification\"] --> clarify[\"Clarification<br/>contradictions · assumptions · questions\"]\n    adopt[\"telesma --adopt<br/>existing code → baseline + AS_BUILT.md\"] --> clarify\n    clarify --> plan[\"PLAN.md<br/>phases · tasks · acceptance criteria\"]\n    plan --> loop\n    subgraph loop[\"One Claude Code session\"]\n        direction LR\n        next[\"next task\"] --> impl[\"implement\"] --> test[\"test + ",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Telesma 1.8.0 — improve mode: cycles against measurable goals, judged by the script",
+    "Telesma 1.7.0 — install with Homebrew",
+    "CI: say that the ruleset on main requires the matrix job names",
+    "Secrets check: recognise Telegram, Discord and Twilio key formats (#9)",
+    "Telesma 1.6.1 — fixes for projects brought from older formats"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Bash-style autonomous loop around Claude Code that turns a written spec or existing code into a plan, then implements, tests and commits tasks in sequence.\",\"problem_solved\":\"Automates long-running, multi-task Claude Code development so developers need not manually drive each implement-test-commit step from a spec.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Development continues steadily: 15 releases total, 3 after launch, 4 commits after the first 48 hours, one outside committer. But there are no outside issues or PRs, only 4 stars total, and one author dominates commits at 94 percent. Real maintenance, no evident adoption yet.\",\"key_risks\":[\"No outside people filed issues or PRs, so there is no evidence of real users\",\"Tiny audience: 4 stars and no HN discussion\",\"Crowded space of Claude Code and Ralph-loop wrappers could make it easily replaced\",\"Dependence on Claude Code's evolving behavior and one maintainer\"],\"durability_argument\":\"The author keeps shipping releases and claims over a year of production use, so it will likely persist as a maintained personal tool. Without outside users or contributors, broader momentum looks unlikely soon.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4539,
+    "output_tokens": 441,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Bash-style autonomous loop around Claude Code that turns a written spec or existing code into a plan, then implements, tests and commits tasks in sequence.",
+  "problem_solved": "Automates long-running, multi-task Claude Code development so developers need not manually drive each implement-test-commit step from a spec.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "Development continues steadily: 15 releases total, 3 after launch, 4 commits after the first 48 hours, one outside committer. But there are no outside issues or PRs, only 4 stars total, and one author dominates commits at 94 percent. Real maintenance, no evident adoption yet.",
+  "key_risks": [
+   "No outside people filed issues or PRs, so there is no evidence of real users",
+   "Tiny audience: 4 stars and no HN discussion",
+   "Crowded space of Claude Code and Ralph-loop wrappers could make it easily replaced",
+   "Dependence on Claude Code's evolving behavior and one maintainer"
+  ],
+  "durability_argument": "The author keeps shipping releases and claims over a year of production use, so it will likely persist as a maintained personal tool. Without outside users or contributors, broader momentum looks unlikely soon.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

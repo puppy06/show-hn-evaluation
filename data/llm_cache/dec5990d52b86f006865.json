@@ -1,0 +1,99 @@
+{
+ "repo": "francescor/oscura-atti",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:47+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "francescor/oscura-atti",
+  "signals": {
+   "days_since_launch": 13,
+   "hn_points": 3,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 6,
+   "stars_total": 2,
+   "forks_total": 0,
+   "new_stars_since_launch": 2,
+   "new_stars_first_48h": 2,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 3,
+   "commits_after_launch": 12,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 5,
+   "releases_after_launch": 5,
+   "momentum_score": 5,
+   "momentum_rank_percentile": 10,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Redact personal data in documents with consistent labels",
+   "repo_description": "Redact personal data (PII) in public-sector documents with consistent labels (Person 1, Person 2...) instead of black boxes. Local, rule-based: CLI, library, MCP server, Docker image.",
+   "readme_excerpt": "# oscura-atti\n\n**English** · [Italiano](README.it.md)\n\n[![tests](https://github.com/francescor/oscura-atti/actions/workflows/tests.yml/badge.svg)](https://github.com/francescor/oscura-atti/actions/workflows/tests.yml)\n[![PyPI](https://img.shields.io/pypi/v/oscura-atti)](https://pypi.org/project/oscura-atti/)\n[![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.francescor%2Foscura--atti-blue)](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.francescor/oscura-atti)\n[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/francescor/oscura-atti/badge)](https://scorecard.dev/viewer/?uri=github.com/francescor/oscura-atti)\n[![License: AGPL-3.0-or-later](https://img.shields.io/badge/license-AGPL--3.0--or--later-blue)](LICENSE)\n[![francescor/oscura-atti MCP server](https://glama.ai/mcp/servers/francescor/oscura-atti/badges/score.svg)](https://glama.ai/mcp/servers/francescor/oscura-atti)\n\n<!-- mcp-name: io.github.francescor/oscura-atti -->\n\n**Local, rule-based redaction of personal data (PII): no cloud, no machine learning required. Use it as an\nMCP server for Claude and other AI agents, from the command line, as a Python library or as a Docker image.**\n\nIt redacts public-sector documents (PDF, digitally signed `.p7m`, Word/Excel/OpenDocument, images, text) so\nthey can be republished, replacing every value with a **consistent label** instead of a black box:\n\n> Vista l'istanza del sig. **Persona 1**, nato **Dati di nascita 1**, residente in **Indirizzo 1**,\n> codice fiscale **Codice fiscale 1** … di concedere al sig. **Persona 1** un contributo da accreditare\n> sull'IBAN **IBAN 1** … di trasmettere copia a **Persona 1** e alla sig.ra **Persona 2**.\n\n![Before and after: an invented municipal act and its redacted copy](docs/media/before_after.png)\n\n<p align=\"center\"><img src=\"docs/media/demo.gif\" alt=\"Demo: command, detection by type, redacted copy, report\" width=\"760\"></p>\n<p align=\"center\"><em>Demo on an invented act (<a href=\"docs/media/demo.mp4\">MP4 video</a>). Every name, code and address in these images is fictitious.</em></p>\n\nThe same person is always `Persona 1` / `Person 1` throughout the document, a different person is\n`Persona 2`, and so on for tax codes, IBANs, addresses, birth data, phones, e-mails, plates and ID\ndocuments. The text stays readable and the story of the act stays understandable; the people do not.\n\nAt a glance:\n\n- **Runs on your machine.** Documents are not sent anywhere, and nothing is stored, not even the\n  mapping between values and labels.\n- **MCP server** with two tools, `analyse_pdf` and `redact_pdf`: an AI agent can produce the redacted\n  copy from a file path and gets back a report without the personal values ([setup](#mcp-server)).\n- **Checks its own output.** The redacted copy is read back (OCR included) and any value still\n  extractable is reported; doubtful documents end with outcome `review`, for a person to decide.\n- **Built and tested on Italian public-sector acts.** Packs for UK, Spanish, French and German codes\n  and courtesy titles are included, but the benchmark and the real-world run below are Italian.\n\nIt started as an answer to a question on the Developers Italia forum: [*API/MCP per oscurare i dati\npersonali nelle delibere a fine pubblicazione in albo?*](https://forum.italia.it/t/api-mcp-per-oscurare-i-dati-personali-nelle-delibere-a-fine-pubblicazione-in-albo/49338)\n\n## Why\n\nMany public bodies in Europe must publish their acts for a limited time. ",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "This looks potentially really useful, especially as I sometimes need to deal with PII data and don't want it being consumed by a frontier model. I'll have to take a look at this more when I'm back at work. Thank you for sharing."
+    }
+   ],
+   "recent_commit_messages": [
+    "Release 0.1.4 (#6)",
+    "Company seat that is also a director's domicile: redacted everywhere (#5)",
+    "Release 0.1.3 (#4)",
+    "Forms in two columns and business register extracts: no more names, birth data and domiciles left readable (#3)",
+    "Release 0.1.2 (#2)",
+    "Text input: no more empty pages or lost characters (#1)",
+    "glama.json: maintainers of the Glama listing",
+    "README: Glama badge",
+    "Python 3.11: no 3.12-only f-string syntax in the invented-document generator",
+    "Release engineering for 0.1.1: PyPI with Trusted Publishing, signed multi-arch image, MCP Registry with PyPI and OCI, pi",
+    "MCP Registry: server.json, ownership label on the image, publish on version tags with GitHub OIDC",
+    "README: say up front that it is local, rule-based and an MCP server; Claude Code setup with OSCURA_ATTI_DIR"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A local, rule-based tool that redacts personal data in public-sector documents using consistent labels like Person 1, offered as CLI, Python library, MCP server and Docker image.\",\"problem_solved\":\"Lets Italian and European public bodies republish documents with PII removed while keeping the text readable, without sending documents to cloud services.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"The project has a clear use case and polished packaging, and its single author made five releases after launch. But all development stopped after the first 48 hours, both stars came in that window, and there are no outside issues, pull requests or contributors.\",\"key_risks\":[\"No commits or active days after the first 48 hours; development appears stalled\",\"No outside users, issues or pull requests; adoption is unproven\",\"Single maintainer; only two stars and no forks\",\"Narrow Italian public-sector focus limits the audience\"],\"durability_argument\":\"A real niche need and solid release engineering (PyPI, MCP Registry, signed image) give it a base, but without ongoing development or any outside engagement it could fade quietly. One supportive HN comment is thin evidence of demand.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4600,
+    "output_tokens": 408,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A local, rule-based tool that redacts personal data in public-sector documents using consistent labels like Person 1, offered as CLI, Python library, MCP server and Docker image.",
+  "problem_solved": "Lets Italian and European public bodies republish documents with PII removed while keeping the text readable, without sending documents to cloud services.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "The project has a clear use case and polished packaging, and its single author made five releases after launch. But all development stopped after the first 48 hours, both stars came in that window, and there are no outside issues, pull requests or contributors.",
+  "key_risks": [
+   "No commits or active days after the first 48 hours; development appears stalled",
+   "No outside users, issues or pull requests; adoption is unproven",
+   "Single maintainer; only two stars and no forks",
+   "Narrow Italian public-sector focus limits the audience"
+  ],
+  "durability_argument": "A real niche need and solid release engineering (PyPI, MCP Registry, signed image) give it a base, but without ongoing development or any outside engagement it could fade quietly. One supportive HN comment is thin evidence of demand.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

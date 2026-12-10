@@ -1,0 +1,106 @@
+{
+ "repo": "samlazs/libre-terminal",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:10+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "samlazs/libre-terminal",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 3,
+   "stars_total": 58,
+   "forks_total": 10,
+   "new_stars_since_launch": 38,
+   "new_stars_first_48h": 10,
+   "first_48h_share_of_new_stars_percent": 26,
+   "stars_per_day_after_first_48h": 2.02,
+   "commits_before_launch": 21,
+   "commits_after_launch": 102,
+   "commits_after_first_48h": 57,
+   "active_days_after_launch": 13,
+   "active_days_after_first_48h": 11,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 1,
+   "outside_issues": 3,
+   "outside_pull_requests": 5,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 100,
+   "median_maintainer_response_hours": 30,
+   "releases_total": 22,
+   "releases_after_launch": 12,
+   "momentum_score": 59,
+   "momentum_rank_percentile": 82,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Libre Terminal – Free local financial terminal, no login or API keys",
+   "repo_description": "Free, open-source market research terminal that runs on your own PC: 28 dashboards across equities, options, rates, credit, FX, commodities and macro, built on the OpenBB Platform",
+   "readme_excerpt": "# Libre Terminal\n\n**English** &nbsp;·&nbsp; [简体中文](docs/README.zh-CN.md) &nbsp;·&nbsp; [日本語](docs/README.ja.md) &nbsp;·&nbsp; [한국어](docs/README.ko.md) &nbsp;·&nbsp; [Español](docs/README.es.md)\n\nA free, open-source market research terminal with built-in AI chat, running locally on your computer and opening in your browser.\n\n**New in 1.6:** AI Chat answers from SEC filings and the terminal's live screens, with every number checked against its source — [see AI Chat and Agent Workspace](#ai-chat-and-agent-workspace).\n\n28 dashboards covering equities, options, sovereign yield curves, TRACE corporate bonds, credit spreads, FX, commodities, energy, maritime shipping, macro data, SEC filings, and news. Data comes from public and official sources (Federal Reserve, ECB, BIS, IMF, OECD, SEC, FINRA, CFTC, EIA, FDIC, Yahoo Finance, Nasdaq, TMX, and Deribit) via the [OpenBB Platform](https://github.com/OpenBB-finance/OpenBB). Most screens work immediately with no account, login, or API key.\n\n**[Try the interactive demo](https://samlazs.github.io/libre-terminal/)** *(live UI on a frozen market snapshot)*\n\n![Cross-asset Markets Summary in Libre Terminal](docs/markets-summary.jpg)\n\n*Markets Summary: watchlist, market headlines, index and Treasury futures, U.S. sectors, normalized returns, currencies, and country ETFs on one screen.*\n\n## Download (Windows 10 / 11, 64-bit)\n\n**[Download Libre-Terminal-Setup.exe](https://github.com/samlazs/libre-terminal/releases/latest/download/Libre-Terminal-Setup.exe)** &nbsp;·&nbsp; [Latest release notes](https://github.com/samlazs/libre-terminal/releases/latest)\n\nNo Python, coding tools, or accounts needed: just an internet connection and about 1 GB of free space. Run the installer (no admin rights required) to install under your Windows user account and add **Libre Terminal** to your Start menu and Desktop. Setup takes 2 to 5 minutes; if Windows shows *\"Windows protected your PC\"*, click **More info**, then **Run anyway**.\n\nPrefer a portable folder with no installer? Download **[Libre-Terminal-Windows.zip](https://github.com/samlazs/libre-terminal/releases/latest/download/Libre-Terminal-Windows.zip)** (not *Source code (zip)*), extract it to a short local path like `C:\\Libre-Terminal`, and run `Install.cmd` then `Start.cmd`. Checksums for both files are in `SHA256SUMS.txt`.\n\nEverything runs on your machine. Outbound traffic goes only to the data providers you view, the GitHub update check, and any AI provider or Libre Chat relays you turn on.\n\n> Unofficial project, not affiliated with OpenBB or any data provider. Built for research only: market data can be delayed, incomplete, or revised, and nothing here is investment advice. See [License and disclaimer](#license-and-disclaimer).\n\n<!-- ai-providers-start -->\n## AI Chat and Agent Workspace\n\nClick **AI Chat** in the top bar (or press `Ctrl+Shift+A`) to open a side panel beside your active screen, or switch from **Human Workspace** to **Agent Workspace** for full-screen research desks.\n\nAsk about the cards on your screen, tag individual cards as context, or ask a cross-company question such as *\"Compare NVDA and AMD LTM gross margin from their SEC filings, and summarize what each latest 10-Q says drove the change.\"*\n\n- **Grounded in terminal data:** Pulls directly from SEC 10-K/10-Q/8-K filings, LTM/MRQ financial statements, FINRA short volume, and the terminal's market views rather than the model's training data.\n- **Checked numbers, exact math:** Ratios, spreads, and",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Use macos-15 runner for macOS DMG build",
+    "Use macos-14 runner for macOS DMG build",
+    "Build macOS DMG in runner temp dir and ignore macOS tags in Windows workflow",
+    "Add macOS DMG builder and CI workflow",
+    "Merge pull request #13 from samlazs/work/base-agent-infra",
+    "Add ACP recovery, chat member controls, and UI polish for 1.6.9",
+    "Add market-wide insider buys and per-company 13D/13G filings",
+    "Fold Banking Money and ECB tabs into their homes, trim overlong tabs, and keep moved cards' choices",
+    "Sync chat settings across devices and let private room owners remove members",
+    "Find every IRR root up to 1000%, price options at their limits, and never fill a series past its end",
+    "Add vector calc with finance helpers, bind workspace charts to stored datasets, and clear old results above the context ",
+    "Give agents snapshot figures, PEG and OIS curves as rows, and show the new bond and comps fields",
+    "Keep the case of a column named inside a data_read statistic",
+    "Say when Fiscal Data has no recent auction results",
+    "Solve yields to near calls and label G-spreads taken beyond the par curve"
+   ],
+   "recent_outside_issue_titles": [
+    "Fall back to labelled Yahoo prices and volume when Cboe refuses daily chart history",
+    "Use Shiller’s published workbook when monthly S&P 500 multiples are unavailable",
+    "Restore six Federal Reserve cards with the merged OpenBQ provider fixes",
+    "Track upstream restoration of seven Yahoo Finance Options dashboard widgets",
+    "Track upstream TMX fix for missing bond trades and index info widgets",
+    "Render Earnings Release and its Report picker in OpenBB iframe clients",
+    "Declare OpenBB sparklines for Watchlist and Market Board",
+    "Markdown and news views don't follow the OpenBB widget contracts, so other Workspace-compatible clients can't display th"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A free local market research terminal for Windows, packaging 28 dashboards and an AI chat on top of the OpenBB Platform, with no login or API keys.\",\"problem_solved\":\"Gives retail and independent investors a Bloomberg-style multi-asset research workspace running on their own PC, using free public data sources without accounts or paid subscriptions.\",\"category\":\"end-user application\",\"verdict\":\"mixed\",\"rationale\":\"Development is sustained: 102 commits after launch, 12 releases, and commits on 11 days after the first 48 hours. Stars keep trickling in at about 2 per day. But there is one author, no outside commits, none of the 5 outside pull requests merged, and only 1 outside person.\",\"key_risks\":[\"Single maintainer with no outside commits; bus-factor risk\",\"All 5 outside pull requests unmerged; the outside issues may come from one person\",\"Depends heavily on OpenBB and upstream data providers that can break\",\"Tiny adoption: 58 stars, minimal HN traction\"],\"durability_argument\":\"The solo author ships steadily with frequent releases and multi-language docs, so the project is unlikely to vanish soon. Durable community adoption is unproven until outside contributions are merged and more independent users appear.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4796,
+    "output_tokens": 445,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A free local market research terminal for Windows, packaging 28 dashboards and an AI chat on top of the OpenBB Platform, with no login or API keys.",
+  "problem_solved": "Gives retail and independent investors a Bloomberg-style multi-asset research workspace running on their own PC, using free public data sources without accounts or paid subscriptions.",
+  "category": "end-user application",
+  "verdict": "mixed",
+  "rationale": "Development is sustained: 102 commits after launch, 12 releases, and commits on 11 days after the first 48 hours. Stars keep trickling in at about 2 per day. But there is one author, no outside commits, none of the 5 outside pull requests merged, and only 1 outside person.",
+  "key_risks": [
+   "Single maintainer with no outside commits; bus-factor risk",
+   "All 5 outside pull requests unmerged; the outside issues may come from one person",
+   "Depends heavily on OpenBB and upstream data providers that can break",
+   "Tiny adoption: 58 stars, minimal HN traction"
+  ],
+  "durability_argument": "The solo author ships steadily with frequent releases and multi-language docs, so the project is unlikely to vanish soon. Durable community adoption is unproven until outside contributions are merged and more independent users appear.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

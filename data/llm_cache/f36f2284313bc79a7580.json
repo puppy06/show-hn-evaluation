@@ -1,0 +1,107 @@
+{
+ "repo": "okcontract/zean",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:13+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "okcontract/zean",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 7,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 7,
+   "stars_total": 64,
+   "forks_total": 4,
+   "new_stars_since_launch": 29,
+   "new_stars_first_48h": 7,
+   "first_48h_share_of_new_stars_percent": 24,
+   "stars_per_day_after_first_48h": 1.45,
+   "commits_before_launch": 12,
+   "commits_after_launch": 37,
+   "commits_after_first_48h": 29,
+   "active_days_after_launch": 5,
+   "active_days_after_first_48h": 2,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 1,
+   "outside_issues": 3,
+   "outside_pull_requests": 1,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 0,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 46,
+   "momentum_rank_percentile": 74,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Zean Transpiles Zig to Lean",
+   "repo_description": "Translate Zig functions into executable Lean models and prove their behavior",
+   "readme_excerpt": "# Zean\n\nZean turns Zig's analyzed intermediate representation (AIR) into executable\nLean models for supported functions. You write contracts and proofs against\nthe generated program. The memory verifier uses Lean's `Std.WP` and `vcgen`\nto generate proof obligations.\n\n## Try a demo\n\nInstall Zig **0.17.1** and the pinned Lean toolchain, then run this from the\nZean checkout.\n\n```sh\nelan toolchain install leanprover/lean4:v4.35.0\nzig build ziglings\n```\n\nThe demo uses retained captures. It checks the official fixes for Ziglings\n038 and 054 natively, then checks initialization and bounds contracts for\nthe derived kernels in Lean. [Ziglings tutorial](examples/ziglings/README.md)\n\n## Generate models in your project\n\nBuild the standalone executable once for your host. It bundles the\ninstrumented Zig compiler, its library, and its native dependencies.\n[Build the compiler and obtain its report](docs/toolchain.md)\n\n```sh\nzig build standalone -Doptimize=safe -Dtoolchain-report=/path/to/toolchain/report.json\nexport PATH=\"$PWD/zig-out/bin:$PATH\"\nzean /path/to/project\n```\n\nRun `zean` from the target project to use the current directory. Put a\n`client.json` at the root for one client or use `zean.json` to list several.\nCommit the generated Lean files and `zean.outputs.json` with the Zig sources\nand handwritten proofs.\n\nAdd Zean's Lean library as a Lake dependency and run `LEAN_NUM_THREADS=2 lake build`\nto check correspondence and proofs. Pin the capture target in `zean.json` for\nreproducible CI, then use `zean --check` to catch stale or obsolete generated\nfiles. [Client setup and Lake example](examples/client/README.md)\n\n## Examples\n\n| Command | What it checks |\n| --- | --- |\n| `zig build counter` | A saturating counter, an overflowing edit, and a universal `u32` proof. [Counter](examples/counter/README.md) |\n| `zig build buffer` | A guarded write and an off-by-one error inside the backing allocation. [Buffer](examples/buffer/README.md) |\n| `zig build copy` | Initialization, non-overlap, and a loop invariant. [Copy](examples/copy/README.md) |\n| `zig build calls` | A runtime call chain verified with helper contracts. [Calls](examples/calls/README.md) |\n| `zig build stdlib-replace` | The captured `std.mem.replaceScalar(u32)` specialization. [Standard library](examples/stdlib_replace/README.md) |\n| `zig build atomic-publication` | A release/acquire proof for a two-slot dispatch table. [Publication](examples/atomic_publication/README.md) |\n\nTwo client examples show how to reuse helper contracts across calls.\n[Caller and helper](examples/client/calls/README.md) · [Byte scan](examples/client/scan/README.md)\n\n## Scope\n\nZean rejects AIR outside the selected profile. Lean checks each theorem for\nthe admitted model and its stated assumptions. Separate evidence is needed\nfor source validity, native resource bounds, and compiler correctness.\n[Admission profiles](docs/architecture.md#supported-routes) ·\n[Evidence](docs/evidence.md)\n\n## Development\n\n```sh\nzig build test\nzig build fmt-check\nzig build check -Doptimize=fast\n```\n\nUse `zig build -l` to list targets. [Contributing](CONTRIBUTING.md) ·\n[Native commands](docs/native-tooling.md) · [Validation](docs/validation.md) ·\n[Proof guide](docs/verification.md)\n\nZean grew out of formal verification work on a Solidity compiler written in\nZig. We wrote the first release over two months with AI assistance, mainly\nGPT-6 Astra. [oksolc](https://github.com/okcontract/oksolc)\n\n[Changelog](CHANGELOG.md) · [Apache 2.0 license](LI",
+   "top_hn_comments": [
+    {
+     "by_submitter": true,
+     "text": "Main author here: One of the reasons we're doing this and doubling down on Zig is we believe that AI agents writing code (including ours) favors the relative simplicity of Zig vs. more complex languages. For instance Rust, which is definitely a very high quality project, had bugs in its memory safety. So proving memory safety in Lean from Zig code may work even better in the end. Also the properties that can be verified in Lean go beyond memory safety but writing whole projects in Lean is not ea"
+    }
+   ],
+   "recent_commit_messages": [
+    "Merge pull request #5 from okcontract/work/0.2.1",
+    "Document and bump Zean to 0.2.1",
+    "Admit integer payloads in captured error unions",
+    "Report the compiler reason for unsupported AIR types",
+    "Prove state preservation for finite register-only AIR",
+    "Admit optional byte values in captured AIR",
+    "Admit exhaustive enum switches with an omitted default",
+    "Model declared byte-sized enum tags in captured AIR",
+    "Share the proof rule for initialized stack spills",
+    "Project checked memory prefixes from call-machine code",
+    "Model void error unions and try in captured AIR",
+    "Reject reuse of discarded zero-storage projection results",
+    "Check reached projections of unused zero-storage fields",
+    "Check zero-storage singleton arguments in captured direct calls",
+    "Model typed slice invalidation from Zig undefined fills"
+   ],
+   "recent_outside_issue_titles": [
+    "Document the macOS Homebrew steps for the instrumented compiler build",
+    "`missing requested AIR root` does not say which root was missing, or why",
+    "Structs passed by value (for example a `{ptr, len}` slice) are rejected under the `calls` profile",
+    "Overflow builtins (`@addWithOverflow`) and `@panic` are rejected in every profile"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Zig-to-Lean transpiler that converts Zig's analyzed intermediate representation into executable Lean models so users can write contracts and prove memory-safety properties.\",\"problem_solved\":\"Gives Zig developers a way to formally verify function behavior and memory safety in Lean without rewriting code in Lean.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Single author kept committing after launch (37 commits, though most after the first 48 hours came on only two active days), and one outside person filed three substantive issues plus a pull request. But no outside commits landed, the pull request is unmerged, maintainer response rate is zero, and there are no releases.\",\"key_risks\":[\"Solo project: one committer, no outside contributors with merged work\",\"Maintainer has not responded to the outside issues or pull request\",\"Very niche audience: Zig plus Lean formal verification, with heavy toolchain requirements (instrumented compiler, pinned versions)\",\"Development is bursty: only two active days after the first 48 hours\"],\"durability_argument\":\"The technical depth is real and the outside issues show someone actually trying it on real code, which suggests a genuine if tiny user base. Durability depends on the small team continuing to ship and starting to engage with outside users, since it is a narrow niche with no community yet.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4665,
+    "output_tokens": 464,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Zig-to-Lean transpiler that converts Zig's analyzed intermediate representation into executable Lean models so users can write contracts and prove memory-safety properties.",
+  "problem_solved": "Gives Zig developers a way to formally verify function behavior and memory safety in Lean without rewriting code in Lean.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Single author kept committing after launch (37 commits, though most after the first 48 hours came on only two active days), and one outside person filed three substantive issues plus a pull request. But no outside commits landed, the pull request is unmerged, maintainer response rate is zero, and there are no releases.",
+  "key_risks": [
+   "Solo project: one committer, no outside contributors with merged work",
+   "Maintainer has not responded to the outside issues or pull request",
+   "Very niche audience: Zig plus Lean formal verification, with heavy toolchain requirements (instrumented compiler, pinned versions)",
+   "Development is bursty: only two active days after the first 48 hours"
+  ],
+  "durability_argument": "The technical depth is real and the outside issues show someone actually trying it on real code, which suggests a genuine if tiny user base. Durability depends on the small team continuing to ship and starting to engage with outside users, since it is a narrow niche with no community yet.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

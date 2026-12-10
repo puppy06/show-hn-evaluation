@@ -1,0 +1,99 @@
+{
+ "repo": "simonharrer/visual-mode",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:48+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "simonharrer/visual-mode",
+  "signals": {
+   "days_since_launch": 11,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 5,
+   "stars_total": 8,
+   "forks_total": 2,
+   "new_stars_since_launch": 7,
+   "new_stars_first_48h": 6,
+   "first_48h_share_of_new_stars_percent": 86,
+   "stars_per_day_after_first_48h": 0.11,
+   "commits_before_launch": 31,
+   "commits_after_launch": 52,
+   "commits_after_first_48h": 19,
+   "active_days_after_launch": 5,
+   "active_days_after_first_48h": 3,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 1,
+   "outside_issues": 1,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 0,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 41,
+   "momentum_rank_percentile": 68,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Makethisbigger – point and talk to instruct your coding agent",
+   "repo_description": "Visual mode for Claude Code: talk and point at your screen, and your coding agent changes the code",
+   "readme_excerpt": "# /visual\n\n> [!WARNING]\n> **After a day with /visual, it is hard to go back.** Describing a change in words, without being able\n> to point at it, suddenly feels very cumbersome.\n\n[![“Make this bigger.” Visual mode for Claude Code: talk and point at your screen, and Claude changes the code.](media/keyvisual.png)](https://visual-mode.com)\n\n**Show Claude what you mean.** Talk while pointing at anything on your screen with the mouse: /visual\ncaptures the whole screen, not just a browser tab, and turns it into batches your coding agent can act on. You start it by typing `/visual` in your agent.\n\n[![A real session: talking and pointing at the example app; afterwards the agent's four changes and its pull request](media/visual-mode-real-session.gif)](https://visual-mode.com/assets/real-session.mp4)\n\nBuilt for and tested with Claude Code; the skill also loads in other agents that read the Agent Skills format\n(Codex, Gemini CLI, opencode, …).\n\n## Install\n\n```sh\ncurl -fsSL https://visual-mode.com/install.sh | sh\n```\n\nFor macOS with [Homebrew](https://brew.sh) (tested on Apple Silicon). The [installer](install.sh):\n\n1. installs ffmpeg, whisper-cpp and uv with Homebrew, if they are missing\n2. downloads the speech model (about 1.6 GB, once)\n3. puts the tool in `~/.local/share/visual-mode` and links the command into `~/.local/bin`\n4. for Claude Code, installs the visual-mode plugin: the `/visual` skill, and a monitor that hands Claude each\n   batch as it arrives\n5. installs the skill for other coding agents (`~/.agents/skills`: Codex, Gemini CLI, opencode, GitHub Copilot\n   CLI, …), and for opencode 1.x its plugin\n\nTo update, run `visual-mode update` (your agent and the widget tell you when a new version is out), or run the\ninstaller again. You can also [install by hand](docs/reference.md#install-by-hand), and there is an\nexperimental [Windows version](docs/reference.md#windows-experimental).\n\n### As a Claude Code plugin\n\nThe installer adds the plugin when it finds the `claude` command. To add it yourself, for example when you\ninstalled the tool before the plugin existed, type this in a Claude Code session:\n\n```\n/plugin marketplace add simonharrer/visual-mode\n/plugin install visual-mode@visual-mode\n/reload-plugins\n```\n\nor run this in the shell:\n\n```sh\nclaude plugin install visual-mode --marketplace simonharrer/visual-mode\n```\n\nThe plugin brings the `/visual` skill and a monitor that hands Claude each batch as it arrives, so Claude does\nnot have to keep a watch running itself. It does not install the tool: run the installer above first.\n\nClaude Code lists every plugin skill with its plugin's name, so the `/` menu shows `/visual-mode:visual`. Typing\n`/visual` works all the same.\n\n- **Coming from the skill?** `visual-mode skill install plugin` installs the plugin and removes the personal\n  copy in `~/.claude/skills/visual` (a backup goes to `~/.visual-mode/skill-previous`); two skills called\n  `visual` would get in each other's way.\n- **Update:** `claude plugin marketplace update visual-mode` and `claude plugin update visual-mode@visual-mode`,\n  then restart Claude Code or run `/reload-plugins`.\n- **Remove:** `claude plugin uninstall visual-mode@visual-mode`.\n\n### Codex\n\nCodex reads the same plugin from this repository:\n\n```sh\ncodex plugin marketplace add simonharrer/visual-mode\ncodex plugin add visual-mode@visual-mode\n```\n\nCodex has no monitors either, so the agent follows the batches with `visual-mode watch --once`. Without the\nplugin, Codex reads the ",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "The widget appears complete; Record answers at once",
+    "The options show the microphone's input level",
+    "A batch in which the user said nothing is not a quiet voice",
+    "The widget shows what became of each batch, with its pull request; a screen is always selected",
+    "Voice processing and recording the call are checkboxes under Microphone",
+    "Starting a recording no longer freezes the widget; a switch loses nothing",
+    "Voice processing and recording the call are on by default",
+    "Record the call too; a changelog, also on the website",
+    "Voice processing as in calls: record the microphone through macOS voice processing",
+    "A quiet voice is raised for transcription and reported; play a batch's video",
+    "Warn when the microphone picked is not connected; batch numbers only go up",
+    "The local API refuses web pages; videos are deleted on time without new batches",
+    "Fix a silent batch failing, a batch lost on quit, and the 15 s model wait",
+    "Frames of a batch are rendered four at a time: a batch is ready in a third of the time",
+    "OpenAI refusals, sentence times, words that point, a batch process, tests"
+   ],
+   "recent_outside_issue_titles": [
+    "\"Your voice was very quiet\" warning fires on batches where the user did not speak"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A macOS tool and Claude Code plugin that records screen, mouse pointing and voice, turning them into batches a coding agent can act on.\",\"problem_solved\":\"Lets developers instruct coding agents by talking and pointing at the screen instead of describing UI changes in text.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"One author keeps committing steadily after launch (52 commits, some days well after the first 48 hours), and the one outside issue was addressed in a commit. But there are only 8 stars, no outside commits, no releases, no HN discussion, and almost all stars came in the first 48 hours.\",\"key_risks\":[\"Single maintainer; no outside code contributions or merged pull requests\",\"Tiny audience: 8 stars total, one outside person, no HN comments\",\"Heavy macOS and Homebrew dependency plus a 1.6 GB model download limits adoption\",\"Coupled to fast-moving coding-agent platforms that may add native voice or screen features\"],\"durability_argument\":\"Active solo development and a polished installer suggest the author will keep going, but there is little independent evidence of users yet. Durability depends on whether agent vendors build similar features natively.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4427,
+    "output_tokens": 430,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A macOS tool and Claude Code plugin that records screen, mouse pointing and voice, turning them into batches a coding agent can act on.",
+  "problem_solved": "Lets developers instruct coding agents by talking and pointing at the screen instead of describing UI changes in text.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "One author keeps committing steadily after launch (52 commits, some days well after the first 48 hours), and the one outside issue was addressed in a commit. But there are only 8 stars, no outside commits, no releases, no HN discussion, and almost all stars came in the first 48 hours.",
+  "key_risks": [
+   "Single maintainer; no outside code contributions or merged pull requests",
+   "Tiny audience: 8 stars total, one outside person, no HN comments",
+   "Heavy macOS and Homebrew dependency plus a 1.6 GB model download limits adoption",
+   "Coupled to fast-moving coding-agent platforms that may add native voice or screen features"
+  ],
+  "durability_argument": "Active solo development and a polished installer suggest the author will keep going, but there is little independent evidence of users yet. Durability depends on whether agent vendors build similar features natively.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

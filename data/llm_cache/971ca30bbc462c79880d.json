@@ -1,0 +1,176 @@
+{
+ "repo": "gary23w/f-ck_data_brokers",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:24:02+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "gary23w/f-ck_data_brokers",
+  "signals": {
+   "days_since_launch": 14,
+   "hn_points": 262,
+   "hn_comments": 60,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 0,
+   "stars_total": 5174,
+   "forks_total": 474,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 28.82,
+   "commits_before_launch": 1,
+   "commits_after_launch": 170,
+   "commits_after_first_48h": 145,
+   "active_days_after_launch": 15,
+   "active_days_after_first_48h": 13,
+   "commit_authors_after_launch": 21,
+   "outside_contributors_with_commits": 18,
+   "contributors_total": 19,
+   "top_contributor_share_percent": 72,
+   "outside_people": 47,
+   "outside_issues": 42,
+   "outside_pull_requests": 47,
+   "outside_pull_requests_merged": 23,
+   "maintainer_response_rate_percent": 97,
+   "median_maintainer_response_hours": 5,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 88,
+   "momentum_rank_percentile": 99,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Fuck_data_brokers.py",
+   "repo_description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+   "readme_excerpt": "# f*ck_data_brokers.py\n\n[![Tests](https://github.com/gary23w/f-ck_data_brokers/actions/workflows/tests.yml/badge.svg)](https://github.com/gary23w/f-ck_data_brokers/actions/workflows/tests.yml)\n[![Stars](https://img.shields.io/github/stars/gary23w/f-ck_data_brokers?style=flat)](https://github.com/gary23w/f-ck_data_brokers/stargazers)\n[![Forks](https://img.shields.io/github/forks/gary23w/f-ck_data_brokers?style=flat)](https://github.com/gary23w/f-ck_data_brokers/forks)\n[![License](https://img.shields.io/github/license/gary23w/f-ck_data_brokers)](LICENSE)\n[![Last commit](https://img.shields.io/github/last-commit/gary23w/f-ck_data_brokers)](https://github.com/gary23w/f-ck_data_brokers/commits/main)\n\n[![Join the Agent Garrett Discord](https://img.shields.io/badge/Discord-Join%20Agent%20Garrett-5865F2?logo=discord&logoColor=white)](https://agent.garrettstimpson.ca/discord)\n\n> **Free and open source, for anyone to use. By using it you accept the [policy](policy.md):** you send the letters and you are responsible for them. The people who make this tool are not responsible for how anyone uses it.\n\nI remove people's data from data brokers. It is one of my main part-time jobs, and it has been a wild ride.\n\nAll I want to do is help people. In the world of AI, that has become next to impossible. From where I sit, data brokers have ramped up production almost 1000x since GPT-4 came out. Every scraper got smarter, every profile got fatter, and every \"people search\" site got a hundred cousins.\n\nThen it hit me: I do not have a trillion dollars. By my rough estimate that is what it would cost in compute to clean up everyone's data for them, properly and automatically. I cannot do it for everyone.\n\nI am fed up with what everyone is put through. So here is my response:\n\n**`f*ck_data_brokers.py`**\n\nOne Python file. No dependencies. Free. It runs on your computer, keeps your details on your computer, and makes data brokers delete you.\n\n## Star this repository\n\nEvery star is one more person these companies have to answer. The more stars, the sooner they learn their lesson.\n\nIt costs you one click. It costs them a compliance department.\n\n## The platinum option: let Agent Garrett do it\n\nThis tool is free and always will be. It is also work: nearly 900 companies, their excuses, their forms, their silence, and then next month they collect you again.\n\n[Agent Garrett](https://agent.garrettstimpson.ca/remove) is the service I built to do all of it for you. Set it and forget it (you can do it for free with this tool if you cannot afford the subscription!).\n\n**Persistence is guaranteed.** Agent Garrett does not get bored, does not get tired and does not take \"use our form\" for an answer. A broker can stall a person. It cannot outlast a machine that never stops asking, and that is how removal happens: not with one letter, but with the one that never stops coming.\n\n## Who these people are\n\nData brokers are companies you have never heard of. They collect your name, your address, your phone number, your relatives and your habits, without asking. They sell all of it to anyone with a credit card. Then they write \"we value your privacy\" at the bottom of the page and expect you to keep a straight face.\n\nMore than 700 of them signed a government registry admitting, in writing, that selling people is their business. That makes them very easy to find.\n\n## What this does to them\n\n1. Gets the list of registered data brokers. All 600 and more.\n2. Writes each one a real legal deleti",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "The incredibly sloppy prose and code, the call for stars, and the advertisement for a paid service in the README sour what is otherwise a nice idea IMHO."
+    },
+    {
+     "by_submitter": false,
+     "text": "> If a form demands a photo of your ID, close the tab. They sell personal data. They are not getting more of it from you. What happens then? Can’t they claim they don’t have to remove your data since you didn’t submit a form?"
+    },
+    {
+     "by_submitter": false,
+     "text": "> Tell it who you are. Name, email, city, and where you live. and the broker is like \"oh, thanks for data, man!\""
+    },
+    {
+     "by_submitter": false,
+     "text": "Could someone volunteer to get one of the many breaches/leaks of emails out there, which likely includes all of us, and just spam this script on everyone's behalf?"
+    },
+    {
+     "by_submitter": false,
+     "text": "Is this an American problem? In the EU, this kind of business sounds illegal, and I'd like to know whether I have any idea what's going on... I have seen a lot of these anti data broker service ads but I haven't experienced the problem, so I wonder if they're targeted at the US or whether I should also be interested in this, as an EU citizen."
+    },
+    {
+     "by_submitter": false,
+     "text": "Thank you. Was paying mozilla for this service for several identities until google decided biting the hand in that way was not acceptable. Spent some time digging into the space (how hard can it be lol)- this is really nice work! Will see if I can contribute."
+    },
+    {
+     "by_submitter": false,
+     "text": "Isn't this incogni's business model? if it is LoL..."
+    },
+    {
+     "by_submitter": false,
+     "text": "You all have to stop trying to deal with daya broker removal companies that are owned by data broker companies like incogni and optery. I use www.privitly.com and they do way more than just data removal for cheaper than you think."
+    },
+    {
+     "by_submitter": false,
+     "text": "Nice work, but... I need to provide my email address? Which one of the many I used across the web? I don't feel like providing them more fodder to crosslink my identity?! (Or am I misunderstanding something here?)"
+    },
+    {
+     "by_submitter": false,
+     "text": "It seems it's getting impossible to delete your data from the internet - as they will be stored in local model weights. The best next strategy is to pollute the internet with fake data."
+    },
+    {
+     "by_submitter": false,
+     "text": "How are these companies legal btw?"
+    },
+    {
+     "by_submitter": false,
+     "text": "Going to pull back the curtains a bit. Most companies that buy data include an additional column advising where they received the data from. When they receive a request to delete the data, they schedule a job for x amount of time to re-aquire the data. Then they delete the rows they know about you, fulfil the request, and then repurchase the data."
+    },
+    {
+     "by_submitter": false,
+     "text": "This is incredible. You are a bona fide hero of the resistance"
+    },
+    {
+     "by_submitter": false,
+     "text": "Very nice. I would star this if I didn't didn't migrate to a private Forgejo."
+    },
+    {
+     "by_submitter": false,
+     "text": "Definitely going to use this. This is the kind of software I hope to see more of in this crazy new world we're heading into"
+    }
+   ],
+   "recent_commit_messages": [
+    "List every request on one line, with the broker's own number for it (issue 115)",
+    "Show each letter's reference in find, and offer the requests a reply without one may answer (issue 115)",
+    "A colon or a dash ends a denied demand, as a comma does",
+    "Merge pull request #116 from Gnavling/fix/denials-are-not-demands",
+    "Saying we did not ask is not asking: a denied demand for ID or details is set aside",
+    "Leave out Baron App, Inc. (ca-1141): Candl has closed and its data is deleted (issue 114)",
+    "Keep two companies with one name apart when their legal forms and domains disagree (issue 112)",
+    "Count a reminder or final notice from when it goes, not when it is written (issue 113)",
+    "Close a request only on a deletion or an empty search said plainly (issue 111)",
+    "Merge pull request #106 from danetrata/detrata/imap-folders",
+    "Merge pull request #105 from danetrata/detrata/read-four-wordings",
+    "Say which version this is and how to get a newer one (issue 101)",
+    "Narrow the reply rules to the ask itself",
+    "Send folder names in modified UTF-7 and name a folder that is not found",
+    "Bring your copy of the broker list up to date on the first run after the lists change"
+   ],
+   "recent_outside_issue_titles": [
+    "Security contact request",
+    "Saying we did not ask is not asking: a denied demand for ID or details is set aside",
+    "The reply loop stalls at \"which request?\" - a list command proposal, with a working prototype",
+    "Email address requires update",
+    "chase counts a reminder or final notice as sent from the moment it is drafted",
+    "registry merge by name alone can send company A's letter to company B's mailbox",
+    "reply: negated, conditional and partial replies are read as done / no_record",
+    "Add three EU brokers; record 22 EU companies checked and left out",
+    "Add fourteen French, Belgian and Swiss list renters",
+    "Leave out Alphonso Inc. (ca-1624), which holds no name or email address that a letter could match",
+    "A second \"use our form\" reply after the form went in changes nothing",
+    "Read replies from every mail folder FDB_IMAP_FOLDERS names, not only INBOX",
+    "Read two more broker wordings as use_form",
+    "Two dead contact addresses in the broker list (with bounce evidence and fixes)",
+    "Update README with additional license statement"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A single-file Python script that automatically sends legal deletion and opt-out letters to hundreds of registered data brokers, tracks their replies, and chases non-responders.\",\"problem_solved\":\"It saves individuals the tedious work of finding and contacting hundreds of data brokers to demand removal of their personal data.\",\"category\":\"end-user application\",\"verdict\":\"genuine\",\"rationale\":\"Development continued strongly after the spike: 145 commits after the first 48 hours across 13 active days. 47 outside people filed issues or pull requests, 23 were merged, and 18 outsiders landed commits. Maintainer replies come within hours, and the issue titles show substantive, technical engagement.\",\"key_risks\":[\"Launch star spike is unknown because star history does not reach back to launch, and the README openly solicits stars\",\"The README promotes a paid service (Agent Garrett), so some activity may serve commercial goals\",\"No tagged releases, and one author wrote most commits (72 percent)\",\"Broker pushback or re-acquisition of data limits the real-world effect; the legal and privacy approach is questioned in comments\"],\"durability_argument\":\"A large group of outside contributors is steadily fixing edge cases and expanding the broker list, which suggests real use and an ongoing maintenance burden worth sharing. Broker lists and reply formats keep changing, so work will likely continue, though maintainer attention and commercial motives are open questions.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5915,
+    "output_tokens": 500,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A single-file Python script that automatically sends legal deletion and opt-out letters to hundreds of registered data brokers, tracks their replies, and chases non-responders.",
+  "problem_solved": "It saves individuals the tedious work of finding and contacting hundreds of data brokers to demand removal of their personal data.",
+  "category": "end-user application",
+  "verdict": "genuine",
+  "rationale": "Development continued strongly after the spike: 145 commits after the first 48 hours across 13 active days. 47 outside people filed issues or pull requests, 23 were merged, and 18 outsiders landed commits. Maintainer replies come within hours, and the issue titles show substantive, technical engagement.",
+  "key_risks": [
+   "Launch star spike is unknown because star history does not reach back to launch, and the README openly solicits stars",
+   "The README promotes a paid service (Agent Garrett), so some activity may serve commercial goals",
+   "No tagged releases, and one author wrote most commits (72 percent)",
+   "Broker pushback or re-acquisition of data limits the real-world effect; the legal and privacy approach is questioned in comments"
+  ],
+  "durability_argument": "A large group of outside contributors is steadily fixing edge cases and expanding the broker list, which suggests real use and an ongoing maintenance burden worth sharing. Broker lists and reply formats keep changing, so work will likely continue, though maintainer attention and commercial motives are open questions.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "repo": "codex-config/codexed",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:55+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "codex-config/codexed",
+  "signals": {
+   "days_since_launch": 18,
+   "hn_points": 1,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 1,
+   "stars_total": 4,
+   "forks_total": 0,
+   "new_stars_since_launch": 4,
+   "new_stars_first_48h": 4,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 18,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 1,
+   "outside_issues": 1,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 0,
+   "median_maintainer_response_hours": null,
+   "releases_total": 2,
+   "releases_after_launch": 0,
+   "momentum_score": 8,
+   "momentum_rank_percentile": 14,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Codexed – A local settings editor for Codex CLI",
+   "repo_description": null,
+   "readme_excerpt": "# Codexed\n\n![Codexed: edit every Codex setting with a form, not with TOML](.github/banner.png)\n\nA tray app that manages your Codex CLI `config.toml`, `AGENTS.md`, skills, MCP servers, feature flags, plugins and marketplaces, globally and for each project folder. The interface runs in your browser at http://127.0.0.1:7378.\n\nCodexed changes `config.toml` through Codex itself, so your comments and formatting stay, and Codex checks every value before it is saved.\n\n## Install\n\n```bash\ncurl -fsSL https://raw.githubusercontent.com/codex-config/codexed/main/install.sh | sh   # macOS, Linux\n```\n\n```powershell\nirm https://raw.githubusercontent.com/codex-config/codexed/main/install.ps1 | iex   # Windows\n```\n\nSee the [installation docs](https://codexconfig.com/docs/installation) for options and uninstalling.\n\n## Layout\n\n| Path              | What it is                                                                  |\n| ----------------- | --------------------------------------------------------------------------- |\n| `main.go`         | Entry point: flags, single instance check, HTTP server, tray                |\n| `tray.go`         | Tray menu with Open, GitHub and Quit                                        |\n| `icon.go`         | Tray icon, drawn at startup                                                 |\n| `internal/codex`  | Finds Codex, talks to `codex app-server`, edits config files, lists projects |\n| `internal/server` | JSON API under `/api` and checks on every request                           |\n| `web`             | React, Vite and shadcn interface. `web/embed.go` embeds the build           |\n| `docs`            | Landing page and docs, made with Fumadocs                                   |\n| `packaging`       | Files for platform packages, such as the macOS `Info.plist`                 |\n| `install.sh`      | Installer for macOS and Linux                                               |\n| `install.ps1`     | Installer for Windows                                                       |\n\n## How it talks to Codex\n\nCodexed runs two `codex app-server` processes. One uses your real Codex home and answers questions such as which models, skills, plugins and feature flags exist. The other uses a scratch folder: to change a config file, Codexed copies the file there, lets Codex make the change, and writes the result back. That way the same TOML editor of Codex changes the user config and the project configs, which Codex itself does not write.\n\nThe list of settings comes from the config schema that each Codex release publishes. Codexed bundles one, and downloads the one for your Codex version once.\n\n## Commands\n\n```bash\nmake build    # web, then bin/codexed\nmake dev      # Go API on :7378 and Vite on :5173\nmake test     # go vet and go test\nmake app      # bin/Codexed.app for macOS (menu bar only)\nmake release  # release assets and checksums in bin/release\nmake docs     # docs dev server. cd docs && npm run build writes the static site to docs/out\nmake config-schema  # refresh the bundled config schema from your Codex\n```\n\nYou need Go 1.26 or later, Node.js 24 or later, and the Codex CLI.\n\n## Security\n\nThe server only listens on 127.0.0.1. It refuses requests with a different `Host` header, which blocks DNS rebinding. API requests must send an `X-Codexed` header. Browsers do not let other websites send that header, so they cannot change your files.\n\n## License\n\n[MIT](LICENSE)\n",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "Think Codexed users would be interested in linking their settings to actual incidents? I proposed an integration with Codexed + Stay Safe, a project that I maintain: https://github.com/codex-config/codexed/issues/1"
+    }
+   ],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": [
+    "Could we try a stay-safe incident link alongside “Keep secrets out of commands”?"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A local tray app with a browser UI for editing Codex CLI config.toml, AGENTS.md, skills, MCP servers and plugins, globally and per project.\",\"problem_solved\":\"Saves Codex CLI users from hand-editing TOML by giving them a validated form interface that preserves comments and formatting.\",\"category\":\"developer tool\",\"verdict\":\"inflated\",\"rationale\":\"All four post-launch stars arrived in the first 48 hours, with no commits after launch and no releases after launch. The only outside activity is one issue, which is a self-promotional integration proposal from another project's maintainer, not product usage. The maintainer has not responded.\",\"key_risks\":[\"No development after launch; the author appears to have moved on\",\"Only outside engagement is a promotional integration pitch, not genuine user feedback\",\"Single-author project with essentially no stars and zero forks\",\"Tightly coupled to Codex's evolving app-server and config schema, so it breaks without upkeep\"],\"durability_argument\":\"The idea is sensible and the README is thorough, but with no commits since launch, unanswered issues and negligible attention, there is no evidence of an active user base. Without maintenance it will likely go stale as Codex's schema changes.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 3911,
+    "output_tokens": 432,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A local tray app with a browser UI for editing Codex CLI config.toml, AGENTS.md, skills, MCP servers and plugins, globally and per project.",
+  "problem_solved": "Saves Codex CLI users from hand-editing TOML by giving them a validated form interface that preserves comments and formatting.",
+  "category": "developer tool",
+  "verdict": "inflated",
+  "rationale": "All four post-launch stars arrived in the first 48 hours, with no commits after launch and no releases after launch. The only outside activity is one issue, which is a self-promotional integration proposal from another project's maintainer, not product usage. The maintainer has not responded.",
+  "key_risks": [
+   "No development after launch; the author appears to have moved on",
+   "Only outside engagement is a promotional integration pitch, not genuine user feedback",
+   "Single-author project with essentially no stars and zero forks",
+   "Tightly coupled to Codex's evolving app-server and config schema, so it breaks without upkeep"
+  ],
+  "durability_argument": "The idea is sensible and the README is thorough, but with no commits since launch, unanswered issues and negligible attention, there is no evidence of an active user base. Without maintenance it will likely go stale as Codex's schema changes.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

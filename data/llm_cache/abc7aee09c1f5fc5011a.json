@@ -1,0 +1,99 @@
+{
+ "repo": "cubeplexai/cubepod",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:03+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "cubeplexai/cubepod",
+  "signals": {
+   "days_since_launch": 18,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 12,
+   "stars_total": 93,
+   "forks_total": 10,
+   "new_stars_since_launch": 23,
+   "new_stars_first_48h": 10,
+   "first_48h_share_of_new_stars_percent": 43,
+   "stars_per_day_after_first_48h": 0.84,
+   "commits_before_launch": 227,
+   "commits_after_launch": 48,
+   "commits_after_first_48h": 27,
+   "active_days_after_launch": 8,
+   "active_days_after_first_48h": 6,
+   "commit_authors_after_launch": 3,
+   "outside_contributors_with_commits": 1,
+   "contributors_total": 4,
+   "top_contributor_share_percent": 83,
+   "outside_people": 1,
+   "outside_issues": 0,
+   "outside_pull_requests": 1,
+   "outside_pull_requests_merged": 1,
+   "maintainer_response_rate_percent": 100,
+   "median_maintainer_response_hours": 4,
+   "releases_total": 20,
+   "releases_after_launch": 5,
+   "momentum_score": 69,
+   "momentum_rank_percentile": 88,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: CubePod – E2B-compatible sandboxes with persistent rootfs on K8s",
+   "repo_description": "CubePod — Persistent Writable RootFS MicroVM execution platform for AI Agents",
+   "readme_excerpt": "![CubePod](website/public/og-banner.png)\n\n[Documentation](https://cubepod.dev) · [Interactive API Reference](https://cubepod.dev/api/) · [中文 README](README_zh.md) · [中文文档](https://cubepod.dev/zh/) · [`llms.txt`](https://cubepod.dev/llms.txt)\n\nCubePod is an open-source, cloud-native execution platform designed for long-lived, high-autonomy AI Agents, featuring **native E2B compatibility** and **native Kubernetes Runtime scheduling**. **Part of the Open-Source CubePlex Agent Stack**, CubePod provides the persistent hardware-isolated execution layer powering [**CubePlex**](https://github.com/cubeplexai/cubeplex) (Team Agent Workspace) and [**CubeLoop**](https://github.com/cubeplexai/cubeloop) (Async Agent Runtime), delivering MicroVM execution with instant hibernation/resume and full system-level persistence.\n\n---\n\n## Why CubePod?\n\nModern AI agents (DevOps agents, software engineering assistants, interactive data analysts) operate with broad shell privileges: they dynamically install system packages (`apt`, `pip`, `npm`, Rust/C++ compilers), launch headless or interactive GUI browsers, and interact with external APIs using privileged credentials.\n\nExisting sandbox solutions suffer from four fundamental architectural limitations:\n\n1. **Ephemeral RootFS (Only `/workspace` Persists)**: Standard container sandboxes discard modifications to `/usr`, `/etc`, and `/var` whenever a sandbox sleeps or restarts. Agents are forced to repeatedly reinstall toolchains and libraries, wasting minutes on every wakeup.\n2. **Heavyweight Snapshot Overhead**: VM memory snapshotting (CRIU / VM dumps) produces gigabyte-scale state files sensitive to host CPU architecture, while OCI commit/export approaches require tens of seconds to push layers to registries. Modern agents follow a **\"Decoupled Brain & Hand\"** model—reasoning context resides in the agent framework, meaning the sandbox only needs **100% persistent disk state with zero CPU/RAM allocation during sleep**.\n3. **Network Filesystem I/O Bottleneck**: Mounting NFS or CephFS across sandboxes causes catastrophic latency during `npm install`, `pip install`, or `git status` due to millions of small-file RPC round-trips.\n4. **Plaintext Secret Exposure**: Injecting real API keys into container environment variables exposes credentials to untrusted LLM-generated code or host memory leaks.\n\nCubePod solves these challenges with **Dual-Volume CSI Raw Block persistence**, **Kata Containers MicroVM isolation**, **Zero-Export instant hibernation**, and an **in-guest Zero-Trust egress vault**.\n\n---\n\n## CubePod vs. Upstream E2B & Standard Sandboxes\n\n| Capability / Dimension | Upstream E2B Cloud / Standard Sandboxes | CubePod Open-Source Platform |\n| :--- | :--- | :--- |\n| **Persistence Model** | **VM pause snapshots** (E2B) or **ephemeral overlay** (containers; `/workspace` only) | **Block-Backed Persistent RootFS + Independent `/workspace` Volume** |\n| **Storage Architecture** | Snapshot-coupled rootfs/state (optional E2B Volumes) or slow shared NFS | **Dual CSI Raw Block PVCs** (`volumeMode: Block` $\\to$ `virtio-blk` $\\to$ Guest `ext4`) with native NVMe-oF speed |\n| **RootFS & Workspace Lifecycle** | Coupled in VM snapshots or full reset on container rebuild | **Fully Decoupled**: increment `rootfsGeneration` to re-image OS while preserving `/workspace` intact |\n| **Hibernation & Resumption** | Export/restore VM memory & disk snapshots or cold VM restart | **Zero-Export Suspend** (`fsfreeze`, delete Pod $\\to$ 0 CPU/RAM",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "chore(release): prepare v0.8.4 (#194)",
+    "fix(egress): frame unknown-length HTTP/1.1 MITM responses as chunked (#193)",
+    "fix(egress): support HTTP/1.1 WebSocket Upgrade in MITM proxy (#192)",
+    "fix(egress): bind loopback UDP sockets for transparent DNS redirect (#191)",
+    "fix(podd): chown newly created parent dirs on file writes",
+    "chore(release): prepare v0.8.3 (#189)",
+    "fix(egress): reject protocol-relative targetPath and invalid listen ports",
+    "feat(egress): add declarative local-to-mTLS forwarders (localForwards)",
+    "fix(controller): time out stuck Provisioning PodBoxes",
+    "chore(release): prepare v0.8.2 (#185)",
+    "fix(podd-init): pass index=off when mounting overlayfs over virtiofs (#184)",
+    "fix(gateway): also include expiresAt in E2B sandbox responses",
+    "fix(gateway): include pausedRetentionSeconds in E2B sandbox responses",
+    "fix(controller): sync drifted PodIP for running PodBoxes via watch and resync",
+    "chore(release): prepare v0.8.1"
+   ],
+   "recent_outside_issue_titles": [
+    "feat(go-sdk): support named sandbox volume mounts"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An open-source Kubernetes platform running E2B-compatible MicroVM sandboxes for AI agents, with persistent block-backed root filesystems and in-guest credential protection.\",\"problem_solved\":\"Gives long-running AI agents sandboxes that keep installed system packages and files across sleep/resume without slow snapshots or network filesystem latency.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Development continued strongly after launch (48 commits, 5 releases, activity on 6 days past the first 48 hours), with fast maintainer responses. But adoption is thin: only one outside person, one merged pull request and no outside issues, plus modest star growth. The core team writes most of the code.\",\"key_risks\":[\"Only one outside contributor so far, so independent usage is unproven\",\"One author wrote most commits (83 percent), so this is largely a single-team project\",\"Very low Hacker News traction (1 point, no comments), with a young repo and modest star growth\",\"Complex Kata/CSI/Kubernetes stack that few teams can easily adopt\"],\"durability_argument\":\"A steady release cadence and a clear niche (E2B-compatible, persistent rootfs, self-hosted) suggest continued development, likely backed by a company ecosystem. Lasting interest depends on attracting external users, which is still unproven.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":true,\"disagreement_reason\":\"A score of 69 at the 88th percentile looks generous given only one outside contributor and no outside issues; the strength comes mostly from the core team's own activity, which fits mixed better than genuine.\"}",
+   "usage": {
+    "input_tokens": 4560,
+    "output_tokens": 542,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An open-source Kubernetes platform running E2B-compatible MicroVM sandboxes for AI agents, with persistent block-backed root filesystems and in-guest credential protection.",
+  "problem_solved": "Gives long-running AI agents sandboxes that keep installed system packages and files across sleep/resume without slow snapshots or network filesystem latency.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "Development continued strongly after launch (48 commits, 5 releases, activity on 6 days past the first 48 hours), with fast maintainer responses. But adoption is thin: only one outside person, one merged pull request and no outside issues, plus modest star growth. The core team writes most of the code.",
+  "key_risks": [
+   "Only one outside contributor so far, so independent usage is unproven",
+   "One author wrote most commits (83 percent), so this is largely a single-team project",
+   "Very low Hacker News traction (1 point, no comments), with a young repo and modest star growth",
+   "Complex Kata/CSI/Kubernetes stack that few teams can easily adopt"
+  ],
+  "durability_argument": "A steady release cadence and a clear niche (E2B-compatible, persistent rootfs, self-hosted) suggest continued development, likely backed by a company ecosystem. Lasting interest depends on attracting external users, which is still unproven.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": true,
+  "disagreement_reason": "A score of 69 at the 88th percentile looks generous given only one outside contributor and no outside issues; the strength comes mostly from the core team's own activity, which fits mixed better than genuine."
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "repo": "claimseed/claimseed",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:35+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "claimseed/claimseed",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 2,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 27,
+   "stars_total": 8,
+   "forks_total": 0,
+   "new_stars_since_launch": 5,
+   "new_stars_first_48h": 2,
+   "first_48h_share_of_new_stars_percent": 40,
+   "stars_per_day_after_first_48h": 0.2,
+   "commits_before_launch": 13,
+   "commits_after_launch": 2,
+   "commits_after_first_48h": 2,
+   "active_days_after_launch": 1,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 2,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 8,
+   "releases_after_launch": 1,
+   "momentum_score": 29,
+   "momentum_rank_percentile": 46,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Claimseed, realistic but made-up medical bills for testing software",
+   "repo_description": "Synthetic U.S. medical bills and benefit notices, as PDFs with an answer key, for testing document AI, bill-review tools and agents.",
+   "readme_excerpt": "# claimseed\n\nSeeded, fully synthetic U.S. medical-billing specimen documents (Medicare Summary Notices, hospital itemized bills,\nexplanations of benefits from fictional Medicare Advantage plans and from a fictional employer health plan, and the\nprovider's statement for one claim of an EOB) and notices (employer-plan claim denial letters, Medicare Advantage denial\nnotices, Advance Beneficiary Notices of Non-coverage, good faith estimates for uninsured or self-pay patients and\nMedicare Part D EOBs, some with a companion EOB, Medicare Summary Notice or bill made from the notice's own claim)\nrendered to PDF with ground-truth JSON that says exactly which billing errors were injected and where. For testing\ndocument extractors, bill-review tools and agents without ever touching a real person's paperwork.\n\n- Names, identifiers, addresses, fictional phone numbers, dates, services and amounts are generated from a seed; the\n  standard wording (public federal model text and claimseed's own sentences), the federal help lines a document prints\n  and the fictional insurers' names are fixed. Nothing in this repository is, or is derived from, a real document; see\n  `docs/synthetic-data-policy.md`.\n- Every rendered page says so: a specimen band (text, in the foot margin), a diagonal watermark (drawn as shapes, so\n  it never leaks letters into text extraction) and PDF metadata, stamped into the finished PDF by the renderer itself;\n  no CLI flag, library call or data object switches them off.\n- Same seed, same document: the output depends only on the type, scenario, seed, options and claimseed version, fonts\n  are bundled and PDF metadata is fixed, so two renders on the same Chrome build (Linux, as in CI) are byte-identical;\n  other platforms produce the same content, with bytes that may differ by Chrome version. A degraded copy is the\n  exception: its pixels, and so its bytes, can differ slightly between two renders, even on one build.\n\n## Sample documents\n\n[`claimseed-0.9.0-samples.zip`](https://github.com/claimseed/claimseed/releases/download/v0.9.0/claimseed-0.9.0-samples.zip)\n(about 4.2 MB, on the GitHub release v0.9.0) holds open documents, each with its answer key. It keeps the 0.8.0\nsamples, rendered with seed `example`: a Medicare Summary Notice with three planted errors and a scanned-looking copy, a\nhospital itemized bill, a Medicare Advantage PPO EOB and two commercial EOBs. The Medicare Summary Notice and the three\nEOBs come with their 835s, two of the EOBs with a provider's statement, and `report-example.json` is a report to score.\nIt adds one of each notice: a commercial denial letter and a Medicare Advantage denial notice, each with its EOB, an ABN\nwith its Medicare Summary Notice, a good faith estimate with its later bill, and a Part D EOB. For the full list of\nexamples, see `examples/`.\n\n## Quick start\n\nFrom npm (Node.js 22.13 or later):\n\n    npx @claimseed/core list\n    npx @claimseed/core render msn combined-three-errors --seed demo --out ./out\n    npx @claimseed/core generate itemized-bill balance-billing --seed demo > demo.json\n\nRendering needs a Chrome or Chromium binary (`CLAIMSEED_CHROME=/path/to/chrome`, or an install in a usual place);\n`generate` does not. Run these from any folder outside a checkout of this repository: inside one, npx takes the\nrepository's own copy of the package, which needs `npm ci` first (see \"From a checkout\" below).\n\nAs a library (`npm install @claimseed/core`, ESM):\n\n    import { generateData, render } fro",
+   "top_hn_comments": [
+    {
+     "by_submitter": true,
+     "text": "One of the challenges we had when building Barley was finding a corpus of medical billing-related documents to test the platform against (both its AI and deterministic parts). To solve that, we built claimseed, which generates realistic but entirely made-up medical bills and related documents (e.g., EOBs, Medicare Summary Notices). It does Medicare and employer health plans, and you can choose to make the bills look like they've been scanned, faxed or photographed, or just a standard digital cop"
+    }
+   ],
+   "recent_commit_messages": [
+    "Merge pull request #9 from claimseed/release-0.9.0",
+    "claimseed 0.9.0"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A seeded generator of fully synthetic U.S. medical bills, EOBs and notices rendered as PDFs with ground-truth answer keys, for testing document AI and bill-review tools.\",\"problem_solved\":\"Developers of billing-review software and AI agents lack realistic test documents and cannot use real patients' paperwork.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Release cadence is real (eight releases, one after launch) and the tool has a clear niche, but only one active day after the first 48 hours, a single contributor, and zero outside people filing issues or pull requests. Stars and HN attention are negligible.\",\"key_risks\":[\"No outside users, issues or pull requests after launch\",\"Single-author project with minimal post-launch activity\",\"Narrow niche audience; very low stars and HN engagement\",\"Appears tied to the author's own product (Barley), so development may follow that company's needs\"],\"durability_argument\":\"A well-scoped, versioned, deterministic tool with a clear purpose and steady releases may keep evolving, but it is driven by one author with no visible external adoption. Durability depends on the author's continued need rather than community pull.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4157,
+    "output_tokens": 418,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A seeded generator of fully synthetic U.S. medical bills, EOBs and notices rendered as PDFs with ground-truth answer keys, for testing document AI and bill-review tools.",
+  "problem_solved": "Developers of billing-review software and AI agents lack realistic test documents and cannot use real patients' paperwork.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Release cadence is real (eight releases, one after launch) and the tool has a clear niche, but only one active day after the first 48 hours, a single contributor, and zero outside people filing issues or pull requests. Stars and HN attention are negligible.",
+  "key_risks": [
+   "No outside users, issues or pull requests after launch",
+   "Single-author project with minimal post-launch activity",
+   "Narrow niche audience; very low stars and HN engagement",
+   "Appears tied to the author's own product (Barley), so development may follow that company's needs"
+  ],
+  "durability_argument": "A well-scoped, versioned, deterministic tool with a clear purpose and steady releases may keep evolving, but it is driven by one author with no visible external adoption. Durability depends on the author's continued need rather than community pull.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "repo": "univec-ai/postvec",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:59+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "univec-ai/postvec",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 6,
+   "hn_comments": 3,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 35,
+   "stars_total": 9,
+   "forks_total": 1,
+   "new_stars_since_launch": 5,
+   "new_stars_first_48h": 5,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 246,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 6,
+   "releases_after_launch": 0,
+   "momentum_score": 6,
+   "momentum_rank_percentile": 13,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Postvec – switching embedding models in Postgres without re-embedding",
+   "repo_description": "PostgreSQL extension for semantic columns, hybrid search and in-place embedding migration",
+   "readme_excerpt": "# postvec\n\nPostvec is an extension for fused hybrid search: it combines BM25 and semantic search in one SQL call and keeps vectors in sync with your text automatically. You can also use it to migrate vectors without re-embedding of text with direct conversion between embedding formats.\n\nInference runs locally inside PostgreSQL or remote on [postvec-server](postvec-server/README.md) or through hosted embedding APIs.\n\n```console\ndocker run -d --name postvec -p 5432:5432 -e POSTGRES_PASSWORD=postvec \\\n  ghcr.io/univec-ai/postvec:pg18-local\n```\n\nWait until `docker inspect --format '{{.State.Health.Status}}' postvec` prints `healthy`. Then:\n\n```sql\nCREATE TABLE docs (id bigserial PRIMARY KEY, body text);\n\nSELECT postvec.enable(\n  'public.docs', 'body',\n  model => 'sentence-transformers-all-minilm-l6-v2'\n);\n\nINSERT INTO docs (body) VALUES\n  ('quarterly revenue guidance was raised'),\n  ('embedding model migration without source re-embedding');\n\n-- vectors fill after commit; wait until postvec.status() shows pending_jobs = 0\n\nSELECT d.*, s.rrf_score\n  FROM postvec.search('public.docs', 'body', 'switching vector models') AS s\n  JOIN docs AS d ON d.id = s.pk_value::bigint\n ORDER BY s.rrf_score DESC;\n```\n\nTo change the stored model:\n\n```sql\nSELECT postvec.migrate('public.docs', 'body', 'baai-bge-m3');\n```\n\nOld rows convert through an embedding-space translator. New writes use the new model. The columns swap at `migration_finalize()`.\n\n## Install\n\n| Host | Start here |\n|---|---|\n| Try it | [Quick start](https://postvec.dev/docs/quickstart) (one container) or [quick start remote](https://postvec.dev/docs/quickstart-remote) |\n| Existing PostgreSQL 16, 17 or 18 | [Packages](https://postvec.dev/docs/install/packages), then [`postvec setup`](https://postvec.dev/docs/install/setup) |\n| RDS, Aurora, Cloud SQL, Azure, Supabase, Neon | [Managed PostgreSQL](https://postvec.dev/docs/server/managed) |\n\nDownloads: [postvec.dev/download](https://postvec.dev/download). Docs: [postvec.dev/docs](https://postvec.dev/docs/).\n\n## Inference\n\n**Embedded** (`postvec.mode = 'embedded'`, default). The engine runs in the PostgreSQL process. Models live on local disk. The local image includes MiniLM (384-d).\n\n**Remote** (`postvec.mode = 'grpc'`). PostgreSQL sends work to [`postvec-server`](postvec-server/README.md): GPU, process isolation, a fleet, or a host that cannot load a third-party `.so`. SQL is the same.\n\nHosted embedding APIs (OpenAI, Cohere, Bedrock, Gemini, Mistral, OpenRouter, UniVec) are optional per column. Keys live in `0600` files on the inference host. [Providers](https://postvec.dev/docs/models/providers).\n\n## License\n\nThe extension, CLI, engine, providers and packaging use the PostgreSQL License.\n\n`postvec-server` uses Business Source License 1.1 (source-available). Development, testing, personal production and one 30-day production evaluation per organization are free. Organizational production use needs [postvec Pro](https://univec.ai). Each version converts to the PostgreSQL License four years after release. [LICENSING.md](LICENSING.md).\n\n## Source\n\n```console\ncargo build --workspace                 # CLI, server, engine\ncd postvec && cargo pgrx test pg18      # extension tests\ncd postvec && ./ci.sh                   # full local gate\n```\n\nNeeds Rust, cargo-pgrx 0.18.1, a pgrx-managed PostgreSQL 18 with pgvector, and protoc. [Contributing](CONTRIBUTING.md).\n",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "Really cool work. Wondering before trying it out on a few projects, might this enable translation at search time? So you could search across incompatible vector dbs with one query?"
+    },
+    {
+     "by_submitter": false,
+     "text": "good work, congratulation"
+    }
+   ],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Postgres extension (Rust/pgrx) that adds hybrid BM25 plus semantic search, automatic vector syncing, and in-place conversion between embedding models.\",\"problem_solved\":\"Lets teams that store embeddings in Postgres change embedding models without re-embedding all source text, and run hybrid search in one SQL call.\",\"category\":\"developer tool\",\"verdict\":\"inflated\",\"rationale\":\"No commits landed after launch and no releases followed it. All new stars arrived in the first 48 hours, then none. There are no outside issues or pull requests, and one contributor wrote everything. The attention was small and shows no follow-through.\",\"key_risks\":[\"Zero development activity since the Show HN post\",\"No outside users, issues, or contributors\",\"Stars stopped entirely after the first two days\",\"Commercial BSL-licensed server component may limit community adoption\"],\"durability_argument\":\"The project is technically substantive, with 246 pre-launch commits and several releases, so it may be a real solo or company effort. But nothing after launch shows traction, and the maintainer appears to have gone quiet, so interest looks unlikely to last as-is.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4218,
+    "output_tokens": 410,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Postgres extension (Rust/pgrx) that adds hybrid BM25 plus semantic search, automatic vector syncing, and in-place conversion between embedding models.",
+  "problem_solved": "Lets teams that store embeddings in Postgres change embedding models without re-embedding all source text, and run hybrid search in one SQL call.",
+  "category": "developer tool",
+  "verdict": "inflated",
+  "rationale": "No commits landed after launch and no releases followed it. All new stars arrived in the first 48 hours, then none. There are no outside issues or pull requests, and one contributor wrote everything. The attention was small and shows no follow-through.",
+  "key_risks": [
+   "Zero development activity since the Show HN post",
+   "No outside users, issues, or contributors",
+   "Stars stopped entirely after the first two days",
+   "Commercial BSL-licensed server component may limit community adoption"
+  ],
+  "durability_argument": "The project is technically substantive, with 246 pre-launch commits and several releases, so it may be a real solo or company effort. But nothing after launch shows traction, and the maintainer appears to have gone quiet, so interest looks unlikely to last as-is.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

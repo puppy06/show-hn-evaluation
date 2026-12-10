@@ -1,0 +1,101 @@
+{
+ "repo": "userisaziz/google-maps-leads-scraper",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:01+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "userisaziz/google-maps-leads-scraper",
+  "signals": {
+   "days_since_launch": 11,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 119,
+   "stars_total": 298,
+   "forks_total": 29,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 41.46,
+   "commits_before_launch": 64,
+   "commits_after_launch": 78,
+   "commits_after_first_48h": 58,
+   "active_days_after_launch": 5,
+   "active_days_after_first_48h": 3,
+   "commit_authors_after_launch": 2,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 2,
+   "top_contributor_share_percent": 56,
+   "outside_people": 1,
+   "outside_issues": 1,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 100,
+   "median_maintainer_response_hours": 18,
+   "releases_total": 7,
+   "releases_after_launch": 2,
+   "momentum_score": 64,
+   "momentum_rank_percentile": 85,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Google Maps Leads Scraper – open-source, searches an area tile by tile",
+   "repo_description": "Free open-source Google Maps scraper for lead generation. Scan any area tile by tile, find business emails, phones & websites, export CSV. Windows, macOS, Linux.",
+   "readme_excerpt": "<div align=\"center\">\n\n# Google Maps Leads Scraper\n\n**Get every business in an area from Google Maps into one CSV. Free, open source, runs on your computer.**\n\n[Download](https://github.com/userisaziz/google-maps-leads-scraper/releases/latest) · [Website](https://userisaziz.github.io/google-maps-leads-scraper/) · [Watch the video](https://youtu.be/yD84kDkaM4c) · [Buy me a coffee](https://buymeacoffee.com/azizadnan3p)\n\n[![Stars](https://img.shields.io/github/stars/userisaziz/google-maps-leads-scraper?style=social)](https://github.com/userisaziz/google-maps-leads-scraper/stargazers)\n[![Release](https://img.shields.io/github/v/release/userisaziz/google-maps-leads-scraper)](https://github.com/userisaziz/google-maps-leads-scraper/releases)\n[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)\n\n[![Launch video: find every business, tile by tile](assets/launch-video-poster.jpg)](https://youtu.be/yD84kDkaM4c)\n\n</div>\n\n## What it is\n\nGoogle Maps stops one search at about 100 places. This desktop app gets past that limit: it splits the area you choose into a grid and searches it **tile by tile**. If a tile comes back full, it is split into four and searched again, so a crowded area is still covered.\n\nFor each business it then checks the business's own website for **emails and phone numbers**, and you export everything to **CSV**.\n\n- **Free and open source** (MIT). No account, no licence key, no subscription.\n- **No AI, no paid API.** The scan is plain, readable code: it searches Google Maps the way a browser does, checks websites for contact details, and writes to a local database. **You** pick the area, the keywords, the strategy and when to pause or stop. Nothing is guessed by a model.\n- **Runs on your computer.** Your leads are stored on your machine in `~/.gmaps-scraper/`.\n- **Windows, macOS and Linux.**\n\nA real run: `cafes in Dubai`, 2.5 km, Quick strategy gave **224 unique leads, 88 with an email, in 106 seconds**.\n\n![Tile-by-tile scan: tiles light up, leads stream in](assets/scan-tiles.gif)\n\n## Highlights\n\n- **Beats the 100-result limit.** Adaptive tile grid, circle-clipped and walked centre-out. Packed tiles split into four and are searched again.\n- **Full details from one request.** Name, phone, website, address, coordinates, rating, hours, category and place ID come from the search response. No page-by-page visiting.\n- **Emails from the business's own site.** `mailto:` links, visible text, JSON-LD, Cloudflare-obfuscated addresses, `/contact` and `/team` pages, and an MX check on the domain.\n- **Never loses progress.** Every tile and lead is checkpointed to SQLite as it arrives. Pause, close the app, crash, or reboot: Resume picks up at the last finished tile.\n- **Knows why a tile failed.** Each search is classified (ok, empty, consent, 429, CAPTCHA, block page, network) and the job pauses and resumes itself when Google pushes back.\n- **Real browser fingerprint.** Uses your installed Google Chrome through Patchright (a patched Playwright that drops the usual automation leaks), with an optional Chrome-TLS HTTP client (impit) that needs no browser process.\n- **Campaigns for whole cities.** Outline a place, see the chunk count and time estimate before anything starts, and export one de-duplicated CSV.\n- **Plugins, not hard-coded choices.** HTTP client, browser engine and exporters are swappable, and Settings → Plugins only offers what runs on your machine.\n- **Optional MCP server.** Agents such as Claude Code can drive it",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Merge pull request #43 from userisaziz/docs/install-troubleshoot-visible",
+    "docs: make installer warnings easy to find (README and website)",
+    "Merge pull request #42 from userisaziz/docs/readme-comparison",
+    "docs(readme): compare with other open-source Google Maps scrapers",
+    "Merge pull request #40 from userisaziz/docs/readme-rust-serve",
+    "Merge pull request #39 from userisaziz/fix/release-checksum-spaces",
+    "Merge pull request #41 from userisaziz/fix/onboarding-label-step",
+    "ci(onboarding): remove the label step that fails and mislabels PRs",
+    "fix(ci): checksum step breaks on file names with spaces",
+    "docs(readme): document the REST API, Docker image, agent skill and checksums",
+    "Merge pull request #37 from userisaziz/fix/onboarding-workflow",
+    "Merge pull request #38 from userisaziz/feat/website-fetch-status",
+    "feat(csv): website_fetch_status column for every website visited (closes #26)",
+    "ci(onboarding): use pr-message; drop unsupported config input",
+    "ci(onboarding): fix YAML indentation that failed every run"
+   ],
+   "recent_outside_issue_titles": [
+    "MAC OS"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A free, open-source desktop app that scans a chosen Google Maps area tile by tile, visits business websites for emails and phones, and exports leads to CSV.\",\"problem_solved\":\"Gets around Google Maps' roughly 100-result search cap so marketers and sales people can collect full lead lists for an area without paid tools.\",\"category\":\"end-user application\",\"verdict\":\"mixed\",\"rationale\":\"Development continued well after launch (many commits on several days, two releases after launch), and the maintainer answered the one outside issue in about 18 hours. But only one outsider has appeared, there are no outside pull requests, and the launch spike is unknown due to missing star history.\",\"key_risks\":[\"Only one outside person (a single issue) so far, so real user adoption is thin\",\"Scraping Google Maps can break when Google changes its responses or blocks it, and carries terms-of-service risk\",\"Mostly solo maintenance; recent commits are largely docs and CI fixes rather than new capability\",\"Star history does not reach the launch, so how much attention was a spike is unknown\"],\"durability_argument\":\"The tool serves a clear, recurring lead-generation need with sustained releases and steady star accrual after the first two days. Durability depends on keeping up with Google's anti-bot changes and on attracting outside contributors, which has not yet happened.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4490,
+    "output_tokens": 467,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A free, open-source desktop app that scans a chosen Google Maps area tile by tile, visits business websites for emails and phones, and exports leads to CSV.",
+  "problem_solved": "Gets around Google Maps' roughly 100-result search cap so marketers and sales people can collect full lead lists for an area without paid tools.",
+  "category": "end-user application",
+  "verdict": "mixed",
+  "rationale": "Development continued well after launch (many commits on several days, two releases after launch), and the maintainer answered the one outside issue in about 18 hours. But only one outsider has appeared, there are no outside pull requests, and the launch spike is unknown due to missing star history.",
+  "key_risks": [
+   "Only one outside person (a single issue) so far, so real user adoption is thin",
+   "Scraping Google Maps can break when Google changes its responses or blocks it, and carries terms-of-service risk",
+   "Mostly solo maintenance; recent commits are largely docs and CI fixes rather than new capability",
+   "Star history does not reach the launch, so how much attention was a spike is unknown"
+  ],
+  "durability_argument": "The tool serves a clear, recurring lead-generation need with sustained releases and steady star accrual after the first two days. Durability depends on keeping up with Google's anti-bot changes and on attracting outside contributors, which has not yet happened.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

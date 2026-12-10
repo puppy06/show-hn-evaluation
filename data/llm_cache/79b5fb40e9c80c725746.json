@@ -1,0 +1,83 @@
+{
+ "repo": "stevelacey/proton-vpn-menubar",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:28:22+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "stevelacey/proton-vpn-menubar",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 2,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 29,
+   "stars_total": 16,
+   "forks_total": 0,
+   "new_stars_since_launch": 1,
+   "new_stars_first_48h": 1,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 70,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 8,
+   "releases_after_launch": 0,
+   "momentum_score": 1,
+   "momentum_rank_percentile": 3,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Proton VPN from your terminal, menu bar and Alfred on macOS",
+   "repo_description": "🔐 A small menu bar app for Proton VPN, built on the CLI for macOS",
+   "readme_excerpt": "# Proton VPN Menu Bar\n\n[![Release](https://img.shields.io/github/v/release/stevelacey/proton-vpn-menubar?style=flat-square)](https://github.com/stevelacey/proton-vpn-menubar/releases)\n[![CI](https://img.shields.io/github/actions/workflow/status/stevelacey/proton-vpn-menubar/ci.yml?branch=main&style=flat-square)](https://github.com/stevelacey/proton-vpn-menubar/actions/workflows/ci.yml?query=branch:main)\n[![Coverage](https://img.shields.io/codecov/c/github/stevelacey/proton-vpn-menubar/main?style=flat-square)](https://codecov.io/gh/stevelacey/proton-vpn-menubar)\n[![Downloads](https://img.shields.io/github/downloads/stevelacey/proton-vpn-menubar/total?style=flat-square)](https://github.com/stevelacey/proton-vpn-menubar/releases)\n[![macOS 14+](https://img.shields.io/badge/macOS-14%2B-000000?logo=apple&logoColor=white&style=flat-square)](#install)\n[![License](https://img.shields.io/github/license/stevelacey/proton-vpn-menubar?style=flat-square)](LICENSE)\n\nA small menu bar app for Proton VPN on macOS, built on the\n[Proton VPN CLI for macOS](https://github.com/stevelacey/proton-vpn-cli-macos).\n\n<img src=\"menubar-icons.png\" alt=\"The menu bar icon connected in Switzerland, the US, the UK, the Netherlands, Germany, Japan and Sweden\" width=\"500\">\n\n<img src=\"screenshot.png\" alt=\"Screenshot\" width=\"366\">\n\n> [!NOTE]\n> Unofficial, not affiliated with Proton.\n\n## Related projects\n\n- **[Proton VPN CLI for macOS](https://github.com/stevelacey/proton-vpn-cli-macos)**: `protonvpn` in your terminal\n- **[Alfred Proton VPN](https://github.com/stevelacey/alfred-proton-vpn)**: `vpn swiss` from Alfred\n\nThey share the same connection. Don't run Proton's Mac app at the same time, since it has its own\nconnection that these can't see.\n\n## Features\n\n- ⚡ Fastest and random servers, recent countries and pinned favorites\n- 🔎 Country search with P2P, Tor and streaming filters\n- 🗺️ Cities and servers, with their load\n- 🔒 Secure Core, NetShield, kill switch and port forwarding\n- 🌐 Proton, Cloudflare, Google, OpenDNS or Quad9 DNS\n- ⌨️ Keyboard shortcuts (hold ⌘) and global hotkeys\n\n## Install\n\n```sh\nbrew install stevelacey/tap/proton-vpn-cli stevelacey/tap/proton-vpn-menubar\n```\n\nThe app asks once for your Mac's password to set up the\n[CLI](https://github.com/stevelacey/proton-vpn-cli-macos), so connecting doesn't need it again.\n\nOr download the app from [releases](https://github.com/stevelacey/proton-vpn-menubar/releases).\n\nRequires macOS 14 or later.\n\n## Development\n\n```sh\nswift test   # runs the tests\n./build      # builds .build/Proton VPN Menu Bar.app\n./install    # installs it to ~/Applications and opens it\n```\n\n## License\n\nGPLv3\n",
+   "top_hn_comments": [],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A small macOS menu bar app that wraps a Proton VPN command-line tool, adding server search, favorites, filters and hotkeys, from the same author as the related CLI and Alfred projects.\",\"problem_solved\":\"Gives Mac users a lightweight, scriptable alternative to Proton's own app for connecting and switching VPN servers.\",\"category\":\"end-user application\",\"verdict\":\"inflated\",\"rationale\":\"No commits landed after launch, no outside person opened an issue or pull request, and the single post-launch star arrived in the first 48 hours. Attention was minimal (2 points, no comments), and the only evidence of work is solo pre-launch development.\",\"key_risks\":[\"Development has stopped since launch, so the project may be dormant\",\"No outside users have filed issues or pull requests\",\"Depends on the author's own unofficial CLI wrapper and on Proton's CLI behavior\",\"Niche audience, since it only supports macOS users of Proton VPN\"],\"durability_argument\":\"Interest is unlikely to last: there is no post-launch activity or community, and the tool is a niche wrapper that relies on another unofficial project. The earlier release history shows real effort, but nothing indicates ongoing adoption.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 3900,
+    "output_tokens": 432,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A small macOS menu bar app that wraps a Proton VPN command-line tool, adding server search, favorites, filters and hotkeys, from the same author as the related CLI and Alfred projects.",
+  "problem_solved": "Gives Mac users a lightweight, scriptable alternative to Proton's own app for connecting and switching VPN servers.",
+  "category": "end-user application",
+  "verdict": "inflated",
+  "rationale": "No commits landed after launch, no outside person opened an issue or pull request, and the single post-launch star arrived in the first 48 hours. Attention was minimal (2 points, no comments), and the only evidence of work is solo pre-launch development.",
+  "key_risks": [
+   "Development has stopped since launch, so the project may be dormant",
+   "No outside users have filed issues or pull requests",
+   "Depends on the author's own unofficial CLI wrapper and on Proton's CLI behavior",
+   "Niche audience, since it only supports macOS users of Proton VPN"
+  ],
+  "durability_argument": "Interest is unlikely to last: there is no post-launch activity or community, and the tool is a niche wrapper that relies on another unofficial project. The earlier release history shows real effort, but nothing indicates ongoing adoption.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "repo": "ArcadeMakerSources/ArcadeMaker",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:20+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "ArcadeMakerSources/ArcadeMaker",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 191,
+   "stars_total": 165,
+   "forks_total": 19,
+   "new_stars_since_launch": 2,
+   "new_stars_first_48h": 1,
+   "first_48h_share_of_new_stars_percent": 50,
+   "stars_per_day_after_first_48h": 0.08,
+   "commits_before_launch": 307,
+   "commits_after_launch": 50,
+   "commits_after_first_48h": 37,
+   "active_days_after_launch": 8,
+   "active_days_after_first_48h": 6,
+   "commit_authors_after_launch": 2,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 6,
+   "top_contributor_share_percent": 71,
+   "outside_people": 2,
+   "outside_issues": 0,
+   "outside_pull_requests": 2,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 50,
+   "median_maintainer_response_hours": 15,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 53,
+   "momentum_rank_percentile": 78,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: I implemented LINQ in my own programming language",
+   "repo_description": "A cross-platform 2D game engine with its own programming language and IDE.",
+   "readme_excerpt": "# ArcadeMaker\n<img width=\"300\" height=\"180\" alt=\"rbr_ss4\" src=\"https://github.com/user-attachments/assets/26066d82-c607-4b22-9d47-4abebf85d8a3\" />\n<img width=\"300\" height=\"180\" alt=\"rbr_ss22\" src=\"https://github.com/user-attachments/assets/47f31333-a110-4b13-900b-b54ffabc581c\" />\n<img width=\"300\" height=\"180\" alt=\"rbr_ss3\" src=\"https://github.com/user-attachments/assets/c6430cca-10ea-47fd-aa70-b18b0d80bd61\" />\n<img width=\"300\" height=\"180\" alt=\"rbr_ss1\" src=\"https://github.com/user-attachments/assets/849d9827-a560-4565-bfa7-a6636ba96314\" />\n\n(There are more screenshots at the end of this README)\n\n**A gameplay video of a little game that I made using the engine:**\n\n[![A little game that I made using the engine](https://img.youtube.com/vi/KRDHFFZZdIQ/0.jpg)](https://www.youtube.com/watch?v=KRDHFFZZdIQ \"A little game that I made using the engine\")\n\n**A video that shows how to create a simple game:**\n\n[![A video that shows how to create a simple game](https://img.youtube.com/vi/h_AnUg4yJWs/0.jpg)](https://www.youtube.com/watch?v=h_AnUg4yJWs \"A video that shows how to create a simple game\")\n\nArcadeMaker is a simple 2D cross‑platform game engine that includes its own programming language (its prototype is called Exp) and an integrated IDE.  \nThe engine and IDE themselves are written in C#, but the language you use inside ArcadeMaker to program your games is my custom language, not C#.\n\nThe graphics and audio backend is powered by MonoGame, which allows exporting to desktop, mobile, and consoles. MonoGame is also planned to add a web platform support.\n\nThis project is not finished yet.  \nBut since I have very little time to work on it, I decided to open‑source it in the hope that others will find it interesting and help turn it into something real.\n\nArcadeMaker is based on GameMaker 8, so if you’ve ever used it, you’ll find it very easy to learn.\n\n---\n\n# Project Background\n\nArcadeMaker has been built in several stages over the span of a few years, and different parts of it were written at very different points in my programming journey.\n\n- Most of the IDE project was written about three years ago, when my programming skills were very different from what they are today.  \n- The Exp language was created after the IDE, but still before the current core engine and before the MonoGame implementation existed.\n\nOriginally, ArcadeMaker started as a C#‑based engine where users wrote their game logic directly in C#. After leaving the project for a while, I eventually created my own programming language and decided to return to ArcadeMaker - replacing the old C# scripting layer with my language and rewriting the core engine around it.\n\n---\n\n# Documentation\n\nArcadeMaker has an extensive documentation directory covering the project, its architecture, the Exp programming language, the engine API, and more.\n\nOne of the most important parts is the **Libraries Documentation**, which provides a comprehensive reference of the functions and classes available in Exp. It covers everything from engine-specific libraries to the standard library and other available libraries, with summaries of their functionality.\n\nWhether you're learning how to use the engine, looking for a specific function, exploring the language, or interested in contributing, make sure to check out the `doc` directory in the repository. It's the best place to start (together with the [example projects](https://github.com/ArcadeMakerSources/ArcadeMaker/tree/master/tests/Example%20Projects))!\nAnd a",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Merge pull request #79 from EitanRa/master",
+    "Update README to include Libraries documentation path",
+    "Add readme to the doc lib",
+    "Revise README for clarity and documentation emphasis",
+    "Merge branch 'ArcadeMakerSources:master' into master",
+    "Merge branch 'master' of https://github.com/EitanRa/ArcadeMaker",
+    "improved performance by removing the no-more-neccessary ThrowIfNull() callds in the engine functions; updated lib doc",
+    "More documentation updates",
+    "Merge branch 'ArcadeMakerSources:master' into master",
+    "Merge branch 'master' of https://github.com/EitanRa/ArcadeMaker",
+    "move docs of game::GameObject to the ArcadeMaker lib dir and added its summary;",
+    "Merge pull request #77 from EitanRa/master",
+    "Merge branch 'ArcadeMakerSources:master' into master",
+    "Merge branch 'master' of https://github.com/EitanRa/ArcadeMaker",
+    "block doc script if project isnt empty"
+   ],
+   "recent_outside_issue_titles": [
+    "Add the missing Exp LINQ operators",
+    "Add drawPartialSprite built-in function to IGame (#40)"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A cross-platform 2D game engine with a custom scripting language (Exp) and integrated IDE, built on MonoGame and modeled on GameMaker 8.\",\"problem_solved\":\"Gives hobbyist game makers a GameMaker-8-style environment that exports to desktop, mobile and consoles.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Development continues steadily after launch: 50 commits, active on 8 days, mostly solo with top contributor at 71%. Two outside people opened pull requests, but none were merged and there are no outside issues. Only 2 new stars arrived since launch, and the Show HN got 1 point and no comments.\",\"key_risks\":[\"Almost no launch attention (1 HN point, 0 comments, 2 new stars), so little user discovery\",\"Outside pull requests unmerged; no outside commits have landed\",\"Author states limited time and the project is unfinished; no releases yet\",\"Niche audience for a custom language plus engine\"],\"durability_argument\":\"Ongoing documentation and engine work from a small team suggests it will keep moving, but without releases or user traction it risks remaining a personal project. Outside pull requests are an early sign of possible contributors if merged.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4360,
+    "output_tokens": 438,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A cross-platform 2D game engine with a custom scripting language (Exp) and integrated IDE, built on MonoGame and modeled on GameMaker 8.",
+  "problem_solved": "Gives hobbyist game makers a GameMaker-8-style environment that exports to desktop, mobile and consoles.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Development continues steadily after launch: 50 commits, active on 8 days, mostly solo with top contributor at 71%. Two outside people opened pull requests, but none were merged and there are no outside issues. Only 2 new stars arrived since launch, and the Show HN got 1 point and no comments.",
+  "key_risks": [
+   "Almost no launch attention (1 HN point, 0 comments, 2 new stars), so little user discovery",
+   "Outside pull requests unmerged; no outside commits have landed",
+   "Author states limited time and the project is unfinished; no releases yet",
+   "Niche audience for a custom language plus engine"
+  ],
+  "durability_argument": "Ongoing documentation and engine work from a small team suggests it will keep moving, but without releases or user traction it risks remaining a personal project. Outside pull requests are an early sign of possible contributors if merged.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

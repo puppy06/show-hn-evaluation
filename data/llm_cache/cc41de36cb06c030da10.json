@@ -1,0 +1,97 @@
+{
+ "repo": "shahil-kv/Lelvo",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:45+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "shahil-kv/Lelvo",
+  "signals": {
+   "days_since_launch": 13,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 34,
+   "stars_total": 11,
+   "forks_total": 2,
+   "new_stars_since_launch": 7,
+   "new_stars_first_48h": 3,
+   "first_48h_share_of_new_stars_percent": 43,
+   "stars_per_day_after_first_48h": 0.35,
+   "commits_before_launch": 150,
+   "commits_after_launch": 15,
+   "commits_after_first_48h": 14,
+   "active_days_after_launch": 9,
+   "active_days_after_first_48h": 8,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 7,
+   "releases_after_launch": 5,
+   "momentum_score": 43,
+   "momentum_rank_percentile": 69,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Lelvo – Open-source, end-to-end encrypted photo backup with no servers",
+   "repo_description": "End-to-end encrypted photo & video backup to your own cloud storage provider (Google Drive or Telegram). Native iOS, Mac and Android apps. Free and open source.",
+   "readme_excerpt": "<h1 align=\"center\">\n  <a href=\"https://lelvo.app\"><img src=\"website/icon-192.png\" alt=\"Lelvo icon: a camel whose neck flows into a cloud\" width=\"96\" height=\"96\"></a><br>\n  Lelvo\n</h1>\n\n<p align=\"center\">\n  Your photos, end-to-end encrypted in your own cloud — Google Drive or Telegram.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://lelvo.app\"><strong>Website</strong></a> ·\n  <a href=\"docs/FEATURES.md\"><strong>Features</strong></a> ·\n  <a href=\"docs/INSTALL.md\"><strong>Install</strong></a> ·\n  <a href=\"docs/FAQ.md\"><strong>FAQ</strong></a> ·\n  <a href=\"docs/CHANGELOG.md\"><strong>Changelog</strong></a> ·\n  <a href=\"https://t.me/lelvo_chat\"><strong>Community</strong></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/shahil-kv/Lelvo/releases/latest\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://shieldcn.dev/github/release/shahil-kv/Lelvo.svg?variant=ghost&amp;font=geist-mono&amp;mode=dark&amp;label=RELEASE&amp;logo=lu:Tag&amp;valueColor=A78BFA\" /><img alt=\"Latest release\" src=\"https://shieldcn.dev/github/release/shahil-kv/Lelvo.svg?variant=ghost&amp;font=geist-mono&amp;mode=light&amp;label=RELEASE&amp;logo=lu:Tag&amp;valueColor=7C3AED\" /></picture></a>\n  <a href=\"https://github.com/shahil-kv/Lelvo/releases\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://shieldcn.dev/github/downloads/shahil-kv/Lelvo.svg?variant=ghost&amp;font=geist-mono&amp;mode=dark&amp;label=DOWNLOADS&amp;logo=lu:CloudDownload&amp;valueColor=60A5FA\" /><img alt=\"Total downloads\" src=\"https://shieldcn.dev/github/downloads/shahil-kv/Lelvo.svg?variant=ghost&amp;font=geist-mono&amp;mode=light&amp;label=DOWNLOADS&amp;logo=lu:CloudDownload&amp;valueColor=2563EB\" /></picture></a>\n  <a href=\"https://github.com/shahil-kv/Lelvo/actions/workflows/ci.yml\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://shieldcn.dev/github/ci/shahil-kv/Lelvo.svg?variant=ghost&amp;font=geist-mono&amp;mode=dark&amp;workflow=ci.yml&amp;label=CI&amp;logo=lu:Hammer&amp;valueColor=4ADE80\" /><img alt=\"CI status\" src=\"https://shieldcn.dev/github/ci/shahil-kv/Lelvo.svg?variant=ghost&amp;font=geist-mono&amp;mode=light&amp;workflow=ci.yml&amp;label=CI&amp;logo=lu:Hammer&amp;valueColor=16A34A\" /></picture></a>\n  <a href=\"https://t.me/lelvo_chat\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://shieldcn.dev/badge/TELEGRAM-JOIN.svg?variant=ghost&amp;font=geist-mono&amp;mode=dark&amp;logo=telegram&amp;valueColor=38BDF8\" /><img alt=\"Join the Lelvo Telegram group\" src=\"https://shieldcn.dev/badge/TELEGRAM-JOIN.svg?variant=ghost&amp;font=geist-mono&amp;mode=light&amp;logo=telegram&amp;valueColor=0284C7\" /></picture></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://lelvo.app/support\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://shieldcn.dev/badge/SUPPORT-CARD%20%2F%20UPI.svg?variant=ghost&amp;font=geist-mono&amp;mode=dark&amp;logo=lu:Heart&amp;logoColor=A78BFA&amp;valueColor=A78BFA\" /><img alt=\"Support Lelvo\" src=\"https://shieldcn.dev/badge/SUPPORT-CARD%20%2F%20UPI.svg?variant=ghost&amp;font=geist-mono&amp;mode=light&amp;logo=lu:Heart&amp;logoColor=7C3AED&amp;valueColor=7C3AED\" /></picture></a>\n  <a href=\"LICENSE\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://shieldcn.dev/badge/LICENSE-GPL--3.0.svg?variant=ghost&amp;font=geist-mono&amp;mode=dark&amp;logo=lu:Scale\" /><img alt=\"License: GPL-3.0\" src=\"https://shieldcn.dev/badge/LICENSE-GPL--3.0.svg?variant=ghost&amp;font=geist-mono&amp",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "release: 1.4.1 privacy, delete verification, and bounds hardening (#163)",
+    "fix: address PR #161 privacy, delete verification, and bounds review findings (#162)",
+    "release: 1.4.0 UX polish, offline recovery docs, and backup/privacy upgrades (#161)",
+    "docs: update README, website and SEO for BYO storage providers (Google Drive + Telegram) (#160)",
+    "ci: unify automatic releases on version bump and isolate Xcode caches (#159)",
+    "release: 1.3.0 Google Drive backup, faster uploads/streaming, compact Backup UI, and thermal protection (#157)",
+    "release: 1.2.2 progressive restore, backup ETA, Dynamic Island, and stability hardening (#156)",
+    "release: 1.2.2 progressive restore, backup ETA, Dynamic Island status (#155)",
+    "security, backup: harden encryption headers, adaptive upload pacing, and prepare 1.2.1 (#154)",
+    "release: bump version to 1.2.0 across Apple, Android, and changelog (#152)",
+    "release: 1.1.0 App Store launch and Phase 1 updates (#151)",
+    "ci: fail pull requests that credit AI tools or bots (#147)",
+    "docs: keep AI tools and bots out of contributors, ignore local agent files (#146)",
+    "docs: 0.5.0 changelog (#145)",
+    "Play Store readiness, demo counts, privacy and docs (#144)"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A solo-built, open-source, end-to-end encrypted photo and video backup app for iOS, Mac and Android that stores data in the user's own Google Drive or Telegram.\",\"problem_solved\":\"Gives privacy-conscious users encrypted photo backup without a vendor server, using storage they already own.\",\"category\":\"end-user application\",\"verdict\":\"mixed\",\"rationale\":\"Development is steady: 15 commits after launch across 9 active days, plus 5 releases after launch. But there is one commit author, zero outside issues or pull requests, and the Show HN got 1 point and no comments. Real solo momentum, no independent adoption evidence yet.\",\"key_risks\":[\"No outside issues, pull requests or contributors, so real user adoption is unproven\",\"Tiny audience: 11 stars total and almost no Hacker News traction\",\"Single maintainer; sustaining three native platforms and backup security is demanding\",\"Encryption and backup apps need trust and audits that early adopters may not yet extend\"],\"durability_argument\":\"The author ships releases consistently and the project is already on app stores, which suggests commitment. Without outside users or contributors, durability depends on one person's persistence.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5467,
+    "output_tokens": 421,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A solo-built, open-source, end-to-end encrypted photo and video backup app for iOS, Mac and Android that stores data in the user's own Google Drive or Telegram.",
+  "problem_solved": "Gives privacy-conscious users encrypted photo backup without a vendor server, using storage they already own.",
+  "category": "end-user application",
+  "verdict": "mixed",
+  "rationale": "Development is steady: 15 commits after launch across 9 active days, plus 5 releases after launch. But there is one commit author, zero outside issues or pull requests, and the Show HN got 1 point and no comments. Real solo momentum, no independent adoption evidence yet.",
+  "key_risks": [
+   "No outside issues, pull requests or contributors, so real user adoption is unproven",
+   "Tiny audience: 11 stars total and almost no Hacker News traction",
+   "Single maintainer; sustaining three native platforms and backup security is demanding",
+   "Encryption and backup apps need trust and audits that early adopters may not yet extend"
+  ],
+  "durability_argument": "The author ships releases consistently and the project is already on app stores, which suggests commitment. Without outside users or contributors, durability depends on one person's persistence.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "repo": "bhushan/getsecondbrain.io",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:45+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "bhushan/getsecondbrain.io",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 6,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 2,
+   "stars_total": 4,
+   "forks_total": 1,
+   "new_stars_since_launch": 4,
+   "new_stars_first_48h": 4,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 9,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 2,
+   "releases_after_launch": 0,
+   "momentum_score": 8,
+   "momentum_rank_percentile": 15,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Second Brain – One Memory Shared by Claude, ChatGPT and Cursor via MCP",
+   "repo_description": "One memory for every AI app you use. Linked markdown notes that Claude, ChatGPT, Cursor and any MCP client can read and write.",
+   "readme_excerpt": "# Second Brain\n\n**One memory for every AI app you use.**\n\n[![CI](https://github.com/bhushan/getsecondbrain.io/actions/workflows/ci.yml/badge.svg)](https://github.com/bhushan/getsecondbrain.io/actions/workflows/ci.yml)\n\n[Website](https://www.getsecondbrain.io) · [Open the app](https://app.getsecondbrain.io) ·\n[Security](SECURITY.md) · [License: AGPL-3.0](LICENSE)\n\n![The Second Brain landing page: one memory for every AI app you use](docs/screenshot.png)\n\nLinked markdown notes that every AI app can read and write. Connect Claude, ChatGPT, Cursor, Codex,\nGemini CLI or any MCP client to one remote MCP address, `https://mcp.getsecondbrain.io/mcp`, save\nsomething in one app, and find it from another. Notes live in a workspace you can see as a network\nand edit in the browser.\n\nThis repository is the full source of the hosted service at\n[getsecondbrain.io](https://www.getsecondbrain.io).\n\n## What it does\n\n- **One memory for every AI app.** A remote MCP server with OAuth. You pick a workspace and read or\n  read-and-write access when you connect an app, and you can disconnect it at any time.\n- **Linked notes.** Obsidian-style `[[wikilinks]]`, tags and frontmatter, with backlinks, renames\n  that rewrite links, revisions, a trash and full-text search.\n- **Network view.** Every note and link drawn as a live graph in the browser.\n- **Skills.** Notes under `Skills/` in the SKILL.md shape become reusable instructions your apps can\n  list and load (`list_skills`, `use_skill`, and MCP prompts).\n- **Sources.** Granola meeting notes sync in hourly.\n- **Safe by default for AI writes.** Every write is attributed to the app and versioned. Apps can\n  move a note to the trash but never delete it for good; only you can, in the web app.\n\nMCP tools: `search`, `get_note`, `list_recent`, `get_linked`, `list_tags`, `save_note`,\n`update_note`, `append_to_note`, `link_notes`, `trash_note`, `list_skills`, `use_skill`.\n\n## How it is built\n\nOne Cloudflare Worker serves four things by hostname: the landing site, the web app and its JSON\nAPI, the OAuth server, and the MCP endpoint.\n\n| Part | Where |\n| --- | --- |\n| Router, security headers | `src/worker/index.ts` |\n| Google sign-in, OAuth server, consent page | `src/worker/auth/` |\n| MCP server and tools | `src/worker/mcp/` |\n| Workspace store: one SQLite Durable Object per workspace (notes, revisions, links, tags, FTS5, audit) | `src/worker/workspace/` |\n| Accounts and memberships (D1) | `src/worker/control/`, `migrations/` |\n| Sources (Granola sync) | `src/worker/sources/` |\n| Landing site | `src/worker/site/` |\n| Web app (React, sigma.js, CodeMirror 6) | `src/web/` |\n\nA workspace id only ever comes from a verified session or OAuth token, never from a request\nparameter, and every route and tool has a test that one workspace cannot reach another.\n\n## Run it locally\n\nRequires Node 24 and pnpm.\n\n```sh\npnpm install\npnpm test        # all tests, in the Workers runtime\npnpm dev         # builds the web app and starts the Worker on port 8787\n```\n\nLocally the app is at `http://localhost:8787`, the MCP endpoint at `http://127.0.0.1:8787/mcp` and\nthe landing site at `http://www.localhost:8787`.\n\nSign-in needs a Google OAuth web client with the redirect URI\n`http://localhost:8787/auth/google/callback`. Put the local secrets in `.dev.vars` (never commit it):\n\n```\nGOOGLE_CLIENT_ID=...\nGOOGLE_CLIENT_SECRET=...\nALLOWED_EMAILS=[email]\nSOURCES_KEY=...   # openssl rand -base64 32; only needed for Granola\n```\n\n`SIGNUP` in `wrangler.jsonc` c",
+   "top_hn_comments": [],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A hosted remote MCP server plus web app that gives Claude, ChatGPT, Cursor and other AI clients a shared store of linked markdown notes, built on Cloudflare Workers.\",\"problem_solved\":\"Lets people keep one persistent memory across multiple AI apps instead of re-explaining context in each tool.\",\"category\":\"AI/agent tooling\",\"verdict\":\"inflated\",\"rationale\":\"No commits landed after launch, no outside person opened an issue or pull request, and all four new stars arrived in the first 48 hours. The post got only a handful of points and no comments. The momentum score is in the bottom tier.\",\"key_risks\":[\"No development at all since the Show HN post\",\"No independent users or contributors visible\",\"Crowded space of MCP memory and note tools\",\"Single-author project tied to a hosted service\"],\"durability_argument\":\"With no post-launch commits, no outside engagement and a launch that drew almost no discussion, there is little evidence of lasting interest. The codebase appears thoughtfully built, but nothing shows people adopting it.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4177,
+    "output_tokens": 381,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A hosted remote MCP server plus web app that gives Claude, ChatGPT, Cursor and other AI clients a shared store of linked markdown notes, built on Cloudflare Workers.",
+  "problem_solved": "Lets people keep one persistent memory across multiple AI apps instead of re-explaining context in each tool.",
+  "category": "AI/agent tooling",
+  "verdict": "inflated",
+  "rationale": "No commits landed after launch, no outside person opened an issue or pull request, and all four new stars arrived in the first 48 hours. The post got only a handful of points and no comments. The momentum score is in the bottom tier.",
+  "key_risks": [
+   "No development at all since the Show HN post",
+   "No independent users or contributors visible",
+   "Crowded space of MCP memory and note tools",
+   "Single-author project tied to a hosted service"
+  ],
+  "durability_argument": "With no post-launch commits, no outside engagement and a launch that drew almost no discussion, there is little evidence of lasting interest. The codebase appears thoughtfully built, but nothing shows people adopting it.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "repo": "navbuildz/ai-usage-menu",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:24:57+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "navbuildz/ai-usage-menu",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 1,
+   "stars_total": 5,
+   "forks_total": 3,
+   "new_stars_since_launch": 5,
+   "new_stars_first_48h": 2,
+   "first_48h_share_of_new_stars_percent": 40,
+   "stars_per_day_after_first_48h": 0.21,
+   "commits_before_launch": 59,
+   "commits_after_launch": 20,
+   "commits_after_first_48h": 20,
+   "active_days_after_launch": 9,
+   "active_days_after_first_48h": 9,
+   "commit_authors_after_launch": 2,
+   "outside_contributors_with_commits": 1,
+   "contributors_total": 2,
+   "top_contributor_share_percent": 99,
+   "outside_people": 1,
+   "outside_issues": 1,
+   "outside_pull_requests": 1,
+   "outside_pull_requests_merged": 1,
+   "maintainer_response_rate_percent": 50,
+   "median_maintainer_response_hours": 10,
+   "releases_total": 12,
+   "releases_after_launch": 8,
+   "momentum_score": 68,
+   "momentum_rank_percentile": 86,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: AI Usage Menu, Claude Code and Codex limits in your Mac menu bar",
+   "repo_description": "Claude Code, Codex and Antigravity usage limits and spend caps in your Mac menu bar and Dock: session, weekly and usage credits, with reset times. Free, open source, no cookie or API key.",
+   "readme_excerpt": "<div align=\"center\">\n\n<img src=\"docs/readme/logo.svg\" width=\"96\" height=\"96\" alt=\"AI Usage Menu logo: a gauge with three rising bars\">\n\n# AI Usage Menu\n\n**A free, open-source Claude usage tracker for Mac.** See your Claude Code, Codex and Antigravity limits in the menu bar and Dock, with no cookie or API key.\n\n[![Download for Mac](https://img.shields.io/badge/Download_for_Mac-free-6340d2?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/navbuildz/ai-usage-menu/releases/latest/download/AIUsageMenu.dmg)\n&nbsp;\n[![Website](https://img.shields.io/badge/aiusagemenu.com-visit-15182c?style=for-the-badge)](https://aiusagemenu.com)\n\n[![Latest release](https://img.shields.io/github/v/release/navbuildz/ai-usage-menu?color=6340d2&label=release)](https://github.com/navbuildz/ai-usage-menu/releases/latest)\n[![macOS 13 or later](https://img.shields.io/badge/macOS-13%2B-0b0e20?logo=apple&logoColor=white)](#requirements)\n[![Apple silicon and Intel](https://img.shields.io/badge/Apple_silicon_%2B_Intel-universal-0b0e20)](#requirements)\n[![Swift 6](https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white)](#build-from-source)\n[![MIT license](https://img.shields.io/badge/license-MIT-34D399)](LICENSE)\n[![Price: free](https://img.shields.io/badge/price-free-34D399)](#key-facts)\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/readme/hero-dark.png\">\n  <img src=\"docs/readme/hero-light.png\" width=\"560\" alt=\"AI Usage Menu window showing the Claude Code session at 30 percent and the weekly limit at 57 percent with their reset times, the menu bar reading at 30 percent, and the Dock icon\">\n</picture>\n\n</div>\n\nAI Usage Menu is a free, MIT-licensed Mac app that shows your **Claude Code usage** and **Codex usage** where you already look: the menu bar and the Dock. It shows the 5-hour session limit and the weekly limit, when each one resets, how fast you are using them, and what is filling them up. It reads what Claude Code and Codex already show on your Mac, so there is no cookie, password or API key to paste, and checking costs zero tokens.\n\n**AI Usage Menu never uses your Claude or ChatGPT login tokens, cookies or API keys.** It runs Claude Code's own `/usage` command, reads Codex's local session log and runs Antigravity's own `agy /usage`: the legitimate, documented way to see your limits.\n\n> [!TIP]\n> Works with **Claude Pro, Max, Team and Enterprise**, including **work accounts with a usage credits cap** (shown in dollars), **ChatGPT plans for Codex**, and **Antigravity**. API keys bill per token with no cap, so there is nothing to track.\n\n## Contents\n\n- [Why AI Usage Menu](#why-ai-usage-menu)\n- [Features](#features)\n- [How it works](#how-it-works)\n- [Privacy](#privacy)\n- [Install](#install)\n- [Requirements](#requirements)\n- [Settings](#settings)\n- [Key facts](#key-facts)\n- [Claude usage trackers compared](#claude-usage-trackers-compared)\n- [FAQ](#faq)\n- [Guides](#guides)\n- [Feedback](#feedback)\n- [Contributing](#contributing)\n- [Security](#security)\n- [License](#license)\n\n## Why AI Usage Menu\n\n|  |  |\n| --- | --- |\n| 🔒 **Never touches your login tokens** | No login token, cookie, password or API key is used, stored or sent. It reads Claude Code's own `/usage` output, Codex's local session logs and Antigravity's `agy /usage`. Many trackers read your Keychain or a credentials file, or ask you to paste a cookie or session key, instead. |\n| 💻 **Nothing leaves your Mac** | Usage is read and shown locally. AI Usage M",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Release 1.4.1 (build 14): usage credits Settings and Dock label (#16)",
+    "Listing kit for 1.3.0 and 1.4.0: three providers, Antigravity slide, work and enterprise accounts (#15)",
+    "Release 1.4.0 (build 13): usage credits for work, enterprise and Pro/Max accounts (#14)",
+    "README: name Antigravity and the Antigravity CLI (agy) (#13)",
+    "Release 1.3.0 (build 11): Antigravity support, provider logos, Antigravity guides (#12)",
+    "Release 1.2.0 (build 10): Show usage as Used or Left, everywhere (#11)",
+    "Release 1.1.3: a Codex refusal at the limit reads as full (#10)",
+    "Site: crawlers stay on /download instead of following the DMG (#9)",
+    "Site: home share title names Claude and Codex (#8)",
+    "Release 1.1.2: tests for PR #6, privacy line, version files (#7)",
+    "Fix \"Permission denied\" and support the Claude desktop app's Claude Code (#6)",
+    "Site: solid ring colors at the app's 60 and 85 levels (#4)",
+    "Listing kit for directories and launch sites (1.1.1) (#3)",
+    "Site: limit guides and hub; release 1.1.1 with menu bar level bars (#2)",
+    "Site: DailyPings badge in the Featured on footer"
+   ],
+   "recent_outside_issue_titles": [
+    "Fix \"Permission denied\" and support the Claude desktop app's Claude Code",
+    "Claude reporting \"permission denied\""
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A free, MIT-licensed native Mac menu bar and Dock app that shows Claude Code, Codex and Antigravity usage limits by running each tool's own usage command.\",\"problem_solved\":\"Heavy AI coding tool users can see session and weekly limits and reset times at a glance, without pasting cookies or API keys.\",\"category\":\"end-user application\",\"verdict\":\"genuine\",\"rationale\":\"Development continued well past the spike: 20 commits across 9 active days after launch and 8 releases. One outside person filed a bug that led to a merged outside PR, and the maintainer responded in about 10 hours. Star and HN attention is tiny, but follow-through is real.\",\"key_risks\":[\"Only one outside contributor and one outside issue, so adoption evidence is thin\",\"Almost all commits come from a single author\",\"Depends on undocumented CLI behavior of Claude Code, Codex and Antigravity, which could break\",\"Many commits are marketing/site/listing work, not just product development\"],\"durability_argument\":\"A real bug report was quickly fixed by an outside PR, and frequent releases show an engaged maintainer serving a genuine niche. Longevity depends on tracking upstream CLI changes and on whether the user base grows beyond a handful of people.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4801,
+    "output_tokens": 447,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A free, MIT-licensed native Mac menu bar and Dock app that shows Claude Code, Codex and Antigravity usage limits by running each tool's own usage command.",
+  "problem_solved": "Heavy AI coding tool users can see session and weekly limits and reset times at a glance, without pasting cookies or API keys.",
+  "category": "end-user application",
+  "verdict": "genuine",
+  "rationale": "Development continued well past the spike: 20 commits across 9 active days after launch and 8 releases. One outside person filed a bug that led to a merged outside PR, and the maintainer responded in about 10 hours. Star and HN attention is tiny, but follow-through is real.",
+  "key_risks": [
+   "Only one outside contributor and one outside issue, so adoption evidence is thin",
+   "Almost all commits come from a single author",
+   "Depends on undocumented CLI behavior of Claude Code, Codex and Antigravity, which could break",
+   "Many commits are marketing/site/listing work, not just product development"
+  ],
+  "durability_argument": "A real bug report was quickly fixed by an outside PR, and frequent releases show an engaged maintainer serving a genuine niche. Longevity depends on tracking upstream CLI changes and on whether the user base grows beyond a handful of people.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

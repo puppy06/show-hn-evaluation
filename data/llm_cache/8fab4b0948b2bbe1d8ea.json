@@ -1,0 +1,124 @@
+{
+ "repo": "danieldaeschle/rusty-teams",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:24:02+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "danieldaeschle/rusty-teams",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 8,
+   "hn_comments": 3,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 49,
+   "stars_total": 195,
+   "forks_total": 72,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 4.67,
+   "commits_before_launch": 1024,
+   "commits_after_launch": 175,
+   "commits_after_first_48h": 158,
+   "active_days_after_launch": 16,
+   "active_days_after_first_48h": 14,
+   "commit_authors_after_launch": 29,
+   "outside_contributors_with_commits": 26,
+   "contributors_total": 34,
+   "top_contributor_share_percent": 78,
+   "outside_people": 60,
+   "outside_issues": 127,
+   "outside_pull_requests": 146,
+   "outside_pull_requests_merged": 119,
+   "maintainer_response_rate_percent": 52,
+   "median_maintainer_response_hours": 8,
+   "releases_total": 17,
+   "releases_after_launch": 9,
+   "momentum_score": 90,
+   "momentum_rank_percentile": 100,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Rusty Teams – A Native Microsoft Teams Client in Rust",
+   "repo_description": "A fast, native Microsoft Teams chat client.",
+   "readme_excerpt": "<div align=\"center\">\n\n<img src=\"crates/app/assets/icon/teams-fast-256.png\" alt=\"Rusty Teams logo\" width=\"112\">\n\n# Rusty Teams\n\n**A fast, native Microsoft Teams chat client. Written in Rust, rendered on the GPU. No admin approval needed.**\n\n[![Rust](https://img.shields.io/badge/Rust-2024-dea584?logo=rust&logoColor=white)](https://www.rust-lang.org/)\n[![GPUI](https://img.shields.io/badge/UI-GPUI-c4642d)](https://www.gpui.rs/)\n[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-3b3b3b)](#status)\n[![License: MIT](https://img.shields.io/badge/license-MIT-2ea043)](LICENSE)\n[![Discord](https://img.shields.io/badge/chat-Discord-5865f2?logo=discord&logoColor=white)](https://discord.gg/SPQQp3DCH)\n\n[Features](#features) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Roadmap](ROADMAP.md) · [Discord](https://discord.gg/SPQQp3DCH)\n\n<img src=\".github/app-demo.png\" alt=\"Rusty Teams\" width=\"900\">\n\n</div>\n\n> [!NOTE]\n> Unofficial. Not affiliated with or endorsed by Microsoft. It uses the same web APIs as the Teams web app, which can change at any time.\n\n## Why\n\n| | Rusty Teams |\n|---|---|\n| 🏢 Works in company tenants | No app registration, no admin consent: it runs on the Teams web app your account is already allowed to use |\n| ⚡ Starts instantly | Renders from a local SQLite cache before the network answers |\n| 🔒 No tokens stored | Signs in through a real Teams web page; tokens are never written to disk |\n| 📡 Live, no polling | Realtime socket pushes every change |\n| 🔎 Offline search | Full-text index over your chats, `Ctrl+K` switcher |\n\n## Features\n\n**Chats and channels**\n- Teams pin order, chat folders, hidden teams, Muted and Meeting chats sections\n- Channel posts like Teams: one card per post, newest activity on top, last 3 replies, inline reply, new post with a subject, full conversation view\n- Channel tabs and the Shared tab (library and files from posts), per-channel notifications\n- Chat menu: pin, move to folder, mark as unread, mute, hide, leave\n- Read receipts, typing indicator with faces, presence, unread jump\n- Own status, status message and work location from the avatar menu; profile cards with org chart\n- Activity bell: new messages, @mentions and reactions, kept for 14 days\n\n**Messages**\n- Send, edit, delete, react, quote-reply, @mentions\n- Forward, copy link, save (Saved panel), pin to the chat banner, mark unread from here\n- Inline images, file cards, link previews\n- Adaptive Cards like Teams: tables, code blocks, badges, charts, date and time pickers, live refresh, task dialogs\n- GIFs and stickers in messages\n- Select and copy message text\n\n**Composer**\n- Rich text: format bar on selection, `Ctrl+B` / `Ctrl+I` / `Ctrl+U`, lists, quotes, code\n- Markdown converts as you type or paste\n- Picker with Emoji, GIF and Sticker tabs\n- `:thumbsup:` and `:)` convert as you type, German aliases included\n- Schedule send: right-click send or `Ctrl+Shift+Enter`\n- Drafts and unsent messages survive a restart\n- Keyboard like Teams: `Ctrl+1`..`4` panels and tabs, `Alt+Up` / `Alt+Down` next chat, call keys on `Ctrl+Shift+A/D/H/O/E/M/J`, `Ctrl+.` lists them all\n\n**Calls**\n- Test call to the Teams Echo bot from the avatar menu: native WebRTC audio, mute (`Ctrl+Shift+M`), device switching, mini window while you read other chats\n- Phone button in 1:1 and group chat headers: callee tiles show Calling and Ringing, Cancel while ringing, notices like \"Bea declined\" or \"No answer\"\n- Video and screen sharing: H26",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "Curious you couldn't sit there and think of a better name?"
+    },
+    {
+     "by_submitter": false,
+     "text": "As much as I would love to never use Teams again, or failing that, use a faster client - for better or worse, all the company secrets flow through Teams - no way anyone is going to approve a random 3rd party client. Yes, I realize that all MS software is now effectively spyware, but IT has accepted that - but not for random 3rd party things, unfortunately."
+    }
+   ],
+   "recent_commit_messages": [
+    "fix(mentions): the @ picker leaves out directory accounts without an email address (#436)",
+    "feat(calls): a call follows the system microphone mute key on Linux (#444)",
+    "fix(conversation): right-click reply starts on release, toggles, and ends on Escape (#386)",
+    "fix(sidebar): keep quick-view shortcuts when Quick views is collapsed (#405)",
+    "perf(outbox): resending unsent messages at startup no longer blocks the UI (#384)",
+    "fix(composer): pasted HTML keeps list breaks, quoted lists, and paragraph gaps (#442)",
+    "fix(chat): a section is not lost when a slow folder read lands after it (#320)",
+    "fix(agents): the Agents panel, start dialog and agent toasts follow the app language (#385)",
+    "fix(conversation): scrolling up keeps loading older messages until the start (#383)",
+    "fix(sign-in): a Chrome with remote debugging on no longer blocks sign-in (#430)",
+    "fix(chat): files sent with plain text no longer show a raw attachment tag (#438)",
+    "fix(orgs): another org that needs sign-in is no longer retried every 30 seconds (#425)",
+    "fix(chat): pasted pictures stay inline like in Teams (#321)",
+    "feat(i18n): Polish UI language (#340)",
+    "fix(chat): chat details show the people in the chat, as in Teams (#418)"
+   ],
+   "recent_outside_issue_titles": [
+    "feat(calls): a call follows the system microphone mute key on Linux",
+    "Bug: chat tables get equal narrow columns and break words, unlike Teams",
+    "fix(composer): pasted HTML keeps list breaks, quoted lists, and paragraph gaps",
+    "Open Teams chat, channel, team and new-chat links in the app",
+    "fix(sign-in): Brave Origin opens the Teams and Outlook tabs",
+    "Bug: sign-in never starts with Brave Origin, it ignores the start URLs",
+    "fix(chat): files sent with plain text no longer show a raw attachment tag",
+    "fix(linux): one title bar on KDE, call cards in the corner, a tray icon in the panel colour",
+    "fix(mentions): the @ picker leaves out directory accounts without an email address",
+    "fix(linux): call and message cards show whole on GNOME Wayland",
+    "Bug: call and message cards are cut off on GNOME Wayland",
+    "fix(calling): incoming group calls show the shared screen and cameras",
+    "Bug: incoming group calls never show a shared screen or cameras",
+    "feat(files): preview Markdown files, with Mermaid diagrams",
+    "fix(sign-in): a Chrome with remote debugging on no longer blocks sign-in"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A native, GPU-rendered Microsoft Teams chat and calling client written in Rust that reuses the Teams web app's APIs and works across Windows, Linux and macOS.\",\"problem_solved\":\"Gives Teams users a faster, lighter desktop client that works in company tenants without app registration or admin consent.\",\"category\":\"end-user application\",\"verdict\":\"genuine\",\"rationale\":\"Sixty distinct outsiders opened issues or pull requests after launch, and many pull requests were merged. Development continued past the first 48 hours across many active days, with several releases after launch. Stars keep arriving daily. The momentum score is at the top of the cohort.\",\"key_risks\":[\"Relies on unofficial Teams web APIs that Microsoft can change or block at any time\",\"Enterprise IT may refuse to approve a third-party client, limiting adoption\",\"One author wrote most commits, and many outside pull requests may be coordinated or AI-assisted\",\"Star history does not reach back to the launch, so the launch spike is unknown\"],\"durability_argument\":\"Broad outside contribution, frequent releases and bug reports from real use on different platforms suggest an active user base. Durability depends on API stability and whether the maintainer sustains the pace.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5351,
+    "output_tokens": 438,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A native, GPU-rendered Microsoft Teams chat and calling client written in Rust that reuses the Teams web app's APIs and works across Windows, Linux and macOS.",
+  "problem_solved": "Gives Teams users a faster, lighter desktop client that works in company tenants without app registration or admin consent.",
+  "category": "end-user application",
+  "verdict": "genuine",
+  "rationale": "Sixty distinct outsiders opened issues or pull requests after launch, and many pull requests were merged. Development continued past the first 48 hours across many active days, with several releases after launch. Stars keep arriving daily. The momentum score is at the top of the cohort.",
+  "key_risks": [
+   "Relies on unofficial Teams web APIs that Microsoft can change or block at any time",
+   "Enterprise IT may refuse to approve a third-party client, limiting adoption",
+   "One author wrote most commits, and many outside pull requests may be coordinated or AI-assisted",
+   "Star history does not reach back to the launch, so the launch spike is unknown"
+  ],
+  "durability_argument": "Broad outside contribution, frequent releases and bug reports from real use on different platforms suggest an active user base. Durability depends on API stability and whether the maintainer sustains the pace.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

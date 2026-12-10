@@ -1,0 +1,101 @@
+{
+ "repo": "Hyuntae-Jeong/Woodada",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:34+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "Hyuntae-Jeong/Woodada",
+  "signals": {
+   "days_since_launch": 13,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 38,
+   "stars_total": 14,
+   "forks_total": 4,
+   "new_stars_since_launch": 4,
+   "new_stars_first_48h": 2,
+   "first_48h_share_of_new_stars_percent": 50,
+   "stars_per_day_after_first_48h": 0.18,
+   "commits_before_launch": 117,
+   "commits_after_launch": 19,
+   "commits_after_first_48h": 12,
+   "active_days_after_launch": 7,
+   "active_days_after_first_48h": 6,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 2,
+   "top_contributor_share_percent": 99,
+   "outside_people": 1,
+   "outside_issues": 1,
+   "outside_pull_requests": 2,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 67,
+   "median_maintainer_response_hours": 5,
+   "releases_total": 28,
+   "releases_after_launch": 5,
+   "momentum_score": 45,
+   "momentum_rank_percentile": 73,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Woodada – Cats that run across your taskbar as your CPU gets busy",
+   "repo_description": "🐈 A cat that gets the zoomies on your taskbar — the busier your CPU, the faster it runs. Collect fish, unlock colors and gacha cats.",
+   "readme_excerpt": "<p align=\"right\">🌐 <b>English</b> · <a href=\"README.ko.md\">한국어</a></p>\n\n<div align=\"center\">\n\n<img src=\"app/docs/icon.png\" alt=\"Woodada icon\" width=\"128\" height=\"128\">\n\n<h1><b>Woodada</b></h1>\n\n**A cat that gets the zoomies on your taskbar**\n\nThe busier your computer gets, the faster the cat runs.\n\n![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows&logoColor=white) ![macOS](https://img.shields.io/badge/macOS-12%2B-000000?logo=apple&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-9.0-512BD4?logo=dotnet&logoColor=white) ![Avalonia](https://img.shields.io/badge/UI-Avalonia-8B44AC) ![License](https://img.shields.io/badge/License-MIT-yellow.svg)\n\n<br>\n<img src=\"app/docs/demo.gif\" alt=\"Woodada cats running across the taskbar\" width=\"100%\">\n\n<br><br>\n\n<!-- 앱 아이콘처럼 왼쪽 검정(Windows)·오른쪽 크림(macOS) 반반 버튼. 두 링크 사이에 공백이 없어야 한 알약처럼 붙는다. -->\n<a href=\"https://github.com/Hyuntae-Jeong/Woodada/releases/latest/download/Woodada.exe\"><img src=\"app/docs/download-windows.svg\" alt=\"Download for Windows\" height=\"64\"></a><a href=\"https://github.com/Hyuntae-Jeong/Woodada/releases/latest/download/Woodada-mac-arm64.dmg\"><img src=\"app/docs/download-macos-en.svg\" alt=\"Download for macOS (Apple Silicon)\" height=\"64\"></a>\n\nOn an Intel Mac? Grab [this one](https://github.com/Hyuntae-Jeong/Woodada/releases/latest/download/Woodada-mac-x64.dmg) instead.\n\n</div>\n\n<br>\n\n## 🐈 What it does\n\n- 🏃 **Runs faster when your computer is busy** — A CPU cat and a memory cat dash back and forth along your taskbar (or the Dock on a Mac).\n- 🐟 **Earn fish as they run** — The more they run, the more fish you collect. Spend fish on new colors and new friends.\n- 🎨 **Make it yours** — Pick from 20 colors for each cat and change its size.\n- 🎰 **Cat Gacha** — Save up fish and try your luck for a special cat.\n- 📏 **How far did it run today?** — Distance is based on your monitor's real size, so you'll see things like \"1.2 km today\".\n- 🪶 **Stays out of your way** — Clicks pass right through the cats to the window underneath, they hide on their own in full-screen apps like games or presentations, and you can keep them out of screenshots and screen sharing.\n- 🔄 **Always up to date** — Updates itself when a new version comes out.\n\n<p align=\"center\">\n  <img src=\"app/docs/settings-en.png\" alt=\"Woodada settings — choosing cat colors and special skins\" width=\"600\">\n</p>\n\n### 🎰 Special cats from the Cat Gacha\n\n| | Cat | What it looks like |\n|:-:|---|---|\n| ★★ | **Ghost Cat** | Floats along with a see-through body |\n| ★★ | **Neon Cat** | Its outline glows like a neon sign and flickers now and then. The busier it gets, the brighter it glows |\n| ★★★ | **Flash Cat** | Leaves afterimages and sparks behind. The faster it runs, the longer the trail |\n| ★★★ | **Yarn Cat** | Kicks a ball of yarn as it runs. Two cats wearing it pass one ball back and forth |\n| ★★★ | **Sticker Cat** | Runs as a sticker and decorates its trail with stickers. The busier it gets, the more it sticks |\n| ★★★★ | **Glitch Cat** | Every now and then it flickers like a broken screen |\n\n### 🎄 Christmas limited (Dec 1–31)\n\nNot in the gacha: get them from the **Limited** tab for 500 fish each.\n\n| | Cat | What it looks like |\n|:-:|---|---|\n| ★★★ | **Santa Cat** | Wears a Santa suit and tosses gift boxes from its sack. The busier it gets, the more it tosses |\n| ★★★ | **Rudolph Cat** | Its red nose lights the way and blinks when busy, and music notes float up from the bell |\n\nPut Rudolph on one cat and Santa ",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "산타냥·루돌프냥 썰매 둘레 눈을 일반 버전에도 켜기",
+    "산타냥·루돌프냥이 썰매를 타는 동안 둘레에 눈이 흩날리게 하기(개발용)",
+    "산타냥이 던지는 선물 상자를 크게, 썰매에서는 썰매 크기에 맞춰 던지기",
+    "크리스마스 한정 산타냥·루돌프냥 공개: 12월 한 달 동안 한정 판매 탭에서 데려오기",
+    "산타냥·루돌프냥 등장 연출 넣기: 달 앞을 지나 눈밭에 내려앉는 썰매",
+    "크리스마스 한정 산타냥·루돌프냥을 개발용으로 넣고, 한정 판매 탭과 썰매 보너스 만들기",
+    "닥스훈트가 달릴 때 앞다리가 꼬이지 않고 번갈아 디디게 하기",
+    "천사악마냥 스킨을 개발용으로 넣고, 사용률에 따라 천사와 악마로 변신하게 하기",
+    "도감 완성 화면을 한 마리씩 주인공이 되어 달리는 화면으로 바꾸기",
+    "새 스킨 출시 절차에 등장 연출 확인과 도감 이미지 배치 기준 더하기",
+    "네온냥을 공개하고 홈페이지에 네온냥 프로필·카드·공유 이미지 넣기",
+    "새 스킨이 나온 뒤 설정 창을 처음 열면 네온냥 등장 연출 보여 주기",
+    "나만의 색 칸을 모두 생선 500개로 하고, 10칸을 다 연 뒤 색 바꾸기는 생선 100개로 하기",
+    "일반 탭 의견 보내기 자리에 홈페이지·GitHub 방문하기 버튼 넣기",
+    "트레이 메뉴 종료 위에 재시작 넣기"
+   ],
+   "recent_outside_issue_titles": [
+    "Woodada Multi-Monitor v1.1.0 — Productization and Release Preparation",
+    "Add multi-monitor support and improve Windows CPU monitoring",
+    "[Idea] 다중모니터를 지원해주세요~"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A cross-platform Windows/macOS desktop toy where cats run along the taskbar faster as CPU and memory load rise, with fish collection and gacha skins.\",\"problem_solved\":\"Provides a playful, decorative way to visualize system load; no real utility problem is solved, it is entertainment for desktop users.\",\"category\":\"end-user application\",\"verdict\":\"mixed\",\"rationale\":\"Steady solo development continued after launch (19 commits, active on 6 days past the first 48h, 5 releases) and one outsider filed a feature request and two PRs. But no PR was merged, only one commit author, and stars are minimal (4 new, 14 total).\",\"key_risks\":[\"Single maintainer writes nearly all commits; one outside person is the only external signal\",\"Both outside pull requests remain unmerged, so no real collaboration yet\",\"Tiny audience: HN post got 1 point and no comments, with very few new stars\",\"Novelty desktop toy may see limited long-term retention\"],\"durability_argument\":\"The maintainer is shipping frequently with a polished feature roadmap (seasonal skins, gacha, releases), so the project will likely persist as a solo hobby app. Growth in users or contributors is unproven given minimal community traction.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5257,
+    "output_tokens": 440,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A cross-platform Windows/macOS desktop toy where cats run along the taskbar faster as CPU and memory load rise, with fish collection and gacha skins.",
+  "problem_solved": "Provides a playful, decorative way to visualize system load; no real utility problem is solved, it is entertainment for desktop users.",
+  "category": "end-user application",
+  "verdict": "mixed",
+  "rationale": "Steady solo development continued after launch (19 commits, active on 6 days past the first 48h, 5 releases) and one outsider filed a feature request and two PRs. But no PR was merged, only one commit author, and stars are minimal (4 new, 14 total).",
+  "key_risks": [
+   "Single maintainer writes nearly all commits; one outside person is the only external signal",
+   "Both outside pull requests remain unmerged, so no real collaboration yet",
+   "Tiny audience: HN post got 1 point and no comments, with very few new stars",
+   "Novelty desktop toy may see limited long-term retention"
+  ],
+  "durability_argument": "The maintainer is shipping frequently with a polished feature roadmap (seasonal skins, gacha, releases), so the project will likely persist as a solo hobby app. Growth in users or contributors is unproven given minimal community traction.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

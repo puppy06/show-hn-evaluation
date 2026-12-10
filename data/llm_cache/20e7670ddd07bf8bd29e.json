@@ -1,0 +1,105 @@
+{
+ "repo": "Stellenbosch-Technologies/rhebok",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:29:58+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "Stellenbosch-Technologies/rhebok",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 4,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 9,
+   "stars_total": 14,
+   "forks_total": 7,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 0.15,
+   "commits_before_launch": 40,
+   "commits_after_launch": 63,
+   "commits_after_first_48h": 50,
+   "active_days_after_launch": 10,
+   "active_days_after_first_48h": 8,
+   "commit_authors_after_launch": 6,
+   "outside_contributors_with_commits": 5,
+   "contributors_total": 6,
+   "top_contributor_share_percent": 95,
+   "outside_people": 5,
+   "outside_issues": 0,
+   "outside_pull_requests": 5,
+   "outside_pull_requests_merged": 5,
+   "maintainer_response_rate_percent": 100,
+   "median_maintainer_response_hours": 6,
+   "releases_total": 6,
+   "releases_after_launch": 4,
+   "momentum_score": 74,
+   "momentum_rank_percentile": 91,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Rhebok – free local RAG for your coding agent",
+   "repo_description": "Local retrieval and memory for AI coding agents",
+   "readme_excerpt": "# rhebok\n\n[![Stellenbosch-Technologies/rhebok MCP server](https://glama.ai/mcp/servers/Stellenbosch-Technologies/rhebok/badges/score.svg)](https://glama.ai/mcp/servers/Stellenbosch-Technologies/rhebok)\n[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/stellenbosch-technologies/rhebok)\n[![CI](https://github.com/Stellenbosch-Technologies/rhebok/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Stellenbosch-Technologies/rhebok/actions/workflows/ci.yml)\n[![Latest release](https://img.shields.io/github/v/release/Stellenbosch-Technologies/rhebok)](https://github.com/Stellenbosch-Technologies/rhebok/releases/latest)\n[![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)\n[![Platform: macOS | Linux](https://img.shields.io/badge/platform-macOS%20%7C%20Linux-lightgrey)](#install)\n[![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-D97757)](docs/install.md)\n[![MCP server](https://img.shields.io/badge/MCP-server-blue)](docs/usage.md)\n[![Built with Rust](https://img.shields.io/badge/built%20with-Rust-orange?logo=rust)](https://www.rust-lang.org)\n\n<a href=\"https://www.producthunt.com/products/rhebok?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-rhebok\" target=\"_blank\" rel=\"noopener noreferrer\"><img alt=\"Rhebok - Switch coding agents and keep one local memory | Product Hunt\" width=\"250\" height=\"54\" src=\"https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1338833&amp;theme=light&amp;t=1796226230478\"></a>\n\nYour coding agent starts every session knowing nothing you have not pasted in.\nThe decision you wrote up last month, the fix you found in yesterday's\nsession, the paper in your Downloads folder: it can use none of them unless\nyou find them and hand them over.\n\nrhebok hands them over. It is local, semantic search over your own knowledge\nbase (notes, papers, web clippings and past agent sessions), and it adds what\nis relevant to your coding agent's prompts automatically.\n\nrhebok indexes the folders you point it at, embeds them with a small model\nrunning on your own machine through [Ollama](https://ollama.com), and serves\nthe results two ways:\n\n- **Automatic context.** A prompt hook adds the most relevant passages to\n  every prompt, but only when they clear a confidence gate.\n- **On-demand search.** An MCP tool lets the agent search your knowledge base\n  whenever it decides to.\n\nIt works with Claude Code, Codex, Gemini CLI, Cursor and Claude Desktop. It\nalso keeps durable memories (lessons and facts that carry across sessions) and\nhas a local web dashboard for searching, exploring and configuring everything.\n\n![rhebok answering a question from your notes: vector, keyword and graph results fused, and only what clears the confidence gate injected](docs/images/demo.gif)\n\nNothing leaves your machine unless you set it up to: embeddings run locally\nand there is no telemetry. rhebok itself goes online only to check daily for a\nnewer release, to download its vector-search extension the first time it\nbuilds an index, to fetch the OCR model from ModelScope the first time it reads\na scanned PDF (oar-ocr only; Apple Vision on macOS downloads nothing),\nand to fetch pages you add with `rhebok add <url>`. If you turn them on, it\nalso sends text to an embedding endpoint you choose and backs up to your own\nS3 bucket or Google Drive.\n\n## Why rhebok?\n\n- **Context arrives on its own.** Most memory and sea",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "the audit and Dependabot cover the app workspace and its Cargo.lock (#145)",
+    "the app's version check waits for an unpacked executable that is busy (#148)",
+    "Dependabot's dashboard updates get a rebuilt bundle and their checks (#147)",
+    "serde_json is 1.0.157, which fixes RUSTSEC-2026-0649 and RUSTSEC-2026-0650 (#144)",
+    "a rhebok older than its index says so, and names the restart that repairs it (#139)",
+    "the README shows the Product Hunt badge (#138)",
+    "rhebok 0.3.0 links the names in your notes, lifts rare words and repairs an old pack by itself (#136)",
+    "status counts the documents entity links can use, and the word list carries its full notice (#134)",
+    "rhebok index --compact repairs an index that still has an embedding backlog (#135)",
+    "the social preview says one memory for all your coding agents (#133)",
+    "names in notes link documents, and a query can match them (#132)",
+    "the memories list lines its columns up whatever the kind (#131)",
+    "keyword search splits words on every kind of whitespace, and an index repairs a pack an older version wrote (#130)",
+    "fix: analyze multiline pack queries the same way as indexed rows (#115)",
+    "the README has a Contributing section that points at the good first issues (#129)"
+   ],
+   "recent_outside_issue_titles": [
+    "BM25 pack queries keep the same ranking across line breaks",
+    "the MCP search tool says when retrieval degraded instead of answering no",
+    "the injection budget cuts the last excerpt by bytes, not characters",
+    "the Ollama embedder only says to pull the model on a 400 or 404",
+    "search prints plain text when its output is not a terminal"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Rust tool providing local semantic search and durable memory over your notes and past sessions, served to coding agents via a prompt hook and an MCP server.\",\"problem_solved\":\"Coding agents forget prior decisions and session context; this indexes a user's own knowledge base locally and injects relevant passages automatically, without cloud services.\",\"category\":\"AI/agent tooling\",\"verdict\":\"genuine\",\"rationale\":\"Development continued well after launch (many commits across 8 active days after the first 48 hours, 4 releases since launch). Five outsiders landed merged pull requests with 100% maintainer response and a 6-hour median response. Attention is tiny (4 HN points, 0 comments), so this is quiet but real.\",\"key_risks\":[\"Outside pull requests may be a maintainer-seeded 'good first issue' pipeline rather than organic user demand; there are 0 outside issues.\",\"One author wrote about 95% of the work, so the project depends on a single maintainer.\",\"Star growth is very slow (14 total) and the launch spike is unknown due to a data gap.\",\"Crowded space of agent memory/RAG tools; AGPL license may limit adoption.\"],\"durability_argument\":\"A steady release cadence, fast review, and several merged outside contributions suggest an actively maintained project with a real contributor funnel. Durability hinges on whether it attracts genuine users rather than only first-time contributors.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4711,
+    "output_tokens": 495,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Rust tool providing local semantic search and durable memory over your notes and past sessions, served to coding agents via a prompt hook and an MCP server.",
+  "problem_solved": "Coding agents forget prior decisions and session context; this indexes a user's own knowledge base locally and injects relevant passages automatically, without cloud services.",
+  "category": "AI/agent tooling",
+  "verdict": "genuine",
+  "rationale": "Development continued well after launch (many commits across 8 active days after the first 48 hours, 4 releases since launch). Five outsiders landed merged pull requests with 100% maintainer response and a 6-hour median response. Attention is tiny (4 HN points, 0 comments), so this is quiet but real.",
+  "key_risks": [
+   "Outside pull requests may be a maintainer-seeded 'good first issue' pipeline rather than organic user demand; there are 0 outside issues.",
+   "One author wrote about 95% of the work, so the project depends on a single maintainer.",
+   "Star growth is very slow (14 total) and the launch spike is unknown due to a data gap.",
+   "Crowded space of agent memory/RAG tools; AGPL license may limit adoption."
+  ],
+  "durability_argument": "A steady release cadence, fast review, and several merged outside contributions suggest an actively maintained project with a real contributor funnel. Durability hinges on whether it attracts genuine users rather than only first-time contributors.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

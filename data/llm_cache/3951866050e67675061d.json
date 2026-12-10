@@ -1,0 +1,115 @@
+{
+ "repo": "dharmeshgurnani/codeotter",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:24:47+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "dharmeshgurnani/codeotter",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 3,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 57,
+   "stars_total": 15,
+   "forks_total": 10,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 221,
+   "commits_after_launch": 102,
+   "commits_after_first_48h": 98,
+   "active_days_after_launch": 11,
+   "active_days_after_first_48h": 10,
+   "commit_authors_after_launch": 12,
+   "outside_contributors_with_commits": 9,
+   "contributors_total": 10,
+   "top_contributor_share_percent": 94,
+   "outside_people": 8,
+   "outside_issues": 0,
+   "outside_pull_requests": 15,
+   "outside_pull_requests_merged": 14,
+   "maintainer_response_rate_percent": 93,
+   "median_maintainer_response_hours": 2,
+   "releases_total": 15,
+   "releases_after_launch": 4,
+   "momentum_score": 73,
+   "momentum_rank_percentile": 90,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: CodeOtter – Self-hosted AI code review with scores and merge gates",
+   "repo_description": "Autonomous, self-hosted AI code reviews, six 0–100 scores, and merge gates from any open model.",
+   "readme_excerpt": "<div align=\"center\">\n\n<img src=\"assets/banners/hero-score-card.png\" alt=\"CodeOtter AI Code Review\" width=\"520\" />\n\n# 🦦 CodeOtter\n\n### Self-hosted AI code review that scores every pull request.\n\n**6 scores from 0 to 100 · 9 yes/no merge gates · local models or bring your own keys · $0 per seat**\n\n<p>\n  <a href=\"#-deploy-in-one-click\"><strong>Deploy</strong></a> &middot;\n  <a href=\"https://codeotter.io?utm_source=github&utm_medium=readme\"><strong>Website</strong></a> &middot;\n  <a href=\"https://docs.codeotter.io/docs?utm_source=github&utm_medium=readme\"><strong>Docs</strong></a> &middot;\n  <a href=\"#-features\"><strong>Features</strong></a> &middot;\n  <a href=\"#-why-codeotter\"><strong>Why CodeOtter</strong></a> &middot;\n  <a href=\"#-sponsors\"><strong>Sponsors</strong></a>\n</p>\n\n<p>\n  <a href=\"https://github.com/dharmeshgurnani/CodeOtter\"><img src=\"https://img.shields.io/github/stars/dharmeshgurnani/CodeOtter?style=social\" alt=\"GitHub Stars\" /></a>\n  <a href=\"https://www.npmjs.com/package/codeotter\"><img src=\"https://img.shields.io/npm/v/codeotter?color=c2410c\" alt=\"npm version\" /></a>\n  <a href=\"https://www.npmjs.com/package/codeotter\"><img src=\"https://img.shields.io/npm/dw/codeotter?color=c2410c\" alt=\"npm downloads per week\" /></a>\n  <a href=\"https://github.com/dharmeshgurnani/CodeOtter/actions/workflows/ci.yml\"><img src=\"https://github.com/dharmeshgurnani/CodeOtter/actions/workflows/ci.yml/badge.svg\" alt=\"CI\" /></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/License-AGPL--3.0-c2410c.svg\" alt=\"AGPL-3.0\" /></a>\n  <a href=\"https://www.bestpractices.dev/projects/16972\"><img src=\"https://www.bestpractices.dev/projects/16972/badge\" alt=\"OpenSSF Best Practices\" /></a>\n  <a href=\"https://docs.codeotter.io/docs/security?utm_source=github&utm_medium=readme\"><img src=\"https://img.shields.io/badge/Privacy-Zero_Telemetry-15803d.svg\" alt=\"Zero Telemetry\" /></a>\n  <a href=\"https://docs.codeotter.io/docs/local-gguf-sidecar?utm_source=github&utm_medium=readme\"><img src=\"https://img.shields.io/badge/Models-Local_GGUF_%7C_BYOK-b45309.svg\" alt=\"Local or BYOK\" /></a>\n  <a href=\"package.json\"><img src=\"https://img.shields.io/badge/Node-%3E%3D22-111111.svg\" alt=\"Node Version\" /></a>\n</p>\n\n<p>\n  <a href=\"assets/videos/codeotter-cinematic-film-silent.mp4\"><picture><source srcset=\"assets/videos/hero-showcase.gif\" type=\"image/gif\"><img src=\"assets/videos/hero-showcase.jpg\" alt=\"CodeOtter review dashboard\" width=\"960\" /></picture></a>\n</p>\n\n**⭐ Star the repo to follow releases.** New git providers, local models and review features ship every few weeks.\n\n</div>\n\n---\n\n## ⚡ Run it from npm\n\nNo clone and no build. Needs Node 22.18 or later. The npm package is the CLI, the terminal UI and the MCP server; the web app runs from a clone or Docker (below).\n\n```bash\nnpx -y codeotter --version\n```\n\nIn a git repository, review your unstaged changes (`--staged` for staged ones, `--base main` for the commits on your branch). A fresh install has no model, so name one on the first run:\n\n```bash\nexport ANTHROPIC_API_KEY=sk-ant-...\nnpx -y codeotter review --provider anthropic --model claude-sonnet-5-5\n\n# or a local model, no key\nollama pull qwen2.5-coder\nnpx -y codeotter review --provider ollama\n```\n\nUse it from Claude Code, Cursor or any MCP client that reads `mcpServers` JSON:\n\n```json\n{ \"mcpServers\": { \"codeotter\": { \"command\": \"npx\", \"args\": [\"-y\", \"codeotter\", \"mcp\"] } } }\n```\n\nCodex: `codex mcp add codeotter -- npx -y codeotter mcp`. The MCP tools read their m",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Merge pull request #141 from fiqryx/fix/test-file-pattern",
+    "Merge pull request #142 from dharmeshgurnani/cod-1285-release-0-11-4",
+    "release: v0.11.4 (COD-1285)",
+    "Fix test-file detection with a single isTestFile()",
+    "Merge pull request #139 from dharmeshgurnani/cod-1229-changelog-fix",
+    "Merge pull request #140 from dharmeshgurnani/docs-in-repo",
+    "docs: move the docs.codeotter.io pages into docs/",
+    "COD-1229: Fix CHANGELOG wording and update plugin README",
+    "Merge pull request #135: list the missing variables in .env.example",
+    "Merge main into docs/env-example (move CHANGELOG line to Unreleased)",
+    "Merge pull request #136: suggest the command a mistyped command meant",
+    "Merge main into fix/did-you-mean-command-133 (resolve CHANGELOG)",
+    "Merge pull request #138: reject an empty value for --base, --diff and --min-score",
+    "Merge main into fix/empty-option-values-131 (resolve CHANGELOG)",
+    "Merge pull request #118 from dharmeshgurnani/cod-1258-quiet-local-start"
+   ],
+   "recent_outside_issue_titles": [
+    "fix: detect test files by path, not by substring",
+    "Fix test-file detection with a single isTestFile()",
+    "fix(cli): reject an empty value for --base, --diff and --min-score",
+    "fix(cli): suggest the command a mistyped command meant",
+    "docs: list the missing variables in .env.example (#104)",
+    "test(cli): cover the PR scorecard comment (formatMarkdownComment)",
+    "fix(cli): accept --name=value for value flags (#128)",
+    "fix(cli): reject unknown --provider names before any model work (#123)",
+    "fix(cli): reject --min-score values outside 0-100 (#124)",
+    "fix(cli): keep colours in CI with FORCE_COLOR (#120)",
+    "fix(cli): answer an empty diff with JSON when --json is set (#119)",
+    "fix(cli): show GitHub CLI install hint when gh is missing and clarify help (#108)",
+    "feat(providers): add Gemini, Groq and DeepSeek to web app provider list (#109)",
+    "fix(cli): reject unknown flags and stray arguments with exit 2 (#107)",
+    "fix(cli): count hunk lines starting with -- or ++ in parseDiff (#106)"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A self-hosted AI code review tool that scores pull requests on six 0-100 measures and enforces merge gates, using local or bring-your-own-key models, via CLI, web app and MCP server.\",\"problem_solved\":\"Gives teams automated, privacy-preserving PR review with pass/fail merge gates without per-seat SaaS pricing or sending code to a vendor.\",\"category\":\"developer tool\",\"verdict\":\"genuine\",\"rationale\":\"Eight outside people contributed after launch, with fifteen outside pull requests and fourteen merged. Development continued on ten active days after the first 48 hours, with four releases since launch. Maintainer response is fast (median two hours). HN reception was nil, so adoption rests on contributors, not attention.\",\"key_risks\":[\"Top contributor holds 94% of commits, so the project is still essentially author-driven\",\"Zero outside issues, and outside pull requests are small CLI fixes that may be from a few contributors, not real users\",\"Star count is only 15 and the HN post got almost no engagement, so the user base may be tiny\",\"Possible maintainer-seeded or good-first-issue contributions could overstate organic interest\"],\"durability_argument\":\"Steady releases, rapid reviews and a stream of merged outside fixes suggest an actively maintained project that welcomes contributors. Durability depends on whether actual users appear, since the crowded AI code review space and a small star base remain headwinds.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5586,
+    "output_tokens": 504,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A self-hosted AI code review tool that scores pull requests on six 0-100 measures and enforces merge gates, using local or bring-your-own-key models, via CLI, web app and MCP server.",
+  "problem_solved": "Gives teams automated, privacy-preserving PR review with pass/fail merge gates without per-seat SaaS pricing or sending code to a vendor.",
+  "category": "developer tool",
+  "verdict": "genuine",
+  "rationale": "Eight outside people contributed after launch, with fifteen outside pull requests and fourteen merged. Development continued on ten active days after the first 48 hours, with four releases since launch. Maintainer response is fast (median two hours). HN reception was nil, so adoption rests on contributors, not attention.",
+  "key_risks": [
+   "Top contributor holds 94% of commits, so the project is still essentially author-driven",
+   "Zero outside issues, and outside pull requests are small CLI fixes that may be from a few contributors, not real users",
+   "Star count is only 15 and the HN post got almost no engagement, so the user base may be tiny",
+   "Possible maintainer-seeded or good-first-issue contributions could overstate organic interest"
+  ],
+  "durability_argument": "Steady releases, rapid reviews and a stream of merged outside fixes suggest an actively maintained project that welcomes contributors. Durability depends on whether actual users appear, since the crowded AI code review space and a small star base remain headwinds.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "repo": "martianacademy/olympus-coder",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:14+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "martianacademy/olympus-coder",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 1,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 9,
+   "stars_total": 18,
+   "forks_total": 0,
+   "new_stars_since_launch": 3,
+   "new_stars_first_48h": 1,
+   "first_48h_share_of_new_stars_percent": 33,
+   "stars_per_day_after_first_48h": 0.15,
+   "commits_before_launch": 47,
+   "commits_after_launch": 59,
+   "commits_after_first_48h": 44,
+   "active_days_after_launch": 8,
+   "active_days_after_first_48h": 7,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 17,
+   "releases_after_launch": 6,
+   "momentum_score": 34,
+   "momentum_rank_percentile": 57,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Olympus Coder – one desktop app for Claude Code, Codex and other agents",
+   "repo_description": "One desktop app for every ACP coding agent — Claude Code, Codex, Antigravity and more — with shared project memory, multi-agent orchestration, a built-in code workbench and E2E-encrypted phone access.",
+   "readme_excerpt": "<div align=\"center\">\n  <img src=\"build/icon-dock.png\" width=\"88\" height=\"88\" alt=\"Olympus Coder icon\" />\n  <h1>Olympus Coder</h1>\n  <p><strong>One native workspace for every ACP coding agent — shared <code>~/.olympus</code> memory, parallel orchestration, built-in code workbench, and end-to-end encrypted phone access.</strong></p>\n  <p>\n    <code>v0.3.13</code> · <code>Apache-2.0</code> · <code>macOS · Linux VPS · Windows</code> · <code>ACP 2.6 + MCP</code> · <code>100% Free · Zero Login Wall</code>\n  </p>\n  <p>\n    <a href=\"https://www.producthunt.com/products/olympus-coder?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-olympus-coder\" target=\"_blank\" rel=\"noopener noreferrer\"><img alt=\"Olympus Coder - Open-source desktop &amp; VPS workbench for 18+ AI coding agents | Product Hunt\" width=\"250\" height=\"54\" src=\"https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1325960&amp;theme=light&amp;t=1795331946472\" /></a>\n  </p>\n  <p>\n    <a href=\"https://olympuscoder.com/\"><strong>Website</strong></a> ·\n    <a href=\"https://github.com/martianacademy/olympus-coder/releases/latest\"><strong>Download v0.3.13</strong></a> ·\n    <a href=\"https://github.com/martianacademy/homebrew-tap\"><strong>Homebrew Tap</strong></a> ·\n    <a href=\"PRIVACY.md\"><strong>Privacy Policy</strong></a> ·\n    <a href=\"mailto:[email]\"><strong>[email]</strong></a>\n  </p>\n</div>\n\n<picture>\n  <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/screenshots/light-mode.png\" />\n  <img src=\"docs/screenshots/hero-code-mode.png\" alt=\"Olympus Coder — Code Mode workspace with collapsible step timeline, inline diff, and CodeMirror 6 editor\" width=\"100%\" />\n</picture>\n\n---\n\n## Install\n\n### Desktop App (macOS · Windows · Linux)\n\nmacOS via Homebrew (Apple Silicon):\n\n```sh\nbrew trust martianacademy/tap\nbrew install --cask martianacademy/tap/olympus-coder\n```\n\nOr download an installer from **[Releases](https://github.com/martianacademy/olympus-coder/releases/latest)** (`SHA256SUMS.txt` included):\n\n| Platform | Installer |\n| --- | --- |\n| macOS · Apple Silicon | [`Olympus.Coder-0.3.13-arm64.dmg`](https://github.com/martianacademy/olympus-coder/releases/latest/download/Olympus.Coder-0.3.13-arm64.dmg) |\n| macOS · Intel | [`Olympus.Coder-0.3.13.dmg`](https://github.com/martianacademy/olympus-coder/releases/latest/download/Olympus.Coder-0.3.13.dmg) |\n| Windows 10/11 · x64 | [`Olympus.Coder.Setup.0.3.13.exe`](https://github.com/martianacademy/olympus-coder/releases/latest/download/Olympus.Coder.Setup.0.3.13.exe) |\n| Linux · x64 (Debian/Ubuntu) | [`olympus-coder_0.3.13_amd64.deb`](https://github.com/martianacademy/olympus-coder/releases/latest/download/olympus-coder_0.3.13_amd64.deb) |\n| Linux · x64 (any distro) | [`Olympus.Coder-0.3.13.AppImage`](https://github.com/martianacademy/olympus-coder/releases/latest/download/Olympus.Coder-0.3.13.AppImage) |\n\nBuilds are not code-signed yet:\n- **macOS:** if Gatekeeper warns, run `xattr -dr com.apple.quarantine \"/Applications/Olympus Coder.app\"` once.\n- **Windows:** on the SmartScreen prompt choose **More info → Run anyway**.\n- **Linux:** install the `.deb` with `sudo apt install ./olympus-coder_0.3.13_amd64.deb`. The AppImage needs `chmod +x` and FUSE 2 (`libfuse2`; on Ubuntu 24.04 the package is `libfuse2t64`). If the AppImage exits with a sandbox error on Ubuntu 24.04+, use the `.deb` or start it with `--no-sandbox`.\n\n### Headless Linux / macOS VPS Server (Zero Electron, Control from Phone or",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "A single desktop app for Claude Code, Codex, and other agents is a space I've been working in as well. I built Beep ( https://github.com/flashmind-labs/beep ) as a small open-source ADE for those same agents, with the twist that it can run them across all your machines over encrypted p2p (iroh/QUIC), with no account or cloud in the middle."
+    }
+   ],
+   "recent_commit_messages": [
+    "fix(store-shots): keep seeded files in the scratch profile, never wipe a real C:\\demo",
+    "chore(store): run the screenshot workflow on pushes to its branch",
+    "chore(store): Windows screenshots for the Microsoft Store listing",
+    "contact: [email]; Chrome extension 0.4.5 for the Store",
+    "site: move the website to olympuscoder.com",
+    "chore: use placeholder names in tests and the profile hint",
+    "test: use a generic folder in the tooltip test's sample command",
+    "fix(phone): terminal output scrolls with a finger",
+    "feat(panel): each session's right panel shows only its own work and its sub-sessions'",
+    "fix(phone): the Usage page no longer scrolls sideways",
+    "fix(chat): a message sent while a question or permission card is open reaches the agent",
+    "feat(chat): date and time chip under messages, in the OS's own clock style",
+    "docs: v0.3.13 download links",
+    "release: v0.3.13 — MCP tab, Mac apps (experimental), Windows cmd.exe escaping",
+    "fix(deps): pin tar to 7.5.24 (dev-only, via node-gyp and electron-builder)"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An Apache-2.0 Electron desktop app that unifies multiple ACP coding agents, with shared memory, orchestration, a code workbench and encrypted phone access.\",\"problem_solved\":\"Developers juggling several AI coding agents get one workspace with shared context instead of separate tools.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Steady solo development continues: 44 commits after the first 48 hours across 7 active days, plus 6 releases after launch. But there are no outside issues, pull requests or contributors, and the repository has only 3 new stars since launch, so adoption is unproven.\",\"key_risks\":[\"No outside users have filed issues or pull requests\",\"Single author; project continuity depends entirely on one maintainer\",\"Crowded space with competing multi-agent desktop apps, as an HN comment notes\",\"Builds are unsigned, which may deter adopters\"],\"durability_argument\":\"The maintainer ships frequently, with a website, Product Hunt listing and Homebrew tap, so development will likely continue. Without external users or contributors, there is no evidence yet of lasting community pull.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5201,
+    "output_tokens": 405,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An Apache-2.0 Electron desktop app that unifies multiple ACP coding agents, with shared memory, orchestration, a code workbench and encrypted phone access.",
+  "problem_solved": "Developers juggling several AI coding agents get one workspace with shared context instead of separate tools.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Steady solo development continues: 44 commits after the first 48 hours across 7 active days, plus 6 releases after launch. But there are no outside issues, pull requests or contributors, and the repository has only 3 new stars since launch, so adoption is unproven.",
+  "key_risks": [
+   "No outside users have filed issues or pull requests",
+   "Single author; project continuity depends entirely on one maintainer",
+   "Crowded space with competing multi-agent desktop apps, as an HN comment notes",
+   "Builds are unsigned, which may deter adopters"
+  ],
+  "durability_argument": "The maintainer ships frequently, with a website, Product Hunt listing and Homebrew tap, so development will likely continue. Without external users or contributors, there is no evidence yet of lasting community pull.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

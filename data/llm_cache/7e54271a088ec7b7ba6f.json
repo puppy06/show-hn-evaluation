@@ -1,0 +1,102 @@
+{
+ "repo": "charmbracelet/turtle",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:24:52+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "charmbracelet/turtle",
+  "signals": {
+   "days_since_launch": 13,
+   "hn_points": 4,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 42,
+   "stars_total": 100,
+   "forks_total": 1,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 8.9,
+   "commits_before_launch": 213,
+   "commits_after_launch": 75,
+   "commits_after_first_48h": 74,
+   "active_days_after_launch": 8,
+   "active_days_after_first_48h": 7,
+   "commit_authors_after_launch": 3,
+   "outside_contributors_with_commits": 2,
+   "contributors_total": 4,
+   "top_contributor_share_percent": 80,
+   "outside_people": 2,
+   "outside_issues": 1,
+   "outside_pull_requests": 1,
+   "outside_pull_requests_merged": 1,
+   "maintainer_response_rate_percent": 100,
+   "median_maintainer_response_hours": 4,
+   "releases_total": 5,
+   "releases_after_launch": 4,
+   "momentum_score": 70,
+   "momentum_rank_percentile": 88,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Turtle, an importable coreutils implementation in Go",
+   "repo_description": "🐢 The Charm™ Shell Toolkit",
+   "readme_excerpt": "# Turtle\n\n<p>\n  <img width=\"450\" alt=\"Charm Turtle artwork\" src=\"https://github.com/user-attachments/assets/3a6fac67-4d92-4ca8-bd98-e54cd0b776d1\" /><br>\n  <a href=\"https://github.com/charmbracelet/turtle/releases\"><img src=\"https://img.shields.io/github/release/charmbracelet/turtle\" alt=\"Latest Release\"></a>\n  <a href=\"https://github.com/charmbracelet/turtle/actions\"><img src=\"https://github.com/charmbracelet/turtle/actions/workflows/ci.yml/badge.svg\" alt=\"Build Status\"></a>\n</p>\n\nA collection of small, cross-platform, shell-related tools and libraries, in pure Go.\n\n## [charm.land/turtle/coreutils](/coreutils/README.md)\n\n[![Go Reference](https://pkg.go.dev/badge/charm.land/turtle/coreutils.svg)](https://pkg.go.dev/charm.land/turtle/coreutils)\n\nA cross-platform Go implementation of the Unix core utilities. Things like `cp`, `mv`, `rm`, `mkdir`, `chmod` and _many, many_ others.\n[See the full list here](/coreutils/README.md#compatibility-table).\n\n```go\nimport \"charm.land/turtle/coreutils/programs/cp\"\nimport \"charm.land/turtle/coreutils/programs/mv\"\n\nconst workingDir = \"\" // empty means current\n\n// Turtle coreutils has a mini runtime.\nrt := coreutils.SystemRuntime(workingDir)\nctx := context.Background()\n\n// Copy!\nif err := cp.New(rt).Run(ctx, \"input.txt\", \"copy.txt\"); err != nil {\n    log.Fatal(err)\n}\n\n// Move.\nif err := mv.New(rt).Run(ctx, \"copy.txt\", \"archive.txt\"); err != nil {\n    log.Fatal(err)\n}\n```\n\nThe goal is not 100% compatibility, but rather to provide a set of small,\npowerful, flexible tools what work on any platform and architecture\nsupported by go, which can be imported by other Go programs,\nparticularly [shell interpreters][mvdan].\n\n* Generally compatible with POSIX and GNU\n* Importable Go packages\n* Isolated state (including filesystem)\n* Can run 100% in memory\n* Zero dependencies\n* Pluggable into Go [shell interpreters][mvdan]\n* Used by [Crush][crush], [Task][task] and soon others!\n\nRun `task bin` to compile the binaries locally on `./bin`, or import on your Go\napp like this:\n\n```bash\ngo install charm.land/turtle/coreutils@latest\n```\n\nCheck out [the full coreutils module](/coreutils/README.md).\n\n## [charm.land/turtle/shcoreutils](/shcoreutils/README.md)\n\n[![Go Reference](https://pkg.go.dev/badge/charm.land/turtle/shcoreutils.svg)](https://pkg.go.dev/charm.land/turtle/shcoreutils)\n\nAn [mvdan/sh][mvdan] interpreter middleware that resolves core utilities through\n[our coreutils](/coreutils/README.md) and wires nested command execution back\ninto the interpreter. Particularly useful on platforms where the system\nutilities are unavailable, like Windows.\n\n```go\ninterpreter, err := interp.New(interp.ExecHandlers(shcoreutils.New()))\nif err != nil {\n\tlog.Fatal(err)\n}\n```\n\n[Check out the full docs on the shcoreutils module here](/shcoreutils/README.md).\n\n## [charm.land/turtle/fsx](/fsx/README.md)\n\n[![Go Reference](https://pkg.go.dev/badge/charm.land/turtle/fsx.svg)](https://pkg.go.dev/charm.land/turtle/fsx)\n\nA filesystem abstraction for Go. Built to power the core utilities module,\nbut generic enough to be useful to many other projects.\n\nThe file system interface from the Go standard library is read-only. This\npackage embeds it and extends it with write-like operations, keeping the read\nside fully compatible with the stdlib.\n\n* A superset interface of the Go's standard library's\n  [`io/fs.FS`](https://pkg.go.dev/io/fs#FS)\n* Extends the stdlib's interface to support write operations like: write,\n  rename, remove, chmod, mkdir and other",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "ci: even faster releases",
+    "shcoreutils/v0.2.3",
+    "coreutils/v0.3.1",
+    "coreutils: hide the vendored specs from the go tool",
+    "fix(cat): refuse to copy a file onto itself (#91)",
+    "coreutils: treat crlf as the line ending on windows in grep and sed (#105)",
+    "ci: faster release builds",
+    "coreutils/v0.3.0",
+    "ci: add goreleaser setup for coreutils",
+    "shcoreutils/v0.2.2",
+    "coreutils/v0.2.1",
+    "coreutils: never -delete . or .. start points in find (#84)",
+    "coreutils: move symlinks as links in mv (#70)",
+    "coreutils: replace the gzip output with -f (#101)",
+    "coreutils: separate du sizes from names with a tab (#95)"
+   ],
+   "recent_outside_issue_titles": [
+    "grep: recognize crlf as a line ending",
+    "fix: env -C should run the command in the directory you asked for"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A pure-Go, importable implementation of Unix core utilities (cp, mv, grep, sed, etc.) with an in-memory filesystem abstraction and a middleware that plugs them into the mvdan/sh shell interpreter.\",\"problem_solved\":\"Gives Go programs and shell interpreters portable, dependency-free coreutils that work on Windows and other platforms where system utilities are missing.\",\"category\":\"infrastructure or library\",\"verdict\":\"genuine\",\"rationale\":\"Development continued strongly after launch (many commits across seven active days, four releases), and outside people filed an issue and a pull request that was merged, with fast maintainer responses. Stars keep arriving daily after the early spike, and the README names downstream users (Crush, Task).\",\"key_risks\":[\"Mostly maintained by one core contributor and a small team, so top-contributor share is high\",\"Outside adoption is small so far: only two outside people and one merged outside pull request\",\"Launch star spike is unknown because star history does not reach back to launch\",\"Very low Hacker News engagement (few points, no comments); heavy reliance on a well-known organization's audience\"],\"durability_argument\":\"A niche but real infrastructure library with named downstream consumers, a clear technical purpose, and an actively releasing team behind it. Interest will likely persist as long as the shell and agent tooling in the Charm ecosystem depends on it.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4639,
+    "output_tokens": 490,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A pure-Go, importable implementation of Unix core utilities (cp, mv, grep, sed, etc.) with an in-memory filesystem abstraction and a middleware that plugs them into the mvdan/sh shell interpreter.",
+  "problem_solved": "Gives Go programs and shell interpreters portable, dependency-free coreutils that work on Windows and other platforms where system utilities are missing.",
+  "category": "infrastructure or library",
+  "verdict": "genuine",
+  "rationale": "Development continued strongly after launch (many commits across seven active days, four releases), and outside people filed an issue and a pull request that was merged, with fast maintainer responses. Stars keep arriving daily after the early spike, and the README names downstream users (Crush, Task).",
+  "key_risks": [
+   "Mostly maintained by one core contributor and a small team, so top-contributor share is high",
+   "Outside adoption is small so far: only two outside people and one merged outside pull request",
+   "Launch star spike is unknown because star history does not reach back to launch",
+   "Very low Hacker News engagement (few points, no comments); heavy reliance on a well-known organization's audience"
+  ],
+  "durability_argument": "A niche but real infrastructure library with named downstream consumers, a clear technical purpose, and an actively releasing team behind it. Interest will likely persist as long as the shell and agent tooling in the Charm ecosystem depends on it.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

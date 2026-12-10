@@ -1,0 +1,105 @@
+{
+ "repo": "andreabuttarelli/feega",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:11+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "andreabuttarelli/feega",
+  "signals": {
+   "days_since_launch": 14,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 66,
+   "stars_total": 144,
+   "forks_total": 13,
+   "new_stars_since_launch": 8,
+   "new_stars_first_48h": 0,
+   "first_48h_share_of_new_stars_percent": 0,
+   "stars_per_day_after_first_48h": 0.65,
+   "commits_before_launch": 8272,
+   "commits_after_launch": 1551,
+   "commits_after_first_48h": 1276,
+   "active_days_after_launch": 14,
+   "active_days_after_first_48h": 12,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 2,
+   "top_contributor_share_percent": 100,
+   "outside_people": 2,
+   "outside_issues": 1,
+   "outside_pull_requests": 3,
+   "outside_pull_requests_merged": 3,
+   "maintainer_response_rate_percent": 75,
+   "median_maintainer_response_hours": 25,
+   "releases_total": 100,
+   "releases_after_launch": 37,
+   "momentum_score": 62,
+   "momentum_rank_percentile": 82,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "commit history truncated; commit counts are a lower bound",
+    "issue list truncated; outside issue and pull request counts are a lower bound"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Design Directly in the Code",
+   "repo_description": "Click any element in your running app, edit it visually, and Feega writes the change to your code. Free and open source.",
+   "readme_excerpt": "<p align=\"center\"><img src=\"docs/readme/logos/mark.svg\" width=\"56\" alt=\"Feega\"></p>\n\n<h1 align=\"center\">Feega</h1>\n\n<p align=\"center\"><b>A free, open-source visual editor for your codebase.</b><br>Click any element of your running app, edit it like in Figma, and the change is written to your code. No AI, no tokens, every edit a diff.</p>\n\n<p align=\"center\">\n<a href=\"https://marketplace.visualstudio.com/items?itemName=andreabuttarelli.feega\"><img alt=\"VS Marketplace\" src=\"https://img.shields.io/visual-studio-marketplace/v/andreabuttarelli.feega?label=marketplace&style=flat-square&color=ff5100&labelColor=121212\"></a>\n<a href=\"https://marketplace.visualstudio.com/items?itemName=andreabuttarelli.feega\"><img alt=\"Installs\" src=\"https://img.shields.io/visual-studio-marketplace/i/andreabuttarelli.feega?label=installs&style=flat-square&color=ff5100&labelColor=121212\"></a>\n<a href=\"https://open-vsx.org/extension/AndreaButtarelli/feega\"><img alt=\"Open VSX\" src=\"https://img.shields.io/open-vsx/v/AndreaButtarelli/feega?label=open%20vsx&style=flat-square&color=ff5100&labelColor=121212\"></a>\n<a href=\"https://www.npmjs.com/package/feega\"><img alt=\"npm\" src=\"https://img.shields.io/npm/v/feega?style=flat-square&color=ff5100&labelColor=121212\"></a>\n<a href=\"LICENSE\"><img alt=\"License\" src=\"https://img.shields.io/badge/license-Apache--2.0-ff5100?style=flat-square&labelColor=121212\"></a>\n<img alt=\"Platforms\" src=\"https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-ff5100?style=flat-square&labelColor=121212&label=platforms\">\n</p>\n\n<p align=\"center\"><a href=\"https://feega.app/video/feega-demo.mp4\"><img src=\"docs/readme/feega-demo.gif\" alt=\"Feega demo: select an element, edit it, review the diff\" width=\"720\"></a><br><sub><a href=\"https://feega.app/video/feega-demo.mp4\">Watch the full-quality video</a></sub></p>\n\n## What it is\n\nFeega is a VS Code extension, also available for Cursor, Windsurf and VSCodium, a standalone `npx feega` for any browser, and a desktop app for macOS, Windows and Linux. It opens your running app, lets you select any element and edit size, spacing, colour, type and layout from a design panel. Feega finds the source of the element and writes the change as Tailwind classes or real CSS.\n\nIt runs on macOS, Windows and Linux. Everything is local: no account, and nothing about your code or your app leaves your machine unless you share a live link.\n\n| Select | Edit | Review |\n|---|---|---|\n| <img src=\"docs/readme/feega-select-edit.gif\" width=\"260\" alt=\"Selecting and editing an element\"> | <img src=\"docs/readme/feega-colour.gif\" width=\"260\" alt=\"Changing a colour\"> | <img src=\"docs/readme/feega-diff.gif\" width=\"260\" alt=\"Reviewing the changes as a diff\"> |\n\n## Three products, one account\n\n- **Feega editor** is the desktop app, VS Code extension and `npx feega`: design and CMS on your running app.\n- **Feega Studio** is a reduced editor and CMS for content editors at `oh.feega.app/studio`. It works through one script snippet on the site or the Chrome extension.\n- **Feega Cloud** is the editor in the cloud.\n\nOne account, one team with roles (admin, developer, content editor, viewer), and one GitHub connection that belongs to the team. Content editors and viewers are free and unlimited: only admins and developers take a seat.\n\n## Install\n\n<p>\n<img src=\"docs/readme/logos/editor-vs-code.svg\" height=\"22\" alt=\"VS Code\"> VS Code &nbsp; <img src=\"docs/readme/logos/editor-cursor.svg\" height=\"22\" alt=\"Cursor\"> Cursor &nbsp; <img src=\"doc",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Merge pull request #3253 from andreabuttarelli/dev",
+    "Fix locale cookie, SEO tab, top bar clipping (#3251)",
+    "Bring languages and formats to CMS mode (#3246)",
+    "Enforce developer-only SEO fields and map locale routes (#3250)",
+    "Edit Markdown collections in CMS and Studio (#3248)",
+    "Add a per-page SEO panel to the editor and Studio (#3244)",
+    "Add Variants and Motion sections to Properties (#3245)",
+    "Unify top bar control heights (#3243)",
+    "Redesign the language switcher as a menu pill (#3242)",
+    "Add a translations table to the editor (#3241)",
+    "Edit translations in the editor and Studio (#3240)",
+    "Match Studios cards to project cards (#3237)",
+    "Normalize site addresses and edit Studios (#3236)",
+    "Merge pull request #3229 from andreabuttarelli/dev",
+    "Add onboarding questions and team invites (#3234)"
+   ],
+   "recent_outside_issue_titles": [
+    "Add Simplified Chinese to the Orca plugin panel",
+    "Run the Orca plugin start command in Windows PowerShell",
+    "Linux AppImage does not start on Ubuntu 24.04+ (libfuse2 and Chromium sandbox)",
+    "Ship a .deb for Linux so Feega starts on Ubuntu 24.04"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A visual design editor, shipped as a VS Code extension, npx tool and desktop app, that lets you click elements in a running app and writes the edits back to source as Tailwind or CSS.\",\"problem_solved\":\"It lets designers and developers edit UI visually and get real code diffs instead of hand-translating design changes into Tailwind classes or CSS.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Development is relentless: commits on twelve active days after the first 48 hours and many releases since launch. Two outside people have filed issues and PRs, and all three outside PRs were merged. But one author makes every commit, the Show HN drew almost no attention, and star growth is slow.\",\"key_risks\":[\"Single author does all commits, so bus-factor risk is high\",\"Outside adoption is small: only two outside people so far, and no outside commit authors\",\"Weak launch (1 HN point, no comments), so organic discovery is unproven\",\"Product spans editor, Studio and Cloud, which hints at commercial or team-account ambitions beyond a pure open-source tool\"],\"durability_argument\":\"The project predates launch by about two months and ships constantly, with real platform bug reports (Linux, Windows, localization) showing genuine users. Durability depends on whether outside contributors and users grow beyond a handful.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4922,
+    "output_tokens": 467,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A visual design editor, shipped as a VS Code extension, npx tool and desktop app, that lets you click elements in a running app and writes the edits back to source as Tailwind or CSS.",
+  "problem_solved": "It lets designers and developers edit UI visually and get real code diffs instead of hand-translating design changes into Tailwind classes or CSS.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Development is relentless: commits on twelve active days after the first 48 hours and many releases since launch. Two outside people have filed issues and PRs, and all three outside PRs were merged. But one author makes every commit, the Show HN drew almost no attention, and star growth is slow.",
+  "key_risks": [
+   "Single author does all commits, so bus-factor risk is high",
+   "Outside adoption is small: only two outside people so far, and no outside commit authors",
+   "Weak launch (1 HN point, no comments), so organic discovery is unproven",
+   "Product spans editor, Studio and Cloud, which hints at commercial or team-account ambitions beyond a pure open-source tool"
+  ],
+  "durability_argument": "The project predates launch by about two months and ships constantly, with real platform bug reports (Linux, Windows, localization) showing genuine users. Durability depends on whether outside contributors and users grow beyond a handful.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "repo": "datadog-labs/ephyra",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:29:55+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "datadog-labs/ephyra",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 40,
+   "stars_total": 878,
+   "forks_total": 25,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 31.06,
+   "commits_before_launch": 80,
+   "commits_after_launch": 72,
+   "commits_after_first_48h": 52,
+   "active_days_after_launch": 9,
+   "active_days_after_first_48h": 7,
+   "commit_authors_after_launch": 5,
+   "outside_contributors_with_commits": 4,
+   "contributors_total": 5,
+   "top_contributor_share_percent": 81,
+   "outside_people": 8,
+   "outside_issues": 68,
+   "outside_pull_requests": 35,
+   "outside_pull_requests_merged": 4,
+   "maintainer_response_rate_percent": 22,
+   "median_maintainer_response_hours": 159,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 82,
+   "momentum_rank_percentile": 94,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Ephyra, a New Library for Agentic Property-Based Testing",
+   "repo_description": "A property-based testing library for the LLM era",
+   "readme_excerpt": "# ephyra\n\nEphyra is a new property-based testing library we are developing\nat Datadog Systems Research, designed from scratch for agentic property-based testing.\n\nBriefly, Ephyra brings autoresearch style hill-climbing optimizations together\nwith property-based testing; given a set of properties Ephyra first writes\na simple valid test case generator, measures the code coverage, optimizes\nthe generator to reach new regions of the code.\n\nThis process is similar to coverage-guided fuzzing (CGF) that favors inputs that\nincrease the coverage of the testing space. However whereas CGF is deductive, mutating\npromising inputs; Ephyra is inductive, it rewrites the generator with the hypothesis of\ndiscovering promising inputs.\n\nWe have run Ephyra through popular targets for testing research, finding 70+ bugs in SQLite,\n20 bugs in PostgreSQL, 25 bugs in Lean, several bugs in heavily fuzzing-guided developed systems\nsuch as FoundationDB and TigerBeetle. We present many more systems and bugs in the chart below.\n\nThe [Ephyra library](crates/ephyra/README.md) and [Ephyra command line](crates/ephyra-cli/README.md)\nhave their own respective documentation, mostly written in an information dense style targeting\ncoding agents. Almost all of the code in this repository is experimental and subject to change,\nplease let us know any issues you experience while using it.\n\n**Testing a project with an agent?** Give your coding agent this prompt; it\nstarts from [STARTUP.md](STARTUP.md):\n\n```text\nLet's test <my library> with ephyra\n(https://github.com/datadog-labs/ephyra). Read its README and\nSTARTUP.md first, then autonomously start writing and optimizing\nEphyra tests until we find any bugs; validate, triage, and notify me.\n```\n\n## Using\n\n```toml\n[dev-dependencies]\nephyra = \"0.0.1\"\n```\n\nWrite a property as a test:\n\n```rust\nuse ephyra::prelude::*;\n\n#[ephyra::test]\nfn sorting_keeps_every_element(mut v: Vec<i32>) -> bool {\n    let mut expected = v.clone();\n    expected.sort();\n    v.sort();\n    v == expected\n}\n```\n\n`cargo test` runs it. A failure prints the shrunk counterexample and a line\nthat reproduces it: `EPHYRA_REPLAY=<seed>:<iteration>` for a generated input,\nwhich reruns exactly that case while the generator is unchanged, or the seed\nof the search for one found by mutation. Failures are remembered in\n`.ephyra/regressions/`, those found by mutation with the mutations that made\nthem, so the next run tries them first.\nSettings such as the number of tests (`EPHYRA_TESTS`), the seed (`EPHYRA_SEED`) or a\ntime budget (`EPHYRA_BUDGET_MS`) can be changed from the environment without\ntouching the code.\n\nThe `ephyra` command runs suites into one artifact directory, checks the\ngenerators it finds in the source, and serves a local page for exploring the\nresults:\n\n```bash\ncargo install ephyra-cli\nephyra guide          # how to write generators\nephyra test           # run the suite; artifacts in .ephyra/\n```\n\nTo see a failure report and the targeted search from a checkout:\n\n```bash\ncargo run -p ephyra --example bst -- --bug\ncargo run -p ephyra --example sort_performance\n```\n\nNext: [the library's README](crates/ephyra/README.md) for generators,\nshrinkers and mutators, [API.md](API.md) for every generator, combinator and\nsetting, the [changelog](crates/ephyra/CHANGELOG.md) for what changed in each release, and\n[CONTRIBUTING.md](CONTRIBUTING.md) to work on ephyra itself.\n\n## Naming\n\nEphyra, the ancient Greek city now known as Corinth, is the home of Sisyphus, a man forever curs",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Merge pull request #155 from lupodevelop/check-imported-attributes",
+    "cli: recognize ephyra attributes imported with use in check",
+    "Merge pull request #152 from datadog-labs/every-report-is-true",
+    "report_contract: what a report says is true, of every report",
+    "runner: name the random phase in time budget reports (#65)",
+    "report: show warnings from passing tests (#82)",
+    "report: prevent hangs and miscounts in feature histograms (#78)",
+    "verify: make mutation checks reproducible for each input (#75)",
+    "Merge pull request #151 from datadog-labs/replay-every-driver",
+    "replay_contract: a saved failure is replayed, whatever drives the next run",
+    "runner: replay remembered inputs before searching (#68)",
+    "runner: remember failures found by mutation (#74)",
+    "runner: preserve map entries when replaying reordered hash collections (#73)",
+    "Merge pull request #150 from datadog-labs/settings-layers",
+    "config_contract: every setting uses the last layer that names it"
+   ],
+   "recent_outside_issue_titles": [
+    "Vec len empty range",
+    "cli: recognize ephyra attributes imported with use in check",
+    "[RFC] AFL++'s RedQueen / CMPCOV implementation into Ephyra",
+    "fix(report): distinguish discarded replays from passing inputs",
+    "docs: clarify replay and subprocess coverage",
+    "gens: keep f32() below 1.0 (#40)",
+    "regressions: only load entries stored under the property's name (#48)",
+    "sink: timestamp each observation test_case line",
+    "[bug]: `coverage/counters.rs`: the SAFETY comment says counters are incremented atomically, but LLVM's default counter u",
+    "[bug]: `ephyra visualize`: on Windows, `GET /grid/C:name.html` reads an `.html` file outside the coverage directory",
+    "[bug]: `ephyra-datadog`: `Datadog::max_packet(65_536)` loses most feature values (\"Message too long\")",
+    "[bug]: `ephyra-datadog`: a counterexample that prints as `\"a\\nb\"` reaches the agent with a real newline in place of `\\n`",
+    "[bug]: `ephyra visualize`: a grid page whose name contains `..` (property `sum 0..n`) is listed by `/api/state` and answ",
+    "[bug]: `ephyra visualize`: `POST /api/run` with `{\"name\":5}`, a misspelled key, `[]` or a bare string starts a run of al",
+    "[bug]: `ephyra visualize`: a non-UTF-8 line in a run's output drops every later line, and the run ends \"stopped by a sig"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Rust property-based testing library from Datadog Systems Research that uses LLM agents to iteratively rewrite test generators to maximize code coverage.\",\"problem_solved\":\"Helps developers and coding agents find bugs in software by automatically improving test input generators, extending property-based testing beyond random or mutation-based fuzzing.\",\"category\":\"developer tool\",\"verdict\":\"genuine\",\"rationale\":\"Development continued strongly after launch (72 commits, 5 authors, 7 active days after the first 48 hours), and 8 outside people filed 68 issues and 35 pull requests, 4 merged. Stars keep arriving at about 31 per day after the spike. Maintainer responsiveness is weak.\",\"key_risks\":[\"Low maintainer response rate (22%) and slow median response time (159 hours)\",\"One contributor wrote most of the commits (81%), so a small core team\",\"No releases and the README calls the code experimental, version 0.0.1\",\"Outside issues may be partly agent-generated bug reports, and the stars may partly reflect the Datadog brand\"],\"durability_argument\":\"Backed by a corporate research team with sustained commits and a real stream of outside bug reports and merged pull requests, interest should persist. Slow triage and experimental status could temper community growth.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4984,
+    "output_tokens": 455,
+    "stop_reason": "end_turn"
+   },
+   "problems": [
+    "these numbers are not in the dossier: 31. Quote exactly or use words"
+   ]
+  },
+  {
+   "response": "{\"what_it_is\":\"A Rust property-based testing library from Datadog Systems Research that uses LLM agents to iteratively rewrite test generators to maximize code coverage.\",\"problem_solved\":\"Helps developers and coding agents find bugs in software by automatically improving test input generators, extending property-based testing beyond random or mutation-based fuzzing.\",\"category\":\"developer tool\",\"verdict\":\"genuine\",\"rationale\":\"Development continued strongly after launch (72 commits, 5 authors, 7 active days after the first 48 hours), and 8 outside people filed 68 issues and 35 pull requests, 4 merged. Stars keep arriving daily at a steady pace after the spike. Maintainer responsiveness is weak.\",\"key_risks\":[\"Low maintainer response rate (22%) and slow median response time (159 hours)\",\"One contributor wrote most of the commits (81%), so a small core team\",\"No releases and the README calls the code experimental, version 0.0.1\",\"Outside issues may be partly agent-generated bug reports, and the stars may partly reflect the Datadog brand\"],\"durability_argument\":\"Backed by a corporate research team with sustained commits and a real stream of outside bug reports and merged pull requests, interest should persist. Slow triage and experimental status could temper community growth.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5480,
+    "output_tokens": 456,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "fixed_on_retry",
+ "result": {
+  "what_it_is": "A Rust property-based testing library from Datadog Systems Research that uses LLM agents to iteratively rewrite test generators to maximize code coverage.",
+  "problem_solved": "Helps developers and coding agents find bugs in software by automatically improving test input generators, extending property-based testing beyond random or mutation-based fuzzing.",
+  "category": "developer tool",
+  "verdict": "genuine",
+  "rationale": "Development continued strongly after launch (72 commits, 5 authors, 7 active days after the first 48 hours), and 8 outside people filed 68 issues and 35 pull requests, 4 merged. Stars keep arriving daily at a steady pace after the spike. Maintainer responsiveness is weak.",
+  "key_risks": [
+   "Low maintainer response rate (22%) and slow median response time (159 hours)",
+   "One contributor wrote most of the commits (81%), so a small core team",
+   "No releases and the README calls the code experimental, version 0.0.1",
+   "Outside issues may be partly agent-generated bug reports, and the stars may partly reflect the Datadog brand"
+  ],
+  "durability_argument": "Backed by a corporate research team with sustained commits and a real stream of outside bug reports and merged pull requests, interest should persist. Slow triage and experimental status could temper community growth.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

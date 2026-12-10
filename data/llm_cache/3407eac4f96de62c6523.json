@@ -1,0 +1,154 @@
+{
+ "repo": "oxydizer/rediwm",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:09+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "oxydizer/rediwm",
+  "signals": {
+   "days_since_launch": 11,
+   "hn_points": 66,
+   "hn_comments": 29,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 57,
+   "stars_total": 269,
+   "forks_total": 15,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 1.26,
+   "commits_before_launch": 1007,
+   "commits_after_launch": 248,
+   "commits_after_first_48h": 209,
+   "active_days_after_launch": 11,
+   "active_days_after_first_48h": 9,
+   "commit_authors_after_launch": 3,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 4,
+   "top_contributor_share_percent": 57,
+   "outside_people": 4,
+   "outside_issues": 4,
+   "outside_pull_requests": 1,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 80,
+   "median_maintainer_response_hours": 12,
+   "releases_total": 13,
+   "releases_after_launch": 1,
+   "momentum_score": 62,
+   "momentum_rank_percentile": 83,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+   "repo_description": "An independent Wayland desktop environment for Linux and FreeBSD.",
+   "readme_excerpt": "<a name=\"top\"></a>\n<div align=\"center\">\n  <img src=\"https://github.com/user-attachments/assets/0c8ab1b7-32f7-4f7a-b5d5-715cccc6d0b9\" alt=\"RediWM desktop environment\" width=\"100%\" />\n  <h3>A complete desktop. A lighter footprint.</h3>\n  <p>An independent Wayland desktop environment for Linux and FreeBSD.</p>\n  <a href=\"#installation\"><img src=\"https://img.shields.io/badge/TRY_REDIWM-ED233E?style=for-the-badge&amp;logo=linux&amp;logoColor=white\" alt=\"TRY REDIWM\" /></a>\n  <a href=\"https://rediwm.redios.org/\"><img src=\"https://img.shields.io/badge/BROWSER_DEMO-303640?style=for-the-badge\" alt=\"BROWSER DEMO\" /></a>\n  <a href=\"https://github.com/oxydizer/rediwm/discussions\"><img src=\"https://img.shields.io/badge/JOIN_THE_DISCUSSION-303640?style=for-the-badge&amp;logo=github&amp;logoColor=white\" alt=\"JOIN THE DISCUSSION\" /></a>\n  <br /><br />\n  <a href=\"https://github.com/oxydizer/rediwm/stargazers\"><img src=\"https://img.shields.io/github/stars/oxydizer/rediwm?style=flat-square&amp;logo=github&amp;color=ED233E\" alt=\"GitHub stars\" /></a>\n  <a href=\"#building-from-source\"><img src=\"https://img.shields.io/badge/Zig-0.17-F7A41D?style=flat-square&amp;logo=zig&amp;logoColor=white&amp;labelColor=0B0E12\" alt=\"Zig 0.17\" /></a>\n  <a href=\"#features\"><img src=\"https://img.shields.io/badge/Desktop-Wayland-ED233E?style=flat-square&amp;logo=wayland&amp;logoColor=white&amp;labelColor=0B0E12\" alt=\"Wayland\" /></a>\n  <a href=\"#installation\"><img src=\"https://img.shields.io/badge/Linux-Supported-303640?style=flat-square&amp;logo=linux&amp;logoColor=white&amp;labelColor=0B0E12\" alt=\"Linux\" /></a>\n  <a href=\"#freebsd\"><img src=\"https://img.shields.io/badge/FreeBSD-Supported-ED233E?style=flat-square&amp;logo=freebsd&amp;logoColor=white&amp;labelColor=0B0E12\" alt=\"FreeBSD\" /></a>\n  <a href=\"#architecture\"><img src=\"https://img.shields.io/badge/Rendering-OpenGL_ES%20%7C%20Vulkan-303640?style=flat-square&amp;labelColor=0B0E12\" alt=\"OpenGL ES and experimental Vulkan\" /></a>\n  <a href=\"https://gitlab.freedesktop.org/wlroots/wlroots\"><img src=\"https://img.shields.io/badge/wlroots-0.20-ED233E?style=flat-square&amp;labelColor=0B0E12\" alt=\"wlroots 0.20\" /></a>\n  <a href=\"#license\"><img src=\"https://img.shields.io/badge/License-MIT%20OR%20Apache--2.0-303640?style=flat-square&amp;labelColor=0B0E12\" alt=\"MIT or Apache 2.0\" /></a>\n  <br /><br />\n  <a href=\"#features\"><b>Features</b></a> &nbsp;·&nbsp;\n  <a href=\"#built-in-apps\"><b>Applications</b></a> &nbsp;·&nbsp;\n  <a href=\"#themes\"><b>Themes</b></a> &nbsp;·&nbsp;\n  <a href=\"#installation\"><b>Install</b></a> &nbsp;·&nbsp;\n  <a href=\"#architecture\"><b>Architecture</b></a> &nbsp;·&nbsp;\n  <a href=\"#keyboard-shortcuts\"><b>Shortcuts</b></a> &nbsp;·&nbsp;\n  <a href=\"#configuration\"><b>Configuration</b></a> &nbsp;·&nbsp;\n  <a href=\"#ipc\"><b>IPC</b></a> &nbsp;·&nbsp;\n  <a href=\"#documentation\"><b>Docs</b></a>\n</div>\n\n**RediWM** is an independent, open-source Wayland desktop environment built in Zig and C, with its own compositor, desktop shell, UI toolkit and suite of native applications.\n\nWe're challenging the perception that lightweight desktops need to look dated or offer fewer features. RediWM brings fluid animations, distinctive themes, responsive interfaces and a complete everyday desktop together with a focus on low CPU and memory usage.\n\nUse traditional floating windows, dynamic tiling, scrolling layouts or spatial navigation. Mix window management modes on the same monitor with Split Mode. The desktop adapts to how you work, ",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "What's your estimate of equivalent LOC if it were human coded? 30k? 10k?"
+    },
+    {
+     "by_submitter": false,
+     "text": "Does it support Vulkan?"
+    },
+    {
+     "by_submitter": false,
+     "text": "What's the library used for font rendering? Looks slightly broken in the screenshots, like antialiasing isn't working properly. Maybe the alpha is being blended with the wrong gamma?"
+    },
+    {
+     "by_submitter": false,
+     "text": "Feels a little strange to advertise here by the amount of lines of code it has in various languages?"
+    },
+    {
+     "by_submitter": false,
+     "text": "Snappy. Somehow reminds me of e16"
+    },
+    {
+     "by_submitter": false,
+     "text": "Looks very nice. I'm beyond happy with Plasma but I will definitely fire up a VM and try this out"
+    },
+    {
+     "by_submitter": false,
+     "text": "vibe coded in a month?"
+    },
+    {
+     "by_submitter": false,
+     "text": "I'm getting tired of this AI slop \"look what I didn't write!\""
+    },
+    {
+     "by_submitter": false,
+     "text": "I thought this said 300 lines. I’m somewhat less impressed now."
+    },
+    {
+     "by_submitter": false,
+     "text": "Looks great, and if it were a little tool like a differ, I'd be enthusiastic about trying it. But this is a windows manager, it's much more vital \"I have to live with it\", and for this I would prefer a horde of people have worked on it rather than Claude spewing it in 2 months. But the video demo, the website, the wiki, impressive work for mostly 1 person to have delivered."
+    },
+    {
+     "by_submitter": false,
+     "text": "Dupe: - https://news.ycombinator.com/item?id=50514317 - https://news.ycombinator.com/item?id=49960882 (both from the same user, neither tagged Show HN... then again, the rules say \"Show HN is for something you've made,\" and this project was generated by a LLM)"
+    },
+    {
+     "by_submitter": false,
+     "text": "NUMBERS IN BOXES!"
+    }
+   ],
+   "recent_commit_messages": [
+    "Xwayland: recover missed unmanaged surface map events (#249)",
+    "Use a toggle and magnetic brightness slider for HDR settings (#247)",
+    "chore: restore RediWM AGENTS.md, add Zig 0.17 rules and OpenCode config",
+    "chore: add OpenCode config and Zig 0.17 AGENTS.md guidelines",
+    "Merge branch 'master' of github-oxydizer:oxydizer/rediwm",
+    "Files: improve recursive search visibility and themed icons (#246)",
+    "Files: update recursive search results on filesystem changes (#245)",
+    "Add theme proximity glow to drive eject buttons (#244)",
+    "Fix video thumbnails for files larger than 1 GiB (#243)",
+    "Fix Files Drives card padding and sidebar proximity glow (#242)",
+    "Improve compositor responsiveness with real-time scheduling (#240)",
+    "Publish X11 windows that commit before they are associated.",
+    "Move selected desktop icons into a folder that is also selected.",
+    "Merge branch 'master' of github-oxydizer:oxydizer/rediwm",
+    "Use frosted glass for shared context menus (#237)"
+   ],
+   "recent_outside_issue_titles": [
+    "Bluetooth: recover from a radio soft block",
+    "Desktop Dragging .desktop files Icons and Folders into other Desktop Folders not working",
+    "Feature request: Support mapping touch input devices to specific monitors",
+    "Feature request: taskbar on left/right",
+    "Bug: natural scroll toggle not working"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An independent Wayland desktop environment in Zig and C, with its own compositor, shell, UI toolkit and native apps, targeting Linux and FreeBSD.\",\"problem_solved\":\"Offers a lightweight but modern-looking full desktop for users who find existing environments heavy or dated.\",\"category\":\"end-user application\",\"verdict\":\"mixed\",\"rationale\":\"Development continued well past the launch spike: many commits after the first 48 hours across nine active days, plus a release. Four outsiders filed issues and one opened a pull request, with quick maintainer replies. But no outside commits landed, the sole outside pull request is unmerged, and the project is largely one author using AI.\",\"key_risks\":[\"Largely AI-generated by one primary author; HN commenters questioned long-term maintainability for something users must live with\",\"No outside contributor has landed code and the one outside pull request is unmerged\",\"Launch star spike is unknown because star history is incomplete\",\"Desktop environments need sustained hardware and driver testing; a small team may struggle to scale\"],\"durability_argument\":\"Steady daily development, fast issue response and thirteen releases suggest the author will keep going near-term. Lasting adoption depends on attracting real users and contributors beyond a small core, which only early issue activity currently hints at.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 6102,
+    "output_tokens": 456,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An independent Wayland desktop environment in Zig and C, with its own compositor, shell, UI toolkit and native apps, targeting Linux and FreeBSD.",
+  "problem_solved": "Offers a lightweight but modern-looking full desktop for users who find existing environments heavy or dated.",
+  "category": "end-user application",
+  "verdict": "mixed",
+  "rationale": "Development continued well past the launch spike: many commits after the first 48 hours across nine active days, plus a release. Four outsiders filed issues and one opened a pull request, with quick maintainer replies. But no outside commits landed, the sole outside pull request is unmerged, and the project is largely one author using AI.",
+  "key_risks": [
+   "Largely AI-generated by one primary author; HN commenters questioned long-term maintainability for something users must live with",
+   "No outside contributor has landed code and the one outside pull request is unmerged",
+   "Launch star spike is unknown because star history is incomplete",
+   "Desktop environments need sustained hardware and driver testing; a small team may struggle to scale"
+  ],
+  "durability_argument": "Steady daily development, fast issue response and thirteen releases suggest the author will keep going near-term. Lasting adoption depends on attracting real users and contributors beyond a small core, which only early issue activity currently hints at.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

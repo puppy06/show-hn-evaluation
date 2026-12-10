@@ -1,0 +1,99 @@
+{
+ "repo": "HarsH-1877/Dev-Mem",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:18+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "HarsH-1877/Dev-Mem",
+  "signals": {
+   "days_since_launch": 14,
+   "hn_points": 8,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 2,
+   "repo_age_at_launch_days": 71,
+   "stars_total": 9,
+   "forks_total": 3,
+   "new_stars_since_launch": 8,
+   "new_stars_first_48h": 6,
+   "first_48h_share_of_new_stars_percent": 75,
+   "stars_per_day_after_first_48h": 0.17,
+   "commits_before_launch": 91,
+   "commits_after_launch": 42,
+   "commits_after_first_48h": 3,
+   "active_days_after_launch": 3,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 1,
+   "outside_issues": 0,
+   "outside_pull_requests": 1,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 0,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 34,
+   "momentum_rank_percentile": 57,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Dev-Mem – Local-first SQLite knowledge graph for AI coding agents",
+   "repo_description": "Local-first persistent memory for AI coding agents (Claude Code, Cursor, OpenCode). Remembers decisions, stops repeated mistakes, and syncs via Git.",
+   "readme_excerpt": "<div align=\"center\">\r\n\r\n<pre>\r\n██████╗ ███████╗██╗   ██╗    ███╗   ███╗███████╗███╗   ███╗\r\n██╔══██╗██╔════╝██║   ██║    ████╗ ████║██╔════╝████╗ ████║\r\n██║  ██║█████╗  ██║   ██║    ██╔████╔██║█████╗  ██╔████╔██║\r\n██║  ██║██╔══╝  ╚██╗ ██╔╝    ██║╚██╔╝██║██╔══╝  ██║╚██╔╝██║\r\n██████╔╝███████╗ ╚████╔╝     ██║ ╚═╝ ██║███████╗██║ ╚═╝ ██║\r\n╚═════╝ ╚══════╝  ╚═══╝      ╚═╝     ╚═╝╚══════╝╚═╝     ╚═╝\r\n</pre>\r\n\r\n**Persistent local knowledge store for AI coding agents**\r\n<p align=\"center\">\r\n  <i>Preserves development context and catches repeated mistakes across Claude Code, Cursor, Codex, OpenCode, and Antigravity.</i>\r\n</p>\r\n\r\n[![npm version](https://img.shields.io/npm/v/dev-memo?style=for-the-badge&logo=npm&logoColor=white&color=CB3837)](https://www.npmjs.com/package/dev-memo)\r\n[![License: MIT](https://img.shields.io/badge/License-MIT-1f6feb?style=for-the-badge&logo=open-source-initiative&logoColor=white)](https://opensource.org/licenses/MIT)\r\n[![Node.js](https://img.shields.io/badge/Node.js-22+-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org)\r\n\r\n\r\n</div>\r\n\r\n---\r\n\r\nDev-Mem gives your AI coding agents (**Claude Code, Codex, Cursor, OpenCode, Antigravity, and MCP tools**) a persistent, evidence-backed engineering memory that survives session restarts, agent switches, and parallel Git worktrees.\r\n\r\n- **Stop repeating solved investigations:** Relevant architectural decisions, constraints, and discoveries inject automatically at session start and prompt time via SQLite FTS5 + BM25 search.\r\n- **Catch regressions before editing broken paths:** Mid-session file guards warn when you touch files tied to past `FailedApproach` rollbacks — gated by topical similarity and deduplicated per session.\r\n- **Day-one memory with zero extra API keys:** `dev-memo init` wires hooks + MCP, seeds starter rules from Git reverts and `CLAUDE.md` / `AGENTS.md` / `GEMINI.md` / `.cursorrules` at `$0` cost, and extracts new session knowledge using your already-authenticated host CLI (`claude`, `codex`, `agy`) — or optional API keys / local Ollama.\r\n- **Human governance & Git team sync:** Review pending memories (`dev-memo review`), sync compact tombstoned state (`.dev-mem/shared.jsonl` + git-diffable `.dev-mem/MEMORY.md`), comment on GitHub PRs (`.github/actions/pr-context`), track ROI (`dev-memo stats`), and inspect the graph offline (`dev-memo view`).\r\n- **100% local & lightweight:** Zero background daemons, zero open network ports, `better-sqlite3` as the sole runtime dependency, and automatic secret/privacy redaction.\r\n\r\n---\r\n\r\n## Requirements\r\n\r\n- Node.js 22+\r\n- A project using **Claude Code**, **Codex**, **Cursor**, **OpenCode**, or **Antigravity** (or any MCP-compatible client)\r\n- An extraction backend — **no extra API key needed** if you already have one of these CLIs authenticated on your `PATH`:\r\n  - `claude` (Claude Code CLI)\r\n  - `codex` (Codex CLI)\r\n  - `agy` (Antigravity CLI)\r\n- Optional direct API key / local model fallback:\r\n  - `ANTHROPIC_API_KEY` (default: `claude-haiku-4-5`)\r\n  - `OPENAI_API_KEY` (default: `gpt-5-mini`)\r\n  - `GEMINI_API_KEY` or `GOOGLE_API_KEY` (default: `gemini-3.5-flash`)\r\n  - `DEV_MEM_LLM_BASE_URL` for Ollama, Groq, OpenRouter, LM Studio, or DeepSeek (no key required for Ollama)\r\n\r\n---\r\n\r\n## 30-Second Quick Start (`dev-memo init`)\r\n\r\n```bash\r\nnpm install -g dev-memo\r\ndev-memo init\r\n```\r\n\r\n`dev-memo init` sets up your repo in one command:\r\n1. Detects installed agents (or infers `claude-code` / `codex` / `anti",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "fix(windows): resolve 8.3 temp paths via realpathSync.native and increase multi-repo eval test timeout",
+    "ci: pass --ignore-scripts to npm ci to avoid spurious better-sqlite3 gyp rebuild",
+    "chore: release 1.1.1 packaging and npm docs polish",
+    "Merge Antigravity CLI (agy) support and v1.1.0 release",
+    "fix(antigravity): harden Windows agy spawn, path relativization, PreToolUse fail-open, and review cleanups",
+    "chore: release 1.1.0 with Antigravity CLI (agy) support",
+    "feat(cli): add antigravity adapter install, MCP config, doctor, and GEMINI.md bootstrap",
+    "feat(antigravity): add Antigravity CLI/IDE lifecycle adapter with camelCase hook support",
+    "feat(llm): replace deprecated gemini CLI backend with Antigravity agy CLI",
+    "docs(plan): add Antigravity CLI (agy) integration plan",
+    "Merge phase 6: v1.0.0 telemetry stats, static graph viewer, and GA launch",
+    "chore: release 1.0.0",
+    "feat(view): add zero-server static HTML graph explorer (dev-memo view)",
+    "feat(telemetry): add local ROI telemetry and dev-memo stats command",
+    "Merge phase 5: v0.9.0 worktree sharing, live inbox boost, and PR context action"
+   ],
+   "recent_outside_issue_titles": [
+    "feat(adapters): add Antigravity lifecycle hook adapter"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A local-first SQLite and Git-synced memory layer that gives AI coding agents like Claude Code, Cursor and Codex persistent project knowledge across sessions.\",\"problem_solved\":\"AI coding agents forget past decisions and repeat failed approaches; this stores and re-injects that context for developers using them.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Single author with many commits (42 after launch) but only 3 after the first 48 hours, on one active day. One outside pull request exists, unmerged and unanswered. Stars are few (8 new, 75% in the first 48 hours). Real engineering effort, but adoption is unproven.\",\"key_risks\":[\"Development fell off sharply after the first 48 hours, with one active day\",\"The only outside contributor's pull request is unmerged and has no maintainer response\",\"Tiny star count and no Hacker News discussion, so no evidence of real users\",\"Crowded space where host agents may ship native memory features\"],\"durability_argument\":\"The tool is substantial and addresses a real pain point, but with one maintainer, no releases after launch and almost no users, durability depends on the author continuing. Native agent memory features could also erode its niche.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5036,
+    "output_tokens": 432,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A local-first SQLite and Git-synced memory layer that gives AI coding agents like Claude Code, Cursor and Codex persistent project knowledge across sessions.",
+  "problem_solved": "AI coding agents forget past decisions and repeat failed approaches; this stores and re-injects that context for developers using them.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "Single author with many commits (42 after launch) but only 3 after the first 48 hours, on one active day. One outside pull request exists, unmerged and unanswered. Stars are few (8 new, 75% in the first 48 hours). Real engineering effort, but adoption is unproven.",
+  "key_risks": [
+   "Development fell off sharply after the first 48 hours, with one active day",
+   "The only outside contributor's pull request is unmerged and has no maintainer response",
+   "Tiny star count and no Hacker News discussion, so no evidence of real users",
+   "Crowded space where host agents may ship native memory features"
+  ],
+  "durability_argument": "The tool is substantial and addresses a real pain point, but with one maintainer, no releases after launch and almost no users, durability depends on the author continuing. Native agent memory features could also erode its niche.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

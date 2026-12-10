@@ -1,0 +1,104 @@
+{
+ "repo": "eigenorbit/eigenkit",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:03+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "eigenorbit/eigenkit",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 2,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 50,
+   "stars_total": 44,
+   "forks_total": 5,
+   "new_stars_since_launch": 7,
+   "new_stars_first_48h": 4,
+   "first_48h_share_of_new_stars_percent": 57,
+   "stars_per_day_after_first_48h": 0.23,
+   "commits_before_launch": 51,
+   "commits_after_launch": 16,
+   "commits_after_first_48h": 15,
+   "active_days_after_launch": 6,
+   "active_days_after_first_48h": 5,
+   "commit_authors_after_launch": 5,
+   "outside_contributors_with_commits": 3,
+   "contributors_total": 4,
+   "top_contributor_share_percent": 69,
+   "outside_people": 2,
+   "outside_issues": 1,
+   "outside_pull_requests": 5,
+   "outside_pull_requests_merged": 5,
+   "maintainer_response_rate_percent": 100,
+   "median_maintainer_response_hours": 1,
+   "releases_total": 10,
+   "releases_after_launch": 2,
+   "momentum_score": 67,
+   "momentum_rank_percentile": 86,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Eigenkit – write a quantum circuit once, run it on many back ends",
+   "repo_description": "Open-source Python library for quantum computing. Build quantum algorithms once, run them on simulators such as Qiskit Aer, PennyLane, CUDA-Q and Qulacs, and on IBM Quantum, IQM and Amazon Braket hardware.",
+   "readme_excerpt": "# eigenkit\n\n[![PyPI](https://img.shields.io/pypi/v/eigenkit)](https://pypi.org/project/eigenkit/)\n[![Python](https://img.shields.io/pypi/pyversions/eigenkit)](https://pypi.org/project/eigenkit/)\n[![CI](https://github.com/eigenorbit/eigenkit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/eigenorbit/eigenkit/actions/workflows/ci.yml)\n[![arXiv](https://img.shields.io/badge/arXiv-2611.02979-b31b1b.svg)](https://arxiv.org/abs/2611.02979)\n[![License](https://img.shields.io/badge/license-Apache--2.0-blue)](https://github.com/eigenorbit/eigenkit/blob/main/LICENSE)\n[![Docs](https://img.shields.io/badge/docs-docs.kit.eigenorbit.com-informational)](https://docs.kit.eigenorbit.com)\n[![Qiskit Ecosystem](https://qisk.it/e-df43ee68)](https://qisk.it/e)\n\n**Build quantum algorithms once. Run them anywhere.**\n\neigenkit is an open-source Python library for quantum computing by\n[EigenOrbit](https://eigenorbit.com). It separates the definition of a quantum\nalgorithm from the backend that executes it. A circuit is described once as\ndata: the gates, the qubits they act on, and parameters that are constants or\nreferences to trainable weights and data inputs. Each provider compiles that\ndescription into its own SDK's objects and runs it on a simulator or a quantum\nprocessor, so moving an algorithm to another backend means changing the\n`provider=` argument.\n\n## Why move between backends\n\nNo backend suits every workload, so it is often worth trying several.\n\nSimulators differ in what they are fast at. Which one finishes first depends on\nthe number of qubits, the structure of the circuit and how much entanglement it\nbuilds, the batch size, and whether the job evaluates a circuit once or trains\na model over many batches. They also differ in which gates and parameter\nexpressions they accept, and in whether they sample shots or run on a GPU.\n\nQuantum processors differ in qubit count, connectivity, native gates, coherence\nand error rates, as well as in price and queue times. A circuit whose\ninteractions match a device's coupling map needs fewer routing gates there, so\nthe better device can change from one circuit to the next.\n\neigenkit keeps the algorithm the same on all of them, so trying another backend\nmeans changing one argument.\n\n## What's in it\n\n- **One circuit, many backends.** Simulators: the built-in numpy simulator,\n  PennyLane, Qiskit, Qiskit Aer (statevector, density matrix and matrix product state), Qulacs,\n  qsim, TensorCircuit, CUDA-Q and Amazon Braket's simulators. Hardware: IBM\n  through Qiskit Runtime, IQM through IQM Resonance, and the QPUs on Amazon\n  Braket. Photonic circuits run on Quandela's Perceval.\n- **Gradients on every backend.** A provider's own differentiation is used\n  where it has one: the adjoint method on the built-in simulator, Qulacs and\n  TensorCircuit, and PennyLane's autodiff. The other simulators and the quantum\n  hardware get the library's parameter-shift rule through the same interface.\n  On hardware this is opt-in (`enable_gradients=True` in the device config),\n  since one backward pass runs at least two jobs per weight.\n- **Two ways to build a circuit.** Gate by gate with `CircuitBuilder`, or from\n  ready-made blocks: encodings, variational layers, data re-uploading. Both\n  produce the same circuit representation.\n- **Fits the classical stack.** A circuit is a numpy function or a PyTorch\n  `nn.Module`, and the ready-made models follow scikit-learn's `fit`/`predict`.\n- **Algorithms.** Machine learning: hy",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "perf(numpy): avoid the slow large product of Accelerate on big states (#104)",
+    "docs(reservoir): cite Mujal et al. and Franceschetto et al. (#103)",
+    "test(reservoir): skip the hosted-series test without reference data (#99)",
+    "feat(tensorcircuit): run every gate except AmplitudeEncoding (#98)",
+    "fix(benchmark): load joblib checkpoints only with trusted=True (#97)",
+    "ci(release): list the candidates' changes in a full release's notes (#94)",
+    "1.4.0",
+    "ci: pin actions to commit SHAs and scope the release token (#92)",
+    "feat(photonics): send a batch to Quandela Cloud as one job (#91)",
+    "chore(deps): bump amazon-braket-sdk, certifi, mkdocs-material and tensorcircuit-ng (#90)",
+    "feat(qsim): run ControlledQubitUnitary (#84)",
+    "1.4.0-rc.2",
+    "feat: name the provider and list alternatives for unsupported gates (#85)",
+    "ci(release): add first-time contributors and the compare link to the release notes (#82)",
+    "feat(reservoir): quantum reservoir computing with weak readout, device runs and channel diagnostics (#83)"
+   ],
+   "recent_outside_issue_titles": [
+    "docs(reservoir): cite Mujal et al. and Franceschetto et al.",
+    "test(reservoir): skip the hosted-series test without reference data",
+    "feat(tensorcircuit): run every gate except AmplitudeEncoding",
+    "TensorCircuit backend: run S, Sdg, PhaseShift, CRY, CPHASE, MCX, MCZ and ControlledQubitUnitary",
+    "feat: name the provider and list alternatives for unsupported gates",
+    "feat(qsim): run ControlledQubitUnitary"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Python library that describes quantum circuits once as data and compiles them to many simulators and quantum hardware providers, with gradients and ML algorithms on top.\",\"problem_solved\":\"Quantum developers avoid rewriting algorithms for each simulator or hardware SDK, so they can switch backends by changing one argument.\",\"category\":\"developer tool\",\"verdict\":\"genuine\",\"rationale\":\"Five outside pull requests were merged after launch, from two outside people, and three outside contributors landed commits. Development continued after the first 48 hours across five active days, with two new releases and a fast maintainer response. Star attention is tiny, but follow-through is real.\",\"key_risks\":[\"Very small star count and almost no HN engagement, so audience is niche and unproven\",\"Top contributor still wrote most commits, and outside contributions may be a few repeat people\",\"Several outside PR titles are feature or doc work that might come from collaborators tied to the project\",\"Broad backend coverage creates heavy maintenance burden as upstream SDKs change\"],\"durability_argument\":\"Steady releases, CI hygiene, docs, an arXiv paper and merged outside PRs suggest a maintained project with a real niche. Growth will likely be slow, but the library has a clear use case and active upkeep.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4730,
+    "output_tokens": 450,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Python library that describes quantum circuits once as data and compiles them to many simulators and quantum hardware providers, with gradients and ML algorithms on top.",
+  "problem_solved": "Quantum developers avoid rewriting algorithms for each simulator or hardware SDK, so they can switch backends by changing one argument.",
+  "category": "developer tool",
+  "verdict": "genuine",
+  "rationale": "Five outside pull requests were merged after launch, from two outside people, and three outside contributors landed commits. Development continued after the first 48 hours across five active days, with two new releases and a fast maintainer response. Star attention is tiny, but follow-through is real.",
+  "key_risks": [
+   "Very small star count and almost no HN engagement, so audience is niche and unproven",
+   "Top contributor still wrote most commits, and outside contributions may be a few repeat people",
+   "Several outside PR titles are feature or doc work that might come from collaborators tied to the project",
+   "Broad backend coverage creates heavy maintenance burden as upstream SDKs change"
+  ],
+  "durability_argument": "Steady releases, CI hygiene, docs, an arXiv paper and merged outside PRs suggest a maintained project with a real niche. Growth will likely be slow, but the library has a clear use case and active upkeep.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

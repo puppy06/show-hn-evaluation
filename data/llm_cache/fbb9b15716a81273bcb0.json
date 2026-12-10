@@ -1,0 +1,118 @@
+{
+ "repo": "maximhq/bifrost",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:29:48+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "maximhq/bifrost",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 615,
+   "stars_total": 10338,
+   "forks_total": 1744,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 2.29,
+   "commits_before_launch": 9439,
+   "commits_after_launch": 499,
+   "commits_after_first_48h": 349,
+   "active_days_after_launch": 15,
+   "active_days_after_first_48h": 14,
+   "commit_authors_after_launch": 39,
+   "outside_contributors_with_commits": 30,
+   "contributors_total": 239,
+   "top_contributor_share_percent": 40,
+   "outside_people": 89,
+   "outside_issues": 59,
+   "outside_pull_requests": 119,
+   "outside_pull_requests_merged": 15,
+   "maintainer_response_rate_percent": 8,
+   "median_maintainer_response_hours": 63,
+   "releases_total": 100,
+   "releases_after_launch": 53,
+   "momentum_score": 89,
+   "momentum_rank_percentile": 99,
+   "inflation_flags": [
+    "old_project_repost"
+   ],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown",
+    "issue list truncated; outside issue and pull request counts are a lower bound"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Bifrost hit 10k stars on GitHub",
+   "repo_description": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS.",
+   "readme_excerpt": "# Bifrost AI Gateway\n\n<a href=\"https://trendshift.io/repositories/14529?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-14529\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/14529\" alt=\"maximhq%2Fbifrost | Trendshift\" width=\"250\" height=\"55\"/></a>\n\n[![Discord badge](https://img.shields.io/badge/Discord-Join%20Community-5865F2?logo=discord&logoColor=white)](https://discord.gg/exN5KAydbU)\n[![codecov](https://codecov.io/gh/maximhq/bifrost/branch/main/graph/badge.svg)](https://codecov.io/gh/maximhq/bifrost)\n![Docker Pulls](https://img.shields.io/docker/pulls/maximhq/bifrost)\n[<img src=\"https://run.pstmn.io/button.svg\" alt=\"Run In Postman\" style=\"width: 95px; height: 21px;\">](https://app.getpostman.com/run-collection/31642484-2ba0e658-4dcd-49f4-845a-0c7ed745b916?action=collection%2Ffork&source=rip_markdown&collection-url=entityId%3D31642484-2ba0e658-4dcd-49f4-845a-0c7ed745b916%26entityType%3Dcollection%26workspaceId%3D63e853c8-9aec-477f-909c-7f02f543150e)\n[![Artifact Hub](https://img.shields.io/endpoint?url=https://artifacthub.io/badge/repository/bifrost)](https://artifacthub.io/packages/search?repo=bifrost)\n[![CodSpeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://app.codspeed.io/maximhq/bifrost?utm_source=badge)\n[![License](https://img.shields.io/github/license/maximhq/bifrost)](LICENSE)\n\n## The fastest way to build AI applications that never go down\n\nBifrost is a high-performance AI gateway that unifies access to 23+ providers (OpenAI, Anthropic, AWS Bedrock, Google Vertex, and more) through a single OpenAI-compatible API. Deploy in seconds with zero configuration and get automatic failover, load balancing, semantic caching, and enterprise-grade features.\n\n## Quick Start\n\n![Get started](./docs/media/getting-started.png)\n\n**Go from zero to production-ready AI gateway in under a minute.**\n\n**Step 1:** Start Bifrost Gateway\n\n```bash\n# Install and run locally\nnpx -y @maximhq/bifrost\n\n# Or use Docker\ndocker run -p 8080:8080 maximhq/bifrost\n```\n\nOr deploy to the cloud in one click. Railway, Render, DigitalOcean, Koyeb and Heroku host the gateway and PostgreSQL for you; AWS, GCP and Azure open Cloud Shell and deploy ECS + RDS, Cloud Run + Cloud SQL or Container Instances + Flexible Server into your account with Terraform; Fly.io runs one line from your terminal (see [deploy/](deploy/README.md)):\n\n[![Deploy on Railway](https://img.shields.io/badge/Deploy%20on-Railway-7B2FBE?style=for-the-badge&logo=railway&logoColor=white)](https://railway.com/new/template/blue-dark?utm_medium=integration&utm_source=button&utm_campaign=bifrost)\n[![Deploy to Render](https://img.shields.io/badge/Deploy%20to-Render-1A1A1A?style=for-the-badge&logo=render&logoColor=white)](https://render.com/deploy?repo=https://github.com/maximhq/bifrost)\n[![Deploy to DO](https://img.shields.io/badge/Deploy%20to-DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)](https://cloud.digitalocean.com/apps/new?repo=https://github.com/maximhq/bifrost/tree/main)\n[![Deploy to Koyeb](https://img.shields.io/badge/Deploy%20to-Koyeb-121212?style=for-the-badge&logo=koyeb&logoColor=white)](https://app.koyeb.com/deploy?type=docker&image=docker.io%2Fmaximhq%2Fbifrost%3Alatest&name=bifrost&service_type=web&instance_type=small&region=fra&ports=8080%3Bhttp%3B%2F&env[APP_HOST]=0.0.0.0&env[BIFROST_CONFIG_B64]=ewogICIkc2NoZW1hIjogImh0dHBzOi8vd3d3LmdldGJpZnJvc3QuYWkvc2NoZ",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "fix(cli): launch OpenCode 2.x with --standalone instead of --model (#11074)",
+    "fix: fixes nil pointer for custom provider without keys",
+    "feat(codemode): tell the model which code mode servers it can use, and add an MCP client description (#10228)",
+    "test(relay): restore the header filter inside the case that sets it (#10972)",
+    "feat(relay): caller headers follow the global header filter (#10923)",
+    "remaining test fixes",
+    "test fixes",
+    "chore: test fixes patch 2",
+    "migration and load test fixes",
+    "fix: helm and config test case failure fix",
+    "failing test fixes",
+    "skills url logging removed",
+    "fixes scorecards base branch",
+    "codeql fixes (#11048)",
+    "Merge branch 'main' into dev"
+   ],
+   "recent_outside_issue_titles": [
+    "core: FallbackAttempt keeps the fallback error's Go cause",
+    "fix(elevenlabs): read nested voice_settings on speech requests",
+    "fix(elevenlabs): read nested voice_settings on speech requests",
+    "fix(providers): read upstream response headers larger than 4 KB",
+    "[Bug]: Provider responses with headers over 4 KB fail with 502 \"small read buffer\" (no retry can succeed)",
+    "docs(guardrails): clarify cache-before-guardrail ordering, CEL identity variables, profile API shape, and embedding dime",
+    "[Bug]: Code mode (executeToolCode) does not recover from a dead MCP session (404) — client stays broken until manual rec",
+    "fix(passthrough): drop the caller's ?key= on Gemini and Vertex upstreams",
+    "[fix]: bedrock - report PartiallyCompleted batch jobs as completed",
+    "[Feature]:  Allow disabling the MCP connection checker for clients authenticated only by per-request header",
+    "[test]: Anthropic provider - pin thinking order around code-execution web tools on response and replay",
+    "docs(observability): add cetra to OTel platform integrations",
+    "[Feature Request]: First-class `stop_details` and `stop_sequence` support across Chat Completions & Provider Converters",
+    "docs(guardrails): add Wingback guardrail provider documentation",
+    "fix(jsonparser): keep the rest of a chat chunk when repairing its content"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An open-source Go AI gateway exposing one OpenAI-compatible API over many LLM providers, with failover, load balancing, semantic caching, virtual keys, budgets, and MCP support.\",\"problem_solved\":\"Gives teams one reliable, low-overhead entry point to many model providers, with routing, cost controls, and failover handled centrally.\",\"category\":\"infrastructure or library\",\"verdict\":\"genuine\",\"rationale\":\"Development continued strongly after launch: 499 commits across 39 authors, activity on 14 days after the first 48 hours, and 53 releases. Many outsiders (89 people, 119 pull requests, 15 merged) show real users and contributors. The Show HN got 1 point, so this is not hype-driven.\",\"key_risks\":[\"Old project reposted as a star-milestone announcement, so total stars were not earned by this launch\",\"Maintainer response rate is low and median response time is slow\",\"Backed by a commercial company, so open-source community drive may be partly vendor-led\",\"Star history does not reach back to launch, so the spike is unknown\"],\"durability_argument\":\"A mature gateway with a long commit history, frequent releases, and many external contributors fixing provider-specific bugs has self-sustaining development. The AI gateway space is crowded, but real usage shows in the incoming bug reports and patches.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5319,
+    "output_tokens": 471,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An open-source Go AI gateway exposing one OpenAI-compatible API over many LLM providers, with failover, load balancing, semantic caching, virtual keys, budgets, and MCP support.",
+  "problem_solved": "Gives teams one reliable, low-overhead entry point to many model providers, with routing, cost controls, and failover handled centrally.",
+  "category": "infrastructure or library",
+  "verdict": "genuine",
+  "rationale": "Development continued strongly after launch: 499 commits across 39 authors, activity on 14 days after the first 48 hours, and 53 releases. Many outsiders (89 people, 119 pull requests, 15 merged) show real users and contributors. The Show HN got 1 point, so this is not hype-driven.",
+  "key_risks": [
+   "Old project reposted as a star-milestone announcement, so total stars were not earned by this launch",
+   "Maintainer response rate is low and median response time is slow",
+   "Backed by a commercial company, so open-source community drive may be partly vendor-led",
+   "Star history does not reach back to launch, so the spike is unknown"
+  ],
+  "durability_argument": "A mature gateway with a long commit history, frequent releases, and many external contributors fixing provider-specific bugs has self-sustaining development. The AI gateway space is crowded, but real usage shows in the incoming bug reports and patches.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

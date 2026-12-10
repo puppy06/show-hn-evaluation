@@ -1,0 +1,104 @@
+{
+ "repo": "aciceri/omfp",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:21+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "aciceri/omfp",
+  "signals": {
+   "days_since_launch": 11,
+   "hn_points": 2,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 19,
+   "stars_total": 31,
+   "forks_total": 7,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 1.32,
+   "commits_before_launch": 410,
+   "commits_after_launch": 88,
+   "commits_after_first_48h": 78,
+   "active_days_after_launch": 10,
+   "active_days_after_first_48h": 9,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 7,
+   "top_contributor_share_percent": 98,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 21,
+   "releases_after_launch": 5,
+   "momentum_score": 50,
+   "momentum_rank_percentile": 78,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Omfp – Emacs philosophy in the age of agent orchestrators",
+   "repo_description": "A hackable workspace for coding agents, with persistent sessions, scheduled agent jobs and an agent-programmable UI",
+   "readme_excerpt": "<!-- markdownlint-disable MD033 MD034 MD041 -->\n<h1 align=\"right\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/brand/wordmark-dark.svg\">\n    <img alt=\"omfp\" src=\"docs/brand/wordmark-light.svg\" height=\"64\" align=\"left\">\n  </picture>\n  <sub>A workspace your agents can reshape.</sub>\n</h1>\n\n<sub>The f stands for fabulous, right?</sub>\n\nomfp is a local workspace with the [Pi coding agent](https://pi.dev) built in.\nRun several agents in parallel from the desktop app or a browser. The default\nview starts with a chat and an empty side panel that you or an agent can fill.\n\nFor a pull request review, ask an agent to bring the diff and checks into one\npanel and have a second agent look for missing tests. Add a button that sends\nonly the findings you select back to the coding agent. To use it on the next\nPR, ask the agent to save the panel and its actions as files in the workspace,\nloaded from `.omfp/init.ts`.\n\nomfp borrows an idea from Emacs: **change the tool from inside it, while it runs.**\n\n[Install](https://omfp.dev/docs/humans/install/) · [First run](https://omfp.dev/docs/humans/first-run/) · [Releases](https://github.com/aciceri/omfp/releases) · [Website](https://omfp.dev/)\n\n## Demo\n\nhttps://github.com/user-attachments/assets/8fe5c860-9d36-4773-9cf7-6439df66605b\n\n*One minute in omfp: an inbox as a deck of cards, a review room for a pull\nrequest and a video editor, each asked for in the chat.*\n\n## Example workspaces\n\nThese views run in omfp with staged data. They're examples of what you can\nbuild, not workflows that ship with the app.\n\n<img alt=\"A pull request review widget with grouped diffs, beside the agent's review\" src=\"ui/packages/site/public/carousel/03-pr-review.webp\">\n\n*The agent groups a pull request's diffs by topic and puts CI and review\nthreads in one tab, beside its review.*\n\n<img alt=\"omfp on a phone: a conversation with a card showing a rollout's progress and a reboot button\" src=\"docs/brand/screenshot-phone.webp\" width=\"320\">\n\n*On a phone: ask for rollout progress and get a card with controls in the chat.*\n\n[More screenshots](https://omfp.dev/#showcase)\n\n## How it works\n\n- **Kernel.** Close every window and the work keeps running. The local daemon's\n  kernel stores state and supervises workers for threads and workspaces. To\n  connect from another device, set up [private access](https://omfp.dev/docs/humans/security/).\n- **Pi SDK.** The daemon hosts a Pi session in a worker for each thread. It\n  doesn't launch the Pi CLI. omfp registers tools and hooks in those sessions,\n  so a workspace can expose an action both as an agent tool and as a button.\n- **Flavor.** The default flavor gives you a layout, React widgets and\n  keybindings. Keep them, change them one at a time, or replace the flavor.\n  Your workspace can define its own views, tools and scheduled jobs without\n  modifying or rebuilding omfp.\n\nEarly and changing fast. [Architecture](https://omfp.dev/docs/humans/architecture/) ·\n[Remote access](https://omfp.dev/docs/humans/security/) · [All docs](https://omfp.dev/docs/)\n\n---\n\n<sub>This README is for humans. The slop lives in\n[the docs](https://omfp.dev/docs/); anything else, ask your agent how omfp\nworks.\\*</sub>\n\n<sub>\\* OK, this one is AI-generated too, but at least I read it.</sub>\n",
+   "top_hn_comments": [
+    {
+     "by_submitter": true,
+     "text": "I love Emacs and the fact that it enables a feedback loop where you keep tweaking Emacs itself to improve your workflow while you are in the workflow. I wanted to achieve something similar when orchestrating agents. Over the last year almost all of my work has become giving instructions to agents, watching them operate, or asking them to explain things to me so I can make better-informed decisions. While models and agents keep improving, I think there is still a big gap to close, and that gap is"
+    }
+   ],
+   "recent_commit_messages": [
+    "fix(voice): carry Live conversation into the thread (#482)",
+    "feat(voice)!: keep Codex Live and retire experimental Claude voice (#478)",
+    "fix(auth): render sign-in notices on older browsers (#480)",
+    "build(pi): upgrade to Pi 1.9.0 (#479)",
+    "chore(voice): remove legacy Claude configuration fields (#476)",
+    "fix(voice): detect brief Claude barge-in sooner (#477)",
+    "chore(release): prepare v0.5.2 (#475)",
+    "feat(voice): add the Claude Dictate and Read Aloud router (#474)",
+    "fix(desktop): restore clipboard actions in the text context menu (#465)",
+    "fix(daemon): restore legacy session images in model requests (#464)",
+    "ci: require conventional pull request titles (#463)",
+    "Open browser apps from an offline startup cache (#467)",
+    "docs(agent): clarify when to use omfp_call (#466)",
+    "feat(ui): add composer attachment pickers and compact phone actions (#461)",
+    "refactor!: clean up repository layout and retire omp compatibility (#460)"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A local, hackable agent workspace built on the Pi coding agent, with persistent sessions, scheduled jobs, and a UI that agents can reshape at runtime.\",\"problem_solved\":\"Gives developers running multiple coding agents a customizable, persistent environment they can modify from inside, Emacs-style, instead of a fixed chat interface.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Development is relentless: 88 commits after launch across 10 active days, with 5 releases, all from one author (top contributor share 98%). But no outside issues, pull requests or contributors appeared, and the launch drew almost no HN attention. Steady solo work, no demonstrated external adoption yet.\",\"key_risks\":[\"No outside issues, pull requests or contributors after launch, so no evidence strangers use it\",\"Single maintainer drives nearly all commits; bus-factor and burnout risk at this pace\",\"Crowded, fast-moving agent tooling space; depends on the Pi agent and frequent upstream upgrades\",\"README says early and changing fast, with breaking changes in recent commits\"],\"durability_argument\":\"The author's sustained release cadence and a clear Emacs-inspired vision suggest it will keep evolving, and a steady trickle of stars continues. Lasting momentum depends on attracting outside users, which is not yet visible.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4657,
+    "output_tokens": 487,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A local, hackable agent workspace built on the Pi coding agent, with persistent sessions, scheduled jobs, and a UI that agents can reshape at runtime.",
+  "problem_solved": "Gives developers running multiple coding agents a customizable, persistent environment they can modify from inside, Emacs-style, instead of a fixed chat interface.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "Development is relentless: 88 commits after launch across 10 active days, with 5 releases, all from one author (top contributor share 98%). But no outside issues, pull requests or contributors appeared, and the launch drew almost no HN attention. Steady solo work, no demonstrated external adoption yet.",
+  "key_risks": [
+   "No outside issues, pull requests or contributors after launch, so no evidence strangers use it",
+   "Single maintainer drives nearly all commits; bus-factor and burnout risk at this pace",
+   "Crowded, fast-moving agent tooling space; depends on the Pi agent and frequent upstream upgrades",
+   "README says early and changing fast, with breaking changes in recent commits"
+  ],
+  "durability_argument": "The author's sustained release cadence and a clear Emacs-inspired vision suggest it will keep evolving, and a steady trickle of stars continues. Lasting momentum depends on attracting outside users, which is not yet visible.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

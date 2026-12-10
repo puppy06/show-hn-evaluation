@@ -1,0 +1,102 @@
+{
+ "repo": "fwilhe2/grind",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:31+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "fwilhe2/grind",
+  "signals": {
+   "days_since_launch": 14,
+   "hn_points": 5,
+   "hn_comments": 2,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 103,
+   "stars_total": 10,
+   "forks_total": 0,
+   "new_stars_since_launch": 8,
+   "new_stars_first_48h": 8,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 1405,
+   "commits_after_launch": 265,
+   "commits_after_first_48h": 223,
+   "active_days_after_launch": 11,
+   "active_days_after_first_48h": 10,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 11,
+   "releases_after_launch": 9,
+   "momentum_score": 31,
+   "momentum_rank_percentile": 49,
+   "inflation_flags": [],
+   "has_license": false,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Grind, my OpenDocument native office suite built in Rust",
+   "repo_description": "The office suite I wanted for ages. Native apps. OpenDocument native. Small binaries.",
+   "readme_excerpt": "# grind\n\ngrind is the office suite I dreamed of for years. Native ui on all platforms. Focused on the essential features. Full featured cli. [OpenDocument](https://www.oasis-open.org/tc-opendocument/) first.\n\n![](README.images/img-ffb038a616b9c601.png)\n\n![](README.images/img-2eba946faa5f8b47.png)\n\n# Why this project exists?\n\nI'm a software developer and a long-time Linux user. I love and appreciate the free and open source software ecosystem, and I've made an effort not to be trapped in non-free file formats for a long time.\n\nBut I've also gotten frustrated with the LibreOffice user experience. Don't get me wrong, the project has done so much for the free desktop, and it is great software that solves real problems. But the UX shows its age, and the community overall seems not to welcome change. I can never remember how to make Excel-like tables in Calc, and that is not my fault, this is a common operation that should be simple, but Calc makes it hard for some reason.\n\nI know, many people will close this repo once they discover it is 'slop'. I don't want to argue if AI agents can possibly be used in ethical ways, but this human written readme should tell you something: This is a passion project. I would not have the time and energy to do this in any different way, an office suite is just way too complex for that.\n\n# Project Status\n\nThis project has been in development for a few months now and the author is using it on a regular basis. I consider it quite mature at this point in time. I'd love to hear some feedback.\n\nDownload the [latest release from github](https://github.com/fwilhe2/grind/releases/latest).\n\n**Note**: grind is able to import [OOXML](https://en.wikipedia.org/wiki/Office_Open_XML) files, but it does not write them. This is not a technical limitation, this is a product decision because I don't want to support it. grind's mission is to promote open standards, being import OOXML files is a practical need because they are so common.\n\n# Approach\n\nThis project has clients for Linux, Windows, Mac, the Browser (using WebAssembly), a TUI and a CLI. It does purposefully not use any cross-platform toolkit, it exists as a proof of an idea: AI Agents enable a new way of building software, native for each platform. This was possible before but almost no one did it for economic reasons. Not enough benefit for the cost. With AI Agents, this calculation changes.\n\n## Human and AI Authorship\n\nThis readme is fully human written. Source code, docs in the `docs` directory and all other content are AI authored.\n\n# Novel Features\n\n## 1. View source\n\nIn spreadsheets, it is often not obvious which cells contain data and which contain code (formulas). Authors may decide to use styles to signal this, but that is not more than a convention. Grind has a plain-text projection of its OpenDocument format which make it simple to review and audit spreadsheets.\n\nHere is an example:\n\n```\ngrind spreadsheet\n\n// A spreadsheet written by hand — the starter `grind init --template sheet` writes.\n//\n// This file *is* the spreadsheet, in the form that lives in git: every cell is a line, so a\n// change is a line of diff. Open it in grind's window, or turn it into a file LibreOffice opens.\n\n// A name makes a formula say what it means. Names are the document's, so they sit outside\n// every sheet.\nname monthly \"[$Costs.$B$2:.$B$4]\"\n\nsheet Costs {\n    col 1 width=\"4cm\"\n\n    // `at` says where a grid of plain values starts; each `row` is one line of the sheet.\n    at A1 {\n",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "I'm interested in this type of project. from the readme, I like the angle, the \"taste\" if you will. Also good that the readme is human written and the AI disclosure is clear. (I'm not sure that is enough for me to install this on my machine... but I find this interesting... and may try it in a vm later.) We are going to see more and more of these types of projects - where someone is using AI, but they are putting some effort into it and spending a lot of tokens over a few months. It feels like w"
+    }
+   ],
+   "recent_commit_messages": [
+    "Mac: the header bands scroll with the zoomed grid",
+    "Rerun runs whose jobs got no hosted runner",
+    "Mac: the header bands zoom with the grid",
+    "Merge pull request #116 from fwilhe2/dependabot/github_actions/production-dependencies-fa070d1c92",
+    "Ctrl+A ends on the whole sheet",
+    "Ctrl+A grows the selection a block at a time until it holds everything",
+    "Ctrl+A selects the island around the cursor first, then the sheet",
+    "A sheet moves in every window",
+    "Mac: drag a sheet's row in the sidebar to move the sheet",
+    "Windows: drag a sheet tab to move the sheet",
+    "Browser: a tab let go on another moves its sheet",
+    "Terminal: :sheet-move puts the sheet at another place",
+    "GNOME: drag a sheet tab to move the sheet",
+    "Move a sheet among the others: App::move_sheet and grind sheet move",
+    "Count window.rs among the core's sources"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Rust, OpenDocument-native office suite with separate native clients for Linux, Windows, Mac, browser, terminal and CLI, mostly written by AI agents under one author.\",\"problem_solved\":\"Offers a simpler, modern, open-format alternative to LibreOffice for people frustrated by its UX, built as a proof that AI agents make per-platform native apps economical.\",\"category\":\"end-user application\",\"verdict\":\"mixed\",\"rationale\":\"One author keeps shipping: 223 commits after the first 48 hours across 10 active days, plus 9 releases since launch. But there are zero outside issues, pull requests or contributors, stars stopped arriving after the first 48 hours (all 8 came then), and the repo has no license.\",\"key_risks\":[\"No outside users, issues or pull requests two weeks after launch\",\"Single maintainer with AI-authored code; bus factor and long-term maintainability unproven\",\"No license, which blocks adoption and contribution\",\"Ambitious scope (full office suite across six platforms) against a very thin audience\"],\"durability_argument\":\"The author uses it daily and development is steady, so the project will likely keep moving. Without any outside users or a license, wider traction is unproven and may not materialise.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4357,
+    "output_tokens": 437,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Rust, OpenDocument-native office suite with separate native clients for Linux, Windows, Mac, browser, terminal and CLI, mostly written by AI agents under one author.",
+  "problem_solved": "Offers a simpler, modern, open-format alternative to LibreOffice for people frustrated by its UX, built as a proof that AI agents make per-platform native apps economical.",
+  "category": "end-user application",
+  "verdict": "mixed",
+  "rationale": "One author keeps shipping: 223 commits after the first 48 hours across 10 active days, plus 9 releases since launch. But there are zero outside issues, pull requests or contributors, stars stopped arriving after the first 48 hours (all 8 came then), and the repo has no license.",
+  "key_risks": [
+   "No outside users, issues or pull requests two weeks after launch",
+   "Single maintainer with AI-authored code; bus factor and long-term maintainability unproven",
+   "No license, which blocks adoption and contribution",
+   "Ambitious scope (full office suite across six platforms) against a very thin audience"
+  ],
+  "durability_argument": "The author uses it daily and development is steady, so the project will likely keep moving. Without any outside users or a license, wider traction is unproven and may not materialise.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

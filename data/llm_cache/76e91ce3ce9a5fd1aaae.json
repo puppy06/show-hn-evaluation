@@ -1,0 +1,106 @@
+{
+ "repo": "Gleaming0427/videotex-ui",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:37+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "Gleaming0427/videotex-ui",
+  "signals": {
+   "days_since_launch": 11,
+   "hn_points": 13,
+   "hn_comments": 2,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 2,
+   "stars_total": 17,
+   "forks_total": 0,
+   "new_stars_since_launch": 14,
+   "new_stars_first_48h": 9,
+   "first_48h_share_of_new_stars_percent": 64,
+   "stars_per_day_after_first_48h": 0.54,
+   "commits_before_launch": 26,
+   "commits_after_launch": 26,
+   "commits_after_first_48h": 22,
+   "active_days_after_launch": 4,
+   "active_days_after_first_48h": 3,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 3,
+   "releases_after_launch": 3,
+   "momentum_score": 30,
+   "momentum_rank_percentile": 48,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Videotex-UI – a React UI kit inspired by the French Minitel",
+   "repo_description": "React UI kit inspired by the Minitel and French Videotex: 40 × 25 grid, mosaic graphics, 8 colors, function keys",
+   "readme_excerpt": "# videotex-ui\n\n[![npm](https://img.shields.io/npm/v/videotex-ui)](https://www.npmjs.com/package/videotex-ui)\n[![CI](https://github.com/Gleaming0427/videotex-ui/actions/workflows/ci.yml/badge.svg)](https://github.com/Gleaming0427/videotex-ui/actions/workflows/ci.yml)\n[![License: MIT and OFL-1.1](https://img.shields.io/badge/license-MIT%20and%20OFL--1.1-blue)](#license)\n\nA React UI kit inspired by the French Minitel and Videotex: a 40 × 25 screen drawn at 1,200 baud, mosaic graphics, 8 colors, function keys.\n\n![A small web page switches to Videotex mode: the same React components are drawn on a 40 × 25 screen at 1,200 baud](docs/media/demo.gif)\n\n**[Try the demo](https://gleaming0427.github.io/videotex-ui/)**: a fictional Videotex service, a converter that turns your own picture into mosaic characters, the switch between web and Videotex modes, and every component on its own. Any address that does not exist, such as [/nowhere](https://gleaming0427.github.io/videotex-ui/nowhere), shows its [404 page](#example-a-404-page).\n\n**[Edit an example on StackBlitz](https://stackblitz.com/github/Gleaming0427/videotex-ui/tree/main/examples/vite)**: a small service with a menu, tables and function keys ([examples/vite](examples/vite)), in your browser, with nothing to install.\n\n**[Play Pylon Duel](https://gleaming0427.github.io/videotex-ui/play/pylon-duel/)**: a game against the computer, with sealed bids to power seven pylons, played with the function keys ([examples/pylon-duel](examples/pylon-duel), also [on StackBlitz](https://stackblitz.com/github/Gleaming0427/videotex-ui/tree/main/examples/pylon-duel)).\n\n**[Play Blockwright](https://gleaming0427.github.io/videotex-ui/play/blockwright/)**: a game where you forge mosaic characters to order, block by block, against the clock ([examples/blockwright](examples/blockwright), also [on StackBlitz](https://stackblitz.com/github/Gleaming0427/videotex-ui/tree/main/examples/blockwright)).\n\n## Features\n\n- **14 components**: `Screen`, `FunctionKeys`, `Title`, `BigText`, `StatusRow`, `KeyHint`, `Menu`, `InputField`, `TextArea`, `Table`, `ProgressBar`, `Frame`, `Divider` and `Mosaic`. Placed on a screen, they are drawn with its cells; anywhere else in a page, they keep the Videotex font and colors.\n- **A screen drawn like a Minitel 1B**: progressive display at 1,200 baud, mosaic characters, double sizes, blinking, zone attributes, 8 colors or 8 greys, an optional CRT effect. The values come from the Minitel 1B specifications: [docs/SPECS.md](docs/SPECS.md) gives the source of each one, or says when it is our choice.\n- **Accessible**: components stay real headings, lists, buttons, inputs and tables; screen readers read the text of the page; the interactive components work with a keyboard; `prefers-reduced-motion` turns off blinking, flicker and progressive display.\n- **Videotex UI**, the project's own pixel font, served with your site.\n- **Two renderers**, DOM or canvas, which draw the characters of the font dot for dot the same, and PNG export.\n- **Videotex streams**: read and write `.vdt` files. The demo pages read back the same in the MiEdit emulator ([details](docs/SPECS.md#checked-against-miedit)).\n- **Live services**: `useVideotexSocket` connects a screen to a Videotex service over a WebSocket; keys and text go back as a Minitel keyboard sends them.\n- **Minitel services written in React**: `videotex-ui/server` draws the same components on a server for a Minitel or an emulator, echoes what is typed in the inpu",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "The Tandy Radio Shack Color Computer grew out of a Videotex terminal design. Why you'd want the mighty Motorola 6809 CPU for that remains a mystery to me. https://en.wikipedia.org/wiki/TRS-80_Color_Computer"
+    },
+    {
+     "by_submitter": false,
+     "text": "Cool! I will try and make an RPG in it. Here's my first, naive pass: https://www.gavmor.com/minitel-rpg/"
+    }
+   ],
+   "recent_commit_messages": [
+    "Merge pull request #43 from Gleaming0427/claude/youthful-cerf-3ccn5k",
+    "Blockwright: six block buttons under the screen",
+    "Merge pull request #42 from Gleaming0427/claude/youthful-cerf-3ccn5k",
+    "Play the two games on the demo site",
+    "Merge pull request #41 from Gleaming0427/claude/youthful-cerf-3ccn5k-blockwright",
+    "Merge main (Pylon Duel) into the Blockwright branch",
+    "Merge pull request #40 from Gleaming0427/claude/youthful-cerf-3ccn5k",
+    "Pylon Duel: the rules resume a game even before its first bid",
+    "Blockwright: show cells to fix in red, pause the clock on Repeat, keep red for errors",
+    "Pylon Duel: Home, End and ? work from the digit fields too",
+    "Add Blockwright, a game of mosaic characters, in examples/blockwright",
+    "Add Pylon Duel, a game against the computer, in examples/pylon-duel",
+    "Merge pull request #39 from Gleaming0427/claude/eager-mendel-ae5i3k",
+    "Merge pull request #38 from Gleaming0427/claude/eager-mendel-ae5i3k",
+    "Merge pull request #37 from Gleaming0427/claude/eager-mendel-ae5i3k"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A React component library that renders UIs in the style of the French Minitel, with a 40x25 grid, mosaic graphics, a custom font, and Videotex stream support.\",\"problem_solved\":\"Gives developers a way to build retro Minitel-style interfaces and services in React, mainly for nostalgic, creative or demo projects.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Solo development continued after launch (22 commits after the first 48 hours, three releases), but there are no outside issues, pull requests or contributors. Stars came mostly in the first 48 hours, and total stars are few. Activity is real but adoption is unproven.\",\"key_risks\":[\"No outside users, issues or pull requests after launch\",\"Single author, so continuity depends on one person\",\"Niche retro audience limits organic growth\",\"Star growth after the first 48 hours is slow\"],\"durability_argument\":\"The author keeps shipping releases, examples and games, and the work is polished and documented. Because the niche is small and no one else has engaged yet, long-term interest depends on the author's continued effort.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4736,
+    "output_tokens": 390,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A React component library that renders UIs in the style of the French Minitel, with a 40x25 grid, mosaic graphics, a custom font, and Videotex stream support.",
+  "problem_solved": "Gives developers a way to build retro Minitel-style interfaces and services in React, mainly for nostalgic, creative or demo projects.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Solo development continued after launch (22 commits after the first 48 hours, three releases), but there are no outside issues, pull requests or contributors. Stars came mostly in the first 48 hours, and total stars are few. Activity is real but adoption is unproven.",
+  "key_risks": [
+   "No outside users, issues or pull requests after launch",
+   "Single author, so continuity depends on one person",
+   "Niche retro audience limits organic growth",
+   "Star growth after the first 48 hours is slow"
+  ],
+  "durability_argument": "The author keeps shipping releases, examples and games, and the work is polished and documented. Because the niche is small and no one else has engaged yet, long-term interest depends on the author's continued effort.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

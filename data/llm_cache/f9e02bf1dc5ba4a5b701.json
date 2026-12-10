@@ -1,0 +1,117 @@
+{
+ "repo": "axelixlabs/axelix",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:29:53+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "axelixlabs/axelix",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 2,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 482,
+   "stars_total": 205,
+   "forks_total": 32,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 0.71,
+   "commits_before_launch": 2248,
+   "commits_after_launch": 130,
+   "commits_after_first_48h": 115,
+   "active_days_after_launch": 13,
+   "active_days_after_first_48h": 11,
+   "commit_authors_after_launch": 9,
+   "outside_contributors_with_commits": 5,
+   "contributors_total": 24,
+   "top_contributor_share_percent": 51,
+   "outside_people": 6,
+   "outside_issues": 2,
+   "outside_pull_requests": 19,
+   "outside_pull_requests_merged": 6,
+   "maintainer_response_rate_percent": 38,
+   "median_maintainer_response_hours": 1,
+   "releases_total": 16,
+   "releases_after_launch": 2,
+   "momentum_score": 83,
+   "momentum_rank_percentile": 95,
+   "inflation_flags": [
+    "old_project_repost"
+   ],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Axelix – open-source platform to solve pains of Java Developers",
+   "repo_description": "The source code of Axelix - a Delta Force for your Spring Boot ecosystem ",
+   "readme_excerpt": "![Axelix Logo (Light)](docs/public/img/logo.svg#gh-light-mode-only)\n![Axelix Logo (Dark)](docs/public/img/logo-dark.svg#gh-dark-mode-only)\n\n[![License](https://img.shields.io/badge/License-LGPL_v3-blue.svg)](LICENSE)\n[![Nightly Heavy Tests](https://github.com/axelixlabs/axelix/actions/workflows/nightly.yaml/badge.svg)](https://github.com/axelixlabs/axelix/actions/workflows/nightly.yaml)\n[![Security Check](https://github.com/axelixlabs/axelix/actions/workflows/nightly-security-check.yaml/badge.svg)](https://github.com/axelixlabs/axelix/actions/workflows/nightly-security-check.yaml)\n[![Nightly Master E2E](https://github.com/axelixlabs/axelix/actions/workflows/nightly-master-e2e.yaml/badge.svg?branch=master)](https://github.com/axelixlabs/axelix/actions/workflows/nightly-master-e2e.yaml)\n\n**Axelix is the open-source, AI-native platform for developing and evolving Java Spring Boot microservice ecosystems.**\n\nBuilt for developers, by developers, Axelix helps teams understand running applications, diagnose problems,\nand manage change across their services. It is designed for both human engineers and AI agents:\nthe web UI and built-in Model Context Protocol (MCP) server make runtime analysis and debugging part\nof both human and agent workflows. Agents can inspect application state, investigate detected problems,\nand perform supported runtime actions directly through MCP, subject to configured permissions.\n\nAxelix helps you:\n\n- **Inspect and debug running applications.** Look inside beans, configuration, transactions, logs,\n  and other runtime state to understand what your services are doing.\n- **Detect common problems.** Find Spring Boot misconfigurations and anti-patterns that affect\n  performance, stability, and security.\n- **Assess dependency health.** Review library versions and maintenance status in individual services\n  and across the ecosystem.\n- **Track migrations.** See which Java and Spring Boot generations your services run as your ecosystem evolves.\n- **Monitor and control `@Scheduled` executions.** Inspect tasks, trigger runs, pause schedules,\n  and change cron expressions at runtime.\n\n## What Axelix does\n\nAxelix reads a running Spring Boot service and flags the concrete anti-patterns and misconfigurations\nthat pass locally but cost you performance, stability, or security in production. It works on a plain\nSpring Boot app, with no rewrite and no new framework: apply the fixes it points at and your memory \nfootprint, throughput, GC pauses, and startup time will drastically improve.\n\nAxelix analyses your app on every layer, from the JVM up through the framework and into the data layer:\n\n- **JVM & deployment pitfalls.** Project Leyden not adopted, Compact Object Headers not enabled on\n  Java 25, a Docker image that copies the fat jar instead of using Spring Boot layered images, GC\n  logging not configured etc.\n- **Enterprise anti-patterns.** Undetected N+1 queries, blocking network calls inside an active\n  transaction, in-memory pagination performed by Hibernate, eager fetch strategies left implicit etc.\n- **Configuration problems.** Open Session In View left enabled, virtual threads not adopted,\n  `spring.jpa.show-sql=true` in production, actuator endpoints exposed via a `*` wildcard.\n\n## Look inside a running application\nhttps://github.com/user-attachments/assets/81a884f0-a04e-4800-a683-5ed54f4ce8eb\n\nBeyond detection, Axelix lets you inspect the live state of a running Spring Boot application, which\nis what advanced runtime debuggi",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "GH-2137 Write a document for Quartz (#2187)",
+    "GH-2181 Document the Administration section: Upgrades, Users, Roles (#2182)",
+    "Post 1.4.0 release housekeeping",
+    "GH-2185: Update the Entities Map page in docs (#2186)",
+    "GH-2174: Document the applications table on the Spring Portfolio page (#2175)",
+    "GH-2177: Document the Java Portfolio dashboard (#2178)",
+    "Publish release image to Docker Hub",
+    "Publish release image to GHCR and update Helm repository index",
+    "Temporarily simplify release pipeline to create draft assets",
+    "Temporarily simplify release pipeline to create draft assets",
+    "Fix security check exclusions for Boot 3 playground demo key",
+    "Prepare for 1.4.0 release",
+    "Update Master Docker image packages",
+    "bugfix: Quartz UI history table",
+    "Ported payments into boot-3-mvn playground"
+   ],
+   "recent_outside_issue_titles": [
+    "GH-2093: Fixed metric tag values containing commas.",
+    "Fail the build when a @Nullable outlives the compatibility window.",
+    "GH-2144 Keep beans with unresolved types in the report",
+    "[BUG] Beans report fails when Spring cannot resolve a bean type",
+    "Fail the build when deprecated code outlives the compatibility window.",
+    "Skip application context properties in configprops reports",
+    "Extract instance self-registration handling into a service layer.",
+    "GH-2102: Migrate Axelix Master HTTP tests from TestRestTemplate to RestTestClient.",
+    "GH-2002: Removed jjwt and Nimbus from the build",
+    "GH-2002: Covered OIDC ID token validation with tests for accepted and rejected tokens",
+    "GH-2002: Replaced jjwt in OIDC ID token validation with an own implementation",
+    "GH-2002: Replaced Nimbus in JWK parsing with an own implementation",
+    "GH-2002: Covered JwtDecoder with tests for accepted and rejected tokens",
+    "GH-2002: Replaced jjwt in JWT verification with an own HMAC implementation",
+    "GH-2002: Introduced JwsParts and JwtClaims for parsing JWTs"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An open-source platform for inspecting, debugging and analyzing running Spring Boot microservices, with a web UI, anti-pattern detection, scheduled-task control and an MCP server for AI agents.\",\"problem_solved\":\"Gives Java/Spring Boot teams runtime visibility and automated detection of misconfigurations and anti-patterns across their service ecosystem, without rewriting apps.\",\"category\":\"developer tool\",\"verdict\":\"genuine\",\"rationale\":\"This is an old project reposted, so launch stars are unearned, but follow-through is strong: 130 commits after launch across 9 authors, activity on most days, 6 outside people, 19 outside pull requests with 6 merged, and 2 releases since launch.\",\"key_risks\":[\"Old project repost: total stars and the Show HN framing do not reflect launch-driven interest; HN reception was negligible (2 points, no comments)\",\"Maintainer response rate to outside items is only 38 percent, and many outside pull requests may come from a semi-affiliated contributor group\",\"Outside issues are few (2); real end-user adoption is less evidenced than contributor activity\",\"Star history gaps make the launch spike unknown\"],\"durability_argument\":\"A sustained development cadence, multiple authors, regular releases and CI pipelines suggest an organized project with ongoing investment, not a launch spike. Longevity depends on growing real users beyond the contributor circle.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4783,
+    "output_tokens": 501,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An open-source platform for inspecting, debugging and analyzing running Spring Boot microservices, with a web UI, anti-pattern detection, scheduled-task control and an MCP server for AI agents.",
+  "problem_solved": "Gives Java/Spring Boot teams runtime visibility and automated detection of misconfigurations and anti-patterns across their service ecosystem, without rewriting apps.",
+  "category": "developer tool",
+  "verdict": "genuine",
+  "rationale": "This is an old project reposted, so launch stars are unearned, but follow-through is strong: 130 commits after launch across 9 authors, activity on most days, 6 outside people, 19 outside pull requests with 6 merged, and 2 releases since launch.",
+  "key_risks": [
+   "Old project repost: total stars and the Show HN framing do not reflect launch-driven interest; HN reception was negligible (2 points, no comments)",
+   "Maintainer response rate to outside items is only 38 percent, and many outside pull requests may come from a semi-affiliated contributor group",
+   "Outside issues are few (2); real end-user adoption is less evidenced than contributor activity",
+   "Star history gaps make the launch spike unknown"
+  ],
+  "durability_argument": "A sustained development cadence, multiple authors, regular releases and CI pipelines suggest an organized project with ongoing investment, not a launch spike. Longevity depends on growing real users beyond the contributor circle.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

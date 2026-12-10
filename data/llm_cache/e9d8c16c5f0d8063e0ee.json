@@ -1,0 +1,129 @@
+{
+ "repo": "firstcontributions/first-contributions",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:24:31+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "firstcontributions/first-contributions",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 2,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 3717,
+   "stars_total": 57141,
+   "forks_total": 113931,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 10.92,
+   "commits_before_launch": 38509,
+   "commits_after_launch": 571,
+   "commits_after_first_48h": 466,
+   "active_days_after_launch": 10,
+   "active_days_after_first_48h": 8,
+   "commit_authors_after_launch": 358,
+   "outside_contributors_with_commits": 348,
+   "contributors_total": 300,
+   "top_contributor_share_percent": 83,
+   "outside_people": 456,
+   "outside_issues": 4,
+   "outside_pull_requests": 496,
+   "outside_pull_requests_merged": 128,
+   "maintainer_response_rate_percent": 26,
+   "median_maintainer_response_hours": 0,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 87,
+   "momentum_rank_percentile": 97,
+   "inflation_flags": [
+    "old_project_repost"
+   ],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown",
+    "issue list truncated; outside issue and pull request counts are a lower bound"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Hands on tutorial for open source contribution",
+   "repo_description": "🚀✨ Help beginners to contribute to open source projects",
+   "readme_excerpt": "[![Open Source Love](https://firstcontributions.github.io/open-source-badges/badges/open-source-v1/open-source.svg)](https://github.com/firstcontributions/open-source-badges)\n[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)\n[![Open Source Helpers](https://www.codetriage.com/roshanjossey/first-contributions/badges/users.svg)](https://www.codetriage.com/roshanjossey/first-contributions)\n\n#### _Read this in [other languages](docs/translations/Translations.md)._\n<kbd>[<img title=\"Shqip\" alt=\"Shqip\" src=\"https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/al.svg\" width=\"22\">](docs/translations/README.sq.md)</kbd>\n<kbd>[<img title=\"Armenian\" alt=\"Armenian\" src=\"https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/am.svg\" width=\"22\">](docs/translations/README.arm.md)</kbd>\n<kbd>[<img title=\"Uzbek\" alt=\"Uzbek language\" src=\"https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/uz.svg\" width=\"22\">](docs/translations/README.uz.md)</kbd>\n<kbd>[<img title=\"Azərbaycan dili\" alt=\"Azərbaycan dili\" src=\"https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/az.svg\" width=\"22\">](docs/translations/README.aze.md)</kbd>\n<kbd>[<img title=\"বাংলা\" alt=\"বাংলা\" src=\"https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/bd.svg\" width=\"22\">](docs/translations/README.bn.md)</kbd>\n<kbd>[<img title=\"Bulgarian\" alt=\"Bulgarian\" src=\"https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/bg.svg\" width=\"22\">](docs/translations/README.bg.md)</kbd>\n<kbd>[<img title=\"Português (Brasil)\" alt=\"Português (Brasil)\" src=\"https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/br.svg\" width=\"22\">](docs/translations/README.pt_br.md)</kbd>\n<kbd>[<img title=\"Català\" alt=\"Català\" src=\"https://firstcontributions.github.io/assets/Readme/catalan1.png\" width=\"22\">](docs/translations/README.ca.md)</kbd>\n<kbd>[<img title=\"中文 (Simplified)\" alt=\"中文 (Simplified)\" src=\"https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/cn.svg\" width=\"22\">](docs/translations/README.zh-cn.md)</kbd>\n<kbd>[<img title=\"Czech\" alt=\"Czech\" src=\"https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/cz.svg\" width=\"22\">](docs/translations/README.cs.md)</kbd>\n<kbd>[<img title=\"Deutsch\" alt=\"Deutsch\" src=\"https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/de.svg\" width=\"22\">](docs/translations/README.de.md)</kbd>\n<kbd>[<img title=\"Dansk\" alt=\"Dansk\" src=\"https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/dk.svg\" width=\"22\">](docs/translations/README.da.md)</kbd>\n<kbd>[<img title=\"المصرية\" alt=\"المصرية\" src=\"https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/eg.svg\" width=\"22\">](docs/translations/README.eg.md)</kbd>\n<kbd>[<img title=\"Dezéiriya\" alt=\"Dezéiriya\" src=\"https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/dz.svg\" width=\"22\">](docs/translations/README.dz.md)</kbd>\n<kbd>[<img title=\"Español de España\" alt=\"Español de España\" src=\"https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/es.svg\" width=\"22\">](docs/translations/README.es.md)</kbd>\n<kbd>[<img title=\"Française\" alt=\"Française\" src=\"https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/fr.svg\" width=\"22\">](docs/translations/README.fr.md)</kbd>\n<kbd>[<img title=\"Gaeilge\" alt=\"Gaeilge\" src=\"https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/ie.svg\" width=\"22\">](docs/translations/README.ga.md)</kbd>\n<kbd>[<img title=\"Galego\" alt=",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Merge branch 'Anasfrt-ajout-mon-nom'",
+    "Merge branch 'ajout-mon-nom' of github.com:Anasfrt/first-contributions into Anasfrt-ajout-mon-nom",
+    "Merge branch 'LouisMiraux-LouisMiraux'",
+    "Merge branch 'LouisMiraux' of github.com:LouisMiraux/first-contributions into LouisMiraux-LouisMiraux",
+    "Merge branch 'kunal-codez-your-new-branch-name'",
+    "Merge branch 'your-new-branch-name' of github.com:kunal-codez/first-contributions into kunal-codez-your-new-branch-name",
+    "Merge branch 'RayBen445-main'",
+    "Merge branch 'main' of github.com:RayBen445/first-contributions into RayBen445-main",
+    "Merge branch 'harsha298250-add-your-name'",
+    "Merge branch 'add-your-name' of github.com:harsha298250/first-contributions into harsha298250-add-your-name",
+    "Merge branch 'JuanQuijano-add-juan-quijano'",
+    "Merge branch 'add-juan-quijano' of github.com:JuanQuijano/first-contributions into JuanQuijano-add-juan-quijano",
+    "Merge branch 'TestBle-TestBle'",
+    "Merge branch 'TestBle' of github.com:TestBle/first-contributions into TestBle-TestBle",
+    "Merge branch 'umutckr0-main'"
+   ],
+   "recent_outside_issue_titles": [
+    "Add my name to contributors list",
+    "Add Ananya Kumari to Contributors list",
+    "Add Ananya to contributors",
+    "Add Antaricksh Dev to Contributors list",
+    "ADD Raghvendra to the Contributers.md file",
+    "Add limo1020 to contributors",
+    "Added Praneet Jena to the Contributors List",
+    "Add sneha to Contributors list",
+    "Update Contributors.md",
+    "Add Resego Mmolawa to Contributors list",
+    "Add Desree Madiba to contributors list",
+    "Add Kiran Naidoo to Contributors list",
+    "mohau manamela",
+    "Add Kutloano to Contributors List",
+    "Updated README and added name to Contributors list"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A long-running practice repository where beginners learn the fork, branch and pull request workflow by adding their own name to a contributors list.\",\"problem_solved\":\"Gives newcomers a safe, guided way to make a first open source contribution and learn the Git and GitHub workflow.\",\"category\":\"content or curated list\",\"verdict\":\"mixed\",\"rationale\":\"Outside activity is huge: hundreds of outside people and pull requests, with many merged, and development continues after the spike. But those pull requests are the tutorial exercise itself (adding names), not product usage. The repo is a repost of a project about 3,700 days old, so its star total was not earned by this launch.\",\"key_risks\":[\"Outside pull requests and issues are practice exercises (adding a name), not real product adoption\",\"Old project reposted, so total stars and forks reflect years of accumulation, not this launch\",\"Single Show HN post got almost no HN engagement (2 points, no comments)\",\"Maintainer response rate is low and no releases exist\"],\"durability_argument\":\"The repo has sustained steady beginner traffic for years and will likely keep doing so as a standard onboarding exercise. But that durability comes from its established role as a tutorial, not from this Show HN launch.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":true,\"disagreement_reason\":\"The score of 87 treats 456 outside people and hundreds of pull requests as strong adoption, but these are tutorial exercises on an old repost, so the follow-through is inflated by design and overstates real momentum.\"}",
+   "usage": {
+    "input_tokens": 5628,
+    "output_tokens": 499,
+    "stop_reason": "end_turn"
+   },
+   "problems": [
+    "these numbers are not in the dossier: 3,700. Quote exactly or use words"
+   ]
+  },
+  {
+   "response": "{\"what_it_is\":\"A long-running practice repository where beginners learn the fork, branch and pull request workflow by adding their own name to a contributors list.\",\"problem_solved\":\"Gives newcomers a safe, guided way to make a first open source contribution and learn the Git and GitHub workflow.\",\"category\":\"content or curated list\",\"verdict\":\"mixed\",\"rationale\":\"Outside activity is huge: 456 outside people and 496 outside pull requests, with 128 merged, and development continues after the spike. But those pull requests are the tutorial exercise itself (adding names), not product usage. The repo is an old project reposted, so its star total was not earned by this launch.\",\"key_risks\":[\"Outside pull requests and issues are practice exercises (adding a name), not real product adoption\",\"Old project reposted (flagged old_project_repost), so total stars and forks reflect years of accumulation, not this launch\",\"Single Show HN post got almost no HN engagement (2 points, no comments)\",\"Maintainer response rate is low (26 percent) and no releases exist\"],\"durability_argument\":\"The repo has sustained steady beginner traffic for years and will likely keep doing so as a standard onboarding exercise. But that durability comes from its established role as a tutorial, not from this Show HN launch.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":true,\"disagreement_reason\":\"The score of 87 treats hundreds of outside people and pull requests as strong adoption, but these are tutorial exercises on an old repost, so the follow-through is inflated by design and overstates real momentum.\"}",
+   "usage": {
+    "input_tokens": 6170,
+    "output_tokens": 509,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "fixed_on_retry",
+ "result": {
+  "what_it_is": "A long-running practice repository where beginners learn the fork, branch and pull request workflow by adding their own name to a contributors list.",
+  "problem_solved": "Gives newcomers a safe, guided way to make a first open source contribution and learn the Git and GitHub workflow.",
+  "category": "content or curated list",
+  "verdict": "mixed",
+  "rationale": "Outside activity is huge: 456 outside people and 496 outside pull requests, with 128 merged, and development continues after the spike. But those pull requests are the tutorial exercise itself (adding names), not product usage. The repo is an old project reposted, so its star total was not earned by this launch.",
+  "key_risks": [
+   "Outside pull requests and issues are practice exercises (adding a name), not real product adoption",
+   "Old project reposted (flagged old_project_repost), so total stars and forks reflect years of accumulation, not this launch",
+   "Single Show HN post got almost no HN engagement (2 points, no comments)",
+   "Maintainer response rate is low (26 percent) and no releases exist"
+  ],
+  "durability_argument": "The repo has sustained steady beginner traffic for years and will likely keep doing so as a standard onboarding exercise. But that durability comes from its established role as a tutorial, not from this Show HN launch.",
+  "llm_confidence": "high",
+  "disagrees_with_score": true,
+  "disagreement_reason": "The score of 87 treats hundreds of outside people and pull requests as strong adoption, but these are tutorial exercises on an old repost, so the follow-through is inflated by design and overstates real momentum."
+ }
+}

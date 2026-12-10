@@ -1,0 +1,110 @@
+{
+ "repo": "hatchet-dev/brickie",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:16+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "hatchet-dev/brickie",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 35,
+   "hn_comments": 13,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 88,
+   "stars_total": 148,
+   "forks_total": 6,
+   "new_stars_since_launch": 68,
+   "new_stars_first_48h": 53,
+   "first_48h_share_of_new_stars_percent": 78,
+   "stars_per_day_after_first_48h": 1.07,
+   "commits_before_launch": 67,
+   "commits_after_launch": 1,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 1,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 3,
+   "top_contributor_share_percent": 96,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 10,
+   "releases_after_launch": 0,
+   "momentum_score": 20,
+   "momentum_rank_percentile": 33,
+   "inflation_flags": [
+    "attention_without_adoption"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Brickie – Deploy sandboxes in your own AWS account",
+   "repo_description": "Run durable sandboxes in your own cloud / k8s cluster",
+   "readme_excerpt": "# Brickie: run durable sandboxes in your own cloud / k8s cluster\n\n[![release](https://img.shields.io/github/v/release/hatchet-dev/brickie?display_name=tag&sort=semver)](https://github.com/hatchet-dev/brickie/releases)\n[![go](https://img.shields.io/github/go-mod/go-version/hatchet-dev/brickie)](go.mod)\n[![e2e-docker](https://github.com/hatchet-dev/brickie/actions/workflows/e2e-docker.yaml/badge.svg?branch=main)](https://github.com/hatchet-dev/brickie/actions/workflows/e2e-docker.yaml)\n[![e2e-kind](https://github.com/hatchet-dev/brickie/actions/workflows/e2e-kind.yaml/badge.svg?branch=main)](https://github.com/hatchet-dev/brickie/actions/workflows/e2e-kind.yaml)\n[![FIPS 140-3](https://img.shields.io/badge/FIPS%20140--3-Go%20Cryptographic%20Module-2b6cb0)](docs/security.md)\n[![signed images](https://img.shields.io/badge/images-cosign%20signed%20%2B%20SBOM-2b6cb0)](docs/security.md#verifying-images)\n\nBrickie lets you run durable sandboxes in your own cloud / k8s cluster.\n\nBrickie sandboxes are built on top of [agent-sandbox](https://agent-sandbox.sigs.k8s.io/) with custom snapshot/restore implemented on top of object storage. They are designed to be called from [`@hatchet-dev/sandbox`](https://www.npmjs.com/package/@hatchet-dev/sandbox) and support the ability to take a [coordinated snapshot](https://hatchet.run/blog/agent-statefulness) of agent state. This means that every sandbox call is a retryable and observable [Hatchet](https://hatchet.run?utm_source=brickie-github&utm_medium=referral&utm_campaign=brickie-launch&utm_content=readme) task.\n\nEach sandbox session is a container with a shell and a workspace and runs in your Kubernetes cluster with flexible runtime support, including [Kata](https://katacontainers.io/), [gVisor](https://gvisor.dev/) and [AWS Nitro](https://docs.aws.amazon.com/eks/latest/userguide/isolated-sandbox.html). Every call that changes the workspace produces a snapshot, which can be used to fork a new sandbox or resume an existing session.\n\nHead over to the [quickstart](./docs/quickstart.md) guide to get up and running your own Brickie sandboxes with a local Hatchet instance.\n\n> Brickie is in beta. Flags, chart values and the wire contract may change before 1.0. See the [changelog](CHANGELOG.md).\n\n**Docs: [here](./docs/)**\n\n## Features\n\n- Hatchet-guaranteed safe retries: Hatchet's durable execution guarantees mean no wasted compute on retries of succesful sandbox operations.\n- Immutable and forkable snapshots: Every call that changes files in your sandbox workspace are saved and stored in object storage. They are immutable and forkable from other sandbox processes.\n- Fast starts: A warm pool of pods maintained by the provider means small cold start times for new sandbox pods.\n- Custom images: Any image with `sh` and `tar` can be used to run a sandbox.\n- mTLS for all sandboxes: The provider and each sandbox talk to each other over mutual TLS with strict guarantees around certificate issuance, rotation, and usage.\n- Resource limits: Each sandbox is backed by a pre-set network and resource limit to cap usage and to protect nodes from starvation.\n- Any object storage: Metadata and snapshots can be stored in any S3-compatible store as well as in GCS and Azure.\n- FIPS support: By default, the provider runs all of its workloads in FIPS 140-3 mode with signed and SBOM attested container images.\n- Extensible interface: Backed by drivers, the provider can be extended to support more backends apart from Docker and Kubernetes.\n\n",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "- what is the difference between e2b, daytona, modal, firecracker vm, docker and your sandbox - i want to run untrusted code inside ec2 submitted by users - what are my options?"
+    },
+    {
+     "by_submitter": false,
+     "text": "That sounds good! Should I think of this as the addition of state saving and the ability to retry actions to the agent-sandbox?"
+    },
+    {
+     "by_submitter": false,
+     "text": "this is a very interresting concept; the first time i am reading about snapshots and, in brickie's case, persistent filesystem snapshots - very cool."
+    },
+    {
+     "by_submitter": false,
+     "text": "is this useful to run ai agents in their own sandbox?"
+    },
+    {
+     "by_submitter": false,
+     "text": "Would love to get a read on how you are solving the Network security aspect of running sandboxes on the execution layer. Based on my experience so far, firecracker and gVisor could still leave your systems vulnerable and it takes a network engineer / SRE to set it up properly."
+    },
+    {
+     "by_submitter": false,
+     "text": "Very interesting!"
+    }
+   ],
+   "recent_commit_messages": [
+    "rewrite readme (#22)"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Go-based tool from the Hatchet team for running durable, snapshot-able container sandboxes on your own Kubernetes cluster or AWS account, built on the Kubernetes agent-sandbox project.\",\"problem_solved\":\"Gives teams running AI agents or untrusted code a self-hosted sandbox with forkable filesystem snapshots and retryable calls, instead of relying on hosted providers.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Stars were front-loaded: most new stars arrived in the first 48 hours, with only about one per day afterward. Development has effectively stopped since launch (one README rewrite, no active days after the spike) and no outsiders have filed issues or PRs. But there are ten releases, an established company backer, and substantial pre-launch work.\",\"key_risks\":[\"No outside issues, pull requests or commits after launch, so real adoption is unproven\",\"Development nearly stopped after launch, with only a README rewrite\",\"Closely tied to the author's own Hatchet platform, which limits independent use\",\"Marked beta, with APIs that may change before 1.0, in a crowded sandbox market\"],\"durability_argument\":\"A funded team with ten releases and a clear niche (self-hosted, snapshot-forkable sandboxes) could sustain it, but post-launch silence means there is no evidence yet of users beyond the Hatchet ecosystem. Durability depends on whether the team resumes shipping and attracts outside users.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4458,
+    "output_tokens": 527,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Go-based tool from the Hatchet team for running durable, snapshot-able container sandboxes on your own Kubernetes cluster or AWS account, built on the Kubernetes agent-sandbox project.",
+  "problem_solved": "Gives teams running AI agents or untrusted code a self-hosted sandbox with forkable filesystem snapshots and retryable calls, instead of relying on hosted providers.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "Stars were front-loaded: most new stars arrived in the first 48 hours, with only about one per day afterward. Development has effectively stopped since launch (one README rewrite, no active days after the spike) and no outsiders have filed issues or PRs. But there are ten releases, an established company backer, and substantial pre-launch work.",
+  "key_risks": [
+   "No outside issues, pull requests or commits after launch, so real adoption is unproven",
+   "Development nearly stopped after launch, with only a README rewrite",
+   "Closely tied to the author's own Hatchet platform, which limits independent use",
+   "Marked beta, with APIs that may change before 1.0, in a crowded sandbox market"
+  ],
+  "durability_argument": "A funded team with ten releases and a clear niche (self-hosted, snapshot-forkable sandboxes) could sustain it, but post-launch silence means there is no evidence yet of users beyond the Hatchet ecosystem. Durability depends on whether the team resumes shipping and attracts outside users.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

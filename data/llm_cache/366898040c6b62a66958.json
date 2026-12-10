@@ -1,0 +1,97 @@
+{
+ "repo": "lian84/memora",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:12+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "lian84/memora",
+  "signals": {
+   "days_since_launch": 14,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 7,
+   "stars_total": 11,
+   "forks_total": 2,
+   "new_stars_since_launch": 9,
+   "new_stars_first_48h": 4,
+   "first_48h_share_of_new_stars_percent": 44,
+   "stars_per_day_after_first_48h": 0.41,
+   "commits_before_launch": 103,
+   "commits_after_launch": 84,
+   "commits_after_first_48h": 62,
+   "active_days_after_launch": 12,
+   "active_days_after_first_48h": 10,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 11,
+   "releases_after_launch": 6,
+   "momentum_score": 47,
+   "momentum_rank_percentile": 75,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Memora – self-hosted, file-first personal AI assistant",
+   "repo_description": "Self-hosted, file-first personal AI assistant built on Pi. Local memory, projects, automations, MCP and encrypted backups.",
+   "readme_excerpt": "<div align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"apps/web/public/brand/memora-logo-dark.png\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"apps/web/public/brand/memora-logo-light.png\">\n    <img src=\"apps/web/public/brand/memora-logo-light.png\" alt=\"Memora\" width=\"360\">\n  </picture>\n</div>\n\n<h1 align=\"center\">Memora</h1>\n\n<p align=\"center\">\n  <strong>Self-hosted, file-first personal AI assistant built on Pi.</strong>\n</p>\n\n<p align=\"center\">\n  <a href=\"README.it.md\">Italiano</a> ·\n  <a href=\"docs/FEATURES.md\">Features</a> ·\n  <a href=\"docs/BACKUP.md\">Backup</a> ·\n  <a href=\"docs/UPDATES.md\">Updates</a> ·\n  <a href=\"docs/DECISIONS.md\">Decisions</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/lian84/memora/actions/workflows/ci.yml\"><img src=\"https://github.com/lian84/memora/actions/workflows/ci.yml/badge.svg\" alt=\"CI\"></a>\n  <img src=\"https://img.shields.io/badge/status-v0.5.0-blue\" alt=\"v0.5.0\">\n  <img src=\"https://img.shields.io/badge/node-24-5FA04E\" alt=\"Node.js 24\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-AGPL--3.0--only-blue.svg\" alt=\"License: AGPL-3.0-only\"></a>\n</p>\n\n<p align=\"center\">\n  Chat · Second Brain · Projects · Artifacts · Automations · Telegram · Web research\n</p>\n\n---\n\n> [!WARNING]\n> Memora **v0.5.0** is the current public release. The core is usable and tested;\n> P0/P1 operational validation is complete, but the local provider is\n> experimental and a full security review is still pending. Do not expose the\n> service to the public Internet without HTTPS, a reverse proxy and a review of\n> your configuration.\n\nMemora is a self-hosted personal assistant built on\n[Pi](https://github.com/earendil-works/pi). It brings persistent chats, a\nMarkdown-based Second Brain, human-reviewed memory, projects, artifacts, web\nresearch and scheduled automations into one interface.\n\nThe complete feature registry, with status and known limitations, is in\n[`docs/FEATURES.md`](docs/FEATURES.md). Architectural decisions are documented\nin [`docs/DECISIONS.md`](docs/DECISIONS.md).\n\n## Screenshots\n\n<p align=\"center\">\n  <a href=\"docs/assets/screenshots/chat-artifact.png\">\n    <img src=\"docs/assets/screenshots/chat-artifact.png\" alt=\"Memora chat answer with a generated Atlas launch brief artifact and preview\" width=\"100%\">\n  </a>\n</p>\n\n<p align=\"center\">\n  <sub>A real answer, generated artifact and live preview in the workspace.</sub>\n</p>\n\n<table>\n  <tr>\n    <td width=\"50%\" valign=\"top\">\n      <a href=\"docs/assets/screenshots/agents.png\"><img src=\"docs/assets/screenshots/agents.png\" alt=\"Memora agent profiles and skills editor\" width=\"100%\"></a>\n      <sub><strong>Agent profiles</strong><br>Custom prompts, skills, icons and colors.</sub>\n    </td>\n    <td width=\"50%\" valign=\"top\">\n      <a href=\"docs/assets/screenshots/project.png\"><img src=\"docs/assets/screenshots/project.png\" alt=\"Memora project settings with sources and MCP accounts\" width=\"100%\"></a>\n      <sub><strong>Projects</strong><br>Scoped prompt, sources, files and MCP accounts.</sub>\n    </td>\n  </tr>\n</table>\n\n<p align=\"center\">\n  <a href=\"docs/assets/screenshots/appearance.png\">\n    <img src=\"docs/assets/screenshots/appearance.png\" alt=\"Memora appearance settings\" width=\"72%\">\n  </a>\n</p>\n\n<p align=\"center\">\n  <sub><strong>Appearance</strong><br>Theme, density, text size and accessibility.</sub>\n</p>\n\n## Status\n\nv0.5.0: Memora Office is now part of the main release, with a Project Manager,\nspeci",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "chore: prepare v0.5.0 release",
+    "fix: patch transitive dependency advisories",
+    "feat: use remote provider catalogs",
+    "fix: infer pdf content format",
+    "fix: dedupe office artifacts and align document theme",
+    "docs: describe office ui polish",
+    "fix: polish office task ui",
+    "fix: release task runtimes and add pm choices",
+    "fix: make specialist chats read-only",
+    "fix: focus kanban and expose approvals",
+    "feat: apply shared document theme to renderers",
+    "feat: add layout specialist and preference planning",
+    "feat: share office request briefs and silence pm worker",
+    "fix: keep office sessions out of project sidebar",
+    "fix: hide office sessions and improve approvals"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A self-hosted, file-first personal AI assistant built on the Pi framework, with chat, a Markdown second brain, projects, automations and MCP support.\",\"problem_solved\":\"Gives individuals a private, self-hosted alternative to hosted AI assistants with persistent local memory, project scoping and scheduled automations.\",\"category\":\"end-user application\",\"verdict\":\"mixed\",\"rationale\":\"Development is strong and sustained: 84 commits after launch, activity on 12 days, 6 releases since launch. But there is a single author, no outside issues or pull requests, and only 11 total stars with 9 new. Real solo follow-through, no demonstrated adoption yet.\",\"key_risks\":[\"Single maintainer with no outside contributors or issue reporters, so bus factor is one\",\"No evidence of users beyond the author; Show HN got 1 point and no comments\",\"README admits security review is pending and local provider is experimental\",\"Crowded space of self-hosted AI assistants and dependence on the upstream Pi project\"],\"durability_argument\":\"The author ships steadily with frequent releases and documentation, so the project is unlikely to vanish quickly. Whether it grows depends on attracting users, which has not happened yet.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4919,
+    "output_tokens": 433,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A self-hosted, file-first personal AI assistant built on the Pi framework, with chat, a Markdown second brain, projects, automations and MCP support.",
+  "problem_solved": "Gives individuals a private, self-hosted alternative to hosted AI assistants with persistent local memory, project scoping and scheduled automations.",
+  "category": "end-user application",
+  "verdict": "mixed",
+  "rationale": "Development is strong and sustained: 84 commits after launch, activity on 12 days, 6 releases since launch. But there is a single author, no outside issues or pull requests, and only 11 total stars with 9 new. Real solo follow-through, no demonstrated adoption yet.",
+  "key_risks": [
+   "Single maintainer with no outside contributors or issue reporters, so bus factor is one",
+   "No evidence of users beyond the author; Show HN got 1 point and no comments",
+   "README admits security review is pending and local provider is experimental",
+   "Crowded space of self-hosted AI assistants and dependence on the upstream Pi project"
+  ],
+  "durability_argument": "The author ships steadily with frequent releases and documentation, so the project is unlikely to vanish quickly. Whether it grows depends on attracting users, which has not happened yet.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

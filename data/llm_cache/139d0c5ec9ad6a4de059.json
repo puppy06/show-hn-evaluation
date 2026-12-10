@@ -1,0 +1,135 @@
+{
+ "repo": "webbrain-one/webbrain",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:29:48+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "webbrain-one/webbrain",
+  "signals": {
+   "days_since_launch": 12,
+   "hn_points": 32,
+   "hn_comments": 13,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 236,
+   "stars_total": 1876,
+   "forks_total": 259,
+   "new_stars_since_launch": 116,
+   "new_stars_first_48h": 46,
+   "first_48h_share_of_new_stars_percent": 40,
+   "stars_per_day_after_first_48h": 7.3,
+   "commits_before_launch": 8224,
+   "commits_after_launch": 117,
+   "commits_after_first_48h": 110,
+   "active_days_after_launch": 10,
+   "active_days_after_first_48h": 9,
+   "commit_authors_after_launch": 10,
+   "outside_contributors_with_commits": 5,
+   "contributors_total": 53,
+   "top_contributor_share_percent": 90,
+   "outside_people": 7,
+   "outside_issues": 2,
+   "outside_pull_requests": 6,
+   "outside_pull_requests_merged": 6,
+   "maintainer_response_rate_percent": 88,
+   "median_maintainer_response_hours": 13,
+   "releases_total": 100,
+   "releases_after_launch": 1,
+   "momentum_score": 84,
+   "momentum_rank_percentile": 95,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+   "repo_description": "Open-source AI browser agent for Chrome and Firefox (monorepo) 🧠 ",
+   "readme_excerpt": "<p align=\"center\">\n  <img src=\"assets/logo-mark.png\" alt=\"WebBrain logo\" width=\"92\">\n</p>\n\n<h1 align=\"center\">WebBrain</h1>\n\n<p align=\"center\">\n  Open-source AI browser agent for chatting with pages, automating tasks, and running multi-step workflows with your choice of LLM.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://chromewebstore.google.com/detail/webbrain/ljhijonmfahplgbbacgcfnaihbjljhhb\"><img src=\"https://img.shields.io/badge/Chrome-Install-4285F4?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white\" alt=\"Install WebBrain from the Chrome Web Store\"></a>\n  <a href=\"https://addons.mozilla.org/firefox/addon/webbrain/\"><img src=\"https://img.shields.io/badge/Firefox-Install-FF7139?style=for-the-badge&amp;logo=firefoxbrowser&amp;logoColor=white\" alt=\"Install WebBrain from Firefox Browser Add-ons\"></a>\n  <a href=\"https://microsoftedge.microsoft.com/addons/detail/dfbioajafcijomhljabppcelecgdgfeo\"><img src=\"https://img.shields.io/badge/Edge-Install-0A84FF?style=for-the-badge&amp;logo=microsoftedge&amp;logoColor=white\" alt=\"Install WebBrain from Microsoft Edge Add-ons\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"README.md\">English</a> ·\n  <a href=\"README.hi.md\">हिन्दी</a> ·\n  <a href=\"README.zh-CN.md\">中文</a> ·\n  <a href=\"README.fr.md\">Français</a> ·\n  <a href=\"README.ja.md\">日本語</a> ·\n  <a href=\"README.tr.md\">Türkçe</a> ·\n  <a href=\"docs/\">Docs</a> ·\n  <a href=\"https://webbrain.one\">Website</a> ·\n  <a href=\"https://discord.gg/cgC325ssfw\">Discord</a> ·\n  <a href=\"LICENSE\">GPL-3.0-or-later</a>\n</p>\n\n![WebBrain reading a page, filling in a form, and fetching a file](assets/webbrain-demo.gif)\n\nWebBrain is a web browser extension that puts an AI agent in a side panel next to\nyour tabs. Ask it about the page you're on, or hand it a task and let it click,\ntype, and navigate its way through. It runs on the model you choose — a local\nllama.cpp or Ollama server, a frontier cloud API, or the managed default that\nneeds no setup at all.\n\n## Install\n\nInstall from the [Chrome Web Store](https://chromewebstore.google.com/detail/webbrain/ljhijonmfahplgbbacgcfnaihbjljhhb),\n[Firefox Add-ons](https://addons.mozilla.org/firefox/addon/webbrain/), or\n[Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/dfbioajafcijomhljabppcelecgdgfeo).\n\n<details>\n<summary><b>Or load it from source</b></summary>\n\n```bash\ngit clone --filter=blob:none https://github.com/webbrain-one/webbrain.git\n```\n\n**Chrome** — open `chrome://extensions/`, enable **Developer mode** (top\nright), click **Load unpacked**, and select the `webbrain/src/chrome` folder.\nFor an isolated copy that won't pick up stray working-tree files, run\n`npm run build:chrome` first and load `webbrain/build/chrome` instead.\n\n**Firefox** — open `about:debugging#/runtime/this-firefox`, click **Load\nTemporary Add-on**, and select `src/firefox/manifest.json` (or\n`build/firefox/manifest.json` after `npm run build:firefox`). Temporary add-ons\nare removed when Firefox restarts; permanent installation requires signing via\n[addons.mozilla.org](https://addons.mozilla.org).\n\n</details>\n\n## Use it\n\nClick the WebBrain icon to open the side panel, then type something like:\n\n- \"Summarize this page\"\n- \"Find all links about pricing\"\n- \"Fill in the search box with 'AI agents' and click Search\"\n- \"Navigate to github.com and find trending repositories\"\n\nThree modes control what the agent is allowed to do:\n\n| Mode    | What it can do                                                         |\n| ------- | ---------------------",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "that's cool, so it's like claude for chrome but it's working with ollama?"
+    },
+    {
+     "by_submitter": false,
+     "text": "Does it work with ablated models in the cloud? abliteration.ai for example?"
+    },
+    {
+     "by_submitter": false,
+     "text": "F* Anthropic! That's what I've been looking for :D"
+    },
+    {
+     "by_submitter": false,
+     "text": "I saw this on WebBrain's Discord channel and wanted to show my support. Great little extension really! Found WebBrain through Mozilla's Spotlight blog. While I use it mainly with my uncensored local models via vllm, I still support the organization with WebBrain Compass subscription which I never get to use actually. Thankful. Good to have this alternative against Claude for Chrome. Plus, it works with Firefox too."
+    },
+    {
+     "by_submitter": false,
+     "text": "big fan of ollama here! thank you! can we launch this from ollama command line?"
+    },
+    {
+     "by_submitter": false,
+     "text": "jaja ya lo estoy usando"
+    },
+    {
+     "by_submitter": false,
+     "text": "1800 stars already!"
+    }
+   ],
+   "recent_commit_messages": [
+    "Merge pull request #3450 from esokullu/main",
+    "Merge pull request #709 from esokullu/feat/forsafari",
+    "Run the WebKit smoke on macos-15, the image its stated requirements name",
+    "Warn on cleartext consent origins and skip staged-deleted files in the Safari build",
+    "Gate OAuth token exchanges at their own origins in the consent transport",
+    "Merge pull request #3449 from ThomShark/feat/nodecode-private-vision-pricing",
+    "fix: migrate untouched Nodecode vision flag",
+    "docs: add the Nodecode card changelog entry",
+    "Merge pull request #3448 from HashimSyedUBC/add-straitly-provider",
+    "feat(providers): add Nodecode to Private category, enable vision and pricing",
+    "fix: address Straitly provider review findings",
+    "feat(providers): add Straitly",
+    "Merge pull request #3447 from esokullu/main",
+    "Add the WebBrain ambassadors page",
+    "49.4.2"
+   ],
+   "recent_outside_issue_titles": [
+    "feat(providers): add Nodecode to Private category, enable vision and pricing",
+    "feat(providers): add Straitly",
+    "feat(providers): add Impact Relay",
+    "Generative media proposal: optional Giky REST video provider",
+    "feat(media): add Atlas Cloud as a generative media provider",
+    "feat(providers): add Morse to the Private and Uncensored categories",
+    "Mark prompt cache breakpoints on Anthropic, Vertex and Bedrock Claude requests",
+    "Anthropic, Vertex and Bedrock requests carry no cache mark, so the agent loop re-reads the whole prompt every step"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An open-source Chrome, Firefox and Edge extension that puts an AI agent in a side panel to chat with pages and automate browsing, using local or cloud LLMs.\",\"problem_solved\":\"Gives people a browser agent they can run on their own local or chosen models instead of a single closed vendor's assistant.\",\"category\":\"end-user application\",\"verdict\":\"genuine\",\"rationale\":\"Seven outside people filed issues or pull requests, and all six outside pull requests were merged, with a high maintainer response rate. Development continued after the spike on nine active days after the first 48 hours, with five outside contributors committing. The project is also listed on three browser stores.\",\"key_risks\":[\"Roughly nine tenths of commits come from one top contributor, so it depends heavily on a core maintainer\",\"Outside pull requests are mostly small provider additions, which may be partly encouraged integrations rather than deep product usage\",\"Crowded browser-agent space with large vendors offering competing built-in assistants\",\"Some HN comments read as enthusiastic or promotional, so social proof there is weak evidence\"],\"durability_argument\":\"This is an established project, listed on three browser stores, with steady commits and merged outside contributions, so interest does not hinge on the launch. Stars keep arriving at a steady pace after the first two days.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5480,
+    "output_tokens": 459,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An open-source Chrome, Firefox and Edge extension that puts an AI agent in a side panel to chat with pages and automate browsing, using local or cloud LLMs.",
+  "problem_solved": "Gives people a browser agent they can run on their own local or chosen models instead of a single closed vendor's assistant.",
+  "category": "end-user application",
+  "verdict": "genuine",
+  "rationale": "Seven outside people filed issues or pull requests, and all six outside pull requests were merged, with a high maintainer response rate. Development continued after the spike on nine active days after the first 48 hours, with five outside contributors committing. The project is also listed on three browser stores.",
+  "key_risks": [
+   "Roughly nine tenths of commits come from one top contributor, so it depends heavily on a core maintainer",
+   "Outside pull requests are mostly small provider additions, which may be partly encouraged integrations rather than deep product usage",
+   "Crowded browser-agent space with large vendors offering competing built-in assistants",
+   "Some HN comments read as enthusiastic or promotional, so social proof there is weak evidence"
+  ],
+  "durability_argument": "This is an established project, listed on three browser stores, with steady commits and merged outside contributions, so interest does not hinge on the launch. Stars keep arriving at a steady pace after the first two days.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

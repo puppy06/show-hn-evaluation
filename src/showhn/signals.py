@@ -135,26 +135,32 @@ def contributor_signals(commits: list[dict], contributors: list[dict], owner: st
     }
 
 
-def issue_signals(issues: list[dict], comments: list[dict], team: set[str],
-                  post: datetime, snapshot: datetime) -> dict:
-    """Issues and PRs opened after T by people outside the team, and whether maintainers answered."""
+def user_login(x: dict) -> str:
+    return ((x.get("user") or {}).get("login") or "").lower()
 
-    def login(x: dict) -> str:
-        return ((x.get("user") or {}).get("login") or "").lower()
 
-    def is_maintainer(x: dict) -> bool:
-        return x.get("author_association") in MAINTAINER_ASSOCIATIONS or login(x) in team
+def is_maintainer(x: dict, team: set[str]) -> bool:
+    return x.get("author_association") in MAINTAINER_ASSOCIATIONS or user_login(x) in team
 
-    outside = [
+
+def outside_items(issues: list[dict], team: set[str], post: datetime, snapshot: datetime) -> list[dict]:
+    """Issues and PRs opened after T by people outside the team (no maintainers, no bots)."""
+    return [
         i for i in issues
         if post <= parse_ts(i["created_at"]) <= snapshot
-        and not is_maintainer(i)
-        and not is_bot(login(i))
+        and not is_maintainer(i, team)
+        and not is_bot(user_login(i))
         and (i.get("user") or {}).get("type") != "Bot"
     ]
+
+
+def issue_signals(issues: list[dict], comments: list[dict], team: set[str],
+                  post: datetime, snapshot: datetime) -> dict:
+    """Outside issues and PRs after T, and whether maintainers answered."""
+    outside = outside_items(issues, team, post, snapshot)
     replies: dict[int, list[datetime]] = {}
     for c in comments:
-        if is_maintainer(c) and parse_ts(c["created_at"]) <= snapshot and c.get("issue_url"):
+        if is_maintainer(c, team) and parse_ts(c["created_at"]) <= snapshot and c.get("issue_url"):
             replies.setdefault(int(c["issue_url"].rsplit("/", 1)[1]), []).append(parse_ts(c["created_at"]))
     responded, latencies = 0, []
     for i in outside:
@@ -171,7 +177,7 @@ def issue_signals(issues: list[dict], comments: list[dict], team: set[str],
         "outside_issues": len(outside) - len(prs),
         "outside_prs": len(prs),
         "outside_prs_merged": sum(bool(i["pull_request"].get("merged_at")) for i in prs),
-        "outside_people": len({login(i) for i in outside}),
+        "outside_people": len({user_login(i) for i in outside}),
         "maintainer_response_rate": ratio(responded, len(outside)),
         "median_response_hours": median(latencies) if latencies else None,
     }

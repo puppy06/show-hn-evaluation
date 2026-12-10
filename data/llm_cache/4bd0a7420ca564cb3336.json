@@ -1,0 +1,84 @@
+{
+ "repo": "lyriks-io/lyriks-community",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:45+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "lyriks-io/lyriks-community",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 76,
+   "stars_total": 17,
+   "forks_total": 2,
+   "new_stars_since_launch": 1,
+   "new_stars_first_48h": 1,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 53,
+   "commits_after_launch": 2,
+   "commits_after_first_48h": 2,
+   "active_days_after_launch": 1,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 25,
+   "releases_after_launch": 1,
+   "momentum_score": 14,
+   "momentum_rank_percentile": 23,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Reverse-Specify Anything",
+   "repo_description": "Reverse-spec your code and docs into a spec that stays in sync with them (features, rules, scenario, data). Works with any AI agent via MCP. Self-hosted and open source.",
+   "readme_excerpt": "<div align=\"center\">\n\n<!-- Logo: paper/ink variants follow the GitHub light/dark theme -->\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/media/logo-encre.png\">\n  <img src=\"docs/media/logo-papier.png\" alt=\"Lyriks\" height=\"48\">\n</picture>\n\n# Lyriks Community Edition\n\n**From your code to a living spec.**\n\nOpen source and running on your machine.\n\n[![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)\n[![ci](https://github.com/lyriks-io/lyriks-community/actions/workflows/ci.yml/badge.svg)](https://github.com/lyriks-io/lyriks-community/actions/workflows/ci.yml)\n[![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/s2v5yNR5aD)\n\n[**Get your free key**](https://lyriks.io/get-started?utm_source=github&utm_medium=readme&utm_campaign=lce-launch) ·\n[Docs](https://lyriks.io/docs?utm_source=github&utm_medium=readme&utm_campaign=lce-launch) ·\n[First steps](https://lyriks.io/first-steps?utm_source=github&utm_medium=readme&utm_campaign=lce-launch) ·\n[Discord](https://discord.gg/s2v5yNR5aD)\n\n<img src=\"docs/media/lyriks-ce.webp\" alt=\"Animation: nobody understands what your code really does; Lyriks recovers the spec (journeys, features, rules, screens, data, architecture); every element linked across code, docs and spec, every conflict flagged; a living memory for all your tools and AI agents over MCP (Jira, Confluence, Notion, Claude Code, Cursor, any MCP client). From your code to a living spec, open source and running on your machine.\" width=\"900\">\n\n</div>\n\n---\n\nLyriks is a self-hosted workspace that holds your product's features, rules, screens and data in one specification. Your AI coding client reads the code and writes that spec through MCP; you review it in the browser.\n\n## Sound familiar?\n\n- Nobody remembers why the code does what it does.\n- The spec, if there ever was one, stopped matching the code long ago.\n- AI agents write code without knowing what the product is supposed to do.\n\n**Code is not the source of truth. It is the source of the implementation.**\nLyriks recovers the truth behind it, and keeps it alive.\n\n## What you get\n\n**360° mapping.** Features, rules, screens, data: your whole product, each element linked to its code and to your reference docs (Confluence, Jira…) when your AI client reaches them over MCP.\n\n**Coherence, built in.** A graph, not a RAG: the engine checks the whole spec for gaps and contradictions, deterministically, and keeps track of where docs, tickets and code disagree. Same spec, same verdict.\n\n**A living memory, not another .md file.** A structured map your AI agents work from, over MCP: Claude Code, Cursor, Copilot and any MCP client. Models come and go. Memory stays.\n\n**Your spec stays with you.** Lyriks runs on your machine, with the LLM you choose, and sends nothing out on its own. The map belongs to you.\n\n## Quick start\n\nThree steps. One command to install.\n\n**1. Install.** Get your free key on [lyriks.io/get-started](https://lyriks.io/get-started?utm_source=github&utm_medium=readme&utm_campaign=lce-launch), then run:\n\n```bash\n# Linux and macOS\ncurl -fsSL https://get.lyriks.io | sh\n```\n\n```powershell\n# Windows, in PowerShell\nirm https://get.lyriks.io/windows | iex\n```\n\nThe installer checks your machine, offers to install Docker if it is missing, runs everything in containers and verifies itself. Open the address it prints, usually <http://localhost:3000>, and activate with your key. Something off? S",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Merge pull request #17 from lyriks-io/release/0.9.52",
+    "Lyriks Community 0.9.52: exported from the platform at db58eb7a"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A self-hosted, AGPL-licensed workspace that uses AI agents over MCP to reverse-engineer code and docs into a structured, linked product specification.\",\"problem_solved\":\"Teams lose track of why code behaves as it does and their specs drift from reality; this recovers and maintains a spec that AI agents can use as memory.\",\"category\":\"AI/agent tooling\",\"verdict\":\"inflated\",\"rationale\":\"Launch drew one HN point, no comments, and the single new star arrived in the first 48 hours. There are no outside issues, pull requests or contributors, and only one author with two commits after launch, both automated release exports.\",\"key_risks\":[\"No independent users: zero outside issues or pull requests\",\"Repo is a code export from a private platform; commits are release dumps, not visible open development\",\"Requires a key from the vendor's site, so it looks like a funnel for a commercial product\",\"Single contributor holds all commits, so community adoption is unproven\"],\"durability_argument\":\"Release cadence is real (25 releases), but the repo mirrors a commercial product and shows no community pull. Without outside users or contributors, interest is unlikely to grow from this launch.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4176,
+    "output_tokens": 414,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A self-hosted, AGPL-licensed workspace that uses AI agents over MCP to reverse-engineer code and docs into a structured, linked product specification.",
+  "problem_solved": "Teams lose track of why code behaves as it does and their specs drift from reality; this recovers and maintains a spec that AI agents can use as memory.",
+  "category": "AI/agent tooling",
+  "verdict": "inflated",
+  "rationale": "Launch drew one HN point, no comments, and the single new star arrived in the first 48 hours. There are no outside issues, pull requests or contributors, and only one author with two commits after launch, both automated release exports.",
+  "key_risks": [
+   "No independent users: zero outside issues or pull requests",
+   "Repo is a code export from a private platform; commits are release dumps, not visible open development",
+   "Requires a key from the vendor's site, so it looks like a funnel for a commercial product",
+   "Single contributor holds all commits, so community adoption is unproven"
+  ],
+  "durability_argument": "Release cadence is real (25 releases), but the repo mirrors a commercial product and shows no community pull. Without outside users or contributors, interest is unlikely to grow from this launch.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

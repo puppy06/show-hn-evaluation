@@ -1,0 +1,104 @@
+{
+ "repo": "briangu/klongpy",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:25+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "briangu/klongpy",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 1,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 1602,
+   "stars_total": 320,
+   "forks_total": 18,
+   "new_stars_since_launch": 3,
+   "new_stars_first_48h": 3,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 902,
+   "commits_after_launch": 42,
+   "commits_after_first_48h": 36,
+   "active_days_after_launch": 7,
+   "active_days_after_first_48h": 6,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 3,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 22,
+   "releases_after_launch": 0,
+   "momentum_score": 32,
+   "momentum_rank_percentile": 53,
+   "inflation_flags": [
+    "old_project_repost"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: KlongPy v2 - array language updated for multiple targets",
+   "repo_description": "High-Performance Klong array language.",
+   "readme_excerpt": "\n![Unit Tests](https://github.com/briangu/klongpy/workflows/Unit%20Tests/badge.svg)\n[![Last Commit](https://img.shields.io/github/last-commit/briangu/klongpy)](https://img.shields.io/github/last-commit/briangu/klongpy)\n[![Dependency Status](https://img.shields.io/librariesio/github/briangu/klongpy)](https://libraries.io/github/briangu/klongpy)\n[![Open Issues](https://img.shields.io/github/issues-raw/briangu/klongpy)](https://github.com/briangu/klongpy/issues)\n[![Repo Size](https://img.shields.io/github/repo-size/briangu/klongpy)](https://img.shields.io/github/repo-size/briangu/klongpy)\n[![GitHub star chart](https://img.shields.io/github/stars/briangu/klongpy?style=social)](https://star-history.com/#briangu/klongpy)\n\n[![Release Notes](https://img.shields.io/github/release/briangu/klongpy)](https://github.com/briangu/klongpy/releases)\n[![Downloads](https://static.pepy.tech/badge/klongpy/month)](https://pepy.tech/project/klongpy)\n[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)\n\n# KlongPy 2: one array language from GPU to FPGA to microcontroller\n\nKlongPy is an implementation of [Klong](https://t3x.org/klong), an [array language](https://en.wikipedia.org/wiki/Array_programming). You write `+/a` for the sum of an array instead of a loop. It is for array and time-series work, for people coming from NumPy or kdb+/q, for gradient-based work, and for small devices.\n\nKlongPy 2 runs Klong on one interpreter, written in Rust. Two commands start it:\n\n| Command | What it is |\n|---|---|\n| `kg` | A standalone native program with column tables, embedded DuckDB and optional Metal compute on macOS. |\n| `kgpy` | The same engine hosted in Python, with NumPy and PyTorch arrays, pandas and Arrow interchange, Python callables, web services and FPGA card bindings. |\n\nThe same interpreter is in firmware for microcontroller boards, and the tools `lint`, `check`, `compile c`, `fpga source` and `ast` run from either command. [What Runs Where](docs/what-runs-where.md) says which part does what.\n\nFull documentation: [https://www.klongpy.org/](https://www.klongpy.org/). New here? Read [Start Here](docs/getting-started.md).\n\n**Open Parquet files as Klong tables.** In a desktop build from `main`, `trades::.table(\"trades.parquet\")` opens a read-only table. Type `+/trades@\"qty\"` to total the quantities. Only the quantity column is decoded, and subsequent calculations reuse it. [Try it with a three-trade file](https://www.klongpy.org/latest/fast_columnar_database/#open-a-read-only-parquet-table)\n\nThe ticker plant with its journal implemented in Klong sustained **2,097,152 offered trades/s** on two AMD EPYC hosts connected by 100 GbE. Each batch synced to local NVMe and reached two subscribers before the publisher received its reply. Both one-minute runs verified 125,829,120 archived trades and met the 50 ms target for at least 99% of scheduled live and historical quotes. [Measurements and comparison with the previous Rust journal](https://www.klongpy.org/latest/performance/#klong-journal-on-100-gbe)\n\n### Performance at a glance\n\n| Workload | Result | Context | More |\n|---|---:|---|---|\n| Durable ticker plant (Klong WAL + 2 subs) | **2.10M trades/s** | 100 GbE, NVMe `fdatasync`, 99% quotes < 50 ms | [Ticker plant](https://www.klongpy.org/latest/performance/#klong-journal-on-100-gbe) |\n| Whole-tape VWAP (2.8M resident trades) | **1.095 ms** | Grouped 32-symbol VWAP: 9.50–26.88 ms (M2 Ultra) | [Analytics](https://www.",
+   "top_hn_comments": [
+    {
+     "by_submitter": true,
+     "text": "KlongPy v2 is a big upgrade from v1, now written in Rust letting the array language expand beyond Python and support CPU, GPU, microcontrollers and FPGAs."
+    }
+   ],
+   "recent_commit_messages": [
+    "Add try_vec stub and generic args_or to written_native_call.rs Kani harness",
+    "Set the Pico pair largest-vector bound to 0.92 with the .dget layout measurement",
+    "Fix asin/acos/atan returning projections, regenerate math golden, move .dget to klong-rt",
+    "Fix CI metadata for .dget and W025/W026, order call-stack trace before hint",
+    "Add 6 Lean 4 proof modules for .aj/.wj causality, .exactround, rolling windows, :<, &&/||, and .dget",
+    "Document &&/||, :<, .dget, adverb stack traces, and W025/W026 across language docs",
+    "Add short-circuit &&/||, .dget, block-local :<, adverb stack traces, and W025/W026 lint rules",
+    "Support LayerPool in written_native_call.rs try_push Kani stub",
+    "Run joint_interp_step smoke check in check-exact-rust.sh instead of unbounded recursive Value drop in Kani",
+    "Fix CI unit-test failures on Linux small stack, Torch float32, and optional mkdocs",
+    "Complete CI cleanup, quant primitives, formal verification, and WASM playground",
+    "Update exact::registration_proofs Kani harness for .exactround, .exactsum, .exactdot",
+    "Document .aj, .exactdot, .exactround, .exactsum, and .nowns in system-functions",
+    "Add quant primitives benchmark suite and consolidate performance docs",
+    "Add quant primitives, hash-indexed keyed tables, WASM target, and PyO3 0.29"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"KlongPy is an array-language interpreter for Klong, with version 2 rewritten in Rust and Python hosting, targeting CPU, GPU, microcontrollers and FPGAs.\",\"problem_solved\":\"Gives array and time-series programmers (NumPy or kdb+/q users) a Klong implementation that runs from Python through to embedded devices.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"A 1,602-day-old project, so its 320 stars were not earned by this launch. Development continued after launch (42 commits, 6 active days after the first 48 hours), but by a single author. There are no outside issues or pull requests, no releases after launch, and only 3 new stars, all in the first 48 hours.\",\"key_risks\":[\"No outside issues, pull requests or contributors after launch; adoption is unproven\",\"Single author accounts for all post-launch commits\",\"Stars stopped after the first 48 hours; HN reception was minimal\",\"Large Rust rewrite and ambitious multi-target claims are self-reported and unverified by outsiders\"],\"durability_argument\":\"The maintainer has a long track record and keeps shipping, so the project will likely persist as solo development. Without outside users or contributors, growth beyond a small niche audience looks unlikely.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4736,
+    "output_tokens": 458,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "KlongPy is an array-language interpreter for Klong, with version 2 rewritten in Rust and Python hosting, targeting CPU, GPU, microcontrollers and FPGAs.",
+  "problem_solved": "Gives array and time-series programmers (NumPy or kdb+/q users) a Klong implementation that runs from Python through to embedded devices.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "A 1,602-day-old project, so its 320 stars were not earned by this launch. Development continued after launch (42 commits, 6 active days after the first 48 hours), but by a single author. There are no outside issues or pull requests, no releases after launch, and only 3 new stars, all in the first 48 hours.",
+  "key_risks": [
+   "No outside issues, pull requests or contributors after launch; adoption is unproven",
+   "Single author accounts for all post-launch commits",
+   "Stars stopped after the first 48 hours; HN reception was minimal",
+   "Large Rust rewrite and ambitious multi-target claims are self-reported and unverified by outsiders"
+  ],
+  "durability_argument": "The maintainer has a long track record and keeps shipping, so the project will likely persist as solo development. Without outside users or contributors, growth beyond a small niche audience looks unlikely.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

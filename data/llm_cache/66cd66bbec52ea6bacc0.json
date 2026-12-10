@@ -1,0 +1,88 @@
+{
+ "repo": "SunSinD/Graticule",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:43+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "SunSinD/Graticule",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 5,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 2,
+   "stars_total": 10,
+   "forks_total": 0,
+   "new_stars_since_launch": 9,
+   "new_stars_first_48h": 6,
+   "first_48h_share_of_new_stars_percent": 67,
+   "stars_per_day_after_first_48h": 0.21,
+   "commits_before_launch": 19,
+   "commits_after_launch": 6,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 16,
+   "releases_after_launch": 3,
+   "momentum_score": 13,
+   "momentum_rank_percentile": 21,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Graticule, turn oscilloscope screenshots into CSV data and plots",
+   "repo_description": "A clean tool that turns oscilloscope screenshots into plots and data.",
+   "readme_excerpt": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/media/graticule-logo-dark.svg\" />\n    <img src=\"docs/media/graticule-logo.svg\" alt=\"Graticule logo\" width=\"88\" />\n  </picture>\n</p>\n\n<h1 align=\"center\">Graticule</h1>\n\n<p align=\"center\">Graticule turns oscilloscope screenshots into clean plots and estimated waveform data.</p>\n\n<p align=\"center\">\n  <a href=\"https://sunsind.github.io/Graticule/\"><strong>Open Graticule</strong></a><br />\n  Runs in your browser. Nothing to install.<br />\n  <a href=\"https://github.com/SunSinD/Graticule/releases/latest/download/graticule-portable.html\">Download the offline HTML file</a><br />\n  <a href=\"#offline-download\">Offline download</a> or <a href=\"#command-line\">Command line</a>\n</p>\n\n<p align=\"center\">\n  <picture><img src=\"docs/preview-before-after.png\" alt=\"Original scope screenshot next to the clean plot in dark mode\" width=\"100%\" /></picture>\n</p>\n\n<p align=\"center\">\n  <picture><img src=\"docs/preview-app.png\" alt=\"The Graticule app in dark mode\" width=\"100%\" /></picture>\n</p>\n\n<details>\n<summary>Light mode screenshots</summary>\n\n<p align=\"center\">\n  <picture><img src=\"docs/preview-before-after-light.png\" alt=\"Original scope screenshot next to the print ready clean plot\" width=\"100%\" /></picture>\n</p>\n\n<p align=\"center\">\n  <picture><img src=\"docs/preview-app-light.png\" alt=\"The Graticule app in light mode\" width=\"100%\" /></picture>\n</p>\n\n</details>\n\nDrop a screenshot from your scope or take a photo of the screen on your phone, click Extract, and you get a print ready plot, a CSV of every trace, and a measurement table you can paste into Word or LaTeX. Everything runs in your browser, so your files never leave your device.\n\nUse your scope's waveform export whenever you can save the original samples. Graticule estimates the visible waveform from the image when all you have is a screenshot or photo.\n\n## What it does\n\n- Reads the grid, the time scale and the volts per division from the screenshot\n- Extracts every visible analog channel as time and voltage data\n- Measures Vpp, Vmax, Vmin, Vavg, Vrms, period, frequency, duty cycle and the phase between the first two channels\n- Measures rise time from 10 to 90%, fall time and overshoot on square waves\n- Compares its numbers with the scope MEASURE bar on Siglent SDS2000X Plus\n- Adds a math channel like `C1 - C2`, `C1 + C2` or `C1 × C2`\n- Shows any two channels in XY mode, with the Lissajous phase and the Schmitt trigger thresholds\n- Shows the spectrum of a channel with its fundamental, its harmonics and its THD\n- Puts X1, X2, Y1 and Y2 cursors on the clean plot and reads Δt, 1/Δt, ΔV and phase\n- Straightens tilted phone photos with a 4 corner box\n- Builds a Bode plot from a folder of captures and finds the `-3 dB` cutoff, or both cutoffs for a band pass filter\n- Exports a whole lab report as one zip with every plot, every CSV and the tables in Markdown, LaTeX and HTML\n- Exports SVG, 2x PNG, CSV and tables for Word, Markdown, LaTeX or TSV\n- Copies the plot straight to your clipboard so you can paste it into a report\n- Works in English and French\n\n## How to use it\n\n1. Open the app\n2. Drop a screenshot, paste one with Ctrl+V, press O, or click Add. PNG, JPG and BMP files all work\n3. Click Extract when you are ready. Nothing runs before that\n4. Check the scales on the right and fix them if needed. The plot updates by itself\n5. Pick a view at the top of the plot. Press 1 to 5 to switch faster\n6. Zoom with the slider or w",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Graticule v2.0.10: harden SW precache, cross-tab history merge, BMP/Bode/CSV/CLI edge cases and UI polish",
+    "Graticule v2.0.9: add BMP support, fix Hantek arrow/crop/message, harden scale inputs and offline packaging",
+    "Update README for consistent capitalization",
+    "chore: release Graticule v2.0.8",
+    "fix: preserve guides when reopening Hantek crops",
+    "fix: preserve calibration in Hantek crops"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A browser-based tool that extracts estimated waveform data, CSV files, measurements and clean plots from oscilloscope screenshots, with an offline HTML build and a command-line option.\",\"problem_solved\":\"Lets electronics students and engineers who only have a scope screenshot or phone photo get plots and numeric data for lab reports without exporting raw samples.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Steady solo development with 16 releases, 3 after launch, but no commits after the first 48 hours and zero outside issues or PRs. Only 10 stars, with two-thirds of new ones in the first two days. A clear niche use case, but little evidence of outside users.\",\"key_risks\":[\"No outside issues, pull requests or contributors; a single author\",\"No commits after the first 48 hours; the post-launch work was a quick burst\",\"Stars concentrated in the launch spike, with almost none arriving since\",\"Estimated data from images is niche and may be superseded by native scope exports\"],\"durability_argument\":\"The tool has a concrete niche audience and a polished, feature-rich release history, so it may keep quietly serving lab students. Without outside engagement or ongoing commits, sustained momentum is unproven.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4497,
+    "output_tokens": 439,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A browser-based tool that extracts estimated waveform data, CSV files, measurements and clean plots from oscilloscope screenshots, with an offline HTML build and a command-line option.",
+  "problem_solved": "Lets electronics students and engineers who only have a scope screenshot or phone photo get plots and numeric data for lab reports without exporting raw samples.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Steady solo development with 16 releases, 3 after launch, but no commits after the first 48 hours and zero outside issues or PRs. Only 10 stars, with two-thirds of new ones in the first two days. A clear niche use case, but little evidence of outside users.",
+  "key_risks": [
+   "No outside issues, pull requests or contributors; a single author",
+   "No commits after the first 48 hours; the post-launch work was a quick burst",
+   "Stars concentrated in the launch spike, with almost none arriving since",
+   "Estimated data from images is niche and may be superseded by native scope exports"
+  ],
+  "durability_argument": "The tool has a concrete niche audience and a polished, feature-rich release history, so it may keep quietly serving lab students. Without outside engagement or ongoing commits, sustained momentum is unproven.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

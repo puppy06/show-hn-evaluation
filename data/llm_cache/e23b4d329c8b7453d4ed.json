@@ -1,0 +1,83 @@
+{
+ "repo": "Adhishtanaka/thir",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:21+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "Adhishtanaka/thir",
+  "signals": {
+   "days_since_launch": 18,
+   "hn_points": 3,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 6,
+   "stars_total": 24,
+   "forks_total": 1,
+   "new_stars_since_launch": 22,
+   "new_stars_first_48h": 12,
+   "first_48h_share_of_new_stars_percent": 55,
+   "stars_per_day_after_first_48h": 0.64,
+   "commits_before_launch": 100,
+   "commits_after_launch": 1,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 1,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 14,
+   "releases_after_launch": 0,
+   "momentum_score": 18,
+   "momentum_rank_percentile": 30,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Thir – Linux 6.12 kernel with an all-Rust userspace and framebuffer GUI",
+   "repo_description": "thir OS: Linux kernel + an all-Rust userspace Boots from UEFI, runs in VirtualBox.",
+   "readme_excerpt": "<p align=\"center\"><img src=\"assets/logo.png\" width=\"120\" alt=\"thir logo\"></p>\n\n# thir\n\nthir is a small operating system I wrote to learn how one works. It boots the Linux kernel, and everything after that is my own Rust code.\n\n<p align=\"center\"><img src=\"docs/thir.gif\" alt=\"thir: login, AI setup, neofetch, notes, the browser, an AI-built weather app and the video player\"></p>\n\nThe GIF runs at double speed. [Watch the full video with sound](https://github.com/Adhishtanaka/thir/raw/master/docs/thir.mp4) (1 minute).\n\n## What's in it\n\nYou get a desktop of panes that you split side by side, a shell, and a login. There are small apps for notes, a calendar, contacts, a clock and a calculator. A browser (YouTube plays) is included, plus a music and video player, a picture viewer, a voice recorder and a camera.\n\nThe AI is optional. Type `!` and say what you want, like `! move notes into docs` or `! make me a weather app`. thir shows you what it will do and waits for your yes. You bring your own key, or you pick \"no AI\" when you first log in.\n\n## How it fits together\n\n```mermaid\nblock-beta\n  columns 6\n  l0[\"Your apps\"] built[\"apps the AI built for you (optional)\"]:5\n  l1[\"Programs\"] edit[\"edit\"] find[\"find\"] top[\"top\"] web[\"web (browser)\"] agent[\"the AI (optional)\"]\n  l2[\"Shell\"] shell[\"nsh: commands, Tab, history, ! lines, built-in apps (notes, calendar, contacts, clock, calc, settings, play, view)\"]:5\n  l3[\"Session\"] login[\"login, one in each pane\"]:5\n  l4[\"Desktop\"] den[\"den: panes, mouse, clipboard, asks before the mic and camera (rec, camera)\"]:4 dhcp[\"dhcp\"]\n  l5[\"Startup\"] init[\"init: starts and watches den and dhcp\"]:5\n  l6[\"Kernel\"] kernel[\"Linux 6.12\"]:4 disk[(\"your files\")]\n  l7[\"Hardware\"] hw[\"UEFI: VirtualBox, QEMU or a real PC\"]:5\n\n  classDef label fill:transparent,stroke:transparent,color:#8fa3c2\n  classDef user fill:#1d3557,stroke:#8b9bb4,color:#e8eefa\n  classDef opt fill:#1d3557,stroke:#8b9bb4,color:#e8eefa,stroke-dasharray:5 4\n  classDef sys fill:#142744,stroke:#6f86ad,color:#e8eefa\n  classDef core fill:#0a1424,stroke:#4a5f85,color:#e8eefa\n  class l0,l1,l2,l3,l4,l5,l6,l7 label\n  class edit,find,top,web,shell user\n  class built,agent opt\n  class login,den,dhcp,init sys\n  class kernel,hw,disk core\n```\n\nRead it from the bottom up. Each layer starts the one above it. The two boxes marked \"optional\" are the AI. thir works without them.\n\n## Try it\n\nDownload a file from the [latest release](https://github.com/Adhishtanaka/thir/releases/latest):\n\n| File | For |\n|---|---|\n| `thir-vbox-arm64.ova` | VirtualBox on an Apple Silicon Mac |\n| `thir-vbox-x86_64.ova` | VirtualBox on Windows, Linux or an Intel Mac |\n| `thir-arm64-uefi.img.xz` | UTM or QEMU on ARM |\n| `thir-x86_64-uefi.img.xz` | a real PC, from a USB stick |\n\nGive the VM 2 GB of memory and 2 CPUs. `INSTALL.txt` in the release has the USB steps. Be careful with `dd`, because it erases the disk you name without asking.\n\n## Keys\n\n| Keys | What they do |\n|---|---|\n| Option + Enter | new pane |\n| Option + arrows | move between panes |\n| Option + f / q | full screen / close a pane |\n| Ctrl + Shift + C / V | copy / paste (Cmd + C / V works too) |\n\nType `help` to see the rest.\n\n## Build it\n\nYou need a Mac with Docker and QEMU (`brew install qemu`).\n\n```\n./build.sh                # the first build compiles WebKit and takes hours\n./run.sh gui\nTHIR_SMALL=1 ./build.sh   # tiny version without the browser and media apps\n```\n\n## License\n\nMy code is MIT ([LICENSE](LICENSE)). The Linux kernel is G",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "docs: 128px logo"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A solo-built hobby operating system that boots the Linux 6.12 kernel into a custom all-Rust userspace with a framebuffer desktop, shell, apps and an optional AI assistant.\",\"problem_solved\":\"Primarily a learning project for its author; it offers no clear problem solved for outside users beyond being an ambitious demonstration of a Rust userspace.\",\"category\":\"demo or experiment\",\"verdict\":\"inflated\",\"rationale\":\"After launch there was one commit, none after the first 48 hours, and no outside issues, pull requests or contributors. More than half of post-launch stars came in the first 48 hours. Total stars are modest. 14 releases were all published before launch.\",\"key_risks\":[\"No development after the first 48 hours; the only post-launch commit was a logo tweak\",\"No outside users, issues or contributors; solo author owns all commits\",\"Self-described learning project with no stated target user\",\"Hobby OS needing hours-long WebKit builds and VM setup, a high barrier to adoption\"],\"durability_argument\":\"Interest is unlikely to last: the Hacker News post drew no comments, development has stalled, and nobody outside the author has engaged. It may remain an impressive portfolio piece, but there is no sign of a growing user or contributor base.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4381,
+    "output_tokens": 450,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A solo-built hobby operating system that boots the Linux 6.12 kernel into a custom all-Rust userspace with a framebuffer desktop, shell, apps and an optional AI assistant.",
+  "problem_solved": "Primarily a learning project for its author; it offers no clear problem solved for outside users beyond being an ambitious demonstration of a Rust userspace.",
+  "category": "demo or experiment",
+  "verdict": "inflated",
+  "rationale": "After launch there was one commit, none after the first 48 hours, and no outside issues, pull requests or contributors. More than half of post-launch stars came in the first 48 hours. Total stars are modest. 14 releases were all published before launch.",
+  "key_risks": [
+   "No development after the first 48 hours; the only post-launch commit was a logo tweak",
+   "No outside users, issues or contributors; solo author owns all commits",
+   "Self-described learning project with no stated target user",
+   "Hobby OS needing hours-long WebKit builds and VM setup, a high barrier to adoption"
+  ],
+  "durability_argument": "Interest is unlikely to last: the Hacker News post drew no comments, development has stalled, and nobody outside the author has engaged. It may remain an impressive portfolio piece, but there is no sign of a growing user or contributor base.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

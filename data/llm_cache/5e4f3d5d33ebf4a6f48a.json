@@ -1,0 +1,95 @@
+{
+ "repo": "IliasHad/orcah-studio",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:44+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "IliasHad/orcah-studio",
+  "signals": {
+   "days_since_launch": 13,
+   "hn_points": 2,
+   "hn_comments": 4,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 403,
+   "stars_total": 1884,
+   "forks_total": 125,
+   "new_stars_since_launch": 29,
+   "new_stars_first_48h": 8,
+   "first_48h_share_of_new_stars_percent": 28,
+   "stars_per_day_after_first_48h": 1.92,
+   "commits_before_launch": 1642,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 8,
+   "top_contributor_share_percent": 84,
+   "outside_people": 1,
+   "outside_issues": 1,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 0,
+   "median_maintainer_response_hours": null,
+   "releases_total": 19,
+   "releases_after_launch": 0,
+   "momentum_score": 28,
+   "momentum_rank_percentile": 45,
+   "inflation_flags": [
+    "no_post_launch_commits",
+    "old_project_repost"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: A local-first AI memory for your video footage",
+   "repo_description": "Local-first Video Knowledge Base. Index your video library with multi-modal analysis (YOLO, DeepFace, Whisper), search semantically via natural language, Docker-ready.",
+   "readme_excerpt": "### Orcah Studio: Local Video Knowledge Base\n\n**Orcah Studio** (formerly **Edit Mind**) is a self-hosted video knowledge base. It indexes your videos — including transcription, frame analysis, and multi-model embedding — then lets you search videos or individual scenes with natural language.\n\n> **Development Status:** Orcah Studio is currently in **active development** and **not yet production-ready**. Expect incomplete features and occasional bugs. We welcome contributors to help us reach **v1.0**!\n\n---\n\n[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)\n[![ChromaDB](https://img.shields.io/badge/VectorDB-ChromaDB-purple.svg)](https://www.trychroma.com/)\n[![Docker](https://img.shields.io/badge/Containerized-Docker-blue.svg)](https://www.docker.com/)\n[![Featured on Syntax.fm](https://img.shields.io/badge/Featured%20on-Syntax.fm-f39c12.svg)](https://www.youtube.com/watch?v=9O0lQBEPL2U&t=2483s)\n\n> **Note on the name:** Orcah Studio was previously called Edit Mind. The repository, package names, and some historical material still use the former name while the rename is rolled out.\n\n## Sponsors of this project \n\n[![brycedev](https://img.shields.io/badge/Sponosor-brycedev-blue?logo=github)](https://github.com/brycedev)\n[![alittlebitweird](https://img.shields.io/badge/Sponosor-alittlebitweird-blue?logo=github)](https://github.com/alittlebitweird)\n[![mgerasolo](https://img.shields.io/badge/Sponosor-mgerasolo-blue?logo=github)](https://github.com/mgerasolo)\n\n## Showcase Video\n\n[![Orcah Studio Demo](https://img.youtube.com/vi/YrVaJ33qmtg/maxresdefault.jpg)](https://www.youtube.com/watch?v=YrVaJ33qmtg)<br>\n*Click to watch a walkthrough of Orcah Studio's core features.*\n\n---\n\n## Why Orcah Studio?\n\n- Search videos by spoken words, objects, faces, etc...\n- Runs fully **locally**, respecting privacy.\n- Works on **any computer or server with Docker installed**.\n- Uses AI for rich metadata extraction and semantic search.\n\n## Core Features\n\n*   **Video Indexing and Processing:** A background service watches for new video files and queues them for AI-powered analysis.\n*   **AI-Powered Video Analysis:** Extracts metadata like face recognition, transcription, object & text detection, scene analysis, and more.\n*   **Vector-Based Semantic Search:** Powerful natural language search capabilities on video content using ChromaDB.\n---\n\n\n### Core Technologies\n\n| Area | Technology |\n| :---------------- | :------------------------------------------------ |\n| **Monorepo**      | [pnpm workspaces](https://pnpm.io/workspaces)   |\n| **Containerization** | [Docker](https://www.docker.com/), [Docker Compose](https://docs.docker.com/compose/) |\n| **Web Service**      | [React Router V7](https://reactrouter.com/), [TypeScript](https://www.typescriptlang.org/), [Vite](https://vitejs.dev/) |\n| **Background Jobs Service** | [Node.js](https://nodejs.org/), [Express.js](https://expressjs.com/), [BullMQ](https://bullmq.io/) |\n| **ML Sevice**       | [Python](https://www.python.org/), [PyAV](https://github.com/PyAV-Org/PyAV), [PyTorch](https://pytorch.org/), OpenAI Whisper, Google Gemini or Ollama (Used for NLP) |\n| **Vector Database** | [ChromaDB](https://www.trychroma.com/)           |\n| **Relational DB** | [PostgreSQL](https://www.postgresql.org/) (via [Prisma ORM](https://www.prisma.io/)) |\n\n---\n\n## Getting Started\n\nThe self-hosted Orcah Studio edition uses Docker Compose to run everything in containers.\n\n### Prerequisites\n\n*   [Docker D",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "This sounds interesting. I was facing the exact problem about indexing and categorizing multiple video recordings (some of them 8 hours long), that had multiple languages. Is there some free version that I can try on a limited set of videos before buying it?"
+    },
+    {
+     "by_submitter": true,
+     "text": "Keep an eye on the changelog page: https://orcah.app/changelog and use the contact email to request early access to the iPhone and Linux options (you can get a free lifetime if you're willing to test these two options with us, but the app should be useful to you)."
+    }
+   ],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": [
+    "[Feature request] Support remote ML inference without shared filesystem access"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A self-hosted, Docker-based video knowledge base that indexes local footage with Whisper, YOLO and face recognition, then supports natural-language semantic search over videos and scenes.\",\"problem_solved\":\"Lets people with large personal or professional video libraries find specific spoken moments, objects or faces without uploading footage to the cloud.\",\"category\":\"end-user application\",\"verdict\":\"mixed\",\"rationale\":\"The project is old, with a large pre-launch history and many releases, and has accumulated stars over time. But no commits or releases followed the Show HN, only one outside person filed an issue, and the maintainer response rate is zero. Post-launch stars trickle in slowly.\",\"key_risks\":[\"No commits or releases in the two weeks after launch, so development looks paused\",\"Single maintainer writes most of the code, and the one outside issue got no response\",\"Possible pivot toward a commercial closed product (orcah.app, early access, lifetime deals) may shift focus away from the open-source repo\",\"README says not production-ready\"],\"durability_argument\":\"The repo has real accumulated interest and a clear use case, so it won't vanish, but the post-launch silence and the commercial pivot suggest the open-source repo may stagnate. This was a repost of an existing project, not a fresh launch effect.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4433,
+    "output_tokens": 455,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A self-hosted, Docker-based video knowledge base that indexes local footage with Whisper, YOLO and face recognition, then supports natural-language semantic search over videos and scenes.",
+  "problem_solved": "Lets people with large personal or professional video libraries find specific spoken moments, objects or faces without uploading footage to the cloud.",
+  "category": "end-user application",
+  "verdict": "mixed",
+  "rationale": "The project is old, with a large pre-launch history and many releases, and has accumulated stars over time. But no commits or releases followed the Show HN, only one outside person filed an issue, and the maintainer response rate is zero. Post-launch stars trickle in slowly.",
+  "key_risks": [
+   "No commits or releases in the two weeks after launch, so development looks paused",
+   "Single maintainer writes most of the code, and the one outside issue got no response",
+   "Possible pivot toward a commercial closed product (orcah.app, early access, lifetime deals) may shift focus away from the open-source repo",
+   "README says not production-ready"
+  ],
+  "durability_argument": "The repo has real accumulated interest and a clear use case, so it won't vanish, but the post-launch silence and the commercial pivot suggest the open-source repo may stagnate. This was a repost of an existing project, not a fresh launch effect.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

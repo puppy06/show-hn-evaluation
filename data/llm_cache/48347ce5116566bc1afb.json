@@ -1,0 +1,108 @@
+{
+ "repo": "Satwik-P28/Atlas",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:04+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "Satwik-P28/Atlas",
+  "signals": {
+   "days_since_launch": 12,
+   "hn_points": 3,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 2,
+   "stars_total": 5,
+   "forks_total": 2,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 0.1,
+   "commits_before_launch": 7,
+   "commits_after_launch": 95,
+   "commits_after_first_48h": 90,
+   "active_days_after_launch": 5,
+   "active_days_after_first_48h": 5,
+   "commit_authors_after_launch": 2,
+   "outside_contributors_with_commits": 1,
+   "contributors_total": 2,
+   "top_contributor_share_percent": 99,
+   "outside_people": 1,
+   "outside_issues": 0,
+   "outside_pull_requests": 3,
+   "outside_pull_requests_merged": 1,
+   "maintainer_response_rate_percent": 33,
+   "median_maintainer_response_hours": 20,
+   "releases_total": 3,
+   "releases_after_launch": 1,
+   "momentum_score": 65,
+   "momentum_rank_percentile": 85,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Atlas, an open-source financial research terminal",
+   "repo_description": "Atlas: The Evidence-First Financial Research Operating System.",
+   "readme_excerpt": "# Atlas\n\n**Building the open-source standard for financial research for humans and AI agents.**\n\nAtlas traces financial numbers to their source filings, checks calculations independently, and tells you when the evidence is insufficient. Use it through a local web interface, CLI, or an MCP-compatible AI assistant.\n\n[![PyPI](https://img.shields.io/pypi/v/atlas-quant?include_prereleases)](https://pypi.org/project/atlas-quant/)\n[![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue)](https://www.python.org/)\n[![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)\n[![GitHub stars](https://img.shields.io/github/stars/Satwik-P28/Atlas)](https://github.com/Satwik-P28/Atlas/stargazers)\n\n[Quickstart](docs/QUICKSTART.md) · [MCP guide](docs/MCP_GUIDE.md) · [Website](https://satwik-p28.github.io/Atlas/) · [Contribute](CONTRIBUTING.md)\n\n![Atlas answer certificate showing source evidence and verification](docs/launch/screenshots/chromium_answer_certificate.png)\n\n## Why Atlas?\n\n- **Trace every accepted answer:** inspect the source cell, filing, period, units and calculation.\n- **Research as of a date:** distinguish original reports from subsequent amendments.\n- **Verify independently:** check certificates and arithmetic instead of trusting a generated number.\n- **Connect AI agents:** local, read-only-by-default MCP server with 17 tools.\n- **Run locally:** no paid data provider, AI API key or database server for the offline demo.\n\n## Try it\n\nRequires Python 3.12+ on Linux, macOS or Windows. In a virtual environment:\n\n```bash\npython -m pip install \"atlas-quant[terminal]==0.3.0b1\"\natlas demo --db-path var/demo.db\natlas serve --db-path var/demo.db\n```\n\nOpen **http://127.0.0.1:8000**. Select **Answer certificates**, choose **Atlas Demonstration Industries**, **gross profit**, **2023**, then build and verify the certificate.\n\nThe demo includes archived SEC data and clearly labeled synthetic data; synthetic figures are not real company results. See the [step-by-step setup](docs/QUICKSTART.md) for virtual environment commands, real filings and troubleshooting.\n\n## What makes it different?\n\nA company may amend a previously reported figure. Atlas preserves the original and amended records, selecting only evidence available at the requested cutoff. An earlier citation still resolves after a later amendment.\n\n[See the point-in-time example](docs/examples/POINT_IN_TIME.md) · [Certificate walkthrough](docs/examples/CERTIFICATE_WALKTHROUGH.md)\n\n## Contribute\n\nFirst-time contributors, developers, researchers and designers are welcome. You do not need finance expertise or programming experience to help.\n\n- [Good first issues](https://github.com/Satwik-P28/Atlas/labels/good%20first%20issue): small, scoped tasks.\n- [Help wanted](https://github.com/Satwik-P28/Atlas/labels/help%20wanted): testing, integrations and research.\n- [Report a bug or suggest an improvement](https://github.com/Satwik-P28/Atlas/issues/new/choose).\n- [Contributor quickstart](CONTRIBUTING.md): setup, tests and your first pull request.\n\nIf Atlas is useful to you, consider starring the repository.\n\n## Learn more\n\n| Topic | Link |\n| --- | --- |\n| User documentation | [User guide](docs/USER_GUIDE.md) · [Troubleshooting](docs/TROUBLESHOOTING.md) |\n| Research and verification | [Research results](docs/FINANCIAL_ANSWER_HARDENING.md) · [Evaluation report](docs/ANSWER_SEMANTICS_HOLDOUT_REPORT.md) |\n| Engineering | [Architecture](docs/ARCHITECTURE.md) · [Full project reference](P",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "I've built something similar for my own usage: SEC filings, SQLite, DCFs and Monte Carlo simulations. The trap I fell into, initially: for non-US based companies, the filings are made in the reporting currency, and the price in the listing currency. Free data silently combines both so the P/E ends up being wrong by orders of magnitude (e.g. for London, some numbers in pence some numbers in GBP so you can see the mess) How does Atlas treat foreign emitters, if it promises point-in-time data?"
+    }
+   ],
+   "recent_commit_messages": [
+    "Merge pull request #80 from Satwik-P28/research/cross-project-efficiency-20261205",
+    "CI: emit exact temporal retrieval benchmark measurements",
+    "Research: matched FTS5 SQL timing, query plans and temporal evidence equality",
+    "Research: native weighted FTS5 rank equivalence across issuer and historical cutoffs",
+    "Research: group-disjoint calibration and frozen codec selection; print all ablation endpoints",
+    "Research: charge dictionary break-even and compare fixed size/level arms",
+    "Run transfer pilot on changed inputs and manual dispatch with sealed evidence",
+    "Add bounded lossless dictionary transfer pilot with exactness and cost accounting",
+    "Merge pull request #76 from Satwik-P28/research/regret-evidence-card-20261203",
+    "Attach verified artifact and exact independent epigraph dual certificate to provisional claim",
+    "Merge pull request #78 from Satwik-P28/research/authenticated-snapshot-pilot-20261203",
+    "Pin OpenSSL-capable ML-DSA release and require real sign-verify preflight",
+    "Fix YAML colon parsing in pinned binary dependency install",
+    "Explicitly trigger experimental provenance test on scoped research branch",
+    "Merge pull request #77 from Satwik-P28/research/lean-formal-foundations-20261203"
+   ],
+   "recent_outside_issue_titles": [
+    "Pin the malformed-HTML table parser invariants",
+    "Score a footnoted row label against the reviewed one",
+    "docs: add visual glossary of financial evidence concepts (#56)"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An open-source local financial research terminal that traces figures to SEC filings, verifies calculations, and exposes an MCP server for AI agents.\",\"problem_solved\":\"Gives analysts and AI agents auditable, point-in-time financial answers traceable to source filings instead of unverified generated numbers.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Development is heavy and continuing (90 commits after the first 48 hours across 5 active days, 3 releases), and one outside person sent 3 pull requests, 1 merged. But one author makes nearly all commits, stars are few, and HN engagement was minimal.\",\"key_risks\":[\"Single author accounts for almost all commits, so activity is not adoption\",\"Only one outside contributor and no outside issues; their PR titles read like good-first-issue tasks, not product usage\",\"Very low stars and HN traction; the launch spike is unknown due to data gaps\",\"Commit log skews toward research experiments, suggesting scope sprawl beyond the core tool\"],\"durability_argument\":\"Sustained solo development and an active contributor-onboarding push could build a base, but a repo only two days old at launch with almost no organic usage is still unproven. Durability depends on real users appearing beyond the author's own contributor funnel.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":true,\"disagreement_reason\":\"A momentum score of 65 (85th percentile) leans on volume of commits by one author; independent adoption is a single contributor and a handful of stars, which reads as mixed rather than strong.\"}",
+   "usage": {
+    "input_tokens": 4846,
+    "output_tokens": 519,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An open-source local financial research terminal that traces figures to SEC filings, verifies calculations, and exposes an MCP server for AI agents.",
+  "problem_solved": "Gives analysts and AI agents auditable, point-in-time financial answers traceable to source filings instead of unverified generated numbers.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "Development is heavy and continuing (90 commits after the first 48 hours across 5 active days, 3 releases), and one outside person sent 3 pull requests, 1 merged. But one author makes nearly all commits, stars are few, and HN engagement was minimal.",
+  "key_risks": [
+   "Single author accounts for almost all commits, so activity is not adoption",
+   "Only one outside contributor and no outside issues; their PR titles read like good-first-issue tasks, not product usage",
+   "Very low stars and HN traction; the launch spike is unknown due to data gaps",
+   "Commit log skews toward research experiments, suggesting scope sprawl beyond the core tool"
+  ],
+  "durability_argument": "Sustained solo development and an active contributor-onboarding push could build a base, but a repo only two days old at launch with almost no organic usage is still unproven. Durability depends on real users appearing beyond the author's own contributor funnel.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": true,
+  "disagreement_reason": "A momentum score of 65 (85th percentile) leans on volume of commits by one author; independent adoption is a single contributor and a handful of stars, which reads as mixed rather than strong."
+ }
+}

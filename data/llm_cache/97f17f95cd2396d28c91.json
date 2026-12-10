@@ -1,0 +1,90 @@
+{
+ "repo": "CodingRule/Hidely",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:25+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "CodingRule/Hidely",
+  "signals": {
+   "days_since_launch": 11,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 7,
+   "stars_total": 13,
+   "forks_total": 2,
+   "new_stars_since_launch": 4,
+   "new_stars_first_48h": 3,
+   "first_48h_share_of_new_stars_percent": 75,
+   "stars_per_day_after_first_48h": 0.11,
+   "commits_before_launch": 37,
+   "commits_after_launch": 6,
+   "commits_after_first_48h": 1,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 2,
+   "outside_contributors_with_commits": 1,
+   "contributors_total": 4,
+   "top_contributor_share_percent": 93,
+   "outside_people": 1,
+   "outside_issues": 0,
+   "outside_pull_requests": 1,
+   "outside_pull_requests_merged": 1,
+   "maintainer_response_rate_percent": 100,
+   "median_maintainer_response_hours": 1,
+   "releases_total": 10,
+   "releases_after_launch": 2,
+   "momentum_score": 50,
+   "momentum_rank_percentile": 77,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Hidely",
+   "repo_description": "Hide any window from screen sharing, recordings and screenshots on Windows. Works with Zoom, Teams, Discord, Google Meet and OBS. Free, open source, Rust + Tauri.",
+   "readme_excerpt": "<p align=\"center\">\n  <img src=\"src-tauri/icons/128x128.png\" width=\"96\" height=\"96\" alt=\"Hidely logo: a red ghost\" />\n</p>\n\n<h1 align=\"center\">Hidely</h1>\n\n<p align=\"center\"><strong>Interview cheating and screen sharing</strong><br />Can a candidate read an answer while sharing their entire desktop?</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/CodingRule/Hidely/actions/workflows/ci.yml\"><img src=\"https://github.com/CodingRule/Hidely/actions/workflows/ci.yml/badge.svg\" alt=\"CI status\" /></a>\n  <img src=\"https://img.shields.io/badge/platform-Windows%2010%202004%2B%20%C2%B7%20x64-blue\" alt=\"Windows 10 2004 or later, x64\" />\n  <img src=\"https://img.shields.io/badge/built%20with-Rust%20%2B%20Tauri%202-orange\" alt=\"Built with Rust and Tauri 2\" />\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-green\" alt=\"MIT license\" /></a>\n</p>\n\n<p align=\"center\"><a href=\"https://github.com/CodingRule/Hidely/releases/latest\"><strong>Download for Windows</strong></a> · <a href=\"https://codingrule.github.io/Hidely/\">Test your screen share</a> · <a href=\"docs/COMPATIBILITY.md\">View tested versions</a></p>\n\n<p align=\"center\">\n  <img src=\"docs/images/demo.gif\" width=\"900\" alt=\"Screen recording: a music player sits next to Hidely. Clicking Protect makes the music player vanish from the recording while Hidely shows Protection applied, and clicking Unprotect brings it back.\" />\n</p>\n\n**Yes.** Hidely is a free, open-source Windows app that can leave a selected window out of a screen share while it stays visible to the person at the keyboard. In a coding interview, the interviewer could watch a candidate type in an editor while the candidate reads a suggested solution in another window.\n\n## When does that count as cheating?\n\nSuppose the interviewer allows language documentation and asks the candidate to solve the problem independently. Looking up a function signature fits those rules. Reading a solution supplied by a friend or an AI assistant and presenting it as independent work breaks them. Hidely changes which windows appear in the capture. The candidate still needs a separate source for the answer.\n\n## What the demo shows\n\nWatch the music player in the GIF above. It disappears from the recording when protection starts and reappears when protection ends. On the local monitor, the player remains visible throughout. The same difference between the two views can apply to a window containing interview notes.\n\nA recording can show the code a candidate wrote, but it cannot establish on its own how they arrived at it. To probe a specific decision, an interviewer could ask, “You used a hash map here. What would you change if the input were already sorted?” The follow-up gives the candidate a chance to explain a trade-off in their own code.\n\n## Compatibility\n\nHidely runs from the system tray on 64-bit Windows 10 (version 2004 or later) and Windows 11. The project has tested Zoom, Microsoft Teams, Google Meet, and Discord on Windows 11. See the [compatibility record](docs/COMPATIBILITY.md) for the versions tested.\n\nCapture behavior depends on the app and version. A newly opened window can briefly appear in the share before protection takes effect.\n\n## Credits and license\n\nHidely builds on [DWMShield](https://github.com/ahossu/DWMShield) by Alexandru Hossu. His kernel driver is included with permission under its own MIT license.\n\n[MIT License](LICENSE) © 2026 Elure\n",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Update README.md",
+    "Troubleshooting: shortcuts are changed with Edit next to Shortcuts",
+    "Fix #22: Add a troubleshooting page (#27)",
+    "Improve search: page layout for docs, FAQ structured data, sitemap",
+    "Release v0.4.2: pause WebView2 in the tray, and readable faint text",
+    "Release v0.4.1: quiet in the tray, and --quit no longer opens Hidely"
+   ],
+   "recent_outside_issue_titles": [
+    "Fix #22: Add a troubleshooting page"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Windows tray app, built with Rust and Tauri, that excludes a chosen window from screen sharing and recordings while it stays visible locally.\",\"problem_solved\":\"Lets a user keep a window out of Zoom, Teams, Meet, Discord and OBS captures; the README markets it around interview cheating.\",\"category\":\"end-user application\",\"verdict\":\"mixed\",\"rationale\":\"Real but small follow-through: two releases after launch, an outside pull request merged with a one-hour median maintainer response. But most new stars came in the first 48 hours, commits after that were few, one author wrote nearly all commits, and there are no outside issues.\",\"key_risks\":[\"Single outside pull request is thin evidence of real users; no outside issues filed\",\"Almost all development is by one author, and activity after the first 48 hours was minimal\",\"Interview-cheating framing may cause platform, ethical or takedown problems\",\"Depends on a third-party kernel driver and on capture behavior that varies by app version\"],\"durability_argument\":\"The tool serves a clear niche and the maintainer responds quickly and ships releases, but interest is tiny (a handful of new stars, no HN discussion) and ongoing activity is sparse. Lasting traction is uncertain.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4297,
+    "output_tokens": 441,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Windows tray app, built with Rust and Tauri, that excludes a chosen window from screen sharing and recordings while it stays visible locally.",
+  "problem_solved": "Lets a user keep a window out of Zoom, Teams, Meet, Discord and OBS captures; the README markets it around interview cheating.",
+  "category": "end-user application",
+  "verdict": "mixed",
+  "rationale": "Real but small follow-through: two releases after launch, an outside pull request merged with a one-hour median maintainer response. But most new stars came in the first 48 hours, commits after that were few, one author wrote nearly all commits, and there are no outside issues.",
+  "key_risks": [
+   "Single outside pull request is thin evidence of real users; no outside issues filed",
+   "Almost all development is by one author, and activity after the first 48 hours was minimal",
+   "Interview-cheating framing may cause platform, ethical or takedown problems",
+   "Depends on a third-party kernel driver and on capture behavior that varies by app version"
+  ],
+  "durability_argument": "The tool serves a clear niche and the maintainer responds quickly and ships releases, but interest is tiny (a handful of new stars, no HN discussion) and ongoing activity is sparse. Lasting traction is uncertain.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

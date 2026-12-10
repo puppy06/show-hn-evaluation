@@ -1,0 +1,102 @@
+{
+ "repo": "viditx/slop-deps",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:57+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "viditx/slop-deps",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 3,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 28,
+   "stars_total": 6,
+   "forks_total": 0,
+   "new_stars_since_launch": 6,
+   "new_stars_first_48h": 6,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 78,
+   "commits_after_launch": 18,
+   "commits_after_first_48h": 14,
+   "active_days_after_launch": 8,
+   "active_days_after_first_48h": 6,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 7,
+   "releases_after_launch": 6,
+   "momentum_score": 25,
+   "momentum_rank_percentile": 40,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Slop-deps – Catch hallucinated package imports before install",
+   "repo_description": "Catch hallucinated, non-existent npm, PyPI, and Crates.io packages before you install.",
+   "readme_excerpt": "# slop-deps\n\n> **Architected by vidit. Engineered by AI(Antigravity)**  \n> Catch hallucinated, non-existent npm, PyPI, Crates.io, and Maven/Gradle packages *before* you run `install` and get owned.\n\n**Web Scanner:** [slop-deps.pages.dev](https://slop-deps.pages.dev/) &middot; **npm:** [`npm install -g slop-deps`](https://www.npmjs.com/package/slop-deps)\n\n```bash\n# Instant scan, zero install\nnpx slop-deps\n\n# Or install globally\nnpm install -g slop-deps\nslopdeps\n```\n\nWindows standalone binary `slopdeps-installer.exe` is also available on [Releases](https://github.com/viditx/slop-deps/releases).\n\n[![npm version](https://img.shields.io/npm/v/slop-deps?color=cb3837)](https://www.npmjs.com/package/slop-deps)\n[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)\n[![Dependencies: Zero](https://img.shields.io/badge/Dependencies-0-success.svg)](package.json)\n[![Tests: 112 Passing](https://img.shields.io/badge/Tests-112%2F112%20PASS-brightgreen.svg)](test/run-tests.js)\n[![Node.js: >=18](https://img.shields.io/badge/Node.js-%3E%3D18-brightgreen.svg)](https://nodejs.org)\n\n```text\n$ slopdeps\n\n  CRITICAL  fake-jwt-decoder-super-auth-xyz (npm)\n            src/auth/jwt.ts:4\n            Package DOES NOT EXIST on npm. Potential AI hallucination trap!\n            Did you mean 'jsonwebtoken'?\n\n  WARN      reqeusts (pypi)\n            services/api.py:12\n            Typosquat risk: 1 edit from 'requests'.\n\n  Summary: 2 flagged (1 CRITICAL, 1 WARN), 140 clean. \n  Elapsed: 142ms. Zero dependencies. Fail-closed exit.\n```\n\n---\n\n## Why This Exists\n\nAI coding assistants (Claude, Cursor, Copilot) invent package names that don't exist on public registries. Attackers crawl GitHub for these 404 imports, register the exact hallucinated package on npm/PyPI with a malicious `preinstall` payload, and wait.\n\nThe moment you run `npm install` or `pip install`:\n1. Package manager executes lifecycle scripts (`preinstall`, `setup.py`) before compilers or linters touch the code.\n2. The payload runs in your shell, exfiltrating `.env` secrets or SSH keys.\n3. Traditional tools (`npm audit`, Snyk) only inspect dependencies *after* install scripts have already executed.\n\n`slop-deps` statically scans raw source files (`.js`, `.ts`, `.py`, `.rs`, `.kt`, `.gradle`) and manifests (`package.json`, `deno.json`, `deno.jsonc`, `requirements.txt`, `pyproject.toml`, `setup.cfg`, `Pipfile`, `Cargo.toml`) to catch hallucinations *before* anything touches your disk or package manager.\n\n---\n\n## How It Works\n\n- **Static Lexer:** Zero-dependency lexical parser for JS/TS, Python, Rust, Kotlin/Gradle, Deno/Bun (`deno.json`, `deno.jsonc`), and manifests. Handles dynamic imports, static concatenation (`'a' + 'b'`), and type-only imports without compiler overhead.\n- **Bundled Popularity Corpus:** 4,179 ecosystem packages verified offline in sub-millisecond time with zero telemetry.\n- **Upstream Registry Probes:** Direct HTTPS checks to `npmjs.org`, `pypi.org`, `crates.io`, and Maven Central / Google Maven / Gradle Plugin Portal with local TTL disk caching.\n- **Offline Typosquat Engine:** Damerau-Levenshtein and homoglyph detection for lookalike attacks targeting popular dependencies (`reqeusts` -> `requests`).\n- **Private Scope Discovery:** Auto-detects internal enterprise packages from `.npmrc` and root `package.json` to prevent false alarms on internal monorepo code.\n\n---\n\n## Scan Profiles (Code Slop & Secrets)\n\n`slopdeps init` asks you to pick a scanni",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "Can't you just instruct your agent to do basic research before making up dependencies from it's likely outdated model of what it's been trained on? Or am I missing something?"
+    }
+   ],
+   "recent_commit_messages": [
+    "release: v0.0.7 — wire VERSION into CLI banner and registry User-Agents",
+    "release: v0.0.6 — harden JS/TS, Cargo, npm/Maven, CLI gates, and suppression",
+    "chore: de-slop scan profile labels and docs",
+    "chore(site): bump website version to v0.0.5 and test count to 103",
+    "docs: de-slop changelog notes for v0.0.3 - v0.0.5",
+    "chore(site): update bundled installer to v0.0.5",
+    "chore: bump installer version to 0.0.5",
+    "feat(v0.0.5): sentinel suite with interactive wizard, code-slop lexer, secrets scanner, and 103 tests",
+    "feat(site): scroll-driven hero disintegration with clamped alpha and zero jank",
+    "feat(v0.0.4): auto-sync AI agent SYSTEM.md instructions, user hallucination warning, and 99 tests",
+    "feat(v0.0.3): add 'check' package verifier, 'init' git hook, agent guardrails, and bump tests to 98",
+    "release: v0.0.3 - Deno/Bun support, Sonnet 5.5, CI recipe, deterministic FAQ",
+    "fix(ai): update default Anthropic model to claude-sonnet-5-5 (#3)",
+    "fix(site): update Windows installer binary to genuine v0.0.2 release",
+    "fix(site): link active Formspree endpoint and harden feedback submission"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A zero-dependency CLI that scans source files and manifests for non-existent or typosquatted npm, PyPI, Crates.io and Maven packages before installation.\",\"problem_solved\":\"Helps developers using AI coding assistants avoid installing hallucinated package names that attackers may have registered with malicious install scripts.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"The solo author kept shipping after launch: 14 commits after the first 48 hours across 6 active days, plus 6 releases. But all 6 new stars came in the first 48 hours, and there are zero outside issues, pull requests or contributors.\",\"key_risks\":[\"No outside users or contributors yet; adoption is unproven\",\"All stars arrived in the first 48 hours with none since\",\"Single maintainer, with the README crediting AI for most engineering\",\"Crowded space where agent-side checks or existing scanners may cover the need\"],\"durability_argument\":\"The problem is real and the author is iterating steadily, so the project may persist as a solo tool. Without outside users or a distribution channel, it could fade once the author's attention moves on.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4824,
+    "output_tokens": 402,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A zero-dependency CLI that scans source files and manifests for non-existent or typosquatted npm, PyPI, Crates.io and Maven packages before installation.",
+  "problem_solved": "Helps developers using AI coding assistants avoid installing hallucinated package names that attackers may have registered with malicious install scripts.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "The solo author kept shipping after launch: 14 commits after the first 48 hours across 6 active days, plus 6 releases. But all 6 new stars came in the first 48 hours, and there are zero outside issues, pull requests or contributors.",
+  "key_risks": [
+   "No outside users or contributors yet; adoption is unproven",
+   "All stars arrived in the first 48 hours with none since",
+   "Single maintainer, with the README crediting AI for most engineering",
+   "Crowded space where agent-side checks or existing scanners may cover the need"
+  ],
+  "durability_argument": "The problem is real and the author is iterating steadily, so the project may persist as a solo tool. Without outside users or a distribution channel, it could fade once the author's attention moves on.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

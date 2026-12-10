@@ -1,0 +1,104 @@
+{
+ "repo": "obendidi/trackflow",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:26+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "obendidi/trackflow",
+  "signals": {
+   "days_since_launch": 14,
+   "hn_points": 2,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 3410,
+   "stars_total": 526,
+   "forks_total": 172,
+   "new_stars_since_launch": 4,
+   "new_stars_first_48h": 3,
+   "first_48h_share_of_new_stars_percent": 75,
+   "stars_per_day_after_first_48h": 0.09,
+   "commits_before_launch": 121,
+   "commits_after_launch": 39,
+   "commits_after_first_48h": 26,
+   "active_days_after_launch": 9,
+   "active_days_after_first_48h": 7,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 4,
+   "top_contributor_share_percent": 98,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 16,
+   "releases_after_launch": 5,
+   "momentum_score": 32,
+   "momentum_rank_percentile": 53,
+   "inflation_flags": [
+    "old_project_repost"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Track people in video locally without AGPL or cloud APIs",
+   "repo_description": "All-in-one local tool for tracking, searching, and analyzing video (Apache-2.0): one-command ONNX/CUDA/TensorRT tracking, Parquet exports, line counting, text search, visual inspector, floorplan & WebGPU demo.",
+   "readme_excerpt": "# Trackflow\n\n[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://github.com/obendidi/trackflow/blob/main/LICENSE)\n[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://pypi.org/project/trackflow-python/)\n\nReal-time people and object tracking in Python and in the browser. Trackflow runs current detectors (RF-DETR, RT-DETRv2, D-FINE, DEIMv2, YOLO26) with ByteTrack, BoT-SORT, OC-SORT, BoostTrack or NLTrack, streams or exports track data (Parquet, JSONL, CSV, MOTChallenge, HTML), and includes text-based track search, a local run inspector with 4-point floorplan projection, and anonymization.\n\n![Trackflow tracking people crossing Yonge and Dundas in Toronto, with an ID, box and trail on each person](https://raw.githubusercontent.com/obendidi/trackflow/main/docs/demo.webp)\n\n*`trackflow run crossing.mp4` with the default settings, at 12 FPS on an Apple M4 Pro CPU. Footage: 8 seconds of [DiagonalCrosswalkYongeDundas.webm](https://commons.wikimedia.org/wiki/File:DiagonalCrosswalkYongeDundas.webm) by Raysonho, CC0.*\n\n![Trackflow Inspector showing live video playback, recovery jumps, two natural-language track searches (\"person in white shirt\" and \"woman in pink shirt\"), and ByteTrack vs BoT-SORT comparison](https://raw.githubusercontent.com/obendidi/trackflow/main/docs/inspect-demo.webp)\n\n*`trackflow inspect` on the same clip: scrubbing with live video frames, jumping to recovery events, searching Track Cards with natural language, and comparing ByteTrack against BoT-SORT.*\n\nTry it in the browser without installing anything: [obendidi.github.io/trackflow](https://obendidi.github.io/trackflow/) · Full docs & API reference: [obendidi.github.io/trackflow/docs](https://obendidi.github.io/trackflow/docs/).\n\n## Quickstart\n\nOne command for your hardware — no system CUDA Toolkit, cuDNN, or TensorRT setup required:\n\n| Environment | Zero-install (`uvx`) | Installed (`pip`) | Notes |\n| :--- | :--- | :--- | :--- |\n| **CPU / macOS** *(default)* | `uvx trackflow-python run street.mp4` | `pip install trackflow-python` | Auto-pins Apple Silicon to P-cores (~14 FPS on M4 Pro CPU) |\n| **macOS GPU (CoreML)** | `uvx trackflow-python run street.mp4 --device coreml` | `pip install trackflow-python` | Runs detector + static-batch OSNet Re-ID on Apple GPU |\n| **NVIDIA CUDA** | `uvx trackflow-python-cuda run street.mp4` | `pip install trackflow-python-cuda` | Bundles CUDA + cuDNN; auto-selects CUDA (~37–105 FPS on T4) |\n| **NVIDIA TensorRT** *(Py 3.11+)* | `uvx trackflow-python-tensorrt run street.mp4` | `pip install trackflow-python-tensorrt` | Bundles CUDA 13 + TensorRT 10 FP16; cached engines (~94–136 FPS on T4) |\n\nOr run via Docker with zero Python setup (`--target cpu`, `cuda`, or `tensorrt` in [Dockerfile](Dockerfile)):\n\n```bash\ndocker build --target tensorrt -t trackflow:tensorrt .\ndocker run --rm --gpus all -v \"$PWD:/work\" \\\n  -v \"$HOME/.cache/huggingface:/root/.cache/huggingface\" \\\n  -v \"$HOME/.cache/trackflow:/root/.cache/trackflow\" \\\n  trackflow:tensorrt run /work/street.mp4\n```\n\nAfter a run finishes, open the local visual inspector:\n\n```bash\ntrackflow inspect          # opens the most recent run\ntrackflow info             # checks GPU, execution providers, and recommended command\n```\n\nEach run writes to a new folder (`runs/run-1`, `runs/run-2`, …). Pass `-o <dir>` to choose one yourself; it must be empty, so a new run never mixes with files from an old one.\n\nModel weights download from Hugging Face on first run",
+   "top_hn_comments": [
+    {
+     "by_submitter": true,
+     "text": "Back in 2017 I wrote a small YOLOv2 + DeepSORT vision tracking repo that still gets occasional issues (I know, weird right). I finally rebuilt it from scratch on ONNX Runtime (well Claude did, but I asked him nicely to). Browser demo: https://obendidi.github.io/trackflow/ This was what I strived to build in 2017 with much less success, because (1) I was a noob still learning the difference between concurrency and parallelism and (2) I didn't have a world class level coding assistant that doesn't"
+    }
+   ],
+   "recent_commit_messages": [
+    "chore: prepare v0.10.0 release (#176)",
+    "docs: bring the CLI reference up to date (#172)",
+    "fix: keep every event in events.json on stream runs without --roll-seconds (#175)",
+    "feat(mcp): query a camera across its runs, and describe_schema (#174)",
+    "feat: one track schema for files and live runs, with an observed column (#173)",
+    "feat(mcp): live_status tool and clock-time windows for line counts (#171)",
+    "feat: live status.json, closed_through_utc watermark, and --camera-id (#170)",
+    "chore: prepare v0.9.0 release (#169)",
+    "perf: cap Re-ID crops per frame on live sources (#168)",
+    "feat(scripts): add agent benchmark harness (#167)",
+    "docs: add agents and MCP guide (#166)",
+    "feat: add --save-crops and skip raw crops on rolling runs by default (#165)",
+    "fix: stop cleanly on SIGTERM and drop unused rolling output (#164)",
+    "fix: keep literal brackets in CLI help (#163)",
+    "chore: prepare v0.8.0 release (#161)"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Python and browser tool that runs modern object detectors with multi-object trackers, exporting track data and offering text search, a local inspector, and MCP agent integration; rebuilt on ONNX Runtime.\",\"problem_solved\":\"Gives developers a permissively licensed (Apache-2.0), local way to track people and objects in video without AGPL-licensed detectors or cloud APIs.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Development continues steadily after launch: one commit author over nine active days, plus five releases since launch. But no outside people have opened issues or pull requests, and only four new stars arrived, most in the first 48 hours. The repo is an old project reposted, with a mid-range momentum score.\",\"key_risks\":[\"No outside issues, pull requests or contributors after launch, so real adoption is unproven\",\"One author makes nearly all commits; heavy AI-assisted output may be activity rather than adoption\",\"Old repository reposted, so existing stars and forks were not earned by this launch\",\"Crowded field of tracking libraries; very low star growth after the initial spike\"],\"durability_argument\":\"The maintainer ships releases steadily and the project has a clear niche in permissive-license local tracking, so development should persist. Without any outside users or contributors, durable community adoption remains unproven.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4916,
+    "output_tokens": 468,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Python and browser tool that runs modern object detectors with multi-object trackers, exporting track data and offering text search, a local inspector, and MCP agent integration; rebuilt on ONNX Runtime.",
+  "problem_solved": "Gives developers a permissively licensed (Apache-2.0), local way to track people and objects in video without AGPL-licensed detectors or cloud APIs.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Development continues steadily after launch: one commit author over nine active days, plus five releases since launch. But no outside people have opened issues or pull requests, and only four new stars arrived, most in the first 48 hours. The repo is an old project reposted, with a mid-range momentum score.",
+  "key_risks": [
+   "No outside issues, pull requests or contributors after launch, so real adoption is unproven",
+   "One author makes nearly all commits; heavy AI-assisted output may be activity rather than adoption",
+   "Old repository reposted, so existing stars and forks were not earned by this launch",
+   "Crowded field of tracking libraries; very low star growth after the initial spike"
+  ],
+  "durability_argument": "The maintainer ships releases steadily and the project has a clear niche in permissive-license local tracking, so development should persist. Without any outside users or contributors, durable community adoption remains unproven.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

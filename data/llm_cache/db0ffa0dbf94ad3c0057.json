@@ -1,0 +1,102 @@
+{
+ "repo": "project-oxreact/oxreact",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:07+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "project-oxreact/oxreact",
+  "signals": {
+   "days_since_launch": 12,
+   "hn_points": 2,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 2,
+   "stars_total": 52,
+   "forks_total": 2,
+   "new_stars_since_launch": 50,
+   "new_stars_first_48h": 6,
+   "first_48h_share_of_new_stars_percent": 12,
+   "stars_per_day_after_first_48h": 4.37,
+   "commits_before_launch": 174,
+   "commits_after_launch": 830,
+   "commits_after_first_48h": 810,
+   "active_days_after_launch": 13,
+   "active_days_after_first_48h": 11,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 3,
+   "releases_after_launch": 3,
+   "momentum_score": 55,
+   "momentum_rank_percentile": 80,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Quark – native apps with react. no webview or Chromium",
+   "repo_description": "Run your React app as a native desktop app. No WebView, no bundled browser.",
+   "readme_excerpt": "<p align=\"center\">\n  <a href=\"https://project-oxreact.github.io/oxreact/\">\n    <img src=\"docs/media/logo.svg\" width=\"96\" height=\"96\" alt=\"The Oxreact logo\">\n  </a>\n</p>\n\n<h1 align=\"center\">Oxreact</h1>\n\n<p align=\"center\"><b>Run your React app as a native desktop app. No WebView, no bundled browser.</b></p>\n\n<p align=\"center\">\n<a href=\"https://www.npmjs.com/package/@oxreact/cli\"><img src=\"https://img.shields.io/npm/v/@oxreact/cli?style=flat&colorA=111111&colorB=0e639c&label=npm\" alt=\"npm version\"></a>\n<a href=\"https://crates.io/crates/oxreact-native\"><img src=\"https://img.shields.io/crates/v/oxreact-native?style=flat&colorA=111111&colorB=0e639c&label=crates.io\" alt=\"crates.io version\"></a>\n<a href=\"https://github.com/project-oxreact/oxreact/actions/workflows/ci.yml\"><img src=\"https://img.shields.io/github/actions/workflow/status/project-oxreact/oxreact/ci.yml?branch=main&style=flat&colorA=111111&label=CI\" alt=\"CI status\"></a>\n<a href=\"https://github.com/project-oxreact/oxreact/stargazers\"><img src=\"https://img.shields.io/github/stars/project-oxreact/oxreact?style=flat&colorA=111111&colorB=0e639c&label=stars\" alt=\"GitHub stars\"></a>\n<a href=\"scripts/npm/README.md#minimum-nodejs-version-for-users-22180\"><img src=\"https://img.shields.io/node/v/@oxreact/cli?style=flat&colorA=111111&colorB=0e639c&label=node\" alt=\"Node.js version\"></a>\n<a href=\"#compatibility\"><img src=\"https://img.shields.io/badge/react-18.3%20%7C%2019-0e639c?style=flat&colorA=111111\" alt=\"React 18.3 and 19\"></a>\n<a href=\"#platforms\"><img src=\"https://img.shields.io/badge/platforms-Linux%20%7C%20macOS%20%7C%20Windows-0e639c?style=flat&colorA=111111\" alt=\"Linux, macOS and Windows\"></a>\n<a href=\"#licence\"><img src=\"https://img.shields.io/badge/licence-MIT-0e639c?style=flat&colorA=111111\" alt=\"MIT licence\"></a>\n</p>\n\n*Oxreact was called Strange Quark up to 0.5.0; the\n[0.5.1](CHANGELOG.md#051---2026-12-09) and [0.5.2](CHANGELOG.md#052---2026-12-09)\nrelease notes list what the rename changes.*\n\n> Oxreact has no browser inside. Your app's JavaScript runs on real\n> `react-dom` in V8, and Oxreact styles, lays out and draws the page itself\n> with [Stylo](https://github.com/servo/stylo),\n> [Taffy](https://github.com/DioxusLabs/taffy),\n> [Parley](https://github.com/linebender/parley), [wgpu](https://wgpu.rs)\n> and [Vello](https://github.com/linebender/vello): one process, one binary.\n> [Docs](https://project-oxreact.github.io/oxreact/)\n\n![Oxreact Workbench in its own desktop window on Linux, title bar and window buttons included: switching tabs, Ctrl+Space completion, TypeScript hover, Ctrl+F find, xterm.js terminal commands, and side-by-side Monaco diff view](docs/media/workbench-demo.gif)\n\n*`apps/workbench`: an unmodified React 19 + Vite app running Monaco Editor and\nxterm.js natively in Oxreact, recorded in real time in its window on Linux\n(Hyprland) with the 0.5.2 release runtime. The sample project is in memory\nand the shell is an in-process demo, not a real PTY.*\n\n**Contents:** [Why](#why) · [Install](#install) · [Try it](#try-it) ·\n[Results](#results) · [How it works](#how-it-works) ·\n[Compatibility](#compatibility) · [Platforms](#platforms) ·\n[Commands](#commands) · [Distributing your app](#distributing-your-app) ·\n[Building from source](#building-from-source) · [Security](#security) ·\n[Documentation](#documentation) · [Licence](#licence) ·\n[Community](#community)\n\n## Why\n\nElectron ships a whole browser with every app, and Tauri's look and Web APIs\nchange with each operating sys",
+   "top_hn_comments": [
+    {
+     "by_submitter": true,
+     "text": "Hi there again! i would like to note the honest limitations of strange quark: react meta-frameworks such as tanstack start or next.js are not supported stuff like web workers and iframes are not yet supported, although web worker support is coming soon. thanks for reading :)"
+    }
+   ],
+   "recent_commit_messages": [
+    "docs: show the 3d oxreact icon on the social preview",
+    "docs: re-record the workbench demo in its desktop window",
+    "docs: add a try-it block that needs no app of your own",
+    "docs: state 0.5.0's memory saving against what was measured",
+    "tools: name oxreact in the tauri module's readme and a katex test",
+    "docs: name oxreact in the migration guide's verdicts",
+    "docs: keep the readme's tagline on the site and add link previews",
+    "docs: release 0.5.2 in the changelog, readme and roadmap",
+    "tools: set the version to 0.5.2",
+    "docs: install and import oxreact as @oxreact/cli",
+    "tools: publish the main npm package as @oxreact/cli",
+    "docs: give the readme a centred header, contents line and results table",
+    "docs: let a site page take its title from an html header",
+    "docs: release 0.5.1 in the changelog, readme and roadmap",
+    "tools: set the version to 0.5.1"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Rust and V8 runtime that renders unmodified React apps as native desktop windows without a WebView or bundled browser, using Stylo, Taffy, Parley, wgpu and Vello.\",\"problem_solved\":\"Lets React developers ship desktop apps without Electron's bundled Chromium or Tauri's OS-dependent WebView differences, aiming for lower memory use and consistent rendering.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Development is relentless: 830 commits after launch across 13 active days, three releases, and stars still arriving after the first 48 hours (only 12% of new stars came early). But there is a single author, no outside issues or pull requests, and almost no Hacker News traction. Adoption is unproven.\",\"key_risks\":[\"Single author with zero outside contributors, issues or pull requests; no evidence of real users yet\",\"Very high commit volume (many docs and rename commits) from one person is activity, not adoption, and raises bus-factor risk\",\"Technically ambitious scope (full browser-like rendering, web compat) with stated limitations: no meta-frameworks, web workers or iframes\",\"Recent rename from Strange Quark to Oxreact may fragment early awareness\"],\"durability_argument\":\"A clear, differentiated pitch and sustained solo development with steady star inflow suggest it is not a one-day spike. Durability depends on attracting outside users and contributors, which has not happened yet.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4887,
+    "output_tokens": 514,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Rust and V8 runtime that renders unmodified React apps as native desktop windows without a WebView or bundled browser, using Stylo, Taffy, Parley, wgpu and Vello.",
+  "problem_solved": "Lets React developers ship desktop apps without Electron's bundled Chromium or Tauri's OS-dependent WebView differences, aiming for lower memory use and consistent rendering.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Development is relentless: 830 commits after launch across 13 active days, three releases, and stars still arriving after the first 48 hours (only 12% of new stars came early). But there is a single author, no outside issues or pull requests, and almost no Hacker News traction. Adoption is unproven.",
+  "key_risks": [
+   "Single author with zero outside contributors, issues or pull requests; no evidence of real users yet",
+   "Very high commit volume (many docs and rename commits) from one person is activity, not adoption, and raises bus-factor risk",
+   "Technically ambitious scope (full browser-like rendering, web compat) with stated limitations: no meta-frameworks, web workers or iframes",
+   "Recent rename from Strange Quark to Oxreact may fragment early awareness"
+  ],
+  "durability_argument": "A clear, differentiated pitch and sustained solo development with steady star inflow suggest it is not a one-day spike. Durability depends on attracting outside users and contributors, which has not happened yet.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

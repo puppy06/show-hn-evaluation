@@ -1,0 +1,91 @@
+{
+ "repo": "doors-dev/neui",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:51+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "doors-dev/neui",
+  "signals": {
+   "days_since_launch": 14,
+   "hn_points": 2,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 22,
+   "stars_total": 3,
+   "forks_total": 3,
+   "new_stars_since_launch": 3,
+   "new_stars_first_48h": 3,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 180,
+   "commits_after_launch": 9,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 9,
+   "momentum_rank_percentile": 16,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Neui – Go web apps with a built-in AI agent",
+   "repo_description": null,
+   "readme_excerpt": "# Neui: an AI agent built into your Go web app\n[![codecov](https://codecov.io/gh/doors-dev/neui/branch/main/graph/badge.svg)](https://codecov.io/gh/doors-dev/neui)\n[![Go Reference](https://pkg.go.dev/badge/neui.dev.svg)](https://pkg.go.dev/neui.dev)\n\n<img width=\"800\" height=\"615\" alt=\"neui-demo-alt-10fps\" src=\"https://github.com/user-attachments/assets/730c7f2d-62b8-416e-9b84-12359689adf3\" />\n\nNeui is an AI agent kit and a web framework built as one stack. The framework, [Doors](https://github.com/doors-dev/doors) (Apache-2.0), lets Go teams build modern interactive apps with no separate frontend and no API layer. Neui adds the agent: it runs inside the user's session, sees the parts of the page you let it see, operates the UI like a user, and brings its own work environment for the jobs a chat alone cannot do.\n\nEvery feature you build for users is instantly usable by the agent, with a work environment powerful enough to automate the work your users do by hand.\n\n## Contents\n\n- [What you get](#what-you-get)\n- [Runtime](#runtime)\n- [Agentic Apps](#agentic-apps)\n- [Chat](#chat)\n- [Work environment](#work-environment)\n- [Compared with CopilotKit and Vercel AI SDK](#compared-with-copilotkit-and-vercel-ai-sdk)\n- [Getting started](#getting-started)\n\n## What you get\n\n### The agent operates your UI\n\nDevelopers mark which parts of the page the agent may see and use, right in the existing markup. The agent then clicks, types and reads like a user, and the app's own logic runs. There is no per-action code to write and no state to mirror.\n\n### Capability-based tools with reactive permissions\n\nA tool is one Go function that runs on the server, with no endpoint or permission code to write. Developers decide what the agent can see and do right where they build the UI, so its access is scoped to each user and updates with the screen.\n\n### An agent work environment\n\nThe agent gets its own file workspace, scripts that run bulk UI work in one step, spreadsheets, web search, MCP connectors, background tasks, and automatic handling of long conversations. One script can call every tool and work across the whole UI in a single step.\n\n### Agentic apps\n\nWhen a user needs functionality your UI doesn't have, the agent builds it on the spot, anything from a single screen to a specialized app. It runs in the page with the user's permissions, and the agent stays in the loop to make the decisions.\n\n### Fully-featured chat\n\nYour users get the chat experience they already know from chat apps, with nothing to build or purchase.\n\n### Cheaper to run\n\nThe conversation is prompt-cache friendly, so input costs an estimated 6 to 14 times less than in copilots that rebuild the prompt for every screen, depending on the provider's cache pricing. Built-in scripts do bulk work without extra model turns or context bloat.\n\n### The browser can't steer the agent\n\nThe conversation, instructions and tools live on the server, and the browser sends only the user's new message. A tampered browser can't add tools, rewrite history or change what the agent is told.\n\n## Runtime\n\nEvery open page runs on the server, integrated with the agent harness. You mark in the page template what the agent may see and use.\n\n**Works the real UI.** The agent reads, fills and clicks the elements you mark, as the user would, and your handlers run as usual. There's no state to mirror and no action to re-implement.\n\n```gox\n~>neui.Use{\n    Desc: \"Customer's email\",\n    // RW: the agent reads the value in the user's",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "docs: asking during a tool call, ChatAskView",
+    "asks: a queue in every thread state, neui.ToolAsk, ChatAskView",
+    "ci: run on ubuntu-24.04, which Playwright supports",
+    "ci: Chrome headless shell, as in local runs",
+    "readme: an AI agent kit and a web framework",
+    "filesystem: list workspace directories by name",
+    "readme: Codecov badge, CopilotKit comparison updated",
+    "ci: test suite with coverage, Codecov upload",
+    "Update README.md"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Go framework that embeds an AI agent into server-rendered Doors web apps, letting it operate marked UI elements and run server-side tools within the user's session.\",\"problem_solved\":\"Lets Go teams add an in-app agent that uses their existing UI and permissions, without building separate APIs, state mirroring, or per-action integration code.\",\"category\":\"AI/agent tooling\",\"verdict\":\"inflated\",\"rationale\":\"All three post-launch stars arrived in the first 48 hours, and no commits followed after that window. There are zero outside issues, pull requests, or contributors, one author owns everything, and no releases exist. A large pre-launch commit history shows effort, but not adoption.\",\"key_risks\":[\"No outside users or contributors after two weeks\",\"Development stalled after the first 48 hours\",\"Single maintainer and tied to the small Doors framework ecosystem\",\"Unverified marketing claims such as cost savings versus competitors\"],\"durability_argument\":\"The idea is coherent and the code is substantial, but it depends on a niche Go framework and shows no post-launch traction or ongoing development. Without outside users or continued commits, lasting interest looks unlikely.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4064,
+    "output_tokens": 418,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Go framework that embeds an AI agent into server-rendered Doors web apps, letting it operate marked UI elements and run server-side tools within the user's session.",
+  "problem_solved": "Lets Go teams add an in-app agent that uses their existing UI and permissions, without building separate APIs, state mirroring, or per-action integration code.",
+  "category": "AI/agent tooling",
+  "verdict": "inflated",
+  "rationale": "All three post-launch stars arrived in the first 48 hours, and no commits followed after that window. There are zero outside issues, pull requests, or contributors, one author owns everything, and no releases exist. A large pre-launch commit history shows effort, but not adoption.",
+  "key_risks": [
+   "No outside users or contributors after two weeks",
+   "Development stalled after the first 48 hours",
+   "Single maintainer and tied to the small Doors framework ecosystem",
+   "Unverified marketing claims such as cost savings versus competitors"
+  ],
+  "durability_argument": "The idea is coherent and the code is substantial, but it depends on a niche Go framework and shows no post-launch traction or ongoing development. Without outside users or continued commits, lasting interest looks unlikely.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

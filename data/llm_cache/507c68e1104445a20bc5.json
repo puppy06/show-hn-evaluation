@@ -1,0 +1,84 @@
+{
+ "repo": "igaurab/gpython",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:59+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "igaurab/gpython",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 3,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 27,
+   "stars_total": 10,
+   "forks_total": 0,
+   "new_stars_since_launch": 5,
+   "new_stars_first_48h": 4,
+   "first_48h_share_of_new_stars_percent": 80,
+   "stars_per_day_after_first_48h": 0.08,
+   "commits_before_launch": 156,
+   "commits_after_launch": 2,
+   "commits_after_first_48h": 2,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 2,
+   "commit_authors_after_launch": 2,
+   "outside_contributors_with_commits": 1,
+   "contributors_total": 2,
+   "top_contributor_share_percent": 92,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 4,
+   "releases_after_launch": 0,
+   "momentum_score": 37,
+   "momentum_rank_percentile": 63,
+   "inflation_flags": [],
+   "has_license": false,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Gpython – A Terminal based notebook for Python",
+   "repo_description": "A Python notebook in the terminal, inspired by marimo",
+   "readme_excerpt": "<h1 align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/gpython-logo-dark.svg\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/images/gpython-logo-light.svg\">\n    <img alt=\"gpython\" src=\"docs/images/gpython-logo-light.svg\" width=\"320\" height=\"62\">\n  </picture>\n</h1>\n\nA Python notebook in the terminal, inspired by [marimo](https://github.com/marimo-team/marimo):\ncells know which variables they define and use, and runs follow that graph.\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/screenshot-dark.png\">\n  <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/images/screenshot-light.png\">\n  <img alt=\"gpython running a notebook in two panes, with plots drawn in the terminal\" src=\"https://raw.githubusercontent.com/igaurab/gpython/main/docs/images/screenshot-light.png\">\n</picture>\n\n## Performance\n\n![gpy vs JupyterLab vs marimo: warm-up, run-all scaling, memory](docs/benchmarks/warmup_scaling.png)\n\nOn a MacBook (Apple M3 Max), mean of 3 runs:\n- **On screen:** gpy in 0.3 s, against 1.1 s for JupyterLab's server and 0.4 s for marimo's.\n- **Run all 500 cells:** gpy in 1.2 s, against 2.6 s for JupyterLab and 2.9 s for marimo.\n- **Memory:** gpy uses the least at every notebook size.\n\nJupyterLab and marimo are timed without their browser, so their real numbers are higher. `./scripts/eval.sh` reruns the whole comparison and redraws the chart. Its files and conditions are in [`docs/benchmarks/`](docs/benchmarks/), and how gpython got here is in [`docs/optimizations.md`](docs/optimizations.md).\n\n## Install\n\nThe package on PyPI is called `gpynb`; the command it installs is `gpython`,\nwith `gpy` as a short alias.\nNeeds Python 3.13 or newer.\n\n```sh\nuv tool install gpynb        # installs the `gpython` command globally\ngpython --update             # later, to get the newest release (--update dev: the newest code on GitHub)\nuvx --from gpynb gpython     # or run it once without installing anything\npipx install gpynb           # if you use pipx instead of uv\n```\n\nThen turn on tab completion in your shell (bash, zsh, fish or PowerShell), once:\n\n```sh\ngpy --install-completions    # gpy --th + tab gives --theme; run it again after an upgrade\n```\n\nIt writes one script under `~/.config` and adds one line to your shell's start-up\nfile (`~/.zshrc`, `~/.bashrc` or the PowerShell profile; fish needs no line). Open a\nnew terminal to use it. `gpy --completions zsh` prints the script if you want to\nplace it yourself.\n\nFrom a checkout, `./gpython` runs the working copy (it creates the venv on\nfirst use); `uv run gpython` does the same. To use the working copy from any\ndirectory without root, `uv tool install --editable .` puts `gpython` and `gpy`\nin `~/.local/bin` (`uv tool update-shell` adds it to `PATH`); `gpy` alone opens\nan untitled scratch notebook.\n\n## Usage\n\n```sh\ngpython                    # empty untitled notebook\ngpython script.py          # a plain script is split into cells automatically\ngpython a.py b.py          # several files: one tab each (gt / gT switch)\ngpython notebooks/         # a directory: opens the file explorer there\ngpy script.py              # gpy is a short alias for gpython; every form above works with it\n```\n\nMore options are on the [Command line](https://github.com/igaurab/gpython/wiki/Command-line) page.\n\n## Agents\n\n`:agent` (or `space a`) opens a panel with a coding agent beside the notebook. The agent reads, changes and\nruns the cells on yo",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Top-level await runs on Python 3.14 (#26)",
+    "Agent panel (:agent), gpython mcp, and ctrl+shift+enter splits a cell (#27)"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A terminal-based Python notebook with marimo-style reactive cells, a built-in agent panel, and in-terminal plots, installed as the gpynb package.\",\"problem_solved\":\"Gives terminal-centric Python users a fast, low-memory reactive notebook without a browser or Jupyter server.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Development is real but solo-driven: 156 commits before launch and only 2 after, on 2 active days. No outside issues or pull requests, no post-launch releases, and 80% of new stars came in the first 48 hours. Four earlier releases and a second post-launch committer show some structure.\",\"key_risks\":[\"No outside users have filed issues or pull requests\",\"Commit pace fell sharply after launch, with no post-launch releases\",\"No license file, which blocks adoption and contribution\",\"Benchmark claims are self-reported by the author\"],\"durability_argument\":\"The author has invested heavily and the niche (terminal notebooks) is real, but with almost no external engagement and slowing commits it depends on the maintainer's continued effort. Interest could grow if adoption picks up, but there is no evidence of that yet.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4204,
+    "output_tokens": 421,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A terminal-based Python notebook with marimo-style reactive cells, a built-in agent panel, and in-terminal plots, installed as the gpynb package.",
+  "problem_solved": "Gives terminal-centric Python users a fast, low-memory reactive notebook without a browser or Jupyter server.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Development is real but solo-driven: 156 commits before launch and only 2 after, on 2 active days. No outside issues or pull requests, no post-launch releases, and 80% of new stars came in the first 48 hours. Four earlier releases and a second post-launch committer show some structure.",
+  "key_risks": [
+   "No outside users have filed issues or pull requests",
+   "Commit pace fell sharply after launch, with no post-launch releases",
+   "No license file, which blocks adoption and contribution",
+   "Benchmark claims are self-reported by the author"
+  ],
+  "durability_argument": "The author has invested heavily and the niche (terminal notebooks) is real, but with almost no external engagement and slowing commits it depends on the maintainer's continued effort. Interest could grow if adoption picks up, but there is no evidence of that yet.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

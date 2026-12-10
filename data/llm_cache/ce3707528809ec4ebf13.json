@@ -1,0 +1,97 @@
+{
+ "repo": "onatm/rustling",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:24+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "onatm/rustling",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 14,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 2,
+   "stars_total": 11,
+   "forks_total": 2,
+   "new_stars_since_launch": 9,
+   "new_stars_first_48h": 6,
+   "first_48h_share_of_new_stars_percent": 67,
+   "stars_per_day_after_first_48h": 0.23,
+   "commits_before_launch": 51,
+   "commits_after_launch": 16,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 18,
+   "momentum_rank_percentile": 29,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Rust agent with an Inkling 2 Mini inference engine for Apple Silicon",
+   "repo_description": "inference engine for inkling 2 mini",
+   "readme_excerpt": "# rustling\n\nA fast local inference engine for [Inkling 2 Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) on\nApple silicon, written in Rust and built for coding agents. It serves an OpenAI-compatible API that Codex, aider\nand opencode can use as they would a hosted model.\n\nIt runs one model family and does not try to be general. That is what lets it do things a general engine does\nnot: generate whole tokens in one GPU submission, keep processed prompts between requests and restarts, and copy\nruns of tokens the reply repeats from the conversation.\n\n[![rustling chat on an M1 Max with 64 GB](rustling.gif)](https://asciinema.org/a/sgCI7bSgdqBMrOrl)\n\nAn earlier version of `rustling chat` running on an M1 Max with 64 GB. [Watch it on asciinema](https://asciinema.org/a/sgCI7bSgdqBMrOrl).\n\n## Requirements\n\n- An Apple silicon Mac. Nothing else is supported: the engine is built around Metal and tuned on these chips.\n- Memory: 16.6 GB for the model, 1 to 5 GB for a conversation depending on its length, and up to 15 GB more\n  while a long prompt is being processed. Measured on a 64 GB machine. 48 GB is comfortable; on 32 GB long\n  prompts will push the model's own pages out of memory and slow down.\n- A Rust toolchain to build it.\n\n## Quick start\n\n```sh\ncargo install --path cli\nrustling chat\n```\n\nThe first run downloads [Unsloth’s UD-Q4_K_M conversion](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) (16.6 GB) to the Hugging Face cache, where other tools\nthat use the Hub will find it too. `rustling pull` does only that, if you would rather fetch it ahead. A\ndownload that is interrupted starts again from the beginning; on an unreliable connection,\n`hf download unsloth/Inkling-2-Mini-GGUF Inkling-2-Mini-UD-Q4_K_M.gguf` can resume, and rustling finds\nthe file it leaves.\n\nTo serve it to other programs:\n\n```sh\nrustling serve\n```\n\n```sh\ncurl http://127.0.0.1:8080/v1/chat/completions -H 'content-type: application/json' -d '{\n  \"messages\": [{\"role\": \"user\", \"content\": \"What is the capital of France?\"}],\n  \"reasoning_effort\": \"low\", \"stream\": true\n}'\n```\n\n## Usage\n\n### Chat\n\nRun `rustling chat` from a project directory to ask questions about its files. The built-in agent runs the model\nlocally and asks before reading or searching. [Chat controls, sessions and MCP setup](cli/src/agent/README.md).\n\n### One reply\n\n```sh\nrustling generate \"Write a function that reverses a linked list.\" --effort low\nrustling generate \"Write a haiku about rivers.\" --temperature 0.7 --top-p 0.95 --seed 1\nrustling generate \"What is 17 * 23?\" --temperature 0     # always the most likely token\nrustling generate \"Hello\" --timing                       # where the time went\n```\n\n### Server\n\n```sh\nrustling serve                                           # http://127.0.0.1:8080/v1\nrustling serve --port 9000 --host 0.0.0.0                # reachable from other machines\nrustling serve --context 32768 --max-tokens 8192         # a larger window and longer replies\nrustling serve --cache-gb 16                             # keep up to 16 GiB of processed prompts\nrustling serve --cache-dir /Volumes/fast/rustling        # keep them somewhere else\nrustling serve --no-cache-dir                            # keep them in memory only\nrustling serve --no-reasoning                            # disable reasoning for every request\nrustling serve --temperature 0.2 --top-p 0.9             # sampling for requests that do not set their own\nrustling serve --log-level debug                       ",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "build(cli): use manifatura 0.3.0 from crates.io",
+    "feat(cli): add an explore subagent, /explore and call trees",
+    "feat(engine): keep a reply from calling tools on request",
+    "feat(cli): add skills with a built-in codebase-tour and /name commands",
+    "docs: move chat and coding agent guides into the agent directory",
+    "feat(cli): add an @ file picker to the chat composer",
+    "feat(cli): show tool approvals as choices in the composer",
+    "feat(cli): give the composer and sent messages matching padded prompts",
+    "fix(cli): stream thinking and replies directly into the transcript",
+    "feat(cli): anchor the chat composer to the bottom of the terminal",
+    "feat(cli): style streamed Markdown for the chat transcript",
+    "feat(cli): add a keyboard picker for saved chat sessions",
+    "feat(cli): redesign the inline chat transcript and composer",
+    "docs: report default-model benchmarks on M4 Max",
+    "perf: add a repeatable Metal inference benchmark"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Rust inference engine and terminal chat agent for one model family, Inkling 2 Mini, on Apple Silicon Metal, exposing an OpenAI-compatible server.\",\"problem_solved\":\"Lets Mac users run a specific coding-oriented model locally and fast, and point tools like aider or opencode at it as if it were a hosted model.\",\"category\":\"developer tool\",\"verdict\":\"inflated\",\"rationale\":\"All 16 post-launch commits came from one author, and none came after the first 48 hours. There are no outside issues, pull requests or contributors. 67% of new stars landed in the first 48 hours, with few since. Substantial pre-launch work exists, but adoption evidence is absent.\",\"key_risks\":[\"Development stopped after the first 48 hours with no later commits\",\"No outside users, issues or pull requests; single contributor\",\"Very narrow scope: one model family, Apple Silicon only, large memory requirement\",\"Zero HN comments and no releases; tiny audience\"],\"durability_argument\":\"The engineering looks serious and benchmarked, but a single-model, single-platform engine tied to one author's attention will likely go stale as models change, and no community has formed to sustain it.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4395,
+    "output_tokens": 427,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Rust inference engine and terminal chat agent for one model family, Inkling 2 Mini, on Apple Silicon Metal, exposing an OpenAI-compatible server.",
+  "problem_solved": "Lets Mac users run a specific coding-oriented model locally and fast, and point tools like aider or opencode at it as if it were a hosted model.",
+  "category": "developer tool",
+  "verdict": "inflated",
+  "rationale": "All 16 post-launch commits came from one author, and none came after the first 48 hours. There are no outside issues, pull requests or contributors. 67% of new stars landed in the first 48 hours, with few since. Substantial pre-launch work exists, but adoption evidence is absent.",
+  "key_risks": [
+   "Development stopped after the first 48 hours with no later commits",
+   "No outside users, issues or pull requests; single contributor",
+   "Very narrow scope: one model family, Apple Silicon only, large memory requirement",
+   "Zero HN comments and no releases; tiny audience"
+  ],
+  "durability_argument": "The engineering looks serious and benchmarked, but a single-model, single-platform engine tied to one author's attention will likely go stale as models change, and no community has formed to sustain it.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

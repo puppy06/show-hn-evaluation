@@ -1,0 +1,101 @@
+{
+ "repo": "word-sys/word-sys-pdf-editor",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:22+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "word-sys/word-sys-pdf-editor",
+  "signals": {
+   "days_since_launch": 11,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 652,
+   "stars_total": 185,
+   "forks_total": 6,
+   "new_stars_since_launch": 15,
+   "new_stars_first_48h": 9,
+   "first_48h_share_of_new_stars_percent": 60,
+   "stars_per_day_after_first_48h": 0.66,
+   "commits_before_launch": 428,
+   "commits_after_launch": 53,
+   "commits_after_first_48h": 53,
+   "active_days_after_launch": 6,
+   "active_days_after_first_48h": 6,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 2,
+   "top_contributor_share_percent": 99,
+   "outside_people": 1,
+   "outside_issues": 1,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 100,
+   "median_maintainer_response_hours": 3,
+   "releases_total": 28,
+   "releases_after_launch": 0,
+   "momentum_score": 50,
+   "momentum_rank_percentile": 77,
+   "inflation_flags": [
+    "old_project_repost"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Simple, fast and open-source PDF editor",
+   "repo_description": "Simple, fast & open-source PDF editor",
+   "readme_excerpt": "**Languages:** [English](README.md) | [Türkçe](README.tr.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [Italiano](README.it.md) | [Русский](README.ru.md)\n\n# word-sys's PDF Editor\n<img src=\"https://raw.githubusercontent.com/word-sys/word-sys-pdf-editor/refs/heads/main/word_sys_pdf_editor/img/f-pv1.svg\" width=\"256\" height=\"256\"/>\n\n[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)\n[![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPLv3+-blue.svg)](LICENSE)\n[![Flathub](https://img.shields.io/flathub/v/io.github.word_sys.word-sys-pdf-editor?logo=flathub)](https://flathub.org/apps/io.github.word_sys.word-sys-pdf-editor)\n\n**word-sys's PDF Editor** is a simple and user-friendly tool developed for Pardus, Debian and other Linux distributions, focused on editing text, image and object content in PDF files. Developed from scratch in the spirit of #MilliTeknolojiHamlesi and TEKNOFEST 2025 to meet the need for a simple, free, open-source PDF editor in the Linux ecosystem, word-sys's PDF Editor serves both corporate and individual users, does most of the important and common jobs that other paid PDF Editors does and has lots of features which are easy to use, including those who prefer the Turkish language interface — and been the **FIRST PLACE** winner of the TEKNOFEST 2025 Pardus Development Competition.\n\nDeveloper: **Barın Güzeldemirci (word-sys)**  \nLicense: **GPL-3.0-or-later**\n\n---\n\n> [!TIP]\n> **Recommended Stable Release: v1.12.1** — For the most stable experience, it is strongly recommended to use version **1.12.1**. See the installation sections below for details on how to install this version.\n\n---\n\n## Screenshots\n\n| **PDF Editing Canvas & Continuous Scroll** | **Welcome Screen & Document Hub** |\n| :---: | :---: |\n| <a href=\"https://raw.githubusercontent.com/word-sys/word-sys-pdf-editor/refs/heads/main/screenshots/screenshot1.png\"><img src=\"https://raw.githubusercontent.com/word-sys/word-sys-pdf-editor/refs/heads/main/screenshots/screenshot1.png\" alt=\"PDF Editing Canvas & Continuous Scroll\" width=\"450\"/></a> | <a href=\"https://raw.githubusercontent.com/word-sys/word-sys-pdf-editor/refs/heads/main/screenshots/screenshot2.png\"><img src=\"https://raw.githubusercontent.com/word-sys/word-sys-pdf-editor/refs/heads/main/screenshots/screenshot2.png\" alt=\"Welcome Screen & Document Hub\" width=\"450\"/></a> |\n| **New Document Creation Dialog** | **Interactive Quick Start Guide & Manual** |\n| <a href=\"https://raw.githubusercontent.com/word-sys/word-sys-pdf-editor/refs/heads/main/screenshots/screenshot3.png\"><img src=\"https://raw.githubusercontent.com/word-sys/word-sys-pdf-editor/refs/heads/main/screenshots/screenshot3.png\" alt=\"New Document Creation Dialog\" width=\"450\"/></a> | <a href=\"https://raw.githubusercontent.com/word-sys/word-sys-pdf-editor/refs/heads/main/screenshots/screenshot4.png\"><img src=\"https://raw.githubusercontent.com/word-sys/word-sys-pdf-editor/refs/heads/main/screenshots/screenshot4.png\" alt=\"Interactive Quick Start Guide & Manual\" width=\"450\"/></a> |\n| **Visual Document Merging Workspace** | **Multi-Document Tabs & Verified Digital Signature Banner** |\n| <a href=\"https://raw.githubusercontent.com/word-sys/word-sys-pdf-editor/refs/heads/main/screenshots/screenshot5.png\"><img src=\"https://raw.githubusercontent.com/word-sys/word-sys-pdf-editor/refs/heads/main/screenshots/screenshot5.png\" alt=\"Visual Document Merging Workspace\" w",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Improvement Zero-MuPDF 60 FPS Repaint, Input Smoothing, LUT Color Filters & Vectorized Print",
+    "Optimize Search Engine Pre-Filter & Persistent Worker Handle",
+    "Improved Eliminate Save, Compression & Image-Extraction RAM Spikes",
+    "Optimized Memory-Bounded Undo/Redo History",
+    "Improved Compact Per-Object, SyncTeX & Stamp Memory Footprints",
+    "Implemented On-Demand LRU Sidebar Thumbnails",
+    "Added Tests for Session, Tab, Window & GTK4 Dialog Lifecycle Cleanup, Fixed Close Issues",
+    "Fixed GTK4 Dialog `destroy()` vs `close-request` Memory Leaks",
+    "Fixed Leaked Popovers, CSS Providers, Timers & Singleton Listeners",
+    "Improved Complete Tab-Close & Session Teardown",
+    "Fixed Cache Budget Enforcement Bugs & Added Tests",
+    "Fixed `WorkerDocHandlePool`, `_DOC_LOCKS` & Unbounded Module Caches",
+    "Fixed Unclosed `fitz.Document` & PKCS#11 Session Leaks",
+    "Added MuPDF C Store & Improve Linux Native Heap Reclamation",
+    "Fix Squeezed Text on Guide"
+   ],
+   "recent_outside_issue_titles": [
+    "[DONE]: AppImage Debian 13 GLib Module Isolation Issue"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A GTK4-based desktop PDF editor for Linux, written in Python, that edits text, images and objects, and is distributed through Flathub.\",\"problem_solved\":\"Gives Linux users, especially Pardus and Debian, a free, open-source alternative to paid PDF editors.\",\"category\":\"end-user application\",\"verdict\":\"mixed\",\"rationale\":\"This is an old project reposted, so the Show HN got almost no attention. Solo development continued steadily, with 53 commits across six active days after launch and a 100% maintainer response rate. Only one outside person has filed an issue, with no outside commits or pull requests, so adoption evidence is thin.\",\"key_risks\":[\"One author makes nearly all commits, with no outside code contributions\",\"Only one outside issue and no outside pull requests since launch\",\"Old project reposted, so total stars were not earned by this launch\",\"No release published since launch despite heavy commit activity\"],\"durability_argument\":\"The project has a long history, a Flathub listing and 28 releases, so it is not a one-off, and a competition win gives it some backing. It depends on a single maintainer and has little visible community beyond him.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4839,
+    "output_tokens": 406,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A GTK4-based desktop PDF editor for Linux, written in Python, that edits text, images and objects, and is distributed through Flathub.",
+  "problem_solved": "Gives Linux users, especially Pardus and Debian, a free, open-source alternative to paid PDF editors.",
+  "category": "end-user application",
+  "verdict": "mixed",
+  "rationale": "This is an old project reposted, so the Show HN got almost no attention. Solo development continued steadily, with 53 commits across six active days after launch and a 100% maintainer response rate. Only one outside person has filed an issue, with no outside commits or pull requests, so adoption evidence is thin.",
+  "key_risks": [
+   "One author makes nearly all commits, with no outside code contributions",
+   "Only one outside issue and no outside pull requests since launch",
+   "Old project reposted, so total stars were not earned by this launch",
+   "No release published since launch despite heavy commit activity"
+  ],
+  "durability_argument": "The project has a long history, a Flathub listing and 28 releases, so it is not a one-off, and a competition win gives it some backing. It depends on a single maintainer and has little visible community beyond him.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

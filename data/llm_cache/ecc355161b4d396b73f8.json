@@ -1,0 +1,88 @@
+{
+ "repo": "kyisaiah47/permission-slips",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:28:15+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "kyisaiah47/permission-slips",
+  "signals": {
+   "days_since_launch": 13,
+   "hn_points": 2,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 1,
+   "stars_total": 1,
+   "forks_total": 0,
+   "new_stars_since_launch": 1,
+   "new_stars_first_48h": 1,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 14,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 1,
+   "releases_after_launch": 0,
+   "momentum_score": 3,
+   "momentum_rank_percentile": 5,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Permission Slips: only your prompt can issue coding-agent grants",
+   "repo_description": "Scoped, expiring grants for coding agents. Only a prompt you type issues one, and a hook outside the model checks it. For Claude Code and Codex.",
+   "readme_excerpt": "<div align=\"center\">\n\n<img src=\"assets/banner.png\" width=\"100%\" alt=\"Permission Slips: sudo for coding agents\">\n\n[![Works with Claude Code · Codex](https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20Codex-111111)](#quickstart)\n[![License: source-available](https://img.shields.io/badge/license-source--available-lightgrey)](LICENSE)\n\n</div>\n\n> **permission slip** *noun*\n> A permission slip grants one risky agent action that only a prompt the human types can issue. It names what the action permits, ends on a defined condition, and a hook outside the model checks it before the tool call runs.\n>\n> *An agent can't sign its own permission slip.*\n\nThe idea comes from sudo, break-glass access and capability tokens. The repo's shape, an essay with working code beside it, comes from 12-Factor Agents by HumanLayer. ([sudo](https://www.sudo.ws/), [12-Factor Agents](https://github.com/humanlayer/12-factor-agents))\n\n## The problem\n\nCoding agents now run deploys, apply database migrations, publish packages, spend money on ad platforms and start many subagents at once. Most of those actions should happen only after you approve them and only for the thing you named.\n\nWriting \"never deploy without asking\" in the prompt does not enforce the rule. The model treats it as context. A long task, a summarised history or a confident plan can outweigh it, and the agent that broke the rule also decides whether it followed the rule.\n\nApproving every tool call does not enforce the boundary. After the fortieth prompt, you approve without reading, and the call that matters looks like the others.\n\n**How do you give an agent permission for one dangerous thing, for one stretch of work, in a form it cannot forge?**\n\n## How it works\n\nTwo hooks share a small ledger. The issue hook reads each prompt you submit and records any slip you typed. The check hook runs before every tool call, matches the call against your rules, and denies a guarded call that holds no valid slip. The model never writes the ledger. It sees only a line saying what was issued or why a call was denied.\n\n```mermaid\nsequenceDiagram\n    actor Human\n    participant Issue as slip.py issue<br/>(UserPromptSubmit)\n    participant Ledger as Ledger<br/>(per session, locked)\n    participant Agent\n    participant Check as slip.py check<br/>(PreToolUse)\n    participant Tool\n\n    Human->>Issue: prompt: fix the login bug, then /slip deploy api\n    Issue->>Ledger: record deploy (api), until-spent\n    Issue-->>Agent: Permission slip issued by the user: deploy (api)\n    Agent->>Check: Bash ./scripts/deploy.sh api\n    Check->>Ledger: valid deploy slip for api?\n    Ledger-->>Check: yes\n    Check->>Tool: allow\n    Agent->>Check: Bash ./scripts/deploy.sh billing\n    Check->>Ledger: valid deploy slip for billing?\n    Ledger-->>Check: no\n    Check-->>Agent: deny, with the command to ask for\n```\n\n## The four rules\n\nThe pattern has four rules. Each rule has its own page with the incident behind it and the code that enforces it.\n\n| # | Rule | One line |\n|---|------|----------|\n| 1 | [Signed by the human](docs/01-signed-by-the-human.md) | Only a prompt you type issues a slip. |\n| 2 | [Names the trip](docs/02-names-the-trip.md) | Every slip is scoped to a named target. |\n| 3 | [Good for one trip](docs/03-good-for-one-trip.md) | Every slip has a defined end. |\n| 4 | [Checked at the door](docs/04-checked-at-the-door.md) | The guard runs outside the model and fails closed. |\n\n## Quickstart\n\nInstall the plugin in Claude ",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "Comical that OpenAI/ANT haven't implemented this yet."
+    }
+   ],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A source-available plugin of hooks and a ledger that issues scoped, expiring permission grants for Claude Code and Codex, so only a human-typed prompt can authorize risky agent actions.\",\"problem_solved\":\"Gives developers a way to authorize one dangerous coding-agent action, such as a deploy, in a form the model cannot forge or talk itself into.\",\"category\":\"AI/agent tooling\",\"verdict\":\"inflated\",\"rationale\":\"No commits landed after launch and no outside person opened an issue or pull request. Only one star arrived, all in the first 48 hours. The repo was one day old at launch, and the Hacker News post drew 2 points and one comment, so there is no evidence of adoption.\",\"key_risks\":[\"No development since the Show HN post\",\"No outside users, issues, or contributors\",\"Single author owns every commit\",\"Core idea may be absorbed by Claude Code or Codex natively\"],\"durability_argument\":\"The security idea is coherent and the documentation is thoughtful, but nothing yet shows anyone using it, and the author has stopped committing. Without follow-up work or user feedback, interest is unlikely to persist.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4097,
+    "output_tokens": 409,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A source-available plugin of hooks and a ledger that issues scoped, expiring permission grants for Claude Code and Codex, so only a human-typed prompt can authorize risky agent actions.",
+  "problem_solved": "Gives developers a way to authorize one dangerous coding-agent action, such as a deploy, in a form the model cannot forge or talk itself into.",
+  "category": "AI/agent tooling",
+  "verdict": "inflated",
+  "rationale": "No commits landed after launch and no outside person opened an issue or pull request. Only one star arrived, all in the first 48 hours. The repo was one day old at launch, and the Hacker News post drew 2 points and one comment, so there is no evidence of adoption.",
+  "key_risks": [
+   "No development since the Show HN post",
+   "No outside users, issues, or contributors",
+   "Single author owns every commit",
+   "Core idea may be absorbed by Claude Code or Codex natively"
+  ],
+  "durability_argument": "The security idea is coherent and the documentation is thoughtful, but nothing yet shows anyone using it, and the author has stopped committing. Without follow-up work or user feedback, interest is unlikely to persist.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

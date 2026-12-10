@@ -1,0 +1,102 @@
+{
+ "repo": "apex-engine-dev/apex-verify",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:44+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "apex-engine-dev/apex-verify",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 1,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 1,
+   "stars_total": 5,
+   "forks_total": 1,
+   "new_stars_since_launch": 5,
+   "new_stars_first_48h": 3,
+   "first_48h_share_of_new_stars_percent": 60,
+   "stars_per_day_after_first_48h": 0.13,
+   "commits_before_launch": 23,
+   "commits_after_launch": 41,
+   "commits_after_first_48h": 24,
+   "active_days_after_launch": 9,
+   "active_days_after_first_48h": 8,
+   "commit_authors_after_launch": 2,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 26,
+   "releases_after_launch": 25,
+   "momentum_score": 41,
+   "momentum_rank_percentile": 68,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Apex verify – an independent model writes the checks your AI skipped",
+   "repo_description": "Catch AI code changes that pass your tests but are wrong. A different model writes the missing checks, proves they can fail, and answers ready / not ready with evidence. CLI, Claude Code and Gemini CLI hooks, GitHub Action.",
+   "readme_excerpt": "<p align=\"center\"><img src=\"docs/assets/logo.svg\" alt=\"Apex logo\" width=\"96\" height=\"96\"></p>\n<h1 align=\"center\">Apex verify</h1>\n<h3 align=\"center\">Your tests passed. The AI's change was still wrong.</h3>\n<p align=\"center\"><b>1 in 5</b> wrong AI changes pass the project's own tests.<br><b>Apex verify caught every one.</b> No API key needed.</p>\n<p align=\"center\">\n  <a href=\"https://github.com/apex-engine-dev/apex-verify/actions/workflows/ci.yml\"><img alt=\"CI\" src=\"https://github.com/apex-engine-dev/apex-verify/actions/workflows/ci.yml/badge.svg\"></a>\n  <a href=\"https://github.com/apex-engine-dev/apex-verify/releases/latest\"><img alt=\"Release\" src=\"https://img.shields.io/github/v/release/apex-engine-dev/apex-verify\"></a>\n  <a href=\"https://github.com/marketplace/actions/apex-verify-ai-change-checker\"><img alt=\"GitHub Marketplace\" src=\"https://img.shields.io/badge/marketplace-apex--verify-blue?logo=github\"></a>\n  <a href=\"LICENSE\"><img alt=\"License: Apache-2.0\" src=\"https://img.shields.io/badge/license-Apache--2.0-blue.svg\"></a>\n  <a href=\"https://github.com/apex-engine-dev/apex-verify/stargazers\"><img alt=\"Stars\" src=\"https://img.shields.io/github/stars/apex-engine-dev/apex-verify?style=social\"></a>\n  <a href=\"https://glama.ai/mcp/servers/apex-engine-dev/apex-verify\"><img alt=\"apex-verify MCP server on Glama\" src=\"https://glama.ai/mcp/servers/apex-engine-dev/apex-verify/badges/score.svg\"></a>\n  <a href=\"https://buymeacoffee.com/amitspitzer\"><img alt=\"Buy Me a Coffee\" src=\"https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black\"></a>\n</p>\n\n<p align=\"center\"><img src=\"docs/assets/catch.gif\" alt=\"A real AI change to the cookie library: npm test passes 37 of 37; apex verify, with no API key, says NOT READY because double-quoted cookie values the task allows now throw\" width=\"820\"></p>\n<p align=\"center\"><sub>A real AI change to a real library: all 37 tests pass, and Apex verify finds the bug in 6 seconds.</sub></p>\n\n<p align=\"center\"><b>See it on real pull requests:</b> <a href=\"https://github.com/apex-engine-dev/apex-verify-demo/pull/1\">a wrong AI change → ❌ NOT READY</a> · <a href=\"https://github.com/apex-engine-dev/apex-verify-demo/pull/2\">a right one → ✅ READY</a><br><sub>Same task, both pass the project's tests, under a minute each, with the 11-line workflow below.</sub></p>\n\n**Try it in 5 seconds** (no key, no project):\n\n```sh\nnpx --yes https://github.com/apex-engine-dev/apex-verify/releases/download/v0.3.15/apex-verify-0.3.15.tgz verify --demo\n```\n\n## The proof\n\n<p align=\"center\"><img src=\"docs/assets/results.svg\" alt=\"1 in 5 wrong AI changes pass the project's own tests (22 of 107). Apex verify caught 107 of 107. 66 of 66 ready verdicts were right.\" width=\"820\"></p>\n\n| On 200 AI-written changes to 23 real libraries | The project's tests | **Apex verify** |\n|---|---|---|\n| Wrong changes caught | 85 of 107 | **107 of 107** |\n| \"Ready\" verdicts that were right | (never says ready) | **66 of 66** |\n| Good changes blocked | 10 of 93 | 17 of 93 (12 were real bugs the hidden tests missed) |\n\n<sub>Right and wrong were decided by hidden tests Apex verify never sees. [How we measured, and every miss](docs/RESULTS.md).</sub>\n\n## Run it on your project\n\n```sh\ncd your-project\nnpx --yes https://github.com/apex-engine-dev/apex-verify/releases/download/v0.3.15/apex-verify-0.3.15.tgz verify \"what you asked the AI to do\"\n```\n\n- **No key:** uses your signed-in **Claude Code** or **Gemini CLI**. Or any API key",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "I need this"
+    }
+   ],
+   "recent_commit_messages": [
+    "0.3.15: real merged agent fixes from Prefect, gh-aw and ioBroker, 0 NOT READY left (#66)",
+    "0.3.14: Python monorepos and editable installs work; a change that stops tests loading is a regression (#65)",
+    "0.3.13: measured on 246 real merged pull requests; checks test the result, not a suggested fix; setup failures never blo",
+    "Add Buy Me a Coffee: sponsor button and a Support section (#63)",
+    "0.3.12: flaky old tests re-run; a cut-short run before the change is not a baseline; removals the task asks for warn",
+    "0.3.11: a skip inside a new test is a note; build leftovers are not part of the change",
+    "0.3.10: fewer false NOT READY on real pull requests",
+    "0.3.9: the comment shows why a check failed; Action working-directory input",
+    "0.3.8: test names from node:test's spec reporter",
+    "0.3.7: Action install input; check files stay out of test-fixtures",
+    "0.3.6: checks in the project's own test folder; unloadable check files are load errors; sandbox network errors are setup",
+    "ci: Apex verify can be run by hand; accept the GEMINI_API secret name",
+    "0.3.5: build-first test scripts are not tampering; no false skip from strings; workspace test counts; comment lists the ",
+    "docs: versioned download URLs (npx caches releases/latest); releases page explains pinning",
+    "0.3.4: every UNKNOWN says why; missing test tools are not failing checks; monorepos; moved tests; hook time budget; MCP "
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A CLI, Claude Code/Gemini CLI hook and GitHub Action that has a second model write failing-capable checks to judge whether an AI-made code change is ready.\",\"problem_solved\":\"Developers using AI coding agents get changes that pass existing tests but are still wrong; this gives an independent ready/not-ready verdict with evidence.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Development continued after launch: 24 commits after the first 48 hours across 8 active days, plus 25 releases. But there are no outside issues, pull requests or contributors, one contributor holds all commits, and only 5 stars total, so independent adoption is unproven.\",\"key_risks\":[\"No outside users have filed issues or pull requests; adoption is unverified\",\"Single-maintainer project with 100% of commits from one author\",\"Headline accuracy claims are self-reported, benchmarked by the author on 200 changes\",\"Rapid release cadence may reflect self-driven iteration rather than user demand\"],\"durability_argument\":\"The maintainer is clearly committed, shipping frequent releases and fixing real-world false positives, and the niche of verifying AI changes is relevant. Without any outside engagement or meaningful star growth, durability depends on one person's persistence.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5180,
+    "output_tokens": 458,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A CLI, Claude Code/Gemini CLI hook and GitHub Action that has a second model write failing-capable checks to judge whether an AI-made code change is ready.",
+  "problem_solved": "Developers using AI coding agents get changes that pass existing tests but are still wrong; this gives an independent ready/not-ready verdict with evidence.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "Development continued after launch: 24 commits after the first 48 hours across 8 active days, plus 25 releases. But there are no outside issues, pull requests or contributors, one contributor holds all commits, and only 5 stars total, so independent adoption is unproven.",
+  "key_risks": [
+   "No outside users have filed issues or pull requests; adoption is unverified",
+   "Single-maintainer project with 100% of commits from one author",
+   "Headline accuracy claims are self-reported, benchmarked by the author on 200 changes",
+   "Rapid release cadence may reflect self-driven iteration rather than user demand"
+  ],
+  "durability_argument": "The maintainer is clearly committed, shipping frequent releases and fixing real-world false positives, and the niche of verifying AI changes is relevant. Without any outside engagement or meaningful star growth, durability depends on one person's persistence.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

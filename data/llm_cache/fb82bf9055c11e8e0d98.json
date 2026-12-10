@@ -1,0 +1,106 @@
+{
+ "repo": "samarthputhraya/Modelpin",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:22+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "samarthputhraya/Modelpin",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 1,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 155,
+   "stars_total": 4,
+   "forks_total": 0,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 0.08,
+   "commits_before_launch": 141,
+   "commits_after_launch": 94,
+   "commits_after_first_48h": 59,
+   "active_days_after_launch": 8,
+   "active_days_after_first_48h": 6,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 1,
+   "outside_issues": 1,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 0,
+   "median_maintainer_response_hours": null,
+   "releases_total": 17,
+   "releases_after_launch": 2,
+   "momentum_score": 40,
+   "momentum_rank_percentile": 66,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Modelpin – see what changes when your LLM app switches models",
+   "repo_description": "Pin the behavior, not the model. For teams shipping LLM apps: before you switch models, replay your app's real requests on the new one and see what actually changed. CLI + GitHub Action. Open-core, Apache-2.0.",
+   "readme_excerpt": "# Modelpin\n\n**Pin the behavior, not the model.** Model-migration checks for teams shipping LLM apps.\n\n[![CI](https://github.com/samarthputhraya/modelpin/actions/workflows/ci.yml/badge.svg)](https://github.com/samarthputhraya/modelpin/actions/workflows/ci.yml)\n[![PyPI](https://img.shields.io/pypi/v/modelpin.svg)](https://pypi.org/project/modelpin/)\n[![Python](https://img.shields.io/pypi/pyversions/modelpin.svg)](https://pypi.org/project/modelpin/)\n[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://github.com/samarthputhraya/modelpin/blob/main/LICENSE)\n[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17438/badge)](https://www.bestpractices.dev/projects/17438)\n\nYour app runs on a language model. The provider ships a new version, or retires the one you use.\n**Modelpin replays your app's real requests on the new model, tells you whether its behavior\nactually changed — despite the randomness in every answer — and fails your CI build only when\nthe change is real.**\n\n```text\n$ modelpin check --to gpt-6-luna\n...\nModelpin: gpt-4o-mini -> gpt-6-luna  (8 scenario(s) x5 runs)\n\nREGRESSION refund_flow: tool-call behavior changed: ['lookup_order', 'issue_refund'] ->\n['lookup_order', 'lookup_order', 'issue_refund'] (reproduced on a second set of candidate\nruns, scored on its own) (confidence 0.99)\n   baseline : tools lookup_order -> issue_refund; \"Refund issued for order A-1042.\"\n   candidate: tools lookup_order -> lookup_order -> issue_refund; \"Refund issued for order A-1042.\"\nMINOR invoice_total: output format drift: violates the scenario's text assertions (confidence 1.00)\n   baseline : \"Total: $42.00\"\n   candidate: \"Total: 42.00\"\nOK 6 scenario(s) unchanged\n\n-> Pin to gpt-4o-mini until resolved. Its vendor shuts it down on 2027-01-14, so a pin\nlasts only until then.\n```\n\n- **Built to not cry wolf.** Every scenario runs several times on both models; a difference only\n  counts when it is statistically significant, large enough to matter, *and* reproduces on a\n  fresh set of runs.\n- **Sees what text diffs miss.** Changed tool-call plans, new refusals, and answers that mean\n  something different — even when the final text looks identical.\n- **Works with what you use.** OpenAI, Google Gemini (AI Studio or Vertex AI), OpenAI-compatible\n  hosts (Groq, OpenRouter, Together, Cerebras), and Anthropic (API or Vertex AI; checked live on the Claude API on 23 Nov 2026 with\n  Sonnet 4.5, 4 scenarios x 5 runs; not yet on Vertex AI). Cross-vendor comparisons work too.\n- **Your key, your data.** Runs locally or in your CI with your own API key. Nothing is sent to\n  Modelpin or any third party other than the model providers you configure (and, in CI, your own\n  pull request).\n\n`modelpin watch` crosses the models your config names (and, with `--scan`, the ones in your\nsource) with a registry shipped inside each release, and tells you which of the ones **it knows**\nare retiring, when, the successor the vendor names, and the exact check to run next. Every entry\nin that registry carries the vendor page it was read from and the day it was read; a model the\nregistry has never heard of is reported as unknown, never as clear. The registry is transcribed\nfrom OpenAI, Anthropic and Google's own deprecation and model pages, not from the catalogues\nof OpenAI-compatible\nhosts. **Nothing in Modelpin polls provider feeds**: the registry is refreshed when a release\nships, so it is only as current as the release you installed (`-",
+   "top_hn_comments": [
+    {
+     "by_submitter": true,
+     "text": "Hi HN! Im Samartha, a student from Bengaluru and I've been working on Modelpin during my free time mostly in the evenings. The problem that i'm trying to solve: AI providers ultimately retire their old/previous models on a particular date, and the replacement model doesn't always behave the same way like the previous model did. So, the tests you conduct on the codebase with the new model might still pass because the final text/result looks correct, but the model is doing something different unde"
+    }
+   ],
+   "recent_commit_messages": [
+    "pyproject names the next version, 0.5.9, between releases (#201)",
+    "Release notes, README and SECURITY.md for 0.5.8 (#200)",
+    "Registry re-read for 0.5.8: six ids added, gemini-3.7-flash names its date's source (MP-307, MP-318) (#143)",
+    "Merge commit from fork",
+    "Merge commit from fork",
+    "Merge commit from fork",
+    "Every pull request waits for the owner's approval in the merge-approval environment before it can merge (MP-438) (#197)",
+    "ruff also checks pycodestyle warnings, bugbear and bandit rules; each finding is fixed or silenced on its line with a re",
+    "The release gate requires the types check too, and a test derives its required list from ci.yml's jobs (#196)",
+    "The README relative-link guard now also checks the target of a badge written as an image-wrapped link (MP-441). (#195)",
+    "README shows the OpenSSF Best Practices badge: passing (MP-429) (#194)",
+    "The canary and the dogfood check read their provider keys from the ci-main environment, which only main can use (MP-425)",
+    "The JWT and Basic-auth growth-ratio tests time both sizes interleaved, best of 5, so a single slow sample can no longer ",
+    "CI installs its test, type-check, build and audit tools from hash-locked files; the installs that must match a user's pi",
+    "The release build installs a hash-locked toolchain, and the unpinned smoke install runs in its own job (#190)"
+   ],
+   "recent_outside_issue_titles": [
+    "Install test notes from the Codegeist swap thread"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An Apache-2.0 Python CLI and GitHub Action that replays an LLM app's real requests on a new model and flags statistically significant behavior changes.\",\"problem_solved\":\"Helps teams shipping LLM apps detect real behavioral regressions, such as changed tool-call plans, before migrating to a new or successor model when a provider retires one.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Development is strong: 94 commits after launch from a single author, 17 releases (2 after launch), and 6 active days after the first 48 hours. But there are no outside contributors, one outside issue with no maintainer response, 4 total stars and no forks. Real engineering, no demonstrated adoption.\",\"key_risks\":[\"No evidence of real users: 4 stars, 0 forks, one outside issue that went unanswered\",\"Solo student maintainer, so bus factor of one and sustained effort is uncertain\",\"Registry of retiring models is hand-curated per release and can go stale\",\"Crowded space of LLM eval and regression tools; hard to gain traction without distribution\"],\"durability_argument\":\"The author is clearly committed and ships steadily with good engineering hygiene (hash-locked CI, security badge), so the project will likely persist. Without outside users or contributors, it is unclear whether it will find an audience.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4845,
+    "output_tokens": 472,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An Apache-2.0 Python CLI and GitHub Action that replays an LLM app's real requests on a new model and flags statistically significant behavior changes.",
+  "problem_solved": "Helps teams shipping LLM apps detect real behavioral regressions, such as changed tool-call plans, before migrating to a new or successor model when a provider retires one.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Development is strong: 94 commits after launch from a single author, 17 releases (2 after launch), and 6 active days after the first 48 hours. But there are no outside contributors, one outside issue with no maintainer response, 4 total stars and no forks. Real engineering, no demonstrated adoption.",
+  "key_risks": [
+   "No evidence of real users: 4 stars, 0 forks, one outside issue that went unanswered",
+   "Solo student maintainer, so bus factor of one and sustained effort is uncertain",
+   "Registry of retiring models is hand-curated per release and can go stale",
+   "Crowded space of LLM eval and regression tools; hard to gain traction without distribution"
+  ],
+  "durability_argument": "The author is clearly committed and ships steadily with good engineering hygiene (hash-locked CI, security badge), so the project will likely persist. Without outside users or contributors, it is unclear whether it will find an audience.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

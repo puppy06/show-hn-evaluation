@@ -1,0 +1,114 @@
+{
+ "repo": "orkestralai/codesignflo",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:07+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "orkestralai/codesignflo",
+  "signals": {
+   "days_since_launch": 13,
+   "hn_points": 5,
+   "hn_comments": 4,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 2,
+   "stars_total": 5,
+   "forks_total": 1,
+   "new_stars_since_launch": 5,
+   "new_stars_first_48h": 5,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 12,
+   "commits_after_launch": 21,
+   "commits_after_first_48h": 18,
+   "active_days_after_launch": 4,
+   "active_days_after_first_48h": 3,
+   "commit_authors_after_launch": 2,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 6,
+   "releases_after_launch": 1,
+   "momentum_score": 36,
+   "momentum_rank_percentile": 60,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: CoDesignFlo – Keep Figma in sync with the code your AI agents ship",
+   "repo_description": "Your app in Figma, your designs in code: pull requests for design, with coding agents over MCP.",
+   "readme_excerpt": "# CoDesignFlo\n\n**Your app in Figma. Your designs in code.**\n\n[![Watch the 90-second demo](media/demo-poster.jpg)](https://codesignflo.com/demo.mp4)\n\n<p align=\"center\"><a href=\"https://codesignflo.com/demo.mp4\">▶ Watch the 90-second demo</a> · <a href=\"https://codesignflo.com\">codesignflo.com</a> · <a href=\"https://codesignflo.com/#/docs/developers\">Docs</a></p>\n\nDevelopers using AI ship faster than anyone can design. CoDesignFlo lets them, and keeps design in the loop:\n\n- **Your app, in Figma.** Each page and component the developers build is drawn in the designer's Figma file, on a\n  page called **Live**, straight from the code. It stays up to date as they ship.\n- **Fix the look.** The designer claims any page or component and changes it like any Figma design.\n- **The code follows.** The developers' coding agent (Claude Code, Cursor, VS Code, Codex, Gemini CLI, Windsurf…)\n  gets the exact changes over MCP, builds them, and Live shows the result. The proposal closes by itself once the\n  code matches.\n\nThink of it as pull requests for design: the designer proposes, the developer reviews and builds, and nobody has to\nbe online at the same time.\n\n## Contents\n\n- [How it works](#how-it-works)\n- [What you get](#what-you-get)\n- [Getting started](#getting-started) (hosted, or [on your own server](#on-your-own-server))\n- [Working with your coding agent](#working-with-your-coding-agent)\n- [Stories for Live](#stories-for-live)\n- [Architecture](#architecture)\n- [What's in this repository](#whats-in-this-repository)\n- [Developing](#developing)\n- [Licenses](#licenses)\n\n## How it works\n\n**1. Your app arrives in Figma.** The developer's machine renders the app's Storybook in a headless browser, reads\nwhat the browser drew (layout, text, styles, images) and compiles it into Figma layers: components with their\nvariants, and full pages. The plugin applies that to the **Live** page the next time the file is open. Every commit\non the Live branch can update it.\n\n![The Live page in Figma: the shop's pages and components drawn from its code, with the CoDesignFlo plugin open](media/live.jpg)\n\n**2. New in code, waiting for the designer.** When a developer ships something, the plugin lists it under *Needs\nyou*: here a shipping badge built in a hurry, in a flat grey instead of the brand's colour. The designer checks it in\nLive and says it looks good, that it needs no design, or claims it to redesign it.\n\n![The plugin lists a component that's new in code, ready for the designer to claim](media/new-in-code.jpg)\n\n**3. The designer fixes it and sends it.** Claiming opens the designer's own copy on the **Proposals** page; Live\nkeeps showing what the code draws. They change the copy like any Figma design and choose **Ready for dev** with a\nnote. CoDesignFlo compares the copy with the version they started from and lists exactly what changed: properties,\ntext, layers, sizes, and colours as the app's design tokens.\n\n![The designer's copy of the badge on the Proposals page, sent with Ready for dev](media/claim-and-send.jpg)\n\n**4. The coding agent builds it.** The developer's agent gets the change over MCP as implementation instructions,\nedits the code its own way, commits and syncs. Every sync checks each open design against the code (\"1 of 1 of the\ndesigner's changes in the code\", then \"looks done\"). When Live, rebuilt from the code, matches the design, the\nproposal closes and the designer is told.\n\n![The coding agent's edits for the badge, and the proposal marked Ready](m",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "Game changer"
+    },
+    {
+     "by_submitter": false,
+     "text": "Nice. Just a shame I don't use Figma often enough."
+    },
+    {
+     "by_submitter": false,
+     "text": "Good stuff!"
+    },
+    {
+     "by_submitter": false,
+     "text": "Amazing! Exactly what I need"
+    }
+   ],
+   "recent_commit_messages": [
+    "Website: Product Hunt badge",
+    "Website: hero subtitle restored",
+    "Website: landing copy on change tracking and branches",
+    "Website: Findly.tools badge",
+    "Website: CuratedAIBox badge from their server",
+    "Website: CuratedAIBox badge",
+    "Website: real 404 page, SEO fixes; SaaS Hunt badge from their server",
+    "Website: SaaS Hunt badge; Featured-on spacing",
+    "Website: Featured-on box as wide as the Discord box",
+    "Website: the Featured-on strip in the site's style; Twelve Tools badge",
+    "Website: a Featured-on strip above the footer",
+    "Website: Fazier badge in the footer",
+    "Website: site icon for search engines; search descriptions within range",
+    "Website: docs at their own addresses, sitemap, llms.txt, structured data",
+    "Website: the comparison reads as an article; one header on every public page"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Figma plugin and MCP server that renders an app's Storybook into Figma and sends designer changes back to coding agents as implementation instructions.\",\"problem_solved\":\"Keeps designers and AI-assisted developers in sync, so design changes proposed in Figma reach the code without both sides being online together.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"The author keeps shipping, with 18 commits after the first 48 hours and a release after launch. But there are no outside issues, pull requests or contributors, and all five new stars arrived in the first 48 hours. Recent commits are mostly website and directory-badge work, which is marketing rather than product progress.\",\"key_risks\":[\"No outside users, issues or pull requests two weeks after launch\",\"Stars stopped after launch, with only five total\",\"Recent commits are mostly website SEO and promo badges, not product features\",\"Short, generic enthusiastic HN comments give little evidence of real adoption\"],\"durability_argument\":\"The product idea is coherent and the maintainer is active, but nothing yet shows users beyond the author. It also depends on Figma, Storybook and MCP, and durability hinges on whether real teams adopt it.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4438,
+    "output_tokens": 431,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Figma plugin and MCP server that renders an app's Storybook into Figma and sends designer changes back to coding agents as implementation instructions.",
+  "problem_solved": "Keeps designers and AI-assisted developers in sync, so design changes proposed in Figma reach the code without both sides being online together.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "The author keeps shipping, with 18 commits after the first 48 hours and a release after launch. But there are no outside issues, pull requests or contributors, and all five new stars arrived in the first 48 hours. Recent commits are mostly website and directory-badge work, which is marketing rather than product progress.",
+  "key_risks": [
+   "No outside users, issues or pull requests two weeks after launch",
+   "Stars stopped after launch, with only five total",
+   "Recent commits are mostly website SEO and promo badges, not product features",
+   "Short, generic enthusiastic HN comments give little evidence of real adoption"
+  ],
+  "durability_argument": "The product idea is coherent and the maintainer is active, but nothing yet shows users beyond the author. It also depends on Figma, Storybook and MCP, and durability hinges on whether real teams adopt it.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "repo": "Websites-On-Computers/phosphor95",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:28:23+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "Websites-On-Computers/phosphor95",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 3,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 20,
+   "stars_total": 2,
+   "forks_total": 0,
+   "new_stars_since_launch": 2,
+   "new_stars_first_48h": 2,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 1,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 0,
+   "momentum_rank_percentile": 2,
+   "inflation_flags": [
+    "single_commit_dump",
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Phosphor95 Gnome Theme",
+   "repo_description": "Retro future windows 95",
+   "readme_excerpt": "# ▓ PHOSPHOR-95\n\nWindows 95 structure on a green phosphor CRT, with digital rain in the background.\nA complete GNOME desktop theme for Ubuntu: GTK, GNOME Shell, icons, cursors, wallpaper,\nterminal, login screen, boot splash and GRUB menu, all generated from one palette file.\n\n![desktop](docs/img/shell-desktop.png)\n\n| | |\n|---|---|\n| ![quick settings](docs/img/shell-quick-settings.png) | ![widgets](docs/img/gtk3-widgets.png) |\n| ![boot](docs/img/boot-logo.png) | ![grub](docs/img/grub.png) |\n\n## What you get\n\n* **GTK 3/4 + libadwaita**: Win95 bevels, caption bars and pixel fonts, recoloured green.\n* **GNOME Shell**: a slim top status bar, a Win95 taskbar at the bottom with a **START** menu, and themed popups, notifications, lock screen and overview.\n* **Icons and cursors**: Chicago95, re-tinted to a monochrome green ramp.\n* **Wallpaper**: generated digital rain with your machine name in the corner.\n* **Terminal**: Ghostty with an optional CRT shader (scanlines, bloom, curvature), zsh, a starship prompt, fastfetch, a btop theme, and a fake BIOS POST banner.\n* **Boot**: a GRUB \"BIOS boot selection\" menu and a Plymouth POST/logo splash.\n* **Login**: a matching GDM login screen.\n\nEvery part is optional, and everything can be undone.\n\n## Requirements\n\n* **Ubuntu 26.10** (or another Ubuntu with **GNOME Shell 49, 50 or 51** on Wayland). The Shell and GDM themes build on Ubuntu's Yaru theme, so other distros won't work without changes.\n* `sudo` access for packages, boot and login screen. Everything else installs in your home directory.\n\n## Install\n\n```bash\ngit clone https://github.com/Websites-On-Computers/phosphor95.git\ncd phosphor95\n```\n\n**1. Set your screen resolution and machine name** in `config/system.toml`:\n\n```toml\n[identity]\nname = \"TERMINAL-01\"        # shown on the wallpaper, top bar, boot screens and prompt\n\n[desktop]\nresolution = \"1920x1080\"    # your display's native resolution (Settings > Displays)\n```\n\n**2. Install packages** (Ghostty, zsh, starship, the official GNOME extensions, build tools):\n\n```bash\nsudo ./scripts/install-system.sh packages\n```\n\n**3. Build and install the theme for your user** (no sudo):\n\n```bash\n./phosphor apply\n```\n\nThis downloads the pinned upstream sources (the Windows-95 GTK theme and Chicago95), builds everything into `build/`, installs it under `~/.local` and `~/.config`, and switches your GNOME settings over.\n\n**4. Optional system parts** (pick any):\n\n```bash\nsudo ./scripts/install-system.sh boot    # GRUB menu + Plymouth boot splash\nsudo ./scripts/install-system.sh gdm     # login screen\nsudo ./scripts/install-system.sh shell   # make zsh your login shell\n```\n\n**5. Log out and back in.** GNOME Shell only loads new themes and extensions at login. Then check everything:\n\n```bash\n./phosphor doctor\n```\n\n### Before you install: what gets replaced\n\nThe user install **overwrites `~/.zshrc`**, and the Ghostty, starship, fastfetch, btop and GTK 4 config files. Any existing file is backed up to `backups/files/<timestamp>/` first and is restored by `./phosphor uninstall`. Put your own shell additions in `~/.zshrc.local`, which is never touched.\n\nIt also disables the Ubuntu dock and desktop icons, enables the official `user-theme`, `window-list`, `apps-menu` and `system-monitor` extensions, and binds `Ctrl+Alt+T` / `Super+Return` to Ghostty. The original value of every GNOME setting it changes is saved to `backups/gsettings-revert.txt`.\n\nThe full list is in [docs/IMPLEMENTATION.md § 4](docs/IMPLEMENTATION.md#4-in",
+   "top_hn_comments": [],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A GNOME desktop theme for Ubuntu that restyles GTK, Shell, icons, boot, and login into a green-phosphor Windows 95 look.\",\"problem_solved\":\"Gives Linux desktop customizers a ready-made, reversible retro Windows 95 CRT aesthetic across the whole desktop.\",\"category\":\"end-user application\",\"verdict\":\"inflated\",\"rationale\":\"Single commit dump before launch with no commits since. Both stars arrived in the first 48 hours and none after. No outside issues, pull requests, or contributors, and the HN post drew 3 points and no comments.\",\"key_risks\":[\"No development since the initial commit\",\"Zero outside users, issues, or pull requests\",\"Tied to Ubuntu 26.10 and specific GNOME Shell versions, which limits its audience\",\"Depends on pinned upstream themes that could break\"],\"durability_argument\":\"With one commit, two stars, and no follow-up activity, nothing indicates sustained interest. The README is thorough, but the project shows no adoption or maintenance after launch.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4161,
+    "output_tokens": 385,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A GNOME desktop theme for Ubuntu that restyles GTK, Shell, icons, boot, and login into a green-phosphor Windows 95 look.",
+  "problem_solved": "Gives Linux desktop customizers a ready-made, reversible retro Windows 95 CRT aesthetic across the whole desktop.",
+  "category": "end-user application",
+  "verdict": "inflated",
+  "rationale": "Single commit dump before launch with no commits since. Both stars arrived in the first 48 hours and none after. No outside issues, pull requests, or contributors, and the HN post drew 3 points and no comments.",
+  "key_risks": [
+   "No development since the initial commit",
+   "Zero outside users, issues, or pull requests",
+   "Tied to Ubuntu 26.10 and specific GNOME Shell versions, which limits its audience",
+   "Depends on pinned upstream themes that could break"
+  ],
+  "durability_argument": "With one commit, two stars, and no follow-up activity, nothing indicates sustained interest. The README is thorough, but the project shows no adoption or maintenance after launch.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

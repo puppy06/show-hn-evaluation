@@ -1,0 +1,101 @@
+{
+ "repo": "dnote/dnote",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:26+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "dnote/dnote",
+  "signals": {
+   "days_since_launch": 11,
+   "hn_points": 1,
+   "hn_comments": 2,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 3530,
+   "stars_total": 3107,
+   "forks_total": 127,
+   "new_stars_since_launch": 12,
+   "new_stars_first_48h": 6,
+   "first_48h_share_of_new_stars_percent": 50,
+   "stars_per_day_after_first_48h": 0.64,
+   "commits_before_launch": 419,
+   "commits_after_launch": 10,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 2,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 22,
+   "top_contributor_share_percent": 80,
+   "outside_people": 1,
+   "outside_issues": 1,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 0,
+   "median_maintainer_response_hours": null,
+   "releases_total": 92,
+   "releases_after_launch": 2,
+   "momentum_score": 35,
+   "momentum_rank_percentile": 59,
+   "inflation_flags": [
+    "old_project_repost"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Dnote – a shared memory between you and coding agents",
+   "repo_description": "A shared memory for you and your agents",
+   "readme_excerpt": "![Dnote](assets/logo.png)\n=========================\n\n![Build Status](https://github.com/dnote/dnote/actions/workflows/ci.yml/badge.svg)\n\nDnote is shared memory for you and your agents. Single binary, no dependencies. Since 2017.\n\nA **simple command line interface** for saving and finding knowledge fast. All data is stored in **one SQLite file** - portable and completely under your control. Optimized for agentic access through skills. Optional sync between devices via a self-hosted server with REST API and MCP access.\n\n```sh\n# Add a note (or omit -c to launch your editor)\ndnote add linux -c \"Check disk usage with df -h\"\n\n# View notes in a book\ndnote view linux\n\n# Browse notes locally in a web browser\ndnote view linux --browser\n\n# Full-text search\ndnote find \"disk usage\"\n\n# Sync notes\ndnote sync\n```\n\n## Installation\n\n```bash\n# Linux, macOS, FreeBSD, Windows\ncurl -s https://www.getdnote.com/install | sh\n\n# macOS with Homebrew\nbrew install dnote\n```\n\nOr [download binary](https://github.com/dnote/dnote/releases).\n\n## AI Agents\n\nInstall the [dnote skill](https://github.com/dnote/agent-skills) to let AI agents save and look up notes. In Claude Code:\n\n```\n/plugin marketplace add dnote/agent-skills\n/plugin install dnote@dnote\n```\n\nApps without a shell, like Claude on the web and desktop, can connect to the server's MCP endpoint with an API token. See the server's docs for setup.\n\n## Server (Optional)\n\nServer is a binary with SQLite embedded. No database setup is required.\n\nIf using docker, create a compose.yml:\n\n```yaml\nservices:\n  dnote:\n    image: dnote/dnote:latest\n    container_name: dnote\n    ports:\n      - 3001:3001\n    volumes:\n      - ./dnote_data:/data\n    restart: unless-stopped\n```\n\nThen run:\n\n```bash\ndocker compose up -d\n```\n\nOpen http://localhost:3001 and create your account. The server's docs are at http://localhost:3001/docs.\n\nOr see the [guide](https://www.getdnote.com/docs/server/manual) for binary installation.\n\n## Documentation\n\nSee the [Dnote doc](https://www.getdnote.com/docs).\n",
+   "top_hn_comments": [
+    {
+     "by_submitter": true,
+     "text": "Hi everyone, in 2017, I did a show HN of a command line program to quickly capture what I was learning ( https://news.ycombinator.com/item?id=14031649 . I don't own that domain so it goes to another site). Over 9 years later, I find myself using it with coding agents. I'd make them write down TODOs, ideas, and plans and retrieve necessary contexts from the CLI. The notebook had my notes too, so it became a shared knowledge base which made the workflow more efficient. So I added some optimization"
+    }
+   ],
+   "recent_commit_messages": [
+    "feat(cli): view a note or book by uuid (#780)",
+    "feat(server): list and sign out sessions in settings (#779)",
+    "feat(cli): show raw JSON on notes in dnote view --browser (#777)",
+    "feat(cli): browse books, notes, and search in dnote view --browser (#776)",
+    "refactor: replace interface{} with any (#775)",
+    "feat(cli): link notes by uuid in dnote view --browser (#774)",
+    "refactor: apply go fix modernizers (#773)",
+    "feat: replace the web notes UI with dnote view --browser (#772)",
+    "chore: require Go 1.27 (#771)",
+    "chore(cli): upgrade google/go-github to v93 (#770)"
+   ],
+   "recent_outside_issue_titles": [
+    "`dnote edit` loses the edit if terminated while the editor is open"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A long-running CLI note-taking tool with SQLite storage and optional self-hosted sync, recently repositioned as shared memory for coding agents via skills and MCP.\",\"problem_solved\":\"Lets developers and their coding agents capture and retrieve notes, TODOs and context quickly from the command line instead of scattered files.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Mature project with 92 releases and two after launch, but no development after the first 48 hours and a 0% maintainer response rate. Only one outside person (a single issue), no outside commits, and an old-project repost flag. Launch attention was tiny: 1 HN point, 12 new stars.\",\"key_risks\":[\"Commits stopped after the first 48 hours post-launch, so the agent-memory push may be a burst\",\"Single outside issue went unanswered, with no outside pull requests\",\"Top contributor holds 80% of commits, so there is a bus-factor risk\",\"Agent-memory positioning is crowded and unproven by outside users\"],\"durability_argument\":\"The project has nearly a decade of history, 22 contributors and frequent releases, so it likely persists as a solo-maintained tool. The agent-memory pivot has shown no outside traction yet, so growth from this launch looks unlikely.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 3936,
+    "output_tokens": 458,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A long-running CLI note-taking tool with SQLite storage and optional self-hosted sync, recently repositioned as shared memory for coding agents via skills and MCP.",
+  "problem_solved": "Lets developers and their coding agents capture and retrieve notes, TODOs and context quickly from the command line instead of scattered files.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Mature project with 92 releases and two after launch, but no development after the first 48 hours and a 0% maintainer response rate. Only one outside person (a single issue), no outside commits, and an old-project repost flag. Launch attention was tiny: 1 HN point, 12 new stars.",
+  "key_risks": [
+   "Commits stopped after the first 48 hours post-launch, so the agent-memory push may be a burst",
+   "Single outside issue went unanswered, with no outside pull requests",
+   "Top contributor holds 80% of commits, so there is a bus-factor risk",
+   "Agent-memory positioning is crowded and unproven by outside users"
+  ],
+  "durability_argument": "The project has nearly a decade of history, 22 contributors and frequent releases, so it likely persists as a solo-maintained tool. The agent-memory pivot has shown no outside traction yet, so growth from this launch looks unlikely.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

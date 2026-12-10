@@ -1,0 +1,97 @@
+{
+ "repo": "DimitriTimoz/paraviz",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:59+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "DimitriTimoz/paraviz",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 2,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 2,
+   "stars_total": 10,
+   "forks_total": 1,
+   "new_stars_since_launch": 8,
+   "new_stars_first_48h": 7,
+   "first_48h_share_of_new_stars_percent": 88,
+   "stars_per_day_after_first_48h": 0.07,
+   "commits_before_launch": 83,
+   "commits_after_launch": 69,
+   "commits_after_first_48h": 65,
+   "active_days_after_launch": 9,
+   "active_days_after_first_48h": 8,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 15,
+   "releases_after_launch": 6,
+   "momentum_score": 37,
+   "momentum_rank_percentile": 64,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: ParaViz – Scientific visualization studio in Rust and WebGPU",
+   "repo_description": null,
+   "readme_excerpt": "<p align=\"center\">\n  <img src=\"assets/hero-banner.svg\" width=\"840\" alt=\"ParaViz — Modern 3D Scientific Visualization Studio\">\n</p>\n\n<p align=\"center\">\n  <a href=\"https://dimitritimoz.github.io/paraviz/\"><img src=\"https://img.shields.io/badge/Try_in_Browser-WebGPU-0ea5e9.svg?style=for-the-badge\" alt=\"Try Live Web App\"></a>\n  <a href=\"https://github.com/DimitriTimoz/paraviz/releases\"><img src=\"https://img.shields.io/github/v/release/DimitriTimoz/paraviz?include_prereleases&style=for-the-badge&color=38bdf8\" alt=\"Download Latest Release\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/DimitriTimoz/paraviz/actions/workflows/ci.yml\"><img src=\"https://github.com/DimitriTimoz/paraviz/actions/workflows/ci.yml/badge.svg\" alt=\"CI\"></a>\n  <img src=\"https://img.shields.io/badge/Rust-2024_%2B_WebGPU-6366f1.svg\" alt=\"Rust + WebGPU\">\n  <a href=\"LICENSE-MIT\"><img src=\"https://img.shields.io/badge/License-MIT%20OR%20Apache--2.0-blue.svg\" alt=\"License: MIT OR Apache-2.0\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://dimitritimoz.github.io/paraviz/\"><strong>Live Web App</strong></a> ·\n  <a href=\"#get-started\">Download</a> ·\n  <a href=\"#built-for-your-workflow\">Workflows</a> ·\n  <a href=\"#supported-formats\">Formats</a> ·\n  <a href=\"#why-paraviz\">Why ParaViz</a> ·\n  <a href=\"docs/README.md\">Documentation</a> ·\n  <a href=\"https://github.com/DimitriTimoz/paraviz/issues/new/choose\">Feedback</a>\n</p>\n\n<h3 align=\"center\">\n  Fast, zero-bloat 3D scientific visualization — in a single native app or directly in your browser.\n</h3>\n\nExplore CFD simulations, finite-element meshes, medical scans, and 3D point clouds without waiting on heavy C++/Qt installs. **ParaViz** brings GPU-accelerated rendering, instant feedback, and 1-click shareable exports to engineers, researchers, and scientists.\n\n<p align=\"center\">\n  <img src=\"assets/showcase.png\" width=\"820\" alt=\"ParaViz Studio Showcase\">\n</p>\n\n---\n\n## Get Started\n\n### 1. Try Instantly in Your Browser (No Install)\nOpen [**dimitritimoz.github.io/paraviz**](https://dimitritimoz.github.io/paraviz/) and drag-and-drop your dataset. Works on any modern browser with WebGPU or WebGL2.\n\n### 2. Download the Desktop App\nGrab a standalone binary from [**GitHub Releases**](https://github.com/DimitriTimoz/paraviz/releases) — no external runtime or VTK dependencies required:\n\n| Platform | Architectures | Download |\n| --- | --- | --- |\n| **macOS** | Apple Silicon + Intel (Universal) | `.dmg` (`ParaViz.app`) or `.tar.gz` |\n| **Windows** | `x86_64`, `aarch64` | `.zip` (`paraviz.exe`) |\n| **Linux** | `x86_64`, `aarch64` | `.AppImage` (portable), `.deb`, or `.tar.gz` |\n\n---\n\n## Built for Your Workflow\n\n- **CFD & Aerodynamics**: Inspect OpenFOAM, CGNS, EnSight, PLOT3D, Tecplot, XDMF, and Patch HDF5 simulations with interactive slices, clips (`Min/Max` or `Center/Size`), streamlines, vorticity/Q-criterion, and line probes.\n- **FEA & Structural Analysis**: Load Exodus II, Abaqus (`.inp`), Gmsh (`.msh`), and VTK meshes with crisp edge rendering, displacement warping, and multi-block patch inspection.\n- **Medical & Volumetric Imaging**: Explore NIfTI, NRRD, MetaImage, DICOM, and raw 3D volumes with real-time 3D raymarching, interactive opacity curves, and live volume clip planes.\n- **3D Meshes, LiDAR & Molecules**: Open STL, OBJ, PLY, OFF, glTF/GLB, X3D, LAS point clouds, and multi-frame XYZ/PDB molecular trajectories.\n- **Reopen and Share Analyses**: Save a project with relative dataset links or export a self-contained project with",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "chore(release): prepare ParaViz 0.3.4 and Python 0.2.21",
+    "fix(trace): preserve viewport background settings",
+    "docs(rust): expand public API guidance and examples",
+    "chore(release): prepare ParaViz 0.3.3 and Python 0.2.20",
+    "fix(py): use the selected field and representation in screenshots",
+    "fix(py): honor lighting and planar slices in screenshot scripts",
+    "chore(release): prepare ParaViz 0.3.2 and Python 0.2.19",
+    "perf(filters): scale TetAccel bucket dims to mesh aspect ratio",
+    "fix(py): add DisplayProperties.ColorBy method and string component mapping",
+    "perf(filters): cache CSR TetAccel across PlotOverLine and Resample updates",
+    "chore(release): prepare ParaViz 0.3.1 and Python 0.2.18",
+    "feat(io): honor PointArrayStatus/CellArrayStatus to load only selected arrays",
+    "fix(filters): use heap-pooled chunk buffers in calculator to avoid stack overflow",
+    "docs(benchmarks): update ParaView MPI comparison with optimized results",
+    "perf(io): avoid per-cell Vec allocations in VTK XML reader"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Rust and WebGPU 3D scientific visualization studio, usable in the browser or as a native desktop app, that opens many simulation, medical and mesh formats.\",\"problem_solved\":\"Gives engineers and researchers a lightweight, install-free alternative to heavy C++/Qt tools like ParaView for viewing CFD, FEA, volumetric and point-cloud data.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"One author kept committing after launch (65 commits after the first 48 hours across 8 active days) and shipped 6 releases. However, there are no outside issues, pull requests or contributors, and 88% of new stars came in the first 48 hours, then almost none.\",\"key_risks\":[\"No outside users or contributors engaged: zero outside issues or pull requests\",\"Star growth stalled after the launch spike\",\"Single-author project with a very broad format scope, a sustainability risk\",\"Show HN got only 2 points and no comments, so little community validation\"],\"durability_argument\":\"The author is clearly committed, with fast release cadence and real engineering depth, so the project will likely keep evolving. Without outside users or contributors, adoption is unproven and could stay niche.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4985,
+    "output_tokens": 430,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Rust and WebGPU 3D scientific visualization studio, usable in the browser or as a native desktop app, that opens many simulation, medical and mesh formats.",
+  "problem_solved": "Gives engineers and researchers a lightweight, install-free alternative to heavy C++/Qt tools like ParaView for viewing CFD, FEA, volumetric and point-cloud data.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "One author kept committing after launch (65 commits after the first 48 hours across 8 active days) and shipped 6 releases. However, there are no outside issues, pull requests or contributors, and 88% of new stars came in the first 48 hours, then almost none.",
+  "key_risks": [
+   "No outside users or contributors engaged: zero outside issues or pull requests",
+   "Star growth stalled after the launch spike",
+   "Single-author project with a very broad format scope, a sustainability risk",
+   "Show HN got only 2 points and no comments, so little community validation"
+  ],
+  "durability_argument": "The author is clearly committed, with fast release cadence and real engineering depth, so the project will likely keep evolving. Without outside users or contributors, adoption is unproven and could stay niche.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

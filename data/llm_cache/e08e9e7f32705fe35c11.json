@@ -1,0 +1,85 @@
+{
+ "repo": "baturyilmaz/uartterminal.com",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:28:26+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "baturyilmaz/uartterminal.com",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 819,
+   "stars_total": 16,
+   "forks_total": 2,
+   "new_stars_since_launch": 0,
+   "new_stars_first_48h": 0,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 17,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 0,
+   "momentum_rank_percentile": 1,
+   "inflation_flags": [
+    "old_repo_no_new_activity",
+    "no_post_launch_commits",
+    "old_project_repost"
+   ],
+   "has_license": false,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: A browser-based serial terminal using the Web Serial API",
+   "repo_description": null,
+   "readme_excerpt": "# UART Terminal\n\nUART Terminal is a web-based application for serial communication. There are already some great serial terminals out there, but I wanted to create one that I could easily access and customize with my own features. This project uses the WebSerial API to make it all happen.\nMy hope is that this will grow into a collaborative project, bringing together different ideas and eventually becoming a user-friendly serial terminal for Chromium-based browsers. I've got some previous experience with React, so I decided to go with that for this project. I was able to build the initial skeleton pretty quickly, thanks to some help from GPT 4o.\nYou can access UART Terminal by visiting www.uartterminal.com, or if you prefer, you can clone the repository and run it locally.\nI'm open to any and all collaboration - if you've got ideas or want to contribute, I'd really appreciate it!\n\n[![Watch the video](./assets/uartterminal.png)](./assets/uartterminal-video.mp4)\n\n## Features\n\n- Connect to serial ports with customizable connection options\n- Send and receive data in various formats (ASCII, Hexadecimal, Binary, Decimal)\n- Auto-scrolling and manual scrolling options for received data\n- Dark mode support\n- Save communication logs\n- Responsive design for use on different devices\n\nI will be adding various features, with my first goal being to implement ANSI terminal capabilities similar to Hyper Terminal. Here are some other ideas (thanks again to GPT-4) that I will be considering.\n\n- Data Visualization: Implement real-time graphing and charting capabilities for numeric data streams.\n- Data Logging and Export: Enhance data logging capabilities with various export formats (CSV, JSON, etc.) and integrate cloud storage options.\n- Collaborative Features: Add real-time collaboration features, allowing multiple users to view and interact with the same serial connection.(?)\n\n## Technologies Used\n\n- React\n- TypeScript\n- Tailwind CSS\n- Web Serial API\n\n## Prerequisites\n\nBefore you begin, ensure you have met the following requirements:\n\n- Node.js (version 12.0 or higher)\n- npm (usually comes with Node.js)\n- A Chromium based web browser that supports the Web Serial API (e.g., Chrome, Edge)\n\n## Installation\n\n1. Clone the repository:\n   ```\n   git clone https://github.com/baturyilmaz/uartterminal.com.git\n   ```\n\n2. Navigate to the project directory:\n   ```\n   cd uartterminal.com\n   ```\n\n3. Install the dependencies:\n   ```\n   npm install\n   ```\n\n## Usage\n\n1. Start the development server:\n   ```\n   npm run dev\n   ```\n\n2. Open your web browser and navigate to `http://localhost:XXXX`\n\n3. Configure the connection settings (baud rate, data bits, stop bits, parity)\n\n4. Click the connect button to select a serial port\n\n5. Once connected, you can send and receive data through the serial port\n\n## Contributing\n\nContributions are welcome. Please follow these steps:\n\n1. Fork the repository\n2. Create a new branch\n3. Make your changes\n4. Commit your change\n5. Push to the branch\n6. Open a Pull Request\n\n## License\n\nThis project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.\n\n## Acknowledgements\n\n- [GPT 4o](https://chatgpt.com/)\n- [TypeScript](https://www.typescriptlang.org/)\n- [Tailwind CSS](https://tailwindcss.com/)\n- [Web Serial API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Serial_API)\n- [Lucide Icons](https://lucide.dev/)",
+   "top_hn_comments": [],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A React and TypeScript browser-based serial terminal that uses the Web Serial API, with a hosted site and a self-run option, built by a solo author.\",\"problem_solved\":\"Gives hardware tinkerers a customizable serial terminal that runs in a Chromium browser without installing a desktop application.\",\"category\":\"developer tool\",\"verdict\":\"inflated\",\"rationale\":\"The repo was about 819 days old at launch, so this is an old project reposted. After launch there were no commits, no new stars, and no outside issues or pull requests. HN gave 1 point and no comments, and the momentum score is 0.\",\"key_risks\":[\"No development at all since the Show HN post\",\"No outside users or contributors; one author owns all commits\",\"No releases, and the README lists a MIT license while the repository shows none detected\",\"Crowded space of existing serial terminals, with a stated roadmap that has not materialised\"],\"durability_argument\":\"With zero post-launch activity, no community engagement and a single maintainer, there is no evidence of sustained interest. The tool may still be quietly useful as a hosted site, but nothing in the data shows that.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 3935,
+    "output_tokens": 398,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A React and TypeScript browser-based serial terminal that uses the Web Serial API, with a hosted site and a self-run option, built by a solo author.",
+  "problem_solved": "Gives hardware tinkerers a customizable serial terminal that runs in a Chromium browser without installing a desktop application.",
+  "category": "developer tool",
+  "verdict": "inflated",
+  "rationale": "The repo was about 819 days old at launch, so this is an old project reposted. After launch there were no commits, no new stars, and no outside issues or pull requests. HN gave 1 point and no comments, and the momentum score is 0.",
+  "key_risks": [
+   "No development at all since the Show HN post",
+   "No outside users or contributors; one author owns all commits",
+   "No releases, and the README lists a MIT license while the repository shows none detected",
+   "Crowded space of existing serial terminals, with a stated roadmap that has not materialised"
+  ],
+  "durability_argument": "With zero post-launch activity, no community engagement and a single maintainer, there is no evidence of sustained interest. The tool may still be quietly useful as a hosted site, but nothing in the data shows that.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

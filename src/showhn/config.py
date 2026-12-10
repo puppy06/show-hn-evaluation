@@ -28,6 +28,7 @@ MAX_REPOS = 200
 PRE_LAUNCH_DAYS = 7
 MAX_COMMIT_PAGES = 20
 FETCH_WORKERS = 6
+LLM_WORKERS = 4
 
 # Score weights. Development that continues after launch week and the number of people doing it are
 # the hardest things to fake, so they weigh most; stars are easy to spike and weigh less.

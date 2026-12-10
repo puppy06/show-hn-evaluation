@@ -1,0 +1,115 @@
+{
+ "repo": "pierridotite/mobile-agent-testers",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:29:48+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "pierridotite/mobile-agent-testers",
+  "signals": {
+   "days_since_launch": 14,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 10,
+   "stars_total": 4279,
+   "forks_total": 498,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 106.85,
+   "commits_before_launch": 182,
+   "commits_after_launch": 59,
+   "commits_after_first_48h": 45,
+   "active_days_after_launch": 11,
+   "active_days_after_first_48h": 10,
+   "commit_authors_after_launch": 11,
+   "outside_contributors_with_commits": 8,
+   "contributors_total": 15,
+   "top_contributor_share_percent": 83,
+   "outside_people": 14,
+   "outside_issues": 15,
+   "outside_pull_requests": 17,
+   "outside_pull_requests_merged": 14,
+   "maintainer_response_rate_percent": 97,
+   "median_maintainer_response_hours": 0,
+   "releases_total": 3,
+   "releases_after_launch": 0,
+   "momentum_score": 87,
+   "momentum_rank_percentile": 96,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: AI agents explore your mobile app, then their paths replay as tests",
+   "repo_description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
+   "readme_excerpt": "<div align=\"center\">\n\n<img src=\"assets/logo.svg\" alt=\"\" width=\"96\" height=\"96\">\n\n# mobile-agent-testers\n\n**20 AI testers on 20 different phones, in parallel, on GitHub's free runners.**\n\n[![Tests](https://github.com/pierridotite/mobile-agent-testers/actions/workflows/tests.yml/badge.svg)](https://github.com/pierridotite/mobile-agent-testers/actions/workflows/tests.yml)\n[![Stars](https://img.shields.io/github/stars/pierridotite/mobile-agent-testers?style=flat)](https://github.com/pierridotite/mobile-agent-testers/stargazers)\n[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)\n![iOS + Android](https://img.shields.io/badge/platforms-iOS%20%2B%20Android-blue)\n![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-orange)\n[![Paper](https://img.shields.io/badge/paper-Explore--Compile--Replay-18181B)](https://doi.org/10.5281/zenodo.24565285)\n\n**[Examples](docs/examples.md)** · **[Dashboard demo](https://pierridotite.github.io/mobile-agent-testers/)** · **[Compare](docs/compare.md)** · **[FAQ](docs/faq.md)** · **[Personas](personas.json)** · **[Contributing](CONTRIBUTING.md)**\n\n<sub>English · [简体中文](i18n/zh-CN/README.md) · [日本語](i18n/ja/README.md) · [Español](i18n/es/README.md) · [Português](i18n/pt-BR/README.md) · [Tiếng Việt](i18n/vi/README.md) · [Türkçe](i18n/tr/README.md) · [Deutsch](i18n/de/README.md) · [हिन्दी](i18n/hi/README.md) · [한국어](i18n/ko/README.md) · [العربية](i18n/ar/README.md) · [Русский](i18n/ru/README.md) · [Bahasa Indonesia](i18n/id/README.md) · [Italiano](i18n/it/README.md)</sub>\n\n<a href=\"https://www.linkedin.com/in/pierre-raffalli/\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/linkedin-follow-dark.svg\"><img src=\"assets/linkedin-follow-light.svg\" alt=\"Follow Pierre Raffalli on LinkedIn\" width=\"264\" height=\"40\"></picture></a><br>\n<a href=\"https://trendshift.io/repositories/371956?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-371956\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/371956/daily?language=Python\" alt=\"pierridotite%2Fmobile-agent-testers | Trendshift\" width=\"250\" height=\"55\"/></a>\n<a href=\"https://trendshift.io/repositories/371956?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-371956\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/371956/daily\" alt=\"pierridotite%2Fmobile-agent-testers | Trendshift\" width=\"250\" height=\"55\"/></a>\n\n</div>\n\n<p align=\"center\"><a href=\"assets/launch-video.mp4\"><img src=\"assets/launch-video.gif\" alt=\"Launch video, 26 seconds. First, real screen recordings of 20 AI testers using LocalSend at the same time: 10 Android emulators and 10 iOS Simulators in 14 languages, each phone showing how many issues it reported, 103 in all. Then the dashboard's map of the demo app: every screen, one colored lane per tester, a bug turned into a test, and a path replayed with no model. Opens the video with sound.\" width=\"100%\"></a><br>\n<sub>The phones are real screen recordings of the LocalSend run; the map is the dashboard on the <a href=\"demo-app/\">demo app</a>. <a href=\"assets/launch-video.mp4\">Video with sound (MP4)</a> · <a href=\"assets/localsend-20.mp4\">The 20 phones, full recording</a> · <a href=\"docs/runs/localsend-20.md\">The run, device by device</a></sub></p>\n\nNo test scripts to write. Each tester is a Claude Code agent with its own iOS\nSimula",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Merge pull request #70 from brixtonpham/fix/collect-tar-member-allowlist",
+    "fix(security): allowlist regular files and directories in collect.sh archive check",
+    "dashboard: use the shared screen tree guard from ecr_trace",
+    "Merge pull request #69 from brixtonpham/fix/screen-xml-doctype-guard",
+    "fix(security): refuse DOCTYPE/ENTITY and oversized screen XML in trace and crawl parsers",
+    "Merge pull request #68 from brixtonpham/fix/repair-scope-read-tool",
+    "fix(security): scope repair agent Read tool to the attempt screenshot",
+    "dashboard: refuse other hosts, token on every API call, sandboxed screenshots, no DOCTYPE in screen trees (#56 #57 #58 #",
+    "plugin: icon matches the repo logo",
+    "README: ECR button, middle size",
+    "README: smaller LinkedIn button",
+    "README: LinkedIn follow card with a reason to follow",
+    "README: compact ECR button",
+    "plugin: setup skill no longer downloads the template",
+    "tests: keep test_android_type running on Python 3.9"
+   ],
+   "recent_outside_issue_titles": [
+    "### F-08 — MCP OAuth dynamic client registration is unauthenticated  ·  Low",
+    "### F-07 — Unauthenticated health endpoint reflects DB error detail  ·  Low",
+    "### F-06 — User directory + PII (emails) exposed to any viewer  ·  Low",
+    "### F-05 — Weak/default secrets and admin bootstrap in `.env.example`  ·  Medium",
+    "### F-04 — SSO bearer JWT verified without audience check  ·  Medium",
+    "### F-03 — Downstream DB credentials stored in cleartext when Vault disabled  ·  Medium",
+    "### F-02 — Read-only SQL enforcement missing on most connectors  ·  Medium",
+    "### F-01 — Unauthenticated internal identity header + published internal ports  ·  **High**",
+    "[Bug] XML entity expansion (Low)",
+    "SVG screen → same-origin stored XSS (Medium)",
+    "[Bug] Private results / PII served without authorization (Medium)",
+    "[Bug]: DNS rebinding on the local dashboard (High)",
+    "Add optional one-third Android screenshots with exact coordinate ratios",
+    "fix(security): disable Claude CLI tools in local summarize and merge_screens passes",
+    "fix(android): prevent adb shell injection and handle newlines in type.py"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Claude Code plugin that runs many AI agents on iOS and Android emulators in parallel via GitHub Actions to explore mobile apps, report bugs and replay paths as tests.\",\"problem_solved\":\"Mobile developers get exploratory UI, localization, layout and accessibility testing without writing test scripts or paying for device farms.\",\"category\":\"developer tool\",\"verdict\":\"genuine\",\"rationale\":\"Many outside people (14) filed issues and pull requests after launch, and most of the outside PRs (14 of 17) were merged. Development continued on 10 days after the first 48 hours with 8 outside committers, and maintainers respond fast. Stars keep arriving at over 100 per day.\",\"key_risks\":[\"Launch spike unknown because star history does not reach back to launch, so the star total may be partly earned by non-HN channels\",\"Some outside issues look like templated security-audit reports, possibly automated or bounty-driven rather than real product usage\",\"Top contributor wrote most commits, and no releases since launch\",\"Depends on Claude Code and paid model usage, so dependency and cost could limit adoption\"],\"durability_argument\":\"Sustained outside pull requests, merged fixes and daily commits suggest an engaged community beyond the author, and the tool targets a real recurring need. Durability hinges on whether security-focused attention converts into actual users of the testing workflow.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5413,
+    "output_tokens": 488,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Claude Code plugin that runs many AI agents on iOS and Android emulators in parallel via GitHub Actions to explore mobile apps, report bugs and replay paths as tests.",
+  "problem_solved": "Mobile developers get exploratory UI, localization, layout and accessibility testing without writing test scripts or paying for device farms.",
+  "category": "developer tool",
+  "verdict": "genuine",
+  "rationale": "Many outside people (14) filed issues and pull requests after launch, and most of the outside PRs (14 of 17) were merged. Development continued on 10 days after the first 48 hours with 8 outside committers, and maintainers respond fast. Stars keep arriving at over 100 per day.",
+  "key_risks": [
+   "Launch spike unknown because star history does not reach back to launch, so the star total may be partly earned by non-HN channels",
+   "Some outside issues look like templated security-audit reports, possibly automated or bounty-driven rather than real product usage",
+   "Top contributor wrote most commits, and no releases since launch",
+   "Depends on Claude Code and paid model usage, so dependency and cost could limit adoption"
+  ],
+  "durability_argument": "Sustained outside pull requests, merged fixes and daily commits suggest an engaged community beyond the author, and the tool targets a real recurring need. Durability hinges on whether security-focused attention converts into actual users of the testing workflow.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

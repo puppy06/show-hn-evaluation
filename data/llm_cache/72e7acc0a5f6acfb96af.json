@@ -1,0 +1,83 @@
+{
+ "repo": "fellowgeek/museum-of-u",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:47+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "fellowgeek/museum-of-u",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 4,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 3,
+   "stars_total": 5,
+   "forks_total": 1,
+   "new_stars_since_launch": 2,
+   "new_stars_first_48h": 1,
+   "first_48h_share_of_new_stars_percent": 50,
+   "stars_per_day_after_first_48h": 0.07,
+   "commits_before_launch": 2,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 1,
+   "releases_after_launch": 0,
+   "momentum_score": 10,
+   "momentum_rank_percentile": 18,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: I built a 3D museum where you can walk through your own photos",
+   "repo_description": "Museum of U turns your photos into a walkable 3D gallery. Built with Godot 4.7 for desktop and VR.",
+   "readme_excerpt": "<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/ui/museum-logo.png\">\n  <img src=\"assets/ui/museum-icon.png\" height=\"72\" alt=\"Museum of U logo\">\n</picture>\n\n# Museum of U\n\nTurn a folder of photographs into a museum you can walk through. Bring a family album, a collection of travel photos, or start with the 21 photographs included with the game. Pause on a bench across from a favorite picture, explore the sculpture hall, or step outside to the reflecting pool and follow the path into the woods. Two music tracks accompany your visit, fading as you head outdoors.\n\n![The arrival gallery as seen on the title screen, with framed photographs, sculptures on plinths, and an arched doorway](assets/ui/museum_backdrop.png)\n\n## Quick Start\n\nNo need to install Godot or build anything yourself. Just download the game and start exploring.\n\n1. Visit the **[Museum of U V1.0 Releases page](https://github.com/fellowgeek/museum-of-u/releases/tag/V1.0)**.\n2. Download the appropriate binary for your operating system from the **Assets** section.\n3. Extract the downloaded archive if necessary, then launch **Museum of U**.\n4. Select **New visit → Start** to explore the museum with the included sample photographs.\n\nWant to make the museum your own? Select **Open photos folder** from the title screen and add your favorite pictures.\n\n## Run from Source\n\nPrefer to run the project directly or make modifications? You'll need the standard **Godot 4.7.x** editor.\n\n1. Open `project.godot` in Godot. Wait for the first import, then press **F5** to run the project. From a terminal, run `godot --headless --import` followed by `godot` in the project root.\n2. Choose **New visit → Start**. The museum places sample photographs in an empty library, so you can explore right away.\n3. Walk with **W A S D**, look around with the **mouse**, and press **Esc** to pause.\n\nIn the first Garden Lounge, follow the park-window wall to the open arch. A bronze spout feeds the pool just outside. Follow either end of the gravel path to the hardwood benches and animal sculpture in the clearing. Beyond the benches, you can leave the loop and wander among ferns, birches and firs. Both arms of the gravel loop lead back to the pool.\n\n## Hang your own photographs\n\nChoose **Open photos folder** on the title screen. This opens the exact folder the museum is using. On a fresh installation, it’s in your home folder.\n\n| Platform | Default photo folder |\n| --- | --- |\n| macOS and Linux | `~/Museum of U` |\n| Windows | `%USERPROFILE%\\Museum of U` |\n\nCopy JPEG, PNG or still WebP images into that folder. Albums in subfolders work too. Start a **new visit** to pick up your changes. The museum reads your originals in place and keeps their proportions on the wall. Pictures are sorted by folder and filename, so `2.jpg` comes before `10.jpg`.\n\nThe **Sample** album is yours to keep or remove. Add at least one of your own photographs before removing it if you want to see only your collection. An empty library gets the samples again on the next visit.\n\nIf you already keep a `photos` or `Photos` folder beside the app, the museum uses it when you have no home library yet. On a Mac, place it beside the outer **Museum of U.app**. When updating a portable installation, keep that folder with the new app.\n\n## Controls and comfort\n\n| Action | Keyboard and mouse | Controller |\n| --- | --- | --- |\n| Walk and look | W A S D and mouse | Left and right sticks |\n| Sprint | Hold Shift | Hold L3 or LB / L1 |\n| Op",
+   "top_hn_comments": [],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Godot 4.7 game that turns a folder of your photos into a walkable 3D museum gallery for desktop and VR.\",\"problem_solved\":\"Gives people a more immersive, explorable way to view personal photo collections than a flat gallery.\",\"category\":\"end-user application\",\"verdict\":\"inflated\",\"rationale\":\"No commits landed after launch and no active development days followed, while only two new stars arrived in 17 days. There are no outside issues, pull requests, or contributors, and the repo has a single author. The Show HN got 4 points and no comments.\",\"key_risks\":[\"No development since launch; a single release and nothing after\",\"No outside users or contributors visible\",\"Single-author hobby project with minimal attention and no discussion\",\"Niche concept with uncertain repeat use\"],\"durability_argument\":\"With zero follow-through after launch and negligible star growth, there is little evidence of lasting interest. It reads as a finished one-off personal project rather than a growing one.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 3958,
+    "output_tokens": 347,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Godot 4.7 game that turns a folder of your photos into a walkable 3D museum gallery for desktop and VR.",
+  "problem_solved": "Gives people a more immersive, explorable way to view personal photo collections than a flat gallery.",
+  "category": "end-user application",
+  "verdict": "inflated",
+  "rationale": "No commits landed after launch and no active development days followed, while only two new stars arrived in 17 days. There are no outside issues, pull requests, or contributors, and the repo has a single author. The Show HN got 4 points and no comments.",
+  "key_risks": [
+   "No development since launch; a single release and nothing after",
+   "No outside users or contributors visible",
+   "Single-author hobby project with minimal attention and no discussion",
+   "Niche concept with uncertain repeat use"
+  ],
+  "durability_argument": "With zero follow-through after launch and negligible star growth, there is little evidence of lasting interest. It reads as a finished one-off personal project rather than a growing one.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

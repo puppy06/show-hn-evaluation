@@ -1,0 +1,98 @@
+{
+ "repo": "code-forge-temple/agentic-signal",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:30+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "code-forge-temple/agentic-signal",
+  "signals": {
+   "days_since_launch": 12,
+   "hn_points": 2,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 470,
+   "stars_total": 184,
+   "forks_total": 19,
+   "new_stars_since_launch": 4,
+   "new_stars_first_48h": 3,
+   "first_48h_share_of_new_stars_percent": 75,
+   "stars_per_day_after_first_48h": 0.1,
+   "commits_before_launch": 145,
+   "commits_after_launch": 14,
+   "commits_after_first_48h": 12,
+   "active_days_after_launch": 3,
+   "active_days_after_first_48h": 2,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 26,
+   "releases_after_launch": 1,
+   "momentum_score": 32,
+   "momentum_rank_percentile": 54,
+   "inflation_flags": [
+    "old_project_repost"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Agentic Signal – build AI agents from nodes, run them on local models",
+   "repo_description": "🤖 Visual AI agent workflow automation platform with local LLM integration - build intelligent workflows using drag-and-drop interface, no cloud dependencies required.",
+   "readme_excerpt": "# [<img src=\"docs/static/img/logo.svg\" alt=\"Agentic Signal\" width=\"32\" height=\"32\">](https://code-forge-temple.github.io/agentic-signal/) Agentic Signal\n\n**Visual AI Workflow Automation Platform with Local Agent Intelligence**\n\n> ⭐️ **Love this project?** Please consider [starring the repository](https://github.com/code-forge-temple/agentic-signal) on GitHub and [supporting development](https://github.com/sponsors/code-forge-temple) to help me continue building amazing features!\n\n[![License: AGPL v3 & Commercial](https://img.shields.io/badge/License-AGPL%20v3%20%7C%20Commercial-blue.svg)](LICENSE.md)\n[![Docs](https://img.shields.io/badge/docs-live-blueviolet)](https://code-forge-temple.github.io/agentic-signal/)\n\n[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)\n[![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)](https://reactjs.org/)\n[![React Flow](https://img.shields.io/badge/React%20Flow-FF0072?logo=reactflow&logoColor=white)](https://reactflow.dev/)\n[![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)\n[![GraphQL](https://img.shields.io/badge/GraphQL-E10098?logo=graphql&logoColor=white)](https://graphql.org/)\n[![Deno](https://img.shields.io/badge/Deno-20232A?logo=deno&logoColor=white)](https://deno.land/)\n[![Bun](https://img.shields.io/badge/Bun-20232A?logo=bun&logoColor=white)](https://bun.sh/)\n[![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)](https://ollama.ai/)\n[![Docusaurus](https://img.shields.io/badge/Docusaurus-3ECC5F?logo=docusaurus&logoColor=white)](https://docusaurus.io/)\n[![Iconoir](https://img.shields.io/badge/Iconoir-18181B?logo=iconoir&logoColor=white)](https://iconoir.com/)\n[![MUI](https://img.shields.io/badge/MUI-007FFF?logo=mui&logoColor=white)](https://mui.com/)\n[![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?logo=chartdotjs&logoColor=white)](https://www.chartjs.org/)\n[![AJV](https://img.shields.io/badge/AJV-EF4B4B?logo=ajv&logoColor=white)](https://ajv.js.org/)\n[![Zod](https://img.shields.io/badge/Zod-3A7AFE?logo=zod&logoColor=white)](https://zod.dev/)\n[![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)](https://playwright.dev/)\n[![Sass](https://img.shields.io/badge/Sass-CC6699?logo=sass&logoColor=white)](https://sass-lang.com/)\n[![ESLint](https://img.shields.io/badge/ESLint-4B32C3?logo=eslint&logoColor=white)](https://eslint.org/)\n[![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)](https://github.com/features/actions)\n\n> Transform complex tasks into visual workflows with local AI intelligence. No cloud dependencies required.\n\n## 🎬 Demo Video  \n\n[<img src=\"https://img.youtube.com/vi/Yu1zVbYoAzU/maxresdefault.jpg\" alt=\"Watch Demo Video\" width=\"600\">](https://www.youtube.com/watch?v=Yu1zVbYoAzU)\n\n## ✨ Features\n\n### 🎯 **Visual Workflow Builder**\n- **Drag & Drop Interface** - Build workflows visually using React Flow\n- **Node-Based Architecture** - Connect data sources, AI processors, and outputs seamlessly\n- **Real-time Execution** - See your workflows run in real-time with live data flow\n\n### 🧠 **Local AI Intelligence**\n- **Ollama Integration** - Run AI models locally with privacy and control\n- **Tool Calling** - AI agents can execute functions and access external APIs\n- **Structured Output** - JSON schema validation for re",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "3.8.0",
+    "A GitHub Actions check of whether the desktop app's page reaches its backend on Linux, macOS and Windows. The system's w",
+    "API Request sends a plain-HTTP request to the address the local-address check approved, so the name's DNS can't point fe",
+    "The backend's port 8000 answers only requests whose Host is localhost, a *.localhost name or an IP address, as Vite's de",
+    "WebSockets open to the app only. CORS doesn't cover WebSockets, so any web page could connect to the backend and subscri",
+    "The backend refuses GraphQL over GET (405), except for GraphiQL's page, which runs nothing. Any web page can send a GET ",
+    "Tables in the AI Buddy chat scroll sideways in a box of their own, instead of being squeezed until their columns were a ",
+    "The AI Buddy chat draws math with KaTeX (remark-math and rehype-katex), in replies and in the thinking fold. Models writ",
+    "Built-in commands /protein and /compound, API Request workflows that need no key. /protein looks up a gene or protein in",
+    "API Request can treat a 404 as an empty reply (A 404 (not found) is an empty reply): the node then passes on null, no ro",
+    "Built-in commands /biomedical-papers, /papers, /trials and /drug, each an API Request workflow that needs no key. /biome",
+    "GET Data becomes API Request (api-request): GET or POST with headers and body, sent from the backend as a mutation, so C",
+    "The backend takes a POST only as JSON (415 otherwise). Yoga also accepted form-encoded and multipart bodies, which any w",
+    "Backend errors reach the app with their own message. GraphQL Yoga replaced the message of every ordinary error a resolve"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A visual drag-and-drop workflow builder for AI agents that runs on local Ollama models, built with React Flow, with a desktop app and docs site.\",\"problem_solved\":\"Lets users assemble and run AI agent workflows visually with local, private models instead of writing code or relying on cloud services.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Development is real and sustained: 145 commits before launch, 26 releases, and 14 commits after launch. But there are zero outside issues, pull requests or contributors, a single author with 100% of commits, and almost no star growth after launch (4 new stars). It is an old project reposted, with no outside adoption evidence.\",\"key_risks\":[\"No outside issues, PRs or contributors; solo maintainer owns all commits\",\"Show HN got 2 points and no comments, so no external validation\",\"Post-launch star growth is negligible, and the repo is an old project repost\",\"Crowded space of visual agent builders (n8n, Flowise, Langflow)\"],\"durability_argument\":\"The author clearly keeps shipping (26 releases, recent security hardening), so the project will likely persist as a solo effort. Without outside users or contributors, growth beyond the maintainer's own effort is unproven.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4955,
+    "output_tokens": 445,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A visual drag-and-drop workflow builder for AI agents that runs on local Ollama models, built with React Flow, with a desktop app and docs site.",
+  "problem_solved": "Lets users assemble and run AI agent workflows visually with local, private models instead of writing code or relying on cloud services.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Development is real and sustained: 145 commits before launch, 26 releases, and 14 commits after launch. But there are zero outside issues, pull requests or contributors, a single author with 100% of commits, and almost no star growth after launch (4 new stars). It is an old project reposted, with no outside adoption evidence.",
+  "key_risks": [
+   "No outside issues, PRs or contributors; solo maintainer owns all commits",
+   "Show HN got 2 points and no comments, so no external validation",
+   "Post-launch star growth is negligible, and the repo is an old project repost",
+   "Crowded space of visual agent builders (n8n, Flowise, Langflow)"
+  ],
+  "durability_argument": "The author clearly keeps shipping (26 releases, recent security hardening), so the project will likely persist as a solo effort. Without outside users or contributors, growth beyond the maintainer's own effort is unproven.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

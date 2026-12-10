@@ -1,0 +1,110 @@
+{
+ "repo": "adventists-ai/sophon-realtime",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:29:57+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "adventists-ai/sophon-realtime",
+  "signals": {
+   "days_since_launch": 11,
+   "hn_points": 6,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 25,
+   "stars_total": 801,
+   "forks_total": 76,
+   "new_stars_since_launch": 220,
+   "new_stars_first_48h": 64,
+   "first_48h_share_of_new_stars_percent": 29,
+   "stars_per_day_after_first_48h": 17.08,
+   "commits_before_launch": 126,
+   "commits_after_launch": 42,
+   "commits_after_first_48h": 42,
+   "active_days_after_launch": 6,
+   "active_days_after_first_48h": 6,
+   "commit_authors_after_launch": 2,
+   "outside_contributors_with_commits": 1,
+   "contributors_total": 6,
+   "top_contributor_share_percent": 58,
+   "outside_people": 5,
+   "outside_issues": 5,
+   "outside_pull_requests": 7,
+   "outside_pull_requests_merged": 6,
+   "maintainer_response_rate_percent": 100,
+   "median_maintainer_response_hours": 90,
+   "releases_total": 17,
+   "releases_after_launch": 1,
+   "momentum_score": 76,
+   "momentum_rank_percentile": 93,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Sophon-Realtime-4B – open full-duplex voice model for a 24 GB GPU",
+   "repo_description": "Open full-duplex voice models that hear your tone and speak with one. One GPU with vLLM-Omni, or fully offline on a Mac with MLX. Zero-shot voice cloning, OpenAI Realtime / GPT-Live compatible, free hosted API trial. Apache-2.0.",
+   "readme_excerpt": "<p align=\"center\">\n  <img src=\"docs/assets/banner_v2_en.png\" alt=\"Sophon-Realtime v2: the open voice model that thinks while it talks\" width=\"880\">\n</p>\n\n<p align=\"center\">\n  <b>English</b> &nbsp;|&nbsp; <a href=\"README_CN.md\">中文</a>\n</p>\n\n<h1 align=\"center\">Thinks while it talks.</h1>\n\n<p align=\"center\">\n  <b>Sophon-Realtime v2 is an open full-duplex voice model. It starts talking half a second after you stop, while a parallel thinking stream keeps reasoning and steers every sentence. 29B, one GPU, Apache-2.0.</b>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://huggingface.co/spaces/adventists-ai/Sophon-Realtime-v2\"><b>Try it in your browser</b></a> (watch its thinking live) ·\n  <a href=\"https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B\">Weights</a> ·\n  <a href=\"#quick-start\">Run it yourself</a> ·\n  <a href=\"https://arxiv.org/abs/2612.12517\">Paper</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B\"><img src=\"https://img.shields.io/badge/%F0%9F%A4%97%20v2--29B-Hugging%20Face-yellow\" alt=\"v2-29B on Hugging Face\"></a>\n  <a href=\"https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B-4bit\"><img src=\"https://img.shields.io/badge/%F0%9F%A4%97%204bit-Hugging%20Face-yellow\" alt=\"v2-29B-4bit on Hugging Face\"></a>\n  <a href=\"https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B-MLX\"><img src=\"https://img.shields.io/badge/%F0%9F%A4%97%20Mac%20(MLX)-Hugging%20Face-yellow\" alt=\"v2-29B-MLX on Hugging Face\"></a>\n  <a href=\"https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B-GGUF\"><img src=\"https://img.shields.io/badge/%F0%9F%A4%97%20GGUF%20(llama.cpp)-Hugging%20Face-yellow\" alt=\"v2-29B-GGUF on Hugging Face\"></a>\n  <a href=\"https://www.modelscope.cn/models/AdventistsAI/Sophon-Realtime-v2-29B\"><img src=\"https://img.shields.io/badge/v2--29B-ModelScope-624aff\" alt=\"v2-29B on ModelScope\"></a>\n  <a href=\"https://huggingface.co/spaces/adventists-ai/Sophon-Realtime-v2\"><img src=\"https://img.shields.io/badge/%F0%9F%A4%97%20Try%20it-Hugging%20Face%20Spaces-22D3A6\" alt=\"Try it on Hugging Face Spaces\"></a>\n  <a href=\"https://www.modelscope.cn/studios/AdventistsAI/Sophon-Realtime-v2\"><img src=\"https://img.shields.io/badge/Try%20it-ModelScope-22D3A6\" alt=\"Try it on ModelScope\"></a>\n  <a href=\"https://arxiv.org/abs/2612.12517\"><img src=\"https://img.shields.io/badge/arXiv-2612.12517-b31b1b\" alt=\"arXiv 2612.12517\"></a>\n  <a href=\"https://arxiv.org/abs/2612.14317\"><img src=\"https://img.shields.io/badge/arXiv-2612.14317-b31b1b\" alt=\"arXiv 2612.14317\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-Apache--2.0-blue\" alt=\"Apache-2.0\"></a>\n</p>\n\n## Demo\n\nA live podcast-style interview: eight questions, answered as they come. The purple lane at the bottom is the thinking stream, shown at the moment it happened; the orange lane is the voice.\n\n<p align=\"center\">\n  <a href=\"https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B/resolve/main/assets/Sophon-Realtime-v2_demo_en.mp4\"><img src=\"docs/assets/v2/demo_poster_en.png\" width=\"820\" alt=\"Watch the Sophon-Realtime v2 demo (3 min)\"></a>\n</p>\n\n## Highlights\n\n- 🏆 **97.1 on Big Bench Audio: #1 among open full-duplex models, ahead of every OpenAI realtime voice model.** GPT-Realtime-2 (High) 96.6 · GPT-Realtime-2.1 (High) 95.8 · GPT-Live-1 90.1 · best open full-duplex model before v2 86.0 · Sophon-Realtime v1 81.8.\n- 👂 **51.5 on paralinguistic understanding: state of the art, again.** GPT-audio-1.5 40.9 · GPT-Realtime-2.1 35.6. ",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Merge pull request #40 from brandonulrich/live-call-end-followup",
+    "Merge pull request #39 from brandonulrich/mac-raise-qos-logs",
+    "live: log a failed engine close and a Mac worker that hasn't stopped",
+    "mac: end call-only replies at once; wait briefly for the engine slot",
+    "README: cite StressTest (Findings of ACL 2026)",
+    "README: second paper on arXiv (2612.14317): badge, News, citation",
+    "mac: raise_qos() logs and carries on when the priority can't be set",
+    "live: end a call-only response on the adapter's signal; close() always frees the engine",
+    "Merge pull request #33 from brandonulrich/mac-live-adapter",
+    "Merge pull request #31 from brandonulrich/mac-tool-calling",
+    "Merge pull request #29 from brandonulrich/realtime-face-openai-clients",
+    "Merge pull request #30 from brandonulrich/check-install-walk",
+    "README: v2 technical report on arXiv (2612.12517): badge, link, News, citation",
+    "v2 open package update: tool calling, Live mode (serve.sh --live), vision and cloning in the package; duplexjev-vllm 0.6",
+    "README: add the GGUF (llama.cpp) build to the v2 family"
+   ],
+   "recent_outside_issue_titles": [
+    "live/mac: end call-only responses at once; close() always frees the engine",
+    "mac: raise_qos() logs and carries on when the priority can't be set",
+    "Verify evals on Papers with Code",
+    "[Feature Request] Smaller v2 models with native tool calling: 4B dense or low-active-parameter MoE?",
+    "FD-Bench v1.5测试",
+    "docs: OpenClaw Talk with a local Sophon",
+    "mac: run the Live gateway on the Mac engine",
+    "32B usually ends its turn after the spoken lead-in instead of emitting the tool call (Mac/MLX)",
+    "mac: let the engine call tools",
+    "mac/check_install.py: walk the imports of every module it finds",
+    "live: OpenAI Realtime clients that consult tools (OpenClaw Talk) work on /v1/realtime",
+    "How to use video as input"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An open Apache-2.0 full-duplex voice model family with serving code (vLLM-Omni, MLX for Mac, GGUF) and an OpenAI Realtime-compatible API, plus a hosted demo and two papers.\",\"problem_solved\":\"Gives developers a self-hostable, real-time speech-to-speech model that can reason while speaking, as an open alternative to proprietary realtime voice APIs.\",\"category\":\"AI/agent tooling\",\"verdict\":\"genuine\",\"rationale\":\"Five outside people opened issues or pull requests after launch, and six outside pull requests were merged. Development continued on six active days after the first 48 hours, with a release shipped post-launch. Stars kept arriving at a steady daily rate after the spike, and the maintainer response rate is 100%.\",\"key_risks\":[\"Benchmark claims (e.g., top Big Bench Audio score) come from the README and are unverified by the dossier\",\"Median maintainer response time is slow at 90 hours\",\"Top contributor holds a majority of commits, with only one outside committer\",\"Repo was 25 days old at launch and may have been promoted elsewhere, so stars may not stem solely from the Show HN\"],\"durability_argument\":\"Outside contributors are landing real fixes and features (Mac engine, tool calling, OpenAI client compatibility) and users are filing feature requests, which suggests actual usage. A multi-platform model release backed by papers and active maintainers gives it staying power beyond the HN launch.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5650,
+    "output_tokens": 526,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An open Apache-2.0 full-duplex voice model family with serving code (vLLM-Omni, MLX for Mac, GGUF) and an OpenAI Realtime-compatible API, plus a hosted demo and two papers.",
+  "problem_solved": "Gives developers a self-hostable, real-time speech-to-speech model that can reason while speaking, as an open alternative to proprietary realtime voice APIs.",
+  "category": "AI/agent tooling",
+  "verdict": "genuine",
+  "rationale": "Five outside people opened issues or pull requests after launch, and six outside pull requests were merged. Development continued on six active days after the first 48 hours, with a release shipped post-launch. Stars kept arriving at a steady daily rate after the spike, and the maintainer response rate is 100%.",
+  "key_risks": [
+   "Benchmark claims (e.g., top Big Bench Audio score) come from the README and are unverified by the dossier",
+   "Median maintainer response time is slow at 90 hours",
+   "Top contributor holds a majority of commits, with only one outside committer",
+   "Repo was 25 days old at launch and may have been promoted elsewhere, so stars may not stem solely from the Show HN"
+  ],
+  "durability_argument": "Outside contributors are landing real fixes and features (Mac engine, tool calling, OpenAI client compatibility) and users are filing feature requests, which suggests actual usage. A multi-platform model release backed by papers and active maintainers gives it staying power beyond the HN launch.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

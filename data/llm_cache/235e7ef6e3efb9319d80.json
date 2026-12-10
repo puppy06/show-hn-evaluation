@@ -1,0 +1,83 @@
+{
+ "repo": "xheiop/Peerdeck",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:48+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "xheiop/Peerdeck",
+  "signals": {
+   "days_since_launch": 13,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 5,
+   "stars_total": 11,
+   "forks_total": 0,
+   "new_stars_since_launch": 4,
+   "new_stars_first_48h": 2,
+   "first_48h_share_of_new_stars_percent": 50,
+   "stars_per_day_after_first_48h": 0.18,
+   "commits_before_launch": 32,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 5,
+   "releases_after_launch": 0,
+   "momentum_score": 10,
+   "momentum_rank_percentile": 18,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Peerdeck – QBittorrent/Transmission Remote for macOS/iOS",
+   "repo_description": "Native qBittorrent, Transmission and Flood remote for macOS and iOS",
+   "readme_excerpt": "<div align=\"center\">\n\n<img src=\"assets/icon.png\" width=\"128\" alt=\"Peerdeck\" />\n\n# Peerdeck\n\n**A native qBittorrent, Transmission and Flood remote for macOS and iOS**\n\nEnglish · [简体中文](README.zh-CN.md)\n\n[![Platform](https://img.shields.io/badge/platform-macOS%2015%2B%20%7C%20iOS%2017%2B-blue?logo=apple)](#installation)\n[![Homebrew](https://img.shields.io/badge/Homebrew-cask-FBB040?logo=homebrew&logoColor=white)](#macos)\n[![AltStore](https://img.shields.io/badge/AltStore-source-018084)](#ios)\n[![License](https://img.shields.io/badge/license-GPL--3.0--only-B25000)](LICENSE)\n\n</div>\n\nManage your qBittorrent, Transmission and Flood servers from your Mac, iPhone or iPad, without keeping a browser tab open for each one.\n\nPeerdeck puts the torrents from all your servers in one list, so you can watch speeds, filter, add, pause and delete in one place instead of switching between web UIs. It connects straight to the clients you already run, with no server in between, and doesn't download or seed by itself.\n\n<img src=\"assets/screenshots/en/mac.png\" alt=\"Peerdeck on macOS: torrents from every server in one list, with movie info from TMDB in the details\" />\n\n<table>\n  <tr>\n    <td><img src=\"assets/screenshots/en/ios-torrents.png\" alt=\"Torrent list on iPhone\" /></td>\n    <td><img src=\"assets/screenshots/en/ios-detail.png\" alt=\"Torrent details with movie info on iPhone\" /></td>\n  </tr>\n</table>\n\n## Who it's for\n\n- You run qBittorrent, Transmission or Flood on a NAS, VPS, seedbox or home server, and more than one of them.\n- You use private trackers, cross-seed, and need a safe way to find and clean up dead torrents.\n- You want native Mac and iPhone apps, not another web UI.\n\n## Who it's not for\n\n- You download the occasional torrent and don't run a server of your own.\n- You want an app that downloads and seeds by itself. Peerdeck only controls the clients you already run.\n- You want a one-tap App Store install. On iOS it can only be sideloaded for now; see [Installation](#ios).\n\n## Features\n\n### Built for private trackers\n\n- See torrents, uploaded, downloaded and total size for each site.\n- Torrents the site deleted, that a tracker rejects, or that can't reach their tracker are listed on their own, ready to clean up in one go. Data still used by cross-seeds is kept (matched by infohash or name, so renamed cross-seeds aren't recognized).\n- Replace tracker domains or passkeys in bulk on the Mac.\n- Set a default server for each site.\n\n### All your servers in one list\n\n- Filter torrents from every server by state, activity, server, site, category or tag, or search by name.\n- Start, pause, recheck, reannounce and delete in bulk.\n- See each server's speed and free space, and toggle alternative speed limits.\n- Add magnet links, `.torrent` files and URLs, and choose which files to download once they're added.\n\n### Know what each torrent is\n\n- Open a torrent's details to see which movie or show it is, worked out from its name: poster, plot, rating and genres, plus the season for TV.\n- Info comes from TMDB in the app's language, with links to TMDB and IMDb (and Douban in Chinese).\n- Fix a wrong match by searching yourself; torrents with the same name, cross-seeds included, follow the fix.\n- Off by default. When on, torrent names are sent to TMDB to look them up, using the built-in key or your own.\n\n### Also on the Mac\n\n- Change category, tags, per-torrent upload limit and save location, and adjust global speed limits.\n- Check speeds from the menu bar and get not",
+   "top_hn_comments": [],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A native macOS and iOS app that remotely controls qBittorrent, Transmission and Flood servers, showing torrents from all servers in one list.\",\"problem_solved\":\"Lets people who run several torrent clients on NAS or seedbox hosts manage them from one native app instead of juggling multiple web UIs.\",\"category\":\"end-user application\",\"verdict\":\"inflated\",\"rationale\":\"No commits landed after launch, and no outside person has opened an issue or pull request. Only four new stars arrived since launch, half in the first 48 hours. The project is a single-author effort with no post-launch follow-through.\",\"key_risks\":[\"No development activity since the Show HN post\",\"No outside users, issues or contributors\",\"Single maintainer, one contributor holds all commits\",\"Niche audience (self-hosted torrent users); iOS only sideloadable\"],\"durability_argument\":\"The app looks polished with five releases and a clear target user, but nothing after launch shows adoption or continued work. Without maintainer activity or outside engagement, interest is unlikely to last.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4093,
+    "output_tokens": 376,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A native macOS and iOS app that remotely controls qBittorrent, Transmission and Flood servers, showing torrents from all servers in one list.",
+  "problem_solved": "Lets people who run several torrent clients on NAS or seedbox hosts manage them from one native app instead of juggling multiple web UIs.",
+  "category": "end-user application",
+  "verdict": "inflated",
+  "rationale": "No commits landed after launch, and no outside person has opened an issue or pull request. Only four new stars arrived since launch, half in the first 48 hours. The project is a single-author effort with no post-launch follow-through.",
+  "key_risks": [
+   "No development activity since the Show HN post",
+   "No outside users, issues or contributors",
+   "Single maintainer, one contributor holds all commits",
+   "Niche audience (self-hosted torrent users); iOS only sideloadable"
+  ],
+  "durability_argument": "The app looks polished with five releases and a clear target user, but nothing after launch shows adoption or continued work. Without maintainer activity or outside engagement, interest is unlikely to last.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

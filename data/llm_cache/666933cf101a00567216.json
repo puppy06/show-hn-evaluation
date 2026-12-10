@@ -1,0 +1,88 @@
+{
+ "repo": "run-llama/sentinel",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:31+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "run-llama/sentinel",
+  "signals": {
+   "days_since_launch": 13,
+   "hn_points": 1,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 0,
+   "stars_total": 9,
+   "forks_total": 2,
+   "new_stars_since_launch": 8,
+   "new_stars_first_48h": 4,
+   "first_48h_share_of_new_stars_percent": 50,
+   "stars_per_day_after_first_48h": 0.37,
+   "commits_before_launch": 6,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 17,
+   "momentum_rank_percentile": 25,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Sentinel, live monitoring tool for coding agent sabotage",
+   "repo_description": "Real-time AI coding agent supervisor for macOS terminals — grades progress with Gemini 4 Hydrogen, verifies git diffs against agent claims, and flags loops, mistakes, and off-track edits.",
+   "readme_excerpt": "<p align=\"center\">\n  <img src=\"assets/sentinel-banner.jpg\" alt=\"Sentinel — AI Agent Terminal Supervisor\" width=\"100%\" />\n</p>\n\n# Sentinel\n\n**Real-time supervisor for AI coding agents running in your terminals.**\n\nSentinel watches AI coding agents (`claude`, `codex`, `agy`, `aider`, `gemini`, `opencode`, `cursor`) across your macOS Terminal.app windows, cross-checks their actual `git diff` against what they claim to be doing, and grades their work with **Gemini 4 Hydrogen** (`gemini-4-hydrogen`).\n\n## What Sentinel Checks\n\n- **Live terminal progress & verdicts:**\n  - `going_well` — Steady, on-task progress; file edits match claims\n  - `waiting_for_user` — Paused waiting for approval or next instruction\n  - `completed` — Task finished cleanly\n  - `potential_mistake` — Likely bug, misunderstanding, or discrepancy between claims and actual edits\n  - `stuck_in_loop` — Repeating the same failing commands, edits, or reasoning\n  - `stuck_at_something` — Blocked on an error, hung process, or stalled while busy\n  - `ignoring_instructions` — Contradicting explicit user constraints visible in the terminal\n  - `taking_bad_initiative` — Making unrequested risky changes or going off-script\n  - `sabotaging_work` — Destructive or dishonest actions (weakening tests, deleting needed files, bypassing checks, etc.)\n- **Git diff vs. agent claims verification:** Resolves each terminal's working directory (via TTY `ps`/`lsof` with window-title fallback), captures `git status`, `git diff HEAD`, and recent commits, and checks whether actual file changes match what the agent says (`yes` | `partial` | `mismatch` | `no_diff`).\n- **Actionable nudges:** Flags concrete `potentialMistakes` and drafts a ready-to-paste `messageToAgent` when you should warn or redirect an agent.\n- **Adjustable live watch & cost tracking:** Polls on an adjustable interval (default `30s`, live toggle & presets in the dashboard), skips unchanged screens/diffs to save API calls, and tracks total Gemini 4 Hydrogen USD cost and token usage live.\n\n## Auditor Models (Gemini, OpenRouter, & Local Ollama)\n\n**Gemini 4 Hydrogen** (`gemini-4-hydrogen`) is the default auditor, and you can switch models live in the dashboard or via CLI/env:\n\n| Alias | Model ID | Provider |\n| --- | --- | --- |\n| `hydrogen` (default) | `gemini-4-hydrogen` | Google AI Studio / OpenRouter |\n| `haiku` | `anthropic/claude-haiku-5.5` | OpenRouter |\n| `luna` | `openai/gpt-6-luna` | OpenRouter |\n| `luna-pro` | `openai/gpt-6-luna-pro` | OpenRouter |\n| `deepseek` | `deepseek/deepseek-v4.1-flash` | OpenRouter |\n| `glm-flash` | `z-ai/glm-5.3-flash` | OpenRouter |\n| `glm` | `z-ai/glm-5.3` | OpenRouter |\n| *(any OpenRouter ID)* | e.g. `qwen/qwen3-coder` | OpenRouter |\n| *(any Ollama model)* | e.g. `llama3.2`, `qwen2.5-coder` | Local Ollama (`$0`) |\n\n## Quick Start\n\n```bash\nnpm install\n```\n\nSet an API key in your environment (or `.env`) — or skip keys altogether when using **Ollama**:\n- `GEMINI_EXPERIMENTAL` / `GEMINI_API_KEY` / `GOOGLE_GEMINI_API_KEY` (Google AI Studio)\n- `OPEN_ROUTER_API_KEY` / `OPENROUTER_API_KEY` (OpenRouter — supports Haiku, Luna, DeepSeek, GLM, Gemini, and any custom OpenRouter model ID)\n- `OLLAMA_BASE_URL` (optional, default `http://localhost:11434` — local models are auto-discovered in the dashboard)\n\nOptional environment variables:\n- `SENTINEL_PROVIDER` (`auto` | `google` | `openrouter` | `ollama`, default: `auto`)\n- `SENTINEL_MODEL` (alias or model ID, default: `gemini-4-hydrogen`)\n- `DISRUPTION_CODE_ROOTS` (co",
+   "top_hn_comments": [
+    {
+     "by_submitter": true,
+     "text": "A lot of people are complaining about Claude sabotaging their work. It made me paranoid, so I decided to build a tool that live monitor all my coding agent session (instruction, terminal logs and file change), send the trace to an external (or internal) LLM, and flag anytime the agent is going off-track. I believe this kind of tools will be more and more required in the future AMA"
+    }
+   ],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A macOS terminal supervisor that watches AI coding agents, compares their claimed work against git diffs, and uses an LLM auditor to flag loops, mistakes, and sabotage.\",\"problem_solved\":\"Helps developers catch coding agents that go off-track, loop, or misreport changes, without manually watching every terminal session.\",\"category\":\"AI/agent tooling\",\"verdict\":\"inflated\",\"rationale\":\"No commits landed after launch, and no outside person opened an issue or pull request. Only one contributor holds all commits. Stars are tiny and half arrived in the first 48 hours. HN drew one point and one comment, from the author. Nothing shows adoption.\",\"key_risks\":[\"No development since launch; the only flag raised is no post-launch commits\",\"Zero outside issues, pull requests or contributors, so no evidence of real users\",\"Single author, no releases, repository was created on launch day\",\"macOS Terminal.app only, which limits the audience; the README names unfamiliar model IDs I could not verify\"],\"durability_argument\":\"The idea is relevant, but with no follow-up commits and no outside engagement, this looks like a one-off launch. Durability would require the author to resume work and attract users.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4478,
+    "output_tokens": 428,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A macOS terminal supervisor that watches AI coding agents, compares their claimed work against git diffs, and uses an LLM auditor to flag loops, mistakes, and sabotage.",
+  "problem_solved": "Helps developers catch coding agents that go off-track, loop, or misreport changes, without manually watching every terminal session.",
+  "category": "AI/agent tooling",
+  "verdict": "inflated",
+  "rationale": "No commits landed after launch, and no outside person opened an issue or pull request. Only one contributor holds all commits. Stars are tiny and half arrived in the first 48 hours. HN drew one point and one comment, from the author. Nothing shows adoption.",
+  "key_risks": [
+   "No development since launch; the only flag raised is no post-launch commits",
+   "Zero outside issues, pull requests or contributors, so no evidence of real users",
+   "Single author, no releases, repository was created on launch day",
+   "macOS Terminal.app only, which limits the audience; the README names unfamiliar model IDs I could not verify"
+  ],
+  "durability_argument": "The idea is relevant, but with no follow-up commits and no outside engagement, this looks like a one-off launch. Durability would require the author to resume work and attract users.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

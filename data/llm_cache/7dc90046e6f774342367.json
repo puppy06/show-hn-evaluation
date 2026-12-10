@@ -1,0 +1,93 @@
+{
+ "repo": "Clockoli/clockoli",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:50+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "Clockoli/clockoli",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 9,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 98,
+   "stars_total": 307,
+   "forks_total": 26,
+   "new_stars_since_launch": 133,
+   "new_stars_first_48h": 88,
+   "first_48h_share_of_new_stars_percent": 66,
+   "stars_per_day_after_first_48h": 3.17,
+   "commits_before_launch": 14,
+   "commits_after_launch": 11,
+   "commits_after_first_48h": 5,
+   "active_days_after_launch": 6,
+   "active_days_after_first_48h": 4,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 2,
+   "top_contributor_share_percent": 80,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 3,
+   "releases_after_launch": 0,
+   "momentum_score": 40,
+   "momentum_rank_percentile": 66,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: We replaced our time tracking SaaS with a Git repository",
+   "repo_description": "The Git-native time tracker for teams. Free forever, open-source, serverless. Your GitHub repo is your database. No subscriptions, no seat limits, no vendor lock-in.",
+   "readme_excerpt": "<p align=\"center\">\n  <img src=\"src/assets/clockoli.svg\" width=\"96\" alt=\"Clockoli logo\">\n</p>\n\n<h1 align=\"center\">Clockoli</h1>\n\n<p align=\"center\">\n  <strong>Your code lives in Git. Why doesn't your time?</strong><br>\n  The Git-native, open-source time tracker for teams.<br>\n  Free forever. No subscriptions. No seat limits. No servers to run.\n</p>\n\n<p align=\"center\">\n  Track time on any web page with a browser extension that stores your records in private GitHub repositories you control.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://chromewebstore.google.com/detail/clockoli/omkikhlcnbjpfbiicogjekhjgmbajmnl\"><img src=\"docs/images/add-to-chrome.svg\" width=\"280\" height=\"52\" alt=\"Add to Chrome — free\"></a><br>\n  <sub>Free for your entire team. No credit card required.</sub>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/clockoli/clockoli/actions/workflows/ci.yml\"><img alt=\"CI\" src=\"https://github.com/clockoli/clockoli/actions/workflows/ci.yml/badge.svg?branch=main\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://clockoli.com/\">Website</a> ·\n  <a href=\"#install\">Firefox &amp; Safari (preview)</a> ·\n  <a href=\"docs/getting-started.md\">Getting started</a> ·\n  <a href=\"docs/README.md\">Documentation</a> ·\n  <a href=\"CHANGELOG.md\">Changelog</a> ·\n  <a href=\"https://clockoli.com/extension-privacy/\">Privacy policy</a>\n</p>\n\n<p align=\"center\">\n  <img src=\"docs/images/timeline.png\" width=\"860\" alt=\"Clockoli Activity: a running timer for a GitHub issue above a timeline of the day's tracked tasks, grouped by project\">\n</p>\n\n<a name=\"why-clockoli\"></a>\n\n## Time tracking without the SaaS tax\n\nMost time trackers make you choose between a hosted service and a server you have to maintain yourself.\n\nClockoli takes a third approach. Your GitHub repository is your database. Your browser is your time tracker. Git is your change history.\n\n<p align=\"center\">\n  <img src=\"docs/images/time-tracking-architectures.svg\" width=\"860\" alt=\"Three architectures side by side: SaaS sends time records through a vendor's server to a vendor's database; self-hosted sends them through your own server to your own database; Clockoli sends them directly from your browser to your GitHub repository, with no application server.\">\n</p>\n\nTrack any task, collaborate with your team, generate reports and invoices without another SaaS subscription or a server to maintain.\n\n**Even if Clockoli disappears, your data doesn't.** You can read your records without us, and the source code is yours to fork.\n\n- **Your time. Your data. Your repo.** Hours go to a private GitHub repository you choose, so you decide who can read them, how long they are kept and when they are deleted.\n- **Your backup is one `git clone` away.** Clone your repository to copy all synchronized entries and their Git history. Each completed entry is one line of JSON in a monthly file, in a [documented format](docs/data-format-v1.md), so the copy stays readable without Clockoli.\n- **Your timesheets are AI-ready by design.** Point an AI agent at the clone and ask which tasks ran over or how many hours to bill this month. No export step, no Clockoli API.\n- **Version control for your time.** Each synchronized edit or deletion is a Git commit, so `git log` shows what changed and when, and an earlier version can be restored from history. Several edits made before a sync arrive as one commit.\n- **We can't hold your data hostage. We don't have it.** The extension talks directly to GitHub. There is no Clockoli account or server, and",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "fix(settings): release local data transition after restore and reset (#116)",
+    "fix(sync): reconcile already saved timer lifecycles (#115)",
+    "docs: restore descriptive sync recovery links (#114)",
+    "fix(sync): acknowledge already saved Start and Stop pairs (#113)",
+    "fix(sync): retry a conflicted stop for the matching timer (#112)",
+    "feat(activity): resolve time sync conflicts safely (#99)",
+    "feat(backup): restore another user's storage with current GitHub sign-in (#109)",
+    "fix(backup): preserve current GitHub credentials on restore (#108)",
+    "fix: optimize all-time task loading and merging",
+    "feat: add non-destructive Clear cache action",
+    "fix(activity): prevent false overlap errors when resizing a running timer"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A browser extension that tracks time on web pages and stores records as JSON in private GitHub repositories, with no server or account.\",\"problem_solved\":\"Lets teams track time and invoice without paying for a time-tracking SaaS or running their own server, keeping data in Git they control.\",\"category\":\"end-user application\",\"verdict\":\"mixed\",\"rationale\":\"Single author kept committing after launch (11 commits, 4 active days after the first 48 hours) and stars still trickle in, but zero outside issues, pull requests or contributors, no releases since launch, and two-thirds of new stars came in the first 48 hours.\",\"key_risks\":[\"No outside users have filed issues or pull requests, so real adoption is unproven\",\"Development is concentrated in one author, with a top contributor share of 80 percent\",\"Most post-launch stars arrived in the launch spike\",\"No releases since launch despite ongoing fixes\"],\"durability_argument\":\"Steady sync and backup fixes show the maintainer is iterating on a real product with a clear niche. Without outside users or contributors, durability depends on the single maintainer and on organic discovery via the Chrome store.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4545,
+    "output_tokens": 405,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A browser extension that tracks time on web pages and stores records as JSON in private GitHub repositories, with no server or account.",
+  "problem_solved": "Lets teams track time and invoice without paying for a time-tracking SaaS or running their own server, keeping data in Git they control.",
+  "category": "end-user application",
+  "verdict": "mixed",
+  "rationale": "Single author kept committing after launch (11 commits, 4 active days after the first 48 hours) and stars still trickle in, but zero outside issues, pull requests or contributors, no releases since launch, and two-thirds of new stars came in the first 48 hours.",
+  "key_risks": [
+   "No outside users have filed issues or pull requests, so real adoption is unproven",
+   "Development is concentrated in one author, with a top contributor share of 80 percent",
+   "Most post-launch stars arrived in the launch spike",
+   "No releases since launch despite ongoing fixes"
+  ],
+  "durability_argument": "Steady sync and backup fixes show the maintainer is iterating on a real product with a clear niche. Without outside users or contributors, durability depends on the single maintainer and on organic discovery via the Chrome store.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

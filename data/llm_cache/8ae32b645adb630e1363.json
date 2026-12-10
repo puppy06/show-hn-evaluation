@@ -1,0 +1,83 @@
+{
+ "repo": "sao-coding/sightline",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:40+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "sao-coding/sightline",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 4,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 2,
+   "stars_total": 20,
+   "forks_total": 0,
+   "new_stars_since_launch": 11,
+   "new_stars_first_48h": 7,
+   "first_48h_share_of_new_stars_percent": 64,
+   "stars_per_day_after_first_48h": 0.3,
+   "commits_before_launch": 19,
+   "commits_after_launch": 1,
+   "commits_after_first_48h": 1,
+   "active_days_after_launch": 1,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 2,
+   "releases_after_launch": 0,
+   "momentum_score": 20,
+   "momentum_rank_percentile": 33,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Sightline – Windows CLI for AI agents to capture UI and map DPI coords",
+   "repo_description": "Lightweight CLI tool for AI agents on Windows to capture windows, map DPI-aware coordinates, and monitor process resources.",
+   "readme_excerpt": "<p align=\"center\">\n  <a href=\"../../releases\"><img alt=\"Release\" src=\"https://img.shields.io/github/v/release/sao-coding/sightline?include_prereleases\"></a>\n  <a href=\"../../actions/workflows/ci.yml\"><img alt=\"CI\" src=\"https://img.shields.io/github/actions/workflow/status/sao-coding/sightline/ci.yml?branch=main&label=CI\"></a>\n  <img alt=\"Windows 10 and 11\" src=\"https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4\">\n  <a href=\"LICENSE\"><img alt=\"License: AGPL-3.0\" src=\"https://img.shields.io/badge/license-AGPL--3.0-blue\"></a>\n</p>\n\n<p align=\"center\"><b>English</b> · <a href=\"README.zh-CN.md\">简体中文</a> · <a href=\"README.zh-TW.md\">繁體中文</a></p>\n\n# sightline\n\nEyes and a stopwatch for AI coding agents on Windows. One small exe, command `sight`.\n\nsightline finds windows, screenshots them even when covered, waits for the UI to change and then stop\nchanging, and tells the agent how image pixels map to screen, window and client coordinates. It also\nmeasures CPU and memory of a whole process tree. It **only observes**: it never clicks, types or\nmoves the mouse. The agent acts with its own tools, then uses sightline to check the result.\n\n[Why](#why-sightline) • [Install](#install) • [Quick start](#quick-start) • [Use with agents](#use-it-with-ai-agents) • [Reference](docs/REFERENCE.md) • [FAQ](#faq)\n\n```\nsight list --exe notepad                  # which window?\nsight shot --hwnd 15603054 --settle 300   # what does it look like, once it is stable?\nsight wait --hwnd 15603054 --change --settle 300   # after my click: has the UI changed and settled?\nsight stat --pid 19668 --duration 2000    # how much CPU and RAM?\n```\n\n## Why sightline\n\nAsked to \"check the dialog looks right\", an agent on Windows usually writes a throwaway\nPowerShell script: `Start-Sleep 3`, `CopyFromScreen`, a hard-coded PID. sightline replaces that.\n\n| The throwaway script | What goes wrong | sightline |\n|---|---|---|\n| `Start-Sleep 3` | Too short is flaky, too long is slow | `--settle 300` waits until pixels stop changing, with a timeout and an honest `settled:false` |\n| `Start-Sleep 0.5` after a click | The UI may not have started changing yet, so a plain settle returns the old frame | `--expect-change` waits for pixels to differ from a baseline first, then settles |\n| `CopyFromScreen` | Whatever is on top ends up in the image | `shot --hwnd` captures the window itself, even when covered |\n| Window capture APIs | Right-click menus are separate windows and get missed | The app's own popups are detected and included |\n| The model resizes the image | Pixel positions no longer match the screen | Every shot returns a `formula` from image px to screen px |\n| Hand-cut `Crop`, window moved to a fixed spot first | Breaks when the window is somewhere else | `--crop x,y,w,h` is window-relative and position-independent; `formula_window` and `formula_client` map pixels to window and client coordinates |\n| 150% DPI scaling | Hand-made coordinate math breaks | Per-Monitor DPI aware; reports `dpi_scale` and `monitor_dpi_scale` |\n| `Get-Process` | One process, hard-coded PID | `list` finds the PID; `stat` covers the whole tree with avg / p95 / max |\n| Free-form text | The agent parses prose and guesses what failed | One JSON line, stable error codes, and a `hint` naming the next step |\n\nImages are written to a file and only the **path** is returned, never base64, so a screenshot\ncosts one file read instead of thousands of tokens.\n\n**Saving tokens.** Image tokens are about width × height / 750, ",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "feat: cut image tokens and trim the sightline skill (#8)"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A small Windows CLI that lets AI coding agents screenshot windows, map DPI-aware coordinates, wait for UI changes to settle, and measure process-tree CPU and memory without acting.\",\"problem_solved\":\"Replaces fragile throwaway PowerShell scripts that agents write to check Windows UI state, giving stable JSON output and correct coordinate mapping.\",\"category\":\"AI/agent tooling\",\"verdict\":\"inflated\",\"rationale\":\"Only one commit landed after launch, on a single day, by the sole author. There are no outside issues, pull requests or contributors, no releases after launch, and no forks. Most post-launch stars came in the first 48 hours, then slowed to a trickle.\",\"key_risks\":[\"Single maintainer with no outside contributors or issues, so no evidence of real users\",\"Development almost stopped after launch, with one commit in about two weeks\",\"Narrow Windows-only niche and AGPL license may limit adoption\",\"Tiny absolute attention (4 HN points, no comments) gives little signal either way\"],\"durability_argument\":\"The idea is useful and well documented, but without outside users or continued development there is no evidence the interest will persist. It could grow if agent tooling for Windows takes off, but nothing yet shows that.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4185,
+    "output_tokens": 450,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A small Windows CLI that lets AI coding agents screenshot windows, map DPI-aware coordinates, wait for UI changes to settle, and measure process-tree CPU and memory without acting.",
+  "problem_solved": "Replaces fragile throwaway PowerShell scripts that agents write to check Windows UI state, giving stable JSON output and correct coordinate mapping.",
+  "category": "AI/agent tooling",
+  "verdict": "inflated",
+  "rationale": "Only one commit landed after launch, on a single day, by the sole author. There are no outside issues, pull requests or contributors, no releases after launch, and no forks. Most post-launch stars came in the first 48 hours, then slowed to a trickle.",
+  "key_risks": [
+   "Single maintainer with no outside contributors or issues, so no evidence of real users",
+   "Development almost stopped after launch, with one commit in about two weeks",
+   "Narrow Windows-only niche and AGPL license may limit adoption",
+   "Tiny absolute attention (4 HN points, no comments) gives little signal either way"
+  ],
+  "durability_argument": "The idea is useful and well documented, but without outside users or continued development there is no evidence the interest will persist. It could grow if agent tooling for Windows takes off, but nothing yet shows that.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

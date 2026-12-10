@@ -1,0 +1,129 @@
+{
+ "repo": "Zabaca/peat",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:18+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "Zabaca/peat",
+  "signals": {
+   "days_since_launch": 12,
+   "hn_points": 92,
+   "hn_comments": 19,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 11,
+   "stars_total": 215,
+   "forks_total": 11,
+   "new_stars_since_launch": 114,
+   "new_stars_first_48h": 45,
+   "first_48h_share_of_new_stars_percent": 39,
+   "stars_per_day_after_first_48h": 7.07,
+   "commits_before_launch": 8841,
+   "commits_after_launch": 63,
+   "commits_after_first_48h": 3,
+   "active_days_after_launch": 3,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 153,
+   "top_contributor_share_percent": 11,
+   "outside_people": 4,
+   "outside_issues": 3,
+   "outside_pull_requests": 3,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 33,
+   "median_maintainer_response_hours": 56,
+   "releases_total": 6,
+   "releases_after_launch": 4,
+   "momentum_score": 43,
+   "momentum_rank_percentile": 70,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+   "repo_description": "Peat: a fork of Neon's open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks.",
+   "readme_excerpt": "# Peat\n\n**Peat is a fork of [Neon](https://github.com/neondatabase/neon), the open-source serverless Postgres.** It keeps Neon's storage engine running on current Postgres releases (18 and 19) and adds a Kubernetes operator that installs and runs it for you.\n\nWebsite and docs: [peat.zabaca.com](https://peat.zabaca.com).\n\n## Why it exists\n\nNeon's design is what makes it worth keeping. One storage layer holds the whole history of a database, so a branch, a restore to any moment and a database that costs nothing while asleep all come from the same place.\n\nWe first tried to get there with standard Postgres: CloudNativePG, with ZFS snapshots for branches and our own gateway for sleep and wake. It mostly worked, but every feature was a separate part to run, upgrade and watch. It was also slower: in our tests on the same machines, a branch took 16 seconds against under 3 on Neon, and a restore took 20 seconds or more against about 1. The other open-source options we looked at were the same shape, or didn't have all the features.\n\nBut Neon's open-source repository is no longer kept up in the open: it stopped taking new Postgres releases in 2025. Peat keeps it alive and current.\n\n## What it is\n\nServerless Postgres, with storage separated from compute:\n\n- **Scale to zero.** A database nobody is using is stopped (its data stays); the next connection wakes it, in seconds.\n- **Instant branches.** Copy-on-write: a branch copies no data and costs only what it later changes.\n- **Point-in-time recovery.** Restore a database, or branch it, from any moment in its history (seven days by default).\n- **Read replicas.** A read-only copy that follows its primary, made with one object, asleep until you connect to it.\n\n## What Peat adds\n\nA control plane and a Kubernetes operator. You declare one `Platform` object (a bucket and a few machines) and the operator installs and runs the whole thing: the storage, the control plane and the front door that databases are reached through. Each database is a Kubernetes object. Upgrades are ordered and checked: change the release in the `Platform` and the platform moves one piece at a time. A database can be moved to a newer Postgres version the same way, by changing one field.\n\n## Status\n\nAlpha (`peat.zabaca.com/v1alpha1`). It runs Zabaca's own production databases.\n\n## Quickstart\n\nOn a laptop, about two minutes. You need Docker (running), [kind](https://kind.sigs.k8s.io/), `kubectl`, [Bun](https://bun.sh) and `psql`:\n\n```sh\ngit clone --depth 1 --branch release-2026-11-29.3 https://github.com/Zabaca/peat\npeat/control/examples/try-it.sh\n```\n\nIt makes a throwaway kind cluster, installs the latest release (`release-2026-11-29.3`), makes a database, writes and reads it with `psql`, puts it to sleep and wakes it by connecting, then prints how to connect yourself and how to delete the cluster and the two small files it keeps in `$TMPDIR` (`kind delete cluster --name peat-try`; the cluster's name is `CLUSTER` if you set it). To run another release: `RELEASE=<release tag, or a commit of main with published images> peat/control/examples/try-it.sh`; to run another Kubernetes version: `NODE_IMAGE=kindest/node:v1.30.13 peat/control/examples/try-it.sh` (releases are listed at [github.com/Zabaca/peat/releases](https://github.com/Zabaca/peat/releases)).\n\nOn a real cluster: [Install Peat on your cluster](guide/install.md), a step-by-step guide from an empty cluster to a database you can connect to.\n\n## More\n\n- [The guide](guide/README.md),",
+   "top_hn_comments": [
+    {
+     "by_submitter": true,
+     "text": "I wanted branches, restore to any moment and scale to zero for my own Postgres on Kubernetes. I first built it on standard Postgres: CloudNativePG, ZFS snapshots for branches and a gateway I wrote for sleep and wake. It mostly worked, but every feature was a separate part to run and watch, and it was slower: a branch took 16 seconds against under 3 on Neon. Neon gets all of it from one storage layer, and I found nothing else open source that does. But its open repo stopped at Postgres 17.5. So I"
+    },
+    {
+     "by_submitter": false,
+     "text": ">\"What it is Serverless Postgres, with storage separated from compute \" (Which is a very good idea, btw!) Observation: All future databases should be written like this, that is, with a clear separation of whatever block (aka storage \"bucket\") based engine actually loads and stores the data on the back-end (sub-observation: this observation is relevant to future OS'es as well!) from the data structures and code and processing that goes on in the compute (aka CPU, aka running code) component in th"
+    },
+    {
+     "by_submitter": false,
+     "text": "AI Slop, forking a project to add an operator is braindead aislop, just like the README. Is HN going to do something or is 1/3 of front page is going to be just slop now?"
+    },
+    {
+     "by_submitter": false,
+     "text": "If this project is worth anything to you, it would probably be worth it to write the readme in your own words."
+    },
+    {
+     "by_submitter": false,
+     "text": "This is great, I'm self hosting postgres as I couldn't keep paying Neon, with this I could have the HTTP transport Neon offers and stop worrying about opened TCP connections"
+    },
+    {
+     "by_submitter": false,
+     "text": "Thank you for your interest in the Neon fork. I also had previously implemented automated testing for Neon—independent of the Neon infrastructure—at https://github.com/jclab-oss/neon , and also added support for PG18 in https://github.com/jclab-oss/neon/pull/14 . However, the costs associated with the workflows became too high, so that effort was put on hold. I truly hope that more people take an interest in Neon and contribute to its open-source development!"
+    }
+   ],
+   "recent_commit_messages": [
+    "Merge pull request #100 from Zabaca/edge-builds",
+    "edge.sh: a reused folder is cleared first, 200 runs searched, a commit needs 7 characters; peat-edge/ is ignored",
+    "Edge builds: download any main merge's release files without a release",
+    "Merge pull request #99 from Zabaca/gateway/quiet-refused-sleep",
+    "gateway: a refused sleep is logged once while its reason stands",
+    "Merge pull request #98 from Zabaca/ci/release-reuses-main",
+    "ci: a release is not made from older images when LICENSE or NOTICE changed",
+    "ci: a release is made from the images main already published",
+    "Merge pull request #97 from Zabaca/docs/release-1129-3",
+    "docs: the release named is release-2026-11-29.3",
+    "Merge pull request #96 from Zabaca/fix/gateway-memory",
+    "gateway: its memory no longer climbs to the limit after a start",
+    "Merge pull request #93 from Zabaca/ci/compiler-cache",
+    "ci: a compiler cache for the workspace's own crates; no disk clean-up where there is room",
+    "Merge pull request #91 from Zabaca/docs/release-1129-2"
+   ],
+   "recent_outside_issue_titles": [
+    "machines: a changed taint reaches the safekeepers and computes made before it",
+    "restore an existing database in place to a timestamp or LSN",
+    "reset a child database to its parent in place",
+    "neon_rmgr: lock the VM page exclusively around visibilitymap_clear on Postgres 19",
+    "neon_walredo: page-align the fake shared memory segment on Postgres 19",
+    "release flood"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A fork of Neon's open-source serverless Postgres kept current on Postgres 18 and 19, with a Kubernetes operator and control plane added by Zabaca.\",\"problem_solved\":\"Gives teams self-hosting Postgres on Kubernetes branching, point-in-time restore and scale-to-zero, after upstream Neon's open repository stopped taking new Postgres releases.\",\"category\":\"infrastructure or library\",\"verdict\":\"mixed\",\"rationale\":\"Outside people (four) filed issues and pull requests, and four releases followed launch, which is real engagement. But post-launch commits come from a single author, active days after the first 48 hours are just one, none of the outside pull requests were merged, and maintainer response rate is low.\",\"key_risks\":[\"Single maintainer; development almost stopped after the first 48 hours\",\"None of the outside pull requests merged and only a third of outside items got a response\",\"Alpha status and heavy dependence on Neon's upstream codebase\",\"Some HN skepticism about AI-written README and the value of the fork\"],\"durability_argument\":\"Demand for a maintained open Neon on current Postgres is real, and outside engineers are already filing technical issues, which supports lasting interest. But it hinges on one maintainer who has been sporadic and unresponsive to contributors.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5299,
+    "output_tokens": 462,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A fork of Neon's open-source serverless Postgres kept current on Postgres 18 and 19, with a Kubernetes operator and control plane added by Zabaca.",
+  "problem_solved": "Gives teams self-hosting Postgres on Kubernetes branching, point-in-time restore and scale-to-zero, after upstream Neon's open repository stopped taking new Postgres releases.",
+  "category": "infrastructure or library",
+  "verdict": "mixed",
+  "rationale": "Outside people (four) filed issues and pull requests, and four releases followed launch, which is real engagement. But post-launch commits come from a single author, active days after the first 48 hours are just one, none of the outside pull requests were merged, and maintainer response rate is low.",
+  "key_risks": [
+   "Single maintainer; development almost stopped after the first 48 hours",
+   "None of the outside pull requests merged and only a third of outside items got a response",
+   "Alpha status and heavy dependence on Neon's upstream codebase",
+   "Some HN skepticism about AI-written README and the value of the fork"
+  ],
+  "durability_argument": "Demand for a maintained open Neon on current Postgres is real, and outside engineers are already filing technical issues, which supports lasting interest. But it hinges on one maintainer who has been sporadic and unresponsive to contributors.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

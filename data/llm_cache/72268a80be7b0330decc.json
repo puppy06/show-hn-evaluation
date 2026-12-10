@@ -1,0 +1,83 @@
+{
+ "repo": "JustVugg/bunshin",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:26+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "JustVugg/bunshin",
+  "signals": {
+   "days_since_launch": 11,
+   "hn_points": 4,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 0,
+   "stars_total": 21,
+   "forks_total": 2,
+   "new_stars_since_launch": 21,
+   "new_stars_first_48h": 16,
+   "first_48h_share_of_new_stars_percent": 76,
+   "stars_per_day_after_first_48h": 0.55,
+   "commits_before_launch": 7,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 1,
+   "releases_after_launch": 0,
+   "momentum_score": 17,
+   "momentum_rank_percentile": 28,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Bunshin – fork() a running Linux desktop in 100ms, for AI agents",
+   "repo_description": "Linux desktops for AI agents, on our own microVM engine: a new desktop in milliseconds by copying a running one. KVM, MCP tools, local console.",
+   "readme_excerpt": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/bunshin-logo-dark.svg\">\n    <img src=\"assets/bunshin-logo.svg\" alt=\"bunshin\" width=\"460\">\n  </picture>\n</p>\n\n<p align=\"center\">\n  <b>Linux desktops for AI agents, on the computer you already own.</b><br>\n  A new desktop in a tenth of a second. Tools over MCP. A console to watch and take over.\n</p>\n\n<p align=\"center\">\n  <a href=\"README.it.md\">Italiano</a> ·\n  <a href=\"#quick-start\">Quick start</a> ·\n  <a href=\"#how-it-works\">How it works</a> ·\n  <a href=\"#numbers\">Numbers</a> ·\n  <a href=\"docs/design.md\">Design notes</a>\n</p>\n\n<p align=\"center\">\n  <img src=\"docs/media/console.gif\" alt=\"The bunshin console: three desktops browsing while agents act on them\" width=\"860\">\n</p>\n\nbunshin runs many sandboxed Linux desktops on one ordinary computer, gives any agent the\ntools to use them, and lets you watch every one of them live. Each desktop is a virtual\nmachine with a browser at 1280x800. It is infrastructure only: bring your own agent.\n\nPlain C where it matters, no dependencies, hardware you already have. The engine, the agent\ninside the machines and everything around them are written for this project, from the\nfirst line.\n\n## Why it is fast\n\nA desktop is never booted. One template boots once, with its windows open, and every\ndesktop is a **live copy** of it: the engine forks the running machine. The copy shares\nmemory and disk with the template and pays only for what it changes.\n\n<p align=\"center\">\n  <img src=\"docs/media/terminal.gif\" alt=\"Creating three desktops in about a tenth of a second each, stopping one to disk and starting it again\" width=\"760\">\n</p>\n\n**Status: early.** Version 0.1, developed and tested on one computer (Intel x86-64, WSL2,\nkernel 6.18). It works end to end there, with an integration test that proves it, but it\nhas not met other machines yet. See [what is missing](#what-is-missing).\n\n## What you get\n\n| | |\n|---|---|\n| **Desktops in a blink** | about 0.1 s to create one with Firefox open; a paused one wakes at once |\n| **Fifteen MCP tools** | create, screenshot, click, type, press keys, scroll, drag, run commands |\n| **A live console** | every desktop on one page; amber while an agent acts; take control with your own mouse and keyboard |\n| **One click to open an agent** | Claude Code, Codex, pi, Hermes and others start in a terminal with the tools already given |\n| **Stop and keep** | a desktop saved to a file comes back in 0.4 s with every window where it was, even after a reboot |\n| **Memory given back** | what a desktop frees returns to the computer at once; idle desktops are paused |\n| **Network by name** | you choose the sites desktops may reach; your computer and local network stay closed |\n| **Images without root** | the desktop image is built from inside a machine: no Docker, no administrator rights |\n| **No dependencies** | the engine is about 2,000 lines of C; the rest is Go with its standard library |\n\n## What you need\n\n- Linux on x86-64 with KVM: bare metal, a cloud machine with nested virtualization, or\n  WSL2 on Windows 11. Your user must be able to open `/dev/kvm`\n  (`sudo usermod -aG kvm $USER`, then a new session).\n- `gcc`, `make`, Go 1.24 or newer, and `mke2fs` (package `e2fsprogs`).\n- A guest kernel. On WSL2 the kernel that ships with WSL is found and used by itself.\n  Anywhere else see [docs/kernel.md](docs/kernel.md).\n\n## Quick start\n\n```sh\ngit clone https://github.com/JustVugg/bunshin\ncd bunshin\nmake    ",
+   "top_hn_comments": [],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A C and Go microVM engine that forks a running Linux desktop in about 0.1 seconds, exposing MCP tools and a live console for AI agents.\",\"problem_solved\":\"Gives AI agents fast, sandboxed, disposable Linux desktops on local hardware without Docker or root, by cloning a running template instead of booting.\",\"category\":\"AI/agent tooling\",\"verdict\":\"inflated\",\"rationale\":\"Zero commits after launch, no outside issues or pull requests, and one contributor. Of the 21 post-launch stars, most arrived in the first 48 hours (76 percent), with a trickle since. The HN post drew only 4 points and no comments. The README itself says it was tested on a single machine.\",\"key_risks\":[\"No development since launch and a single author, so the project may be abandoned or stalled\",\"No outside users or contributors; no evidence anyone else has run it\",\"Tested on one machine only (WSL2, Intel); portability unproven\",\"Niche KVM requirement limits the potential audience\"],\"durability_argument\":\"The technical idea is interesting and the README is polished, but there is no sign of follow-through or adoption. Without continued commits or outside engagement, interest is likely to fade.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4213,
+    "output_tokens": 430,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A C and Go microVM engine that forks a running Linux desktop in about 0.1 seconds, exposing MCP tools and a live console for AI agents.",
+  "problem_solved": "Gives AI agents fast, sandboxed, disposable Linux desktops on local hardware without Docker or root, by cloning a running template instead of booting.",
+  "category": "AI/agent tooling",
+  "verdict": "inflated",
+  "rationale": "Zero commits after launch, no outside issues or pull requests, and one contributor. Of the 21 post-launch stars, most arrived in the first 48 hours (76 percent), with a trickle since. The HN post drew only 4 points and no comments. The README itself says it was tested on a single machine.",
+  "key_risks": [
+   "No development since launch and a single author, so the project may be abandoned or stalled",
+   "No outside users or contributors; no evidence anyone else has run it",
+   "Tested on one machine only (WSL2, Intel); portability unproven",
+   "Niche KVM requirement limits the potential audience"
+  ],
+  "durability_argument": "The technical idea is interesting and the README is polished, but there is no sign of follow-through or adoption. Without continued commits or outside engagement, interest is likely to fade.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "repo": "akshaysharma1088/dataranger",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:29:53+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "akshaysharma1088/dataranger",
+  "signals": {
+   "days_since_launch": 13,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 29,
+   "stars_total": 17,
+   "forks_total": 13,
+   "new_stars_since_launch": 8,
+   "new_stars_first_48h": 2,
+   "first_48h_share_of_new_stars_percent": 25,
+   "stars_per_day_after_first_48h": 0.54,
+   "commits_before_launch": 148,
+   "commits_after_launch": 58,
+   "commits_after_first_48h": 50,
+   "active_days_after_launch": 11,
+   "active_days_after_first_48h": 10,
+   "commit_authors_after_launch": 5,
+   "outside_contributors_with_commits": 4,
+   "contributors_total": 13,
+   "top_contributor_share_percent": 81,
+   "outside_people": 4,
+   "outside_issues": 0,
+   "outside_pull_requests": 6,
+   "outside_pull_requests_merged": 6,
+   "maintainer_response_rate_percent": 100,
+   "median_maintainer_response_hours": 0,
+   "releases_total": 22,
+   "releases_after_launch": 2,
+   "momentum_score": 78,
+   "momentum_rank_percentile": 94,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: DataRanger – data repair that must prove each fix against the source",
+   "repo_description": "Open-source AI agent that patrols your data, fixes only what it can prove against the source, and sends the rest to a person with the evidence. Works with Snowflake, dbt and DuckDB, runs as a GitHub Action, and speaks MCP.",
+   "readme_excerpt": "<p align=\"center\">\n  <img src=\"https://raw.githubusercontent.com/akshaysharma1088/dataranger/main/docs/assets/banner.svg\" alt=\"DataRanger patrols your data, fixes what it can prove, and calls you for the rest.\" width=\"820\">\n</p>\n\n<!-- mcp-name: io.github.akshaysharma1088/dataranger -->\n\n<p align=\"center\">\n  <a href=\"https://pypi.org/project/dataranger/\"><img src=\"https://img.shields.io/pypi/v/dataranger?label=pypi&color=5fb98a\" alt=\"PyPI\"></a>\n  <a href=\"https://pepy.tech/projects/dataranger\"><img src=\"https://static.pepy.tech/personalized-badge/dataranger?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREEN&left_text=downloads\" alt=\"PyPI Downloads\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-e8b53a\" alt=\"License\"></a>\n  <a href=\"https://github.com/akshaysharma1088/dataranger/actions/workflows/ci.yml\"><img src=\"https://github.com/akshaysharma1088/dataranger/actions/workflows/ci.yml/badge.svg\" alt=\"CI\"></a>\n  <a href=\"https://www.bestpractices.dev/projects/16714\"><img src=\"https://www.bestpractices.dev/projects/16714/badge\" alt=\"OpenSSF Best Practices\"></a>\n  <a href=\"https://doi.org/10.5281/zenodo.23787418\"><img src=\"https://zenodo.org/badge/DOI/10.5281/zenodo.23787418.svg\" alt=\"DOI\"></a>\n  <img src=\"https://img.shields.io/badge/python-3.10%2B-5fb98a\" alt=\"Python 3.10+\">\n</p>\n\n<p align=\"center\">\n  <a href=\"https://akshaysharma1088.github.io/dataranger/\"><b>Documentation</b></a> ·\n  <a href=\"https://akshaysharma1088.github.io/dataranger/getting-started/\">Quickstart</a> ·\n  <a href=\"https://akshaysharma1088.github.io/dataranger/playground/\">Playground</a>\n</p>\n\n<p align=\"center\">\nDataRanger finds data-quality incidents, tests every candidate fix on a copy against the source's control\ntotals, and applies only the fixes it can prove. Everything else goes to a person, with the evidence attached.\n</p>\n\n<p align=\"center\">\nOn the DQ-Repair benchmark, a rules engine left wrong data behind in 31% of incidents and an agent checked\nonly by monitors in 24%. <b>DataRanger kept it under 1%</b> while handling 59% of incidents without a person.\n</p>\n\n## See it in a minute\n\n```bash\npip install dataranger\ndataranger demo\n```\n\nThe demo patrols a sample payments table with planted problems and writes a report you open in a browser. It runs locally in a few seconds, with no account or API key.\n\n<p align=\"center\"><sub>Works with Snowflake · dbt · DuckDB · CSV and Parquet files · GitHub Actions · MCP</sub></p>\n\n![Installing DataRanger, running the demo, and opening a fixed incident in the report](https://raw.githubusercontent.com/akshaysharma1088/dataranger/main/docs/assets/demo.gif)\n\nFor each incident the report shows every fix DataRanger tested on a copy and how far each one left the data from the source's control totals. Above, dividing one channel's amounts by 100 matches the source exactly, so that fix was applied; the same fix on every channel would have left a 99% gap. To run it on your own tables, see [Try it](#try-it).\n\nIf DataRanger is useful to you, a ⭐ on the repo helps other people find it.\n\n---\n\n## The patrol loop\n\nA park ranger walks the trails, fixes what is safe to fix on the spot, radios in anything dangerous,\nand files a report. DataRanger does the same for your tables.\n\nMost data-quality tools stop at an alert. Letting an AI agent fix data is the obvious next step, and a risky one: a wrong fix can pass every monitor you have. So every patrol follows the same six steps.\n\n1. **Detect.** Ru",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "docs: Ask Ranger Zero, a docs helper on the documentation site (#161)",
+    "examples: pin the scheduled GitHub Actions patrol to DataRanger 0.9.1 (#160)",
+    "examples: add GitLab CI scheduled patrol (closes #103) (#159)",
+    "Merge pull request #158 from akshaysharma1088/journal-figures",
+    "Add figure script for the journal version of the paper",
+    "Test: a failure after one statement succeeded rolls back and never commits (#157)",
+    "Merge pull request #155 from akshaysharma1088/release-0.9.1",
+    "Release 0.9.1",
+    "totals: write min/max and distinct-count control measures with --extras and --distinct (#154)",
+    "totals: read one control total per file with --from-trailer globs and --trailer-date-pattern (#153)",
+    "Merge pull request #152 from akshaysharma1088/totals-hash-key",
+    "Add a hash total to dataranger totals (--key) so errors that cancel in the sums are caught",
+    "Let statements() build SQL for any target table (#151)",
+    "Add dataranger note command to record resolution checks (#150)",
+    "Merge pull request #148 from Divyanshgupta2580/fix/issue-146"
+   ],
+   "recent_outside_issue_titles": [
+    "examples: add GitLab CI scheduled patrol (closes #103)",
+    "totals: write min/max and distinct-count control measures with --extras and --distinct (#104)",
+    "totals: read one control total per file with --from-trailer globs and --trailer-date-pattern (#106)",
+    "Let statements() build SQL for any target table",
+    "Add dataranger note command to record resolution checks",
+    "fix: guard mix check against p0 == 1 to avoid RuntimeWarning"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An open-source Python agent that detects data-quality incidents, tests candidate fixes on a copy against source control totals, auto-applies only proven fixes, and escalates the rest to a person.\",\"problem_solved\":\"Data teams get alerts but no safe automated repair; AI-driven fixes risk silently wrong data, so this verifies each fix against the source before applying it.\",\"category\":\"AI/agent tooling\",\"verdict\":\"genuine\",\"rationale\":\"Development continued well after launch (50 commits after the first 48 hours across 10 active days), and 4 outside people had 6 pull requests merged with a 100% maintainer response rate. Star growth is small but steady, with only a quarter of new stars in the first 48 hours.\",\"key_risks\":[\"Absolute adoption is tiny: 17 total stars, no Hacker News discussion, and no outside issues, only pull requests\",\"One author accounts for most commits, and some outside pull requests may be maintainer-curated issues or coordinated contributions\",\"Benchmark claims in the README come from the author's own DQ-Repair benchmark and are unverified\",\"Niche domain (Snowflake/dbt/DuckDB data repair) limits the user base\"],\"durability_argument\":\"Sustained daily development, regular releases, merged contributions from several outsiders and a clear technical niche suggest it will keep progressing. Growth in actual users is unproven, but the follow-through pattern is healthy.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5016,
+    "output_tokens": 505,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An open-source Python agent that detects data-quality incidents, tests candidate fixes on a copy against source control totals, auto-applies only proven fixes, and escalates the rest to a person.",
+  "problem_solved": "Data teams get alerts but no safe automated repair; AI-driven fixes risk silently wrong data, so this verifies each fix against the source before applying it.",
+  "category": "AI/agent tooling",
+  "verdict": "genuine",
+  "rationale": "Development continued well after launch (50 commits after the first 48 hours across 10 active days), and 4 outside people had 6 pull requests merged with a 100% maintainer response rate. Star growth is small but steady, with only a quarter of new stars in the first 48 hours.",
+  "key_risks": [
+   "Absolute adoption is tiny: 17 total stars, no Hacker News discussion, and no outside issues, only pull requests",
+   "One author accounts for most commits, and some outside pull requests may be maintainer-curated issues or coordinated contributions",
+   "Benchmark claims in the README come from the author's own DQ-Repair benchmark and are unverified",
+   "Niche domain (Snowflake/dbt/DuckDB data repair) limits the user base"
+  ],
+  "durability_argument": "Sustained daily development, regular releases, merged contributions from several outsiders and a clear technical niche suggest it will keep progressing. Growth in actual users is unproven, but the follow-through pattern is healthy.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

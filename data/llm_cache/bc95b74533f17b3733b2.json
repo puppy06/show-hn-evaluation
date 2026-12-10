@@ -1,0 +1,87 @@
+{
+ "repo": "xiangechen/chili3d",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:28+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "xiangechen/chili3d",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 3,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 1424,
+   "stars_total": 5081,
+   "forks_total": 515,
+   "new_stars_since_launch": 67,
+   "new_stars_first_48h": 14,
+   "first_48h_share_of_new_stars_percent": 21,
+   "stars_per_day_after_first_48h": 3.76,
+   "commits_before_launch": 1366,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 16,
+   "top_contributor_share_percent": 98,
+   "outside_people": 1,
+   "outside_issues": 0,
+   "outside_pull_requests": 1,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 0,
+   "median_maintainer_response_hours": null,
+   "releases_total": 10,
+   "releases_after_launch": 0,
+   "momentum_score": 31,
+   "momentum_rank_percentile": 52,
+   "inflation_flags": [
+    "old_repo_no_new_activity",
+    "no_post_launch_commits",
+    "old_project_repost"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Chili3D – Open-source browser CAD with parametric/push-pull modeling",
+   "repo_description": "A browser-based 3D CAD for AI-assisted, parametric and direct modeling.",
+   "readme_excerpt": "# Chili3D\n\nAn open-source, browser-based 3D CAD for AI-assisted, parametric and direct modeling.\n\n<p align=\"center\">\n  <img src=\"./screenshots/screenshot.png\" alt=\"Chili3D in the browser: a parametric part in the 3D viewport, with its feature list and properties panel beside it\" width=\"100%\">\n</p>\n\n<p align=\"center\">\n  <strong>Try it now:</strong> <a href=\"https://chili3d.com\"><strong>chili3d.com</strong></a> — official site; a <a href=\"https://chili3d.pages.dev\">Cloudflare mirror</a> is available as a backup.\n</p>\n\n## Overview\n\n[Chili3D](https://chili3d.com) is an [open-source](https://github.com/xiangechen/chili3d) 3D CAD (Computer-Aided Design) application built with TypeScript. It compiles OpenCascade (OCCT) to WebAssembly and renders through Three.js, bringing near-native modeling performance to the browser. AI, parametric and direct modeling share one document, viewport and undo stack, so you can move between them mid-design — a shape built by hand can be edited by the assistant, and an AI-built body is still a feature tree you can change.\n\n## Features\n\n### AI-Native Modeling\n\nThe built-in assistant runs entirely in the browser and calls the LLM endpoint directly with your own API key — there is no relay server in between. AI-native here means it is not a side panel bolted on: it reads and writes the same document, selection and feature tree as the commands, and every change it makes lands in the same undo stack.\n\n<p align=\"center\">\n  <img src=\"./screenshots/ai-modeling.gif\" alt=\"The AI assistant building a wrought-iron table from a single sentence in Chili3D\" width=\"100%\">\n</p>\n\n<p align=\"center\"><em>One sentence builds the table. When a sweep call fails, the assistant diagnoses the error and corrects it on its own, then retextures the top.</em></p>\n\n- **What It Can Do**: build a part from a description, reshape an existing model (dimensions, fillets, holes, booleans), measure lengths, areas and volumes, query face/curve/surface types, organize the tree, set properties and materials, manage document variables, adjust the view and export the result — all through chat\n- **Document Awareness**: reads the document tree, the geometry and the current selection, and captures viewport screenshots, so a request like \"make this flange thicker\" resolves against the right nodes\n- **Two Modeling Paths**: `run_program` applies modeling operations to produce geometry (one call is one undo step); `run_parametric` builds a parametric feature tree the user can keep editing afterwards\n- **Reference Images**: paste or upload a picture to model from; the image is read before any geometry-changing tool is allowed to run\n- **Providers**: Anthropic API, OpenAI Completions API and OpenAI Responses API, with a configurable base URL, model, reasoning effort and context window; the API key is kept only for the session and can be handed to the browser's password manager\n- **On-Demand Skills**: guidance for the app, the modeling API, shape/curve/surface queries, modeling recipes, error recovery and parametric modeling are loaded only when the model asks for them, keeping the prompt small\n- **Conversations**: saved locally, with automatic context budgeting that compacts old turns into a condensed journal instead of losing the thread\n- **Local Bridge**: `?bridge=<port>` connects the page to a local process over a WebSocket (outbound, default port 17373), and that process — the separate `chili3d-mcp` server — calls the same tool registry the chat panel uses, so ",
+   "top_hn_comments": [],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": [
+    "Create zh-tw.ts"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An open-source, browser-based 3D CAD application built on OpenCascade compiled to WebAssembly and Three.js, with parametric, direct and AI-assisted modeling.\",\"problem_solved\":\"Gives designers and hobbyists a free CAD tool that runs in the browser with no installation, with optional LLM-driven modeling.\",\"category\":\"end-user application\",\"verdict\":\"mixed\",\"rationale\":\"This is an established project reposted, with 1366 commits and thousands of stars earned before launch. After launch there were no commits, no releases, and the single outside pull request (a translation file) was unmerged and unanswered. Stars still trickle in steadily, so interest persists without visible development.\",\"key_risks\":[\"No commits or releases since the Show HN post; development looks paused\",\"Nearly all work comes from one author, so bus-factor risk is high\",\"Only one outside contribution, a locale file, with no maintainer response\",\"Total stars were earned over years, not by this launch\"],\"durability_argument\":\"The project has a long history, a clear user base, a live hosted app and a steady trickle of new stars, so it is unlikely to vanish. But with zero post-launch activity and an unresponsive maintainer, near-term momentum is weak.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4007,
+    "output_tokens": 437,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An open-source, browser-based 3D CAD application built on OpenCascade compiled to WebAssembly and Three.js, with parametric, direct and AI-assisted modeling.",
+  "problem_solved": "Gives designers and hobbyists a free CAD tool that runs in the browser with no installation, with optional LLM-driven modeling.",
+  "category": "end-user application",
+  "verdict": "mixed",
+  "rationale": "This is an established project reposted, with 1366 commits and thousands of stars earned before launch. After launch there were no commits, no releases, and the single outside pull request (a translation file) was unmerged and unanswered. Stars still trickle in steadily, so interest persists without visible development.",
+  "key_risks": [
+   "No commits or releases since the Show HN post; development looks paused",
+   "Nearly all work comes from one author, so bus-factor risk is high",
+   "Only one outside contribution, a locale file, with no maintainer response",
+   "Total stars were earned over years, not by this launch"
+  ],
+  "durability_argument": "The project has a long history, a clear user base, a live hosted app and a steady trickle of new stars, so it is unlikely to vanish. But with zero post-launch activity and an unresponsive maintainer, near-term momentum is weak.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "repo": "batanus/lip-dictation",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:01+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "batanus/lip-dictation",
+  "signals": {
+   "days_since_launch": 14,
+   "hn_points": 18,
+   "hn_comments": 2,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 0,
+   "stars_total": 50,
+   "forks_total": 6,
+   "new_stars_since_launch": 50,
+   "new_stars_first_48h": 20,
+   "first_48h_share_of_new_stars_percent": 40,
+   "stars_per_day_after_first_48h": 2.48,
+   "commits_before_launch": 17,
+   "commits_after_launch": 4,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 1,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 2,
+   "releases_after_launch": 1,
+   "momentum_score": 25,
+   "momentum_rank_percentile": 39,
+   "inflation_flags": [
+    "attention_without_adoption"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Silent dictation for Claude Code via on-device lip reading",
+   "repo_description": "Silent dictation for Claude Code: mouth words at your webcam, a local lip-reading model types them into the prompt",
+   "readme_excerpt": "# lip-dictation\n\n**Talk to Claude Code without making a sound.** Press a button above the prompt, mouth a phrase at your webcam, press again, and the words appear in the prompt box. A lip-reading model ([Auto-AVSR](https://github.com/mpc001/auto_avsr)) runs locally on your Mac: no audio is recorded and no video leaves your machine.\n\n![Animation: press Lip dictation, mouth a phrase, press Stop, and the text appears in the prompt](docs/demo.gif)\n\n> **It learns your lips:** record a few dozen phrases and it adapts to you in minutes. Out of the box it still makes mistakes, so read the text before sending. [How accurate it is](#accuracy).\n\n## Why\n\nVoice dictation needs you to speak out loud. Typing needs your hands and attention. Silent dictation fits the moments in between:\n\n- **Open-plan office, coworking, café, library:** ask Claude to \"run the tests\" or \"show me the diff\" without talking over your neighbours.\n- **On a call or in a meeting:** you are muted or listening, and can still send Claude a request.\n- **At home when others are asleep:** late-night work without waking anyone.\n- **Noisy places:** a train, a busy office. Lips don't care about background noise.\n- **Privacy:** nobody nearby hears what you ask, and recognition never leaves your Mac.\n- **Resting your hands or voice:** short commands without typing, or when speaking aloud is hard or tiring.\n\n## Quick start\n\n1. **Install the plugin.** In a terminal session of Claude Code:\n\n   ```\n   /plugin install lip-dictation --marketplace batanus/lip-dictation\n   ```\n\n   In the desktop app: click **+** next to the prompt box → **Plugins** → **Add marketplace** `batanus/lip-dictation` → **Add plugin**.\n\n2. **Press 📹 Set up lip dictation** above the prompt (or run `/lip-setup`). It shows the download size and the model's license terms, and starts only when you press Install. Nothing needs to be installed first: setup fetches what is missing (Python, its packages, the model) into `~/.cache/lip-dictation`, about 1.5 GB, with a progress bar above the prompt. If your Mac lacks Apple's Command Line Tools, their installer opens; finish it and press Set up again.\n\n3. **Press 📹 Lip dictation**, allow camera access when macOS asks (once), mouth a phrase, press **■ Stop**.\n\nRequirements: macOS on Apple Silicon, a webcam, about 2.5 GB of disk, and Claude Code 2.1.287 or newer (terminal or desktop app).\n\n## Use\n\n![The Lip dictation button above the prompt in the Claude desktop app, with Settings on the right](docs/band.png)\n\n1. Press **📹 Lip dictation** above the prompt. The camera turns on (the camera light shows it).\n2. When the row shows **■ Stop ● 0:03 ▁▁▃▆█▅▂▁▁**, mouth one phrase clearly, facing the camera in good light. The timer counts up and the waveform follows your lips: bars rise when your mouth moves and settle to a flat line when it is still, and a warning if your face leaves the frame. Short phrases work best; recording stops by itself after 20 seconds, with a countdown for the last 5.\n3. Press **■ Stop**. A \"Reading lips\" progress bar runs for a few seconds, then the text appears at the cursor. Nothing is sent until you press Enter.\n\nThe first dictation of a session takes about 2 seconds to turn the camera on, while Python and the model load. After it, the next dictation is loaded ahead and waits (about 1 GB of memory, for up to 10 minutes), so the camera starts as soon as you press. The model's encoder runs on the Mac's GPU, so the text appears about half a second after you press Sto",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "The idea sounds funny at first, but I think that might actually be useful for some people. I've been in situations where I'd like to prompt with my voice but it was not convenient due to people nearby being on an important call or something. That being said, in 2001: Space Odyssey the HAL 9000 AI could read lips and it didn't exactly help..."
+    },
+    {
+     "by_submitter": false,
+     "text": "You could train a MIMO wifi access point to read micromovements of your trachea and train a classifier to turn the data into your inner monologue as text. Just think your prompt, no mouthing needed."
+    }
+   ],
+   "recent_commit_messages": [
+    "Training: Discard a take while recording and Redo the last saved phrase",
+    "README: lead with training on your lips in the top note",
+    "README: accuracy note at the top, full section before training",
+    "README: put Why before Accuracy"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Claude Code plugin for Apple Silicon Macs that uses a local lip-reading model (Auto-AVSR) to turn silently mouthed phrases from a webcam into prompt text.\",\"problem_solved\":\"Lets people dictate prompts to Claude Code without speaking aloud or typing, useful in quiet, shared or noisy environments, with video processed locally for privacy.\",\"category\":\"AI/agent tooling\",\"verdict\":\"inflated\",\"rationale\":\"No outside people have opened issues or pull requests, and there are no outside contributors. Development stopped after the first 48 hours: zero commits after that window, with one active day after launch. Stars keep trickling in at a modest rate, but they are not backed by adoption or continued work.\",\"key_risks\":[\"No development after the first 48 hours; single author only\",\"No outside issues or PRs, so no evidence of real users\",\"Narrow platform (Apple Silicon Mac, Claude Code plugin) and the README admits mistakes out of the box\",\"Novelty appeal: HN comments are amused or speculative rather than from actual users\"],\"durability_argument\":\"The idea is a novel niche but the author has gone quiet and no community has formed. Without continued iteration on accuracy or any user feedback, interest is likely to fade.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4262,
+    "output_tokens": 454,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Claude Code plugin for Apple Silicon Macs that uses a local lip-reading model (Auto-AVSR) to turn silently mouthed phrases from a webcam into prompt text.",
+  "problem_solved": "Lets people dictate prompts to Claude Code without speaking aloud or typing, useful in quiet, shared or noisy environments, with video processed locally for privacy.",
+  "category": "AI/agent tooling",
+  "verdict": "inflated",
+  "rationale": "No outside people have opened issues or pull requests, and there are no outside contributors. Development stopped after the first 48 hours: zero commits after that window, with one active day after launch. Stars keep trickling in at a modest rate, but they are not backed by adoption or continued work.",
+  "key_risks": [
+   "No development after the first 48 hours; single author only",
+   "No outside issues or PRs, so no evidence of real users",
+   "Narrow platform (Apple Silicon Mac, Claude Code plugin) and the README admits mistakes out of the box",
+   "Novelty appeal: HN comments are amused or speculative rather than from actual users"
+  ],
+  "durability_argument": "The idea is a novel niche but the author has gone quiet and no community has formed. Without continued iteration on accuracy or any user feedback, interest is likely to fade.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

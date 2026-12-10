@@ -1,0 +1,88 @@
+{
+ "repo": "sassman/diffie-rs",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:33+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "sassman/diffie-rs",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 11,
+   "stars_total": 18,
+   "forks_total": 1,
+   "new_stars_since_launch": 17,
+   "new_stars_first_48h": 3,
+   "first_48h_share_of_new_stars_percent": 18,
+   "stars_per_day_after_first_48h": 0.93,
+   "commits_before_launch": 110,
+   "commits_after_launch": 6,
+   "commits_after_first_48h": 1,
+   "active_days_after_launch": 3,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 3,
+   "releases_after_launch": 0,
+   "momentum_score": 31,
+   "momentum_rank_percentile": 50,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Diffie - Jetbrains-ish review & merge UI without the IDE, in Rust/GPUI",
+   "repo_description": "Review git changes commit by commit - a native desktop review app built for the agent loop",
+   "readme_excerpt": "<p align=\"center\">\n  <img src=\"assets/logo.svg\" width=\"160\" alt=\"diffie logo: an eagle's eye\">\n</p>\n\n<h1 align=\"center\">diffie</h1>\n\n<p align=\"center\">\n  Review git changes natively, comment on lines, hand the review to your agent.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/sassman/diffie-rs/actions/workflows/build.yml\"><img src=\"https://github.com/sassman/diffie-rs/actions/workflows/build.yml/badge.svg\" alt=\"Build status\"></a>\n  <a href=\"https://github.com/sassman/diffie-rs/releases/latest\"><img src=\"https://img.shields.io/github/v/release/sassman/diffie-rs?label=release\" alt=\"Latest release\"></a>\n  <img src=\"https://img.shields.io/badge/platforms-macOS%20%7C%20Linux%20%7C%20Windows-informational\" alt=\"Platforms: macOS, Linux, Windows\">\n  <img src=\"https://img.shields.io/badge/built%20with-Rust%20%2B%20GPUI%20Kit-orange\" alt=\"Built with Rust and GPUI Kit\">\n  <img src=\"https://img.shields.io/badge/status-early%20alpha-yellow\" alt=\"Status: early alpha\">\n</p>\n\nA native desktop app for reviewing git changes across several commits or a\nwhole branch, with comments on lines and selections. Rust and GPUI Kit, for\nmacOS, Windows and Linux.\n\nA GitHub PR needs the code pushed first, costs your agent tokens fetching\ncomments through the API, and its replies would land under your own account.\ndiffie reviews earlier, while changes are still cheap to rework, and your\nagent reads and answers a local file directly.\n\n<p align=\"center\">\n  <img src=\"docs/screenshots/comment-resolve.gif\" alt=\"diffie reviewing a pull request: a comment on a line, the agent's answer appearing in the thread under a robot badge, and the thread folding away once resolved\">\n</p>\n\n## Features\n\n- Comment on a line or selection; your agent reads it back and answers or\n  fixes the code, right in the thread, no tool switch\n- Review a whole branch, a commit range, or uncommitted changes\n- Pick and skip commits in the range, gaps allowed\n- Comments anchor to the commit that wrote the line and survive rebases\n- Mark files reviewed; \"New for me\" shows only what changed since\n- Reviews are TOML files under `.git/review/`, the repository is never touched\n- Load GitHub PRs, publish comments, approve - only on your click\n- Cmd/Ctrl-click a name to jump to its definition\n- Keyboard-driven, with search across all commits and a command palette\n- Native Rust/GPUI, macOS, Linux, Windows\n\n## Install\n\nWith Homebrew, on macOS and Linux:\n\n```sh\nbrew install sassman/tap/diffie\n```\n\n> [!NOTE]\n> On a new macOS with last year's Xcode still installed, Homebrew refuses\n> with `Error: Your Xcode (...) is too outdated.` The formula only copies a\n> prebuilt binary, but Homebrew checks the developer tools for any formula\n> without a bottle. Either update (or delete) Xcode, or skip Homebrew and\n> use the installer script, which needs no developer tools:\n>\n> ```sh\n> curl --proto '=https' --tlsv1.2 -LsSf https://github.com/sassman/diffie-rs/releases/latest/download/diffie-installer.sh | sh\n> ```\n\nOr build it from source with a recent stable Rust; the first build compiles\nGPUI and takes several minutes (Linux needs the packages listed below):\n\n```sh\ncargo install --locked --git https://github.com/sassman/diffie-rs diffie\n```\n\nPrebuilt binaries for macOS, Linux and Windows are attached to every\n[release](https://github.com/sassman/diffie-rs/releases).\n\n## Build and run\n\nRequires a recent stable Rust (edition 2024) and `git` on the PATH.\n\n```sh\ncargo test -p diffie-core\ncargo run -p diffie -- -C /path/to",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "feat: footer indicator for background work (symbol loading first) (#29)",
+    "docs: lead the README with why and the review loop, not contributor docs (#22)",
+    "fix: correct the review-loop example phrases in site and readme copy (#21)",
+    "chore: enable the sponsor button",
+    "fix: retry pages deploy against deploy-pages' artifact-lookup race",
+    "fix(ci): potential fix for code scanning alert no. 2: Workflow does not contain permissions"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A native Rust/GPUI desktop app for reviewing git changes commit by commit with line comments stored locally as TOML files that coding agents can read and answer.\",\"problem_solved\":\"Lets developers review agent-written changes before pushing, without PR round-trips, API token costs for fetching comments, or agent replies appearing under their own account.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Solo-author development continues (6 commits after launch, 3 active days) and there are three releases, but only 1 commit landed after the first 48 hours, no outside people filed issues or pull requests, and Hacker News drew 1 point with no comments. Stars trickle in slowly.\",\"key_risks\":[\"No outside users, issues or pull requests yet; adoption is unproven\",\"Development is a single author and slowed sharply after the first 48 hours\",\"Early alpha status and an installation caveat on macOS may limit uptake\",\"Crowded space of review and diff tools, plus a dependency on the young GPUI ecosystem\"],\"durability_argument\":\"The author has built steadily (110 commits before launch, releases, docs, CI), so the project will likely persist, but durable interest depends on attracting outside users, which has not happened yet. The agent-review niche is timely.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4395,
+    "output_tokens": 450,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A native Rust/GPUI desktop app for reviewing git changes commit by commit with line comments stored locally as TOML files that coding agents can read and answer.",
+  "problem_solved": "Lets developers review agent-written changes before pushing, without PR round-trips, API token costs for fetching comments, or agent replies appearing under their own account.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Solo-author development continues (6 commits after launch, 3 active days) and there are three releases, but only 1 commit landed after the first 48 hours, no outside people filed issues or pull requests, and Hacker News drew 1 point with no comments. Stars trickle in slowly.",
+  "key_risks": [
+   "No outside users, issues or pull requests yet; adoption is unproven",
+   "Development is a single author and slowed sharply after the first 48 hours",
+   "Early alpha status and an installation caveat on macOS may limit uptake",
+   "Crowded space of review and diff tools, plus a dependency on the young GPUI ecosystem"
+  ],
+  "durability_argument": "The author has built steadily (110 commits before launch, releases, docs, CI), so the project will likely persist, but durable interest depends on attracting outside users, which has not happened yet. The agent-review niche is timely.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

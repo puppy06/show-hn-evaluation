@@ -1,0 +1,83 @@
+{
+ "repo": "reconquest/vncat",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:28:06+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "reconquest/vncat",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 3,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 7,
+   "stars_total": 10,
+   "forks_total": 0,
+   "new_stars_since_launch": 3,
+   "new_stars_first_48h": 2,
+   "first_48h_share_of_new_stars_percent": 67,
+   "stars_per_day_after_first_48h": 0.07,
+   "commits_before_launch": 6,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 5,
+   "momentum_rank_percentile": 9,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": false,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Control the remote machine like it's 90s",
+   "repo_description": "Print & Engage with VNC right from your terminal (kitty image protocol, works with ghostty)",
+   "readme_excerpt": "vncat - VNC in your terminal\n===========================\n\nView and control a VNC desktop without leaving the terminal.\n\n![vncat displaying a VNC desktop in Ghostty](assets/ghostty-vncat-demo.gif)\n\n## REQUIRES\n\n  A terminal with Kitty graphics and pixel size reporting, e.g. Ghostty.\n\n## INSTALL\n\n```text\n  go install github.com/reconquest/vncat/cmd/vncat@latest\n```\n\n## USE\n\n```text\n  ./vncat :5900       Draw one image and exit.\n  ./vncat -R :5900    Watch, without sending input.\n  ./vncat -X :5900    Control with keyboard and mouse.\n  ./vncat --help      Show all options.\n```\n\n  Press Ctrl-] to quit. Ctrl-C goes to the remote desktop in -X mode.\n\n## TMUX\n\n  Requires allow-passthrough on.\n\n## WARNING\n\n  VNC authentication is unencrypted. Use a trusted network or SSH tunnel.\n\n## LICENSE\n\n  MIT\n",
+   "top_hn_comments": [],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A small Go command-line VNC client that renders and controls a remote desktop inside a terminal using the Kitty graphics protocol, such as in Ghostty.\",\"problem_solved\":\"Lets terminal users view or control a VNC desktop without leaving the terminal or opening a separate GUI client.\",\"category\":\"developer tool\",\"verdict\":\"inflated\",\"rationale\":\"No commits landed after launch and no outside person opened an issue or pull request. Only three new stars arrived, mostly in the first 48 hours. The repo was a week old at launch with one contributor, so there is no evidence of adoption.\",\"key_risks\":[\"No development activity after the Show HN post\",\"No outside users, issues or pull requests\",\"Requires a niche terminal with Kitty graphics support\",\"No releases, and the repo page shows no license even though the README says MIT\"],\"durability_argument\":\"With attention limited to a few stars and no follow-up development, there is no sign of sustained interest. It may remain a neat but niche one-off demo unless the author resumes work.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 2989,
+    "output_tokens": 370,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A small Go command-line VNC client that renders and controls a remote desktop inside a terminal using the Kitty graphics protocol, such as in Ghostty.",
+  "problem_solved": "Lets terminal users view or control a VNC desktop without leaving the terminal or opening a separate GUI client.",
+  "category": "developer tool",
+  "verdict": "inflated",
+  "rationale": "No commits landed after launch and no outside person opened an issue or pull request. Only three new stars arrived, mostly in the first 48 hours. The repo was a week old at launch with one contributor, so there is no evidence of adoption.",
+  "key_risks": [
+   "No development activity after the Show HN post",
+   "No outside users, issues or pull requests",
+   "Requires a niche terminal with Kitty graphics support",
+   "No releases, and the repo page shows no license even though the README says MIT"
+  ],
+  "durability_argument": "With attention limited to a few stars and no follow-up development, there is no sign of sustained interest. It may remain a neat but niche one-off demo unless the author resumes work.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

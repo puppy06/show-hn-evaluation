@@ -1,0 +1,100 @@
+{
+ "repo": "Intelligible/elbi",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:13+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "Intelligible/elbi",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 4,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 82,
+   "stars_total": 48,
+   "forks_total": 4,
+   "new_stars_since_launch": 5,
+   "new_stars_first_48h": 0,
+   "first_48h_share_of_new_stars_percent": 0,
+   "stars_per_day_after_first_48h": 0.33,
+   "commits_before_launch": 145,
+   "commits_after_launch": 11,
+   "commits_after_first_48h": 11,
+   "active_days_after_launch": 3,
+   "active_days_after_first_48h": 3,
+   "commit_authors_after_launch": 3,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 6,
+   "top_contributor_share_percent": 34,
+   "outside_people": 1,
+   "outside_issues": 1,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 100,
+   "median_maintainer_response_hours": 20,
+   "releases_total": 2,
+   "releases_after_launch": 0,
+   "momentum_score": 46,
+   "momentum_rank_percentile": 75,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: ELBI – Give your agent an empirical memory",
+   "repo_description": "Elbi gives your data agent an empirical memory.",
+   "readme_excerpt": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"./docs/assets/logo-dark.svg\">\n    <img alt=\"elbi\" src=\"./docs/assets/logo.svg\" width=\"420\">\n  </picture>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/Intelligible/elbi/actions/workflows/ci.yml\"><img alt=\"CI\" src=\"https://github.com/Intelligible/elbi/actions/workflows/ci.yml/badge.svg\"></a>\n  <a href=\"https://pypi.org/project/elbi/\"><img alt=\"PyPI\" src=\"https://img.shields.io/pypi/v/elbi.svg\"></a>\n  <a href=\"https://pypi.org/project/elbi/\"><img alt=\"Python\" src=\"https://img.shields.io/pypi/pyversions/elbi.svg\"></a>\n  <a href=\"./LICENSE\"><img alt=\"License\" src=\"https://img.shields.io/badge/license-Apache--2.0-blue.svg\"></a>\n</p>\n\n**Give your agent an empirical memory.**\n\n*Dig deeper. Build on what you find.*\n\nelbi is an open-source data-science harness for the agent you already use. With elbi, your agent can save what it learns from your data as a *derivation*, so later sessions and any agent you connect can dig deeper and build on it. Derivations are Python functions, so you can read how a finding was computed and fix or delete any of them. Each one is tied to the data it ran on, and elbi recomputes it on the next run after those data change. elbi also includes a local environment for notebooks and SQL, with AutoML on top.\n\n<p align=\"center\"><img alt=\"A derivation in the elbi app: its output above the Python source that computed it\" src=\"./docs/assets/elbi-app-derivation.png\" width=\"720\"></p>\n\n## elbi in 60 seconds\n\nIt runs on your machine. There's no account to create.\n\n```bash\nuv tool install elbi          # install elbi\nelbi init acme-data-context   # set up an example project\ncd acme-data-context\nelbi mcp                      # serve elbi over MCP\n```\n\nThat prints `MCP server ready at http://localhost:7878/mcp` (the first start can take about 30 seconds). Point your agent at it (steps for each client are just below) and ask who has the highest churn risk: your agent should list elbi's tools and answer by calling the example's `run_churn_risk`. The example data are three rows, enough to check that your agent is connected. Bind your own data ([Data sources](./docs/data-sources.md)) to see the agent map a dataset's structure and check its claims. To see elbi catch a stale answer on real data, jump to [Skill files go stale](#skill-files-go-stale).\n\n## Connecting Clients\n\n<details>\n<summary><strong>Claude Code</strong></summary>\n\n```bash\nclaude mcp add --transport http elbi http://localhost:7878/mcp\nclaude mcp list\n```\n\n</details>\n\n<details>\n<summary><strong>Cursor</strong></summary>\n\nAdd a project file at `.cursor/mcp.json`:\n\n```json\n{\n  \"mcpServers\": {\n    \"elbi\": {\n      \"url\": \"http://localhost:7878/mcp\"\n    }\n  }\n}\n```\n\n</details>\n\n<details>\n<summary><strong>Codex CLI</strong></summary>\n\n```bash\ncodex mcp add elbi --url http://localhost:7878/mcp\n```\n\n</details>\n\n<details>\n<summary><strong>Browser</strong></summary>\n\n`elbi serve` opens a full local data-science environment in your browser: chat with elbi's own built-in agent (bring a model key) if you'd rather not use yours, a [SQL workbench](./docs/explore.md), reactive [notebooks](./docs/notebooks.md), and [AutoML model training](./docs/models.md) with an MLflow registry, alongside a view of everything your agent has recorded. The app serves the same MCP endpoint at `http://localhost:7700/mcp`, so your own agent and the browser work on the same project.\n\n```bash\nelbi serve\n```\n\n</detail",
+   "top_hn_comments": [
+    {
+     "by_submitter": true,
+     "text": "Hi HN, I’m Ben, founder of Intelligible. We built ELBI to give agents a persistent place to store statistical reasoning. We noticed agents weren’t great at reasoning over tabular data, so we asked “why?”. The answer we came up with was that they didn’t have any great place to store reasoning. We asked what the fundamental primitive should be for that, so we built ELBI to serve any Python function over MCP. The result is that with ELBI, you can correct an agent's data understanding by writing Pyt"
+    }
+   ],
+   "recent_commit_messages": [
+    "Add a verify_citations tool that checks each number in an agent's answer against the served derivation values it cites (",
+    "Add a pooled-effect verification oracle that gates a meta-analytic estimate on study count, heterogeneity and prior-data",
+    "verification: an independent effect estimate, and rules to combine it with an agent's (#168)",
+    "Add file and directory inputs to derivations (#224)",
+    "Let verify_extrapolation check categorical values and accept true training ranges for numeric features (#223)",
+    "Pass a derivation's refusal message to the agent over MCP instead of the SDK's generic tool error (#193)",
+    "Stamp served components with their input data version and the time it was computed, so an agent can tell a current state",
+    "Let a notebook cell call run(name, **params) to compute a served derivation on the server instead of copying its code (#",
+    "Size table columns and link cells on a dashboard (#140)",
+    "Monitors UI: set every monitor setting, show breaching keys, persist announced keys (#131)",
+    "Hold text controls fixed and test text columns as confounders in the effect, regression, logistic and correlation checks"
+   ],
+   "recent_outside_issue_titles": [
+    "[Bug]: verify_analysis silently drops text columns from controls"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An open-source Python data-science harness that serves agent-saved derivations (Python functions tied to data versions) over MCP, with a local notebook, SQL and AutoML environment.\",\"problem_solved\":\"Gives AI agents a persistent, inspectable, auto-recomputing place to store statistical findings so later sessions can build on them rather than re-deriving or hallucinating.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Development continues steadily after launch: 11 commits across 3 active days by 3 authors, with a substantive feature cadence. But adoption is thin: only one outside person filed an issue, no outside commits, no releases since launch, and just 5 new stars at under one per day.\",\"key_risks\":[\"Very little independent usage: one outside issue, no outside pull requests or commits\",\"Commits come from a small team, likely company-backed; activity is not adoption\",\"Crowded space of agent-memory and MCP tooling; modest HN reception (4 points, 1 comment)\",\"No releases after launch despite ongoing commits\"],\"durability_argument\":\"A funded team shipping steadily with a clear niche suggests the project will persist, and the single bug report shows someone actually ran it. Without more outside users or contributors, durability rests on the company's continued investment rather than community pull.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4905,
+    "output_tokens": 466,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An open-source Python data-science harness that serves agent-saved derivations (Python functions tied to data versions) over MCP, with a local notebook, SQL and AutoML environment.",
+  "problem_solved": "Gives AI agents a persistent, inspectable, auto-recomputing place to store statistical findings so later sessions can build on them rather than re-deriving or hallucinating.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "Development continues steadily after launch: 11 commits across 3 active days by 3 authors, with a substantive feature cadence. But adoption is thin: only one outside person filed an issue, no outside commits, no releases since launch, and just 5 new stars at under one per day.",
+  "key_risks": [
+   "Very little independent usage: one outside issue, no outside pull requests or commits",
+   "Commits come from a small team, likely company-backed; activity is not adoption",
+   "Crowded space of agent-memory and MCP tooling; modest HN reception (4 points, 1 comment)",
+   "No releases after launch despite ongoing commits"
+  ],
+  "durability_argument": "A funded team shipping steadily with a clear niche suggests the project will persist, and the single bug report shows someone actually ran it. Without more outside users or contributors, durability rests on the company's continued investment rather than community pull.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

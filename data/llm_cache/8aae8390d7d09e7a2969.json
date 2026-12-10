@@ -1,0 +1,83 @@
+{
+ "repo": "raycollabs/docxtract",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:57+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "raycollabs/docxtract",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 4,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 1,
+   "stars_total": 6,
+   "forks_total": 0,
+   "new_stars_since_launch": 6,
+   "new_stars_first_48h": 4,
+   "first_48h_share_of_new_stars_percent": 67,
+   "stars_per_day_after_first_48h": 0.15,
+   "commits_before_launch": 9,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 7,
+   "momentum_rank_percentile": 13,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Docxtract – Turn docs into clean LLM context and study guides",
+   "repo_description": "Universal documentation crawler, clean Markdown extractor, and BYOLLM synthesis toolkit       for Ollama, llama.cpp, and vLLM",
+   "readme_excerpt": "# docxtract\n\n<p align=\"center\">\n  <strong>Universal Documentation Crawler, High-Density Markdown Extractor & BYOLLM Synthesis Toolkit</strong>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://pypi.org/project/docxtract-ai/\"><img src=\"https://img.shields.io/pypi/v/docxtract-ai.svg?color=blue\" alt=\"PyPI version\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/License-Apache%202.0-blue.svg\" alt=\"License\"></a>\n  <a href=\"notebooks/docxtract_colab.ipynb\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"></a>\n  <img src=\"https://img.shields.io/badge/Python-3.10%2B-brightgreen.svg\" alt=\"Python 3.10+\">\n  <img src=\"https://img.shields.io/badge/MCP-Ready-purple.svg\" alt=\"Model Context Protocol Ready\">\n  <img src=\"https://img.shields.io/badge/BYOLLM-llama.cpp%20%7C%20Ollama%20%7C%20vLLM%20%7C%20Cloud-orange.svg\" alt=\"BYOLLM\">\n</p>\n\n---\n\n> **Built for LLM Context Windows (70%+ Token Noise Reduction):**  \n> Standard web scrapers dump megabytes of raw HTML, repetitive navigation menus, cookie banners, and script tags that exhaust context windows and dilute model attention. `docxtract` is specifically engineered to produce **compact, high-density, concise Markdown extracts**. It preserves code blocks, YAML schemas, markdown tables, and video walkthrough links while eliminating 70%+ of webpage noise—giving your local or cloud LLM pure, high-signal context with zero token bloat.\n\n---\n\n## Why docxtract?\n\n| Feature | Standard Web Scrapers (Firecrawl, Puppeteer) | **`docxtract`** |\n|---|---|---|\n| **Context Density** | High token bloat (navbars, footers, cookie banners) | **70%+ noise stripped; pure content signal** |\n| **Video Streams** | Stripped or lost | **Preserves `<mux-player>` M3U8, Loom, and YouTube embeds** |\n| **Synthesis Engine** | Raw markdown dumps only | **Built-in multi-stage Map-Reduce into `master_review.md`** |\n| **Local LLM Support** | Cloud API focused | **Native BYOLLM (`llama.cpp`, Ollama, vLLM, LM Studio)** |\n| **Thinking Models** | Prompt bloat triggers context limits | **Token exhaustion safeguards for DeepSeek-R1** |\n| **IDE Integration** | Custom scripts required | **Native Model Context Protocol (MCP) server for Claude & Cursor** |\n| **User Interface** | CLI only | **Interactive Web UI (`localhost:7860`) & 1-Click Colab** |\n\n---\n\n## Architecture\n\n```\n                       ┌─────────────────────────────────────────┐\n                       │ Target Documentation / Course Portal    │\n                       └────────────────────┬────────────────────┘\n                                            │\n                                            ▼\n                       ┌─────────────────────────────────────────┐\n                       │         docxtract Crawl Engine          │\n                       │  - Cleans boilerplate, nav & footers    │\n                       │  - Extracts Mux streams, iframes, video │\n                       │  - Generates structured Markdown files  │\n                       └────────────────────┬────────────────────┘\n                                            │\n                                            ▼\n                       ┌─────────────────────────────────────────┐\n                       │     Universal BYOLLM Client Layer       │\n                       │  - llama.cpp (http://localhost:8080/v1) │\n                       │  - Ollama (http://localhost:11434/v1)   │\n                       │  - LM Studio / vLLM / OpenAI / Groq     │\n                       └─────",
+   "top_hn_comments": [],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Python tool that crawls documentation sites, extracts clean Markdown, and uses a user-supplied local or cloud LLM to synthesize study guides.\",\"problem_solved\":\"Gives LLM users compact, low-noise documentation context instead of raw HTML scrapes, and automates summarizing docs into review material.\",\"category\":\"AI/agent tooling\",\"verdict\":\"inflated\",\"rationale\":\"No commits landed after launch and no outside person filed an issue or pull request. Only six stars total, four in the first 48 hours, with a trickle since. The momentum score sits low, and the repository was only a day old at launch.\",\"key_risks\":[\"Zero development after the Show HN post; the project looks abandoned or paused\",\"No outside users, issues, or contributors; single author\",\"README's '70%+ noise reduction' claim is unverified and crowded by existing scrapers like Firecrawl\",\"Hacker News drew almost no engagement, with no comments\"],\"durability_argument\":\"With no post-launch commits, no outside interest, and a crowded niche of doc scrapers and markdown extractors, there is little evidence the project will sustain momentum. It could revive only if the author resumes work.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4183,
+    "output_tokens": 421,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Python tool that crawls documentation sites, extracts clean Markdown, and uses a user-supplied local or cloud LLM to synthesize study guides.",
+  "problem_solved": "Gives LLM users compact, low-noise documentation context instead of raw HTML scrapes, and automates summarizing docs into review material.",
+  "category": "AI/agent tooling",
+  "verdict": "inflated",
+  "rationale": "No commits landed after launch and no outside person filed an issue or pull request. Only six stars total, four in the first 48 hours, with a trickle since. The momentum score sits low, and the repository was only a day old at launch.",
+  "key_risks": [
+   "Zero development after the Show HN post; the project looks abandoned or paused",
+   "No outside users, issues, or contributors; single author",
+   "README's '70%+ noise reduction' claim is unverified and crowded by existing scrapers like Firecrawl",
+   "Hacker News drew almost no engagement, with no comments"
+  ],
+  "durability_argument": "With no post-launch commits, no outside interest, and a crowded niche of doc scrapers and markdown extractors, there is little evidence the project will sustain momentum. It could revive only if the author resumes work.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

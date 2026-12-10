@@ -1,0 +1,104 @@
+{
+ "repo": "riffkit/riffsheet",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:15+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "riffkit/riffsheet",
+  "signals": {
+   "days_since_launch": 13,
+   "hn_points": 5,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 0,
+   "stars_total": 17,
+   "forks_total": 3,
+   "new_stars_since_launch": 19,
+   "new_stars_first_48h": 9,
+   "first_48h_share_of_new_stars_percent": 47,
+   "stars_per_day_after_first_48h": 0.95,
+   "commits_before_launch": 10,
+   "commits_after_launch": 225,
+   "commits_after_first_48h": 169,
+   "active_days_after_launch": 7,
+   "active_days_after_first_48h": 5,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 0,
+   "top_contributor_share_percent": null,
+   "outside_people": 3,
+   "outside_issues": 5,
+   "outside_pull_requests": 1,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 0,
+   "median_maintainer_response_hours": null,
+   "releases_total": 7,
+   "releases_after_launch": 6,
+   "momentum_score": 56,
+   "momentum_rank_percentile": 80,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Riffsheet – your coding agent breaks down a short video shot by shot",
+   "repo_description": "Video breakdown for coding agents (Claude Code, Codex): your agent analyzes a short video shot by shot on your own machine, with cut, caption, loudness and word times measured. You get a riffsheet: what happens, why it holds a viewer, what your own version has to keep.",
+   "readme_excerpt": "<p align=\"center\"><img src=\"docs/media/icon_rounded.png\" width=\"96\" alt=\"The riffsheet icon\"></p>\n\n<h1 align=\"center\">riffsheet</h1>\n\n<p align=\"center\"><b>Video breakdown for coding agents: your agent analyzes a short video shot by shot, on your own machine.</b><br>\nCut times, caption on and off times, loudness and word times are measured; the agent reads laid-out pictures for the rest.<br>\nYou get a riffsheet: what happens, why it holds a viewer, and what your own version has to keep.</p>\n\n<p align=\"center\">\n<a href=\"#install\">Install</a> · <a href=\"#examples\">Examples</a> · <a href=\"EVAL.md\">How accurate it is</a> · <a href=\"#what-it-cannot-do\">Limits</a> · <a href=\"README.zh-CN.md\">简体中文</a>\n</p>\n\n<p align=\"center\">Free, MIT, runs offline with Python and ffmpeg. An agent skill for Claude Code, Codex and other agents that can run commands and read images.<br>\n<sub>Made by <a href=\"https://riffkit.ai/?utm_source=riffsheet&utm_medium=github&utm_campaign=riffsheet&utm_content=readme_maker\">Riffkit</a>. riffsheet needs no account and sends nothing to us.</sub></p>\n\n<p align=\"center\"><picture><source media=\"(prefers-reduced-motion: reduce)\" srcset=\"docs/media/hero_still.png\"><img src=\"docs/media/hero.gif\" width=\"880\" alt=\"A short video of ours playing beside its riffsheet, which fills in as it plays: the measured shot changes, flashes, captions and sound, and the agent's reading of each shot.\"></picture></p>\n<p align=\"center\"><sub>A video of ours, broken down by riffsheet. Full result in <a href=\"examples/red-carpet/\">examples/red-carpet</a>.</sub></p>\n\n## Install\n\nYou need ffmpeg 7 or newer and Python 3.9 or newer. Spoken words need a speech recognizer: the tool's own is the optional `faster-whisper` package and its speech model. When your agent judges that a video's speech matters and the recognizer is not set up, it tells you what it would add and what it costs (download, disk space, time, network), and sets it up only if you say yes (see [Requirements](#requirements)).\n\nThe skill is the folder `skills/riffsheet` (`SKILL.md`, `scripts/`, `references/`, `schema/`); each way below puts that folder alone in your agent's skills folder, without the examples, their pictures and the tests.\n\n**1. Tell your agent** (Claude Code, Codex, or any agent that runs commands):\n\n```text\nInstall the riffsheet skill from https://github.com/riffkit/riffsheet, then break down ~/Downloads/clip.mp4\n```\n\n**2. Or with the skills command line tool** (needs Node): `npx skills add riffkit/riffsheet`\n\n**3. Or in Claude Code, as a plugin:** `claude plugin marketplace add riffkit/riffsheet`, then `claude plugin install riffsheet@riffsheet`.\n\n**4. Or with git:** keep the repository anywhere and link its skill folder into your agent's skills folder:\n\n```bash\ngit clone https://github.com/riffkit/riffsheet ~/src/riffsheet\nmkdir -p ~/.claude/skills && ln -s ~/src/riffsheet/skills/riffsheet ~/.claude/skills/riffsheet   # Claude Code\nmkdir -p ~/.agents/skills && ln -s ~/src/riffsheet/skills/riffsheet ~/.agents/skills/riffsheet   # Codex\n```\n\n`git -C ~/src/riffsheet pull` updates it. Other agents: keep the repository anywhere and say \"Read skills/riffsheet/SKILL.md in the riffsheet folder and follow it.\"\n\nIf you put the whole repository in `~/.claude/skills/riffsheet` with git before, move it out and link the skill folder in its place:\n\n```bash\nmkdir -p ~/src && mv ~/.claude/skills/riffsheet ~/src/riffsheet && git -C ~/src/riffsheet pull && ln -s ~/src/riffsheet/skills/riffshe",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "0.4.1: EVAL.md's \"Measured on 0.4.1\" gives the candidate's scores, in one session with four arms of the 0.4.0 measuremen",
+    "Fixes from scoring the 0.4.1 candidate (d8965de) on the ten benchmark videos: a misheard word nothing on screen spells i",
+    "METHOD, TOOL, CHANGELOG and the examples follow: a sound's time may come from the agent's own measure or hearing, the la",
+    "UNDER THE VOICE names the words window whose words run longest, with its words' edges marked as the summary marks them, ",
+    "The time the sound gives an edge kept for a sound under the voice is said to bound nothing there, and build's TO DO line",
+    "Review fixes, batch 3: a frames run of the printed window settles a short unresolved stretch, an unsettled bed edge is s",
+    "The two examples replayed with batch 3: riffsheet.json lists the new TO DO lines, riffsheet.md is unchanged",
+    "TOOL.md Limits: a measured word edge can stand on another sound across a quiet shorter than 0.2 s",
+    "build lists a line's edge left unsettled where a sound can settle it, and a voiced sound no word holds right past the li",
+    "build lists a camera stretch the scan leaves unresolved over one or two frames, until a frames run shows every frame aro",
+    "UNDER THE VOICE says where the two kinds of pause lie when they lie apart in time, and build asks for each part",
+    "Test name says where the pause mark is checked: LINES, the Pauses column and the build sheet",
+    "Review fixes, batch 2: a pause bounded by a `~` edge is marked `~` in LINES and on the build sheet, a parted word's far ",
+    "CHANGELOG Unreleased for batch 2; outfit-rules replayed with it",
+    "TOOL.md Limits: the speech level falls where the recognizer stretches words over the pauses before them"
+   ],
+   "recent_outside_issue_titles": [
+    "Your MCP server got a classical Chinese name: 图取阁 / 你的工具领到一个中文名",
+    "Verify hearing path with an audio-capable coding agent and fix hearing edge cases (#11)",
+    "`text` gives a caption's off time 5 frames late when it leaves over a moving picture (red-carpet T1)",
+    "Try the hearing path with a coding agent whose model takes audio",
+    "Caption regions measured for one video survive a rescan of another into the same folder",
+    "A heard statement that starts in a beat's last 0.05 s is left out of riffsheet.md"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An agent skill for Claude Code, Codex and similar tools that measures cuts, captions, loudness and word times in a short video, then writes a shot-by-shot riffsheet.\",\"problem_solved\":\"Gives coding-agent users a measured, shot-by-shot breakdown of short videos, so they can see what holds a viewer and what to keep in their own version.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Development is heavy and sustained: 225 commits after launch, six releases, activity continuing after the first 48 hours. Three outside people filed issues and one pull request, but there are no outside commits, no merged pull requests, and a 0% maintainer response rate. Stars are modest, at roughly one per day after the spike.\",\"key_risks\":[\"Single author; no outside commits and the one outside pull request is unmerged\",\"Maintainer response rate to outside issues is 0%, and one issue looks like promotional spam\",\"Very small audience (17 stars, 5 HN points, no HN comments)\",\"Niche tool tied to specific agent ecosystems\"],\"durability_argument\":\"Steady solo development with frequent releases and a clear niche suggests it will keep evolving. Without maintainer responsiveness or outside contributors, adoption beyond the author is unproven.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5248,
+    "output_tokens": 462,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An agent skill for Claude Code, Codex and similar tools that measures cuts, captions, loudness and word times in a short video, then writes a shot-by-shot riffsheet.",
+  "problem_solved": "Gives coding-agent users a measured, shot-by-shot breakdown of short videos, so they can see what holds a viewer and what to keep in their own version.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "Development is heavy and sustained: 225 commits after launch, six releases, activity continuing after the first 48 hours. Three outside people filed issues and one pull request, but there are no outside commits, no merged pull requests, and a 0% maintainer response rate. Stars are modest, at roughly one per day after the spike.",
+  "key_risks": [
+   "Single author; no outside commits and the one outside pull request is unmerged",
+   "Maintainer response rate to outside issues is 0%, and one issue looks like promotional spam",
+   "Very small audience (17 stars, 5 HN points, no HN comments)",
+   "Niche tool tied to specific agent ecosystems"
+  ],
+  "durability_argument": "Steady solo development with frequent releases and a clear niche suggests it will keep evolving. Without maintainer responsiveness or outside contributors, adoption beyond the author is unproven.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

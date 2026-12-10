@@ -1,0 +1,102 @@
+{
+ "repo": "float64co/pysh",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:21+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "float64co/pysh",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 1,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 1,
+   "stars_total": 1,
+   "forks_total": 0,
+   "new_stars_since_launch": 1,
+   "new_stars_first_48h": 1,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 6,
+   "commits_after_launch": 21,
+   "commits_after_first_48h": 13,
+   "active_days_after_launch": 4,
+   "active_days_after_first_48h": 2,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 18,
+   "momentum_rank_percentile": 29,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Pysh – Python shell and REPL in one",
+   "repo_description": "Python shell and REPL in one",
+   "readme_excerpt": "# pysh\n\nA shell and a Python REPL in one executable. Every line is Python if it parses\nas Python, and a shell command otherwise. It embeds the CPython that is installed\non your system, so `import` finds the same modules your `python` does.\nPython functions can be [stages in a pipeline](#python-in-pipelines), and a pipeline's result can go\nstraight into a variable. Optional [extras](#extras-pyshlib) add table, count and statistics stages and more.\n\n![pysh screenshot](screenshot.png)\n\n```\n~/src/c/pysh(main)> x = 6 * 7\n~/src/c/pysh(main)> x\n42\n~/src/c/pysh(main)> ls -la | wc -l\n12\n~/src/c/pysh(main)> files = $(ls).split()\n~/src/c/pysh(main)> ps aux | grep ssh | hits=@lines\n~/src/c/pysh(main)> cat package.json | @(lambda f: json.load(f)[\"name\"])    # after: import json\n```\n\n## Build\n\n```sh\nmake            # pysh         - dynamic glibc; loads any C extension your python can\nmake static     # pysh-static  - fully static; no C-extension modules (ssl, sqlite3, lxml...)\nmake install    # PREFIX=/usr/local by default; also installs the man page\n```\n\nNeeds `gcc`, `xxd`, and the development files for the Python you want to embed\n(`libpython3.x.a`, headers), plus `libexpat`, `zlib` and OpenSSL headers.\n`make PYTHON=python3.11` builds against another interpreter. The Python home is baked in\nat build time and can be overridden with `PYSH_HOME`.\n\n## Usage\n\n```\npysh                   interactive\npysh -c 'cmd'          run a command string and exit\npysh script [args]     run a file of mixed shell/Python lines (or make it executable, see Scripts)\npysh -e ...            stop at the first failing command (scripts and -c)\npysh --help | --version\n```\n\n`help` inside the shell prints the same help; `man pysh` has the full details.\n\n## Python and shell together\n\n| Syntax      | Meaning                                                     |\n|-------------|-------------------------------------------------------------|\n| `$(cmd)`    | stdout of `cmd` as a `str`                                  |\n| `!(cmd)`    | a `Result`: `.returncode .out .err .duration`               |\n| `@(expr)`   | splice a Python value into a command (lists become words)   |\n| `$VAR`      | environment variable; `$VAR = \"x\"` sets it                  |\n| `![cmd]`    | a `Process` you read while it runs: `for line in ![tail -f log]:` |\n| `$[cmd]`    | run attached to the terminal (live; interactive programs work), returns a `Result` |\n| `% cmd`     | a leading `%` forces shell mode: `% X=1; make`                      |\n| `cmd \\| @fn` | a [Python pipeline stage](#python-in-pipelines): `fn` gets a text stream |\n| `cmd \\| x=@fn` | put the result in `x` (`x=@` keeps the raw text, `x=@tee` also shows it) |\n| `last`      | the `Result` of the previous command                        |\n| `aliases`   | dict; `aliases[\"ll\"] = \"ls -l\"` or a function(args)         |\n\nInside functions, `@(expr)` sees the function's local variables. `$name` in a shell line is an\n*environment* variable; use `@(name)` for a Python variable.\n\nA line is treated as a command when it doesn't parse as Python, or when it starts with\na name that isn't bound in Python but is a program, builtin or alias (`ls -la`, `id -u`).\n\nThe shell side has pipes (`|`, and `|&` to include stderr), `&& || ; &`, redirects\n(`> >> < 2> 2>&1 >&2 &>`), quotes, globs, `~`, `$VAR`, `VAR=x cmd`, brace expansion\n(`{a,b}`, `{1..10..2}`, `{01..12}`), arithmetic (`$((1 + 2 * $X))`), here-documents\n(`<<EOF`, `<<-EOF`, `<<'EOF'`) and here-strings (`<<< text`). Th",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "Neat, but you might want to start off by explaining what differentiates this from xonsh."
+    }
+   ],
+   "recent_commit_messages": [
+    "Keep late cursor reports out of the line; version 0.0.4",
+    "Isolate `par` commands and fix startup and editor crashes",
+    "Run the tests in parallel and report the slowest",
+    "Make `par` work as a pipeline stage",
+    "Highlight and Tab-complete `@name` stages",
+    "Add `explain`, `bash_env` and optional quiet failures",
+    "Bump version to 0.0.3",
+    "Add pyshlib, a $PATH command index, and four examples",
+    "Let printed Python output be piped, as in `p(repo) | less`",
+    "Python functions as pipeline stages, with capture into variables",
+    "Alt-E edits the line in $EDITOR; keep multi-line history entries whole",
+    "Expand aliases wherever a command starts",
+    "Single ~/.pyshrc, configurable PS1, virtualenvs and startup options",
+    "Directories in PS1 no longer concatenated",
+    "Introduces gpubench example with cupy"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A single executable combining a shell and Python REPL that embeds the system CPython, letting Python functions serve as pipeline stages and capture results into variables.\",\"problem_solved\":\"Lets people mix shell commands and Python in one interactive session without switching tools or using heavier alternatives.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"One author keeps committing steadily after launch (13 commits after the first 48 hours, versions 0.0.3 and 0.0.4), but there are zero outside issues, pull requests or contributors, no releases, and the single star arrived in the first 48 hours. Real solo development, no adoption evidence.\",\"key_risks\":[\"No outside users or contributors; one star total and no forks\",\"Crowded space: a commenter asked how it differs from xonsh, and the submitter did not answer\",\"Early version (0.0.x) built on embedding CPython, with a heavy build toolchain requirement\",\"Solo maintainer; momentum depends entirely on one person's continued effort\"],\"durability_argument\":\"The author is clearly iterating, so the project may keep improving, but without any independent users or distinct positioning against xonsh, outside interest is unlikely to materialize on its own.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4491,
+    "output_tokens": 431,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A single executable combining a shell and Python REPL that embeds the system CPython, letting Python functions serve as pipeline stages and capture results into variables.",
+  "problem_solved": "Lets people mix shell commands and Python in one interactive session without switching tools or using heavier alternatives.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "One author keeps committing steadily after launch (13 commits after the first 48 hours, versions 0.0.3 and 0.0.4), but there are zero outside issues, pull requests or contributors, no releases, and the single star arrived in the first 48 hours. Real solo development, no adoption evidence.",
+  "key_risks": [
+   "No outside users or contributors; one star total and no forks",
+   "Crowded space: a commenter asked how it differs from xonsh, and the submitter did not answer",
+   "Early version (0.0.x) built on embedding CPython, with a heavy build toolchain requirement",
+   "Solo maintainer; momentum depends entirely on one person's continued effort"
+  ],
+  "durability_argument": "The author is clearly iterating, so the project may keep improving, but without any independent users or distinct positioning against xonsh, outside interest is unlikely to materialize on its own.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

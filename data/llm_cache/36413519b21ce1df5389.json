@@ -1,0 +1,109 @@
+{
+ "repo": "cerulion-inc/cerulion",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:09+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "cerulion-inc/cerulion",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 10,
+   "hn_comments": 2,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 869,
+   "stars_total": 146,
+   "forks_total": 8,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 0.19,
+   "commits_before_launch": 550,
+   "commits_after_launch": 57,
+   "commits_after_first_48h": 33,
+   "active_days_after_launch": 9,
+   "active_days_after_first_48h": 7,
+   "commit_authors_after_launch": 2,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 5,
+   "top_contributor_share_percent": 68,
+   "outside_people": 1,
+   "outside_issues": 0,
+   "outside_pull_requests": 1,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 0,
+   "median_maintainer_response_hours": null,
+   "releases_total": 3,
+   "releases_after_launch": 0,
+   "momentum_score": 49,
+   "momentum_rank_percentile": 76,
+   "inflation_flags": [
+    "old_project_repost"
+   ],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown",
+    "issue list truncated; outside issue and pull request counts are a lower bound"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Cerulion – Harness for Robotics, Gemini 3.8 Flash Matches GPT-6 Astra",
+   "repo_description": "Cerulion (YC S24) gives AI agents a harness to control real robots. Our open-source runtime and harness give any AI agent a physical body, inside safety limits the robot enforces, and tools to autonomously debug recorded robot failures. It's ROS 2 compatible.",
+   "readme_excerpt": "<p align=\"center\">\n  <a href=\"https://cerulion.com\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/media/cerulion-logo-dark.svg\">\n      <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/media/cerulion-logo-light.svg\">\n      <img src=\"docs/media/cerulion-logo.svg\" alt=\"Cerulion\" width=\"420\">\n    </picture>\n  </a>\n</p>\n\n<p align=\"center\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-AGPL--3.0--only-blue.svg\" alt=\"License: AGPL-3.0-only\"></a>\n  <a href=\"https://crates.io/crates/cerulion_cli\"><img src=\"https://img.shields.io/crates/v/cerulion_cli.svg?label=crates.io\" alt=\"crates.io: cerulion_cli\"></a>\n  <a href=\"https://github.com/cerulion-inc/cerulion/actions/workflows/ci.yml\"><img src=\"https://github.com/cerulion-inc/cerulion/actions/workflows/ci.yml/badge.svg?branch=main\" alt=\"CI\"></a>\n  <a href=\"https://www.rust-lang.org/\"><img src=\"https://img.shields.io/badge/rust-1.95%2B-orange.svg\" alt=\"Rust 1.95+\"></a>\n  <a href=\"https://docs.cerulion.com\"><img src=\"https://img.shields.io/badge/docs-docs.cerulion.com-blue.svg\" alt=\"Docs\"></a>\n  <a href=\"https://discord.gg/dqKFecngPy\"><img src=\"https://img.shields.io/badge/chat-Discord-5865F2.svg\" alt=\"Discord\"></a>\n</p>\n\n**Cerulion (YC S24) is the harness for physical AI: the tools and the facts about a robot's body that an AI model needs to control it, on an open-source robot runtime.**\n\nThe harness (experimental) gives your model MCP tools to see and move a simulated arm, plus the arm's calibration record. The runtime gives native nodes zero-copy shared memory, runs stock ROS 2 nodes unchanged (they copy unless they loan messages), records runs, replays native nodes against new code and reaches your robots from another network.\n\n- **Agent builders:** [try the harness](#try-the-harness). Free account, about 4 GB install.\n- **Robot developers:** [record a run, change one constant, replay it](#try-the-runtime). Free account, no robot.\n- **ROS 2 teams:** [run stock nodes on `rmw_cerulion`](#try-it-with-ros-2). Jazzy on Linux, no account.\n- **Evaluators:** [read the evidence and its limits](#evidence). Nothing to install.\n\n<p align=\"center\">\n  <img src=\"docs/media/harness-episode.gif\" alt=\"Claude Opus 5.5 moves the simulated arm through the Cerulion harness and sets the bowl on the plate, and the last frame reads Benchmark verdict: solved.\" width=\"560\">\n</p>\n\nClaude Opus 5.5 puts the bowl on the plate on its third try, and the benchmark's checker scores it solved. The harness was developed on this task ([how this GIF was made](docs/media/README.md#assets-the-readme-and-docs-use)).\n\nOn 100 LIBERO-PRO start states, Gemini 3.8 Flash solved 73 with Cerulion and 25 with a published three-tool interface. Of 16 models, 12 solved more with Cerulion and 4 solved fewer. The harness was built on this benchmark family ([limits](#evidence)). On one desktop, a native Cerulion round trip (2 worker processes, 1 crossing) is 2,687× faster than ROS 2 Jazzy defaults (3 processes, 2 crossings) at 1 MiB, by median ([latency](#latency)).\n\n<p align=\"center\">\n  <img src=\"docs/media/replay-verdict.gif\" alt=\"A recorded bag passes replay, then fails it after one changed constant: differs at x, recorded 0.3, replayed 0.25.\" width=\"640\">\n</p>\n\nIn a real run on Cerulion 2.1.0, a recording replays byte for byte, then one changed constant fails it with `differs at x: recorded 0.3, replayed 0.25` ([how this GIF was made](docs/media/README.md#assets-the-readme-and-docs-use",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "Congrats, Lakshay!"
+    }
+   ],
+   "recent_commit_messages": [
+    "feat(accountd,cli): activate service accounts and CERULION_TOKEN auth (#1514)",
+    "feat(remoted,rcpd,cerud): add robot control leases and fencing tokens (#1513)",
+    "feat(remoted): persist e-stop latch atomically and add clear-estop verb (#1511)",
+    "build(release): ship cerulion-rcpd in every release channel (#1508)",
+    "feat(python): add maturin wheel CI and pure-Python RcpClient (#1510)",
+    "chore(deps): update serde_json for RUSTSEC-2026-0649 (#1509)",
+    "feat(rmw,cli): add mid-run flashback resume and state hooks for ROS 2 replay (#1506)",
+    "fix(core,cli,rmw): isolate rmw replay onto private shared-memory namespace (#1503)",
+    "fix(replay)!: replay a free-run bag that splits a creditable block edge (#1397)",
+    "fix(replay)!: tell a user to upgrade, not re-record, for a recording from a newer Cerulion (#1394)",
+    "fix(msgio): topic pub waits on the subscribers its publisher is connected to (#1470)",
+    "fix(rmw): count the subscriptions a publisher is connected to (#1468)",
+    "test(cli_engine): wait on the connected-subscriber count before a single send (#1469)",
+    "fix(core): wait on the subscribers a publisher is connected to (#1466)",
+    "build(deps): accept RUSTSEC-2026-0620 until the dalek crates allow 5.1 (#1467)"
+   ],
+   "recent_outside_issue_titles": [
+    "ci(nightly): find the nightly issue by title before the listing limit"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An AGPL-licensed Rust robot runtime plus an experimental harness that lets AI agents control simulated and real robots via MCP tools, with ROS 2 compatibility and replay.\",\"problem_solved\":\"Gives robot developers and agent builders safe, recorded, debuggable control of robots by AI models, with zero-copy shared memory and ROS 2 interoperability.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Steady company-backed development continues after launch (57 commits, 9 active days, 2 commit authors), but there is almost no outside adoption: one outside person, an unmerged pull request, no outside issues, zero maintainer response rate, and no releases since launch. Old project reposted.\",\"key_risks\":[\"Development is company-driven; only one outside person engaged and their pull request is unmerged\",\"Zero maintainer response rate to outside input\",\"Impressive benchmark claims are self-reported and the harness was tuned on that benchmark family\",\"Niche robotics audience, AGPL license may limit adoption, and the harness is experimental\"],\"durability_argument\":\"Funded team with 550 commits before launch and ongoing feature work will likely keep building. Community traction is weak so far, so durability depends on the company rather than on outside users.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5125,
+    "output_tokens": 454,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An AGPL-licensed Rust robot runtime plus an experimental harness that lets AI agents control simulated and real robots via MCP tools, with ROS 2 compatibility and replay.",
+  "problem_solved": "Gives robot developers and agent builders safe, recorded, debuggable control of robots by AI models, with zero-copy shared memory and ROS 2 interoperability.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Steady company-backed development continues after launch (57 commits, 9 active days, 2 commit authors), but there is almost no outside adoption: one outside person, an unmerged pull request, no outside issues, zero maintainer response rate, and no releases since launch. Old project reposted.",
+  "key_risks": [
+   "Development is company-driven; only one outside person engaged and their pull request is unmerged",
+   "Zero maintainer response rate to outside input",
+   "Impressive benchmark claims are self-reported and the harness was tuned on that benchmark family",
+   "Niche robotics audience, AGPL license may limit adoption, and the harness is experimental"
+  ],
+  "durability_argument": "Funded team with 550 commits before launch and ongoing feature work will likely keep building. Community traction is weak so far, so durability depends on the company rather than on outside users.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

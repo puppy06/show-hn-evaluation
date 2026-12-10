@@ -5,12 +5,14 @@ import argparse
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
+import anthropic
 import pandas as pd
 
 from . import config as C
 from . import env
 from .collect import collect_repo, fetch_metadata
 from .dedupe import dedupe_by_repo
+from .dossier import build_dossier
 from .github_api import GitHubClient
 from .hn import (
     crosscheck_firebase,
@@ -19,6 +21,7 @@ from .hn import (
     fetch_window,
 )
 from .http_cache import CachedJSON, now_iso, read_json, write_json
+from .judge import judge_repo
 from .score import score, sensitivity, sensitivity_markdown
 from .screen import initial_screen, merge_by_repo_id
 from .signals import compute_repo_signals
@@ -135,6 +138,46 @@ def cmd_score(_: argparse.Namespace) -> None:
           f"min top-10 overlap {table['top10_overlap'].min()}/10")
 
 
+def build_dossiers() -> list[dict]:
+    gh = GitHubClient(offline=True)
+    hn = CachedJSON(C.RAW / "hn", offline=True)
+    entries = {e["hn_id"]: e for e in read_json(C.DATA / "repos.json")}
+    scored = read_table(C.DATA / "scored.csv")
+    rows = scored.to_dict("records")  # already sorted by momentum_score
+    snap = parse_ts(snapshot_ts(offline=True))
+    out = []
+    for position, row in enumerate(rows):
+        if row["status"] != "ok":
+            continue
+        percentile = round(100 * (len(rows) - 1 - position) / (len(rows) - 1))
+        out.append(build_dossier(row, collect_repo(gh, hn, entries[row["hn_id"]]), percentile, snap))
+    return out
+
+
+def cmd_judge(args: argparse.Namespace) -> None:
+    client = None
+    if not args.offline:
+        env.startup_check(anthropic=True)
+        client = anthropic.Anthropic(max_retries=8, timeout=120)
+    dossiers = build_dossiers()
+    if args.limit:
+        dossiers = dossiers[: args.limit]
+    with ThreadPoolExecutor(C.LLM_WORKERS) as pool:
+        records = list(pool.map(lambda d: judge_repo(d, client, offline=args.offline), dossiers))
+    judgments = {
+        r["repo"]: {**r["result"], "number_check": r["number_check"], "model": r["model"]}
+        for r in records if r["result"]
+    }
+    write_json(C.DATA / "judgments.json", dict(sorted(judgments.items())))
+    failed = [r["repo"] for r in records if not r["result"]]
+    usage = [a["usage"] for r in records for a in r["attempts"]]
+    print(f"judged {len(judgments)} of {len(records)} | failed: {failed}")
+    print(f"verdicts: {dict(Counter(j['verdict'] for j in judgments.values()))}")
+    print(f"number check: {dict(Counter(r['number_check'] for r in records))}")
+    print(f"api calls: {len(usage)} | input tokens: {sum(u['input_tokens'] for u in usage)} | "
+          f"output tokens: {sum(u['output_tokens'] for u in usage)}")
+
+
 def _todo(name: str):
     def run(_: argparse.Namespace) -> None:
         raise SystemExit(f"`{name}` not implemented yet")
@@ -150,7 +193,10 @@ def main() -> None:
     sub.add_parser("fetch-github", parents=[common]).set_defaults(fn=cmd_fetch_github)
     sub.add_parser("signals", parents=[common]).set_defaults(fn=cmd_signals)
     sub.add_parser("score", parents=[common]).set_defaults(fn=cmd_score)
-    for name in ("judge", "report", "all"):
+    judge = sub.add_parser("judge", parents=[common])
+    judge.add_argument("--limit", type=int, help="judge only the first N repos (for testing)")
+    judge.set_defaults(fn=cmd_judge)
+    for name in ("report", "all"):
         sub.add_parser(name, parents=[common]).set_defaults(fn=_todo(name))
     args = ap.parse_args()
     args.fn(args)

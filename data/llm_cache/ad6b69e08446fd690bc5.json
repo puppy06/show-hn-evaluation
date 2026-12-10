@@ -1,0 +1,115 @@
+{
+ "repo": "YashwanthKamireddi/Skykeep",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:03+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "YashwanthKamireddi/Skykeep",
+  "signals": {
+   "days_since_launch": 14,
+   "hn_points": 3,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 37,
+   "stars_total": 1051,
+   "forks_total": 66,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 3.47,
+   "commits_before_launch": 1114,
+   "commits_after_launch": 238,
+   "commits_after_first_48h": 219,
+   "active_days_after_launch": 10,
+   "active_days_after_first_48h": 7,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 10,
+   "top_contributor_share_percent": 99,
+   "outside_people": 20,
+   "outside_issues": 23,
+   "outside_pull_requests": 35,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 31,
+   "median_maintainer_response_hours": 6,
+   "releases_total": 51,
+   "releases_after_launch": 13,
+   "momentum_score": 63,
+   "momentum_rank_percentile": 84,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Skykeep – bring your Linux or Windows PC into your Apple ecosystem",
+   "repo_description": "Your iPhone's Notes, Reminders, Calendar, Contacts, Drive and Photos, on Windows, Linux and Android. Native Rust apps, not a website in a window.",
+   "readme_excerpt": "<p align=\"center\">\n  <img src=\"docs/media/icons/logo.png\" alt=\"Skykeep logo\" width=\"96\" height=\"96\">\n</p>\n\n<h1 align=\"center\">Skykeep</h1>\n\n<p align=\"center\"><strong>Your iPhone's Notes, Reminders, Calendar, Contacts, Drive and Photos. On Windows, Linux and Android.</strong><br>Skykeep keeps your iCloud on your computer and syncs it both ways with your iPhone, iPad and Mac. It's a native app with a Rust engine, not icloud.com in a window.</p>\n\n<p align=\"center\">Drive and Photos as real folders · No Skykeep servers · Free and open source</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/YashwanthKamireddi/Skykeep/releases/latest\"><strong>Download</strong></a> ·\n  <a href=\"#install\">Install</a> ·\n  <a href=\"#how-its-built\">How it works</a> ·\n  <a href=\"#is-skykeep-safe-to-use-with-my-apple-account\">Is it safe?</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"ARCHITECTURE.md\"><img src=\"https://img.shields.io/badge/built_with-Rust-2f9bff?style=flat-square&labelColor=1c1c1e&color=2f9bff&logo=rust&logoColor=white\" alt=\"Built with Rust\"></a>\n  <a href=\"https://github.com/YashwanthKamireddi/Skykeep/releases/latest\"><img src=\"https://img.shields.io/github/v/release/YashwanthKamireddi/Skykeep?style=flat-square&labelColor=1c1c1e&color=2f9bff&label=release\" alt=\"Latest release\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-GPL--3.0-2f9bff?style=flat-square&labelColor=1c1c1e&color=2f9bff\" alt=\"GPL-3.0 license\"></a>\n</p>\n\n<p align=\"center\"><a href=\"https://apps.microsoft.com/detail/9P6B042JNK54\"><img src=\"https://get.microsoft.com/images/en-us%20dark.svg\" alt=\"Get it from Microsoft\" height=\"48\"></a>&nbsp;&nbsp;<a href=\"https://snapcraft.io/skykeep\"><img src=\"https://snapcraft.io/static/images/badges/en/snap-store-black.svg\" alt=\"Get it from the Snap Store\" height=\"48\"></a></p>\n\n<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/media/hero-anim-dark.webp\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/media/hero-anim-light.webp\">\n    <img src=\"docs/media/hero-anim-light.webp\" width=\"838\" alt=\"Skykeep's Home with its six apps; Notes, Reminders, Calendar, Contacts, Drive and Photos each open from their card in a window of their own\">\n  </picture>\n</p>\n\n<p align=\"center\"><sub>An independent app for iCloud, not made or endorsed by Apple.</sub></p>\n\n## Is Skykeep safe to use with my Apple Account?\n\nShort answer: it runs only on your machine, it's open source, and it only talks to Apple (plus calendar servers you add yourself, and GitHub to check for updates). There's no Skykeep server, account or analytics.\n\nThe longer answers people usually want:\n\n**How does sign-in work?** The same way icloud.com does: your Apple Account password, then a code you approve on your iPhone. I rebuilt Apple's SRP sign-in in Rust, so the password itself is never sent over the network. Skykeep proves it to Apple instead.\n\n**Does it keep my password?** Yes, in your system keyring (Windows Credential Manager, GNOME Keyring or KWallet, the Android Keystore) and nowhere else. Apple ends web sessions every few days, and this is how Skykeep signs back in without asking you again. Signing out deletes it.\n\n**Can it send my data anywhere else?** No. The engine's DNS resolver won't look up any host that isn't Apple's. A calendar server you add gets its own connection, locked to that server.\n\n**Is it official?** No. Skykeep is an independent open-source project that uses the same web services icloud.com uses.\n",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Skykeep 0.1.60",
+    "Tests: glass-frames waits for a windowed list, not a 41st row (#551)",
+    "perf(start): the window first; session and library open behind it (#550)",
+    "quince-vfs: the unused windows-future dependency let go of (#544)",
+    "Undo a delete in Drive, Photos and Contacts, as the Mac's apps do (#549)",
+    "Drive on Windows: a file open in another app is said to wait for it, not left silent (#545)",
+    "perf(library-lock): keep readers open on Windows too (#548)",
+    "Tests: the cookie test's Expires date far ahead, not today (#547)",
+    "A right-click never ticks a calendar or picks from a list (#543)",
+    "Notes, Calendar: a write's hold let go of once on each path, not three times (#541)",
+    "Frontend: names used only in their own file are no longer exported (#530)",
+    "Calendar: an open picker's list keeps Tab and the arrows (#540)",
+    "Design: a frosted window's lines, capsules, cards and events are glass, not black (#546)",
+    "One screen per window: the kept-screens machinery goes (#542)",
+    "Contacts: a list change waiting on Apple stays on screen through an earlier one's answer (#539)"
+   ],
+   "recent_outside_issue_titles": [
+    "iCloud Drive: bad working with obsidian programm (conflicted copy appear)",
+    "Skykeep.exe is detected as a Trojan",
+    "Support Apple Account sign-in with security keys (FIDO2)",
+    "Why not android app store those user cloud files into the system public directory?",
+    "Notes: add a context menu for links in the editor",
+    "Notes: remember whether Pinned is collapsed in each folder",
+    "Reminders: add a pointer drag handle for moving items",
+    "Notes: place the modified date below the editor",
+    "Notes: show direct subfolders above the note list",
+    "Notes: keep New Folder visible in the sidebar",
+    "Reminders: choose an icon for a list",
+    "Notes: open links copied from Apple Notes",
+    "Reminders: add items directly to a section",
+    "Reminders: edit the title from item details",
+    "Reminders: use available space for lists"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A free, GPL-licensed native Rust app that syncs iCloud Notes, Reminders, Calendar, Contacts, Drive and Photos to Windows, Linux and Android using Apple's web services.\",\"problem_solved\":\"Gives non-Apple device users two-way access to their iCloud data without a browser tab or any third-party server.\",\"category\":\"end-user application\",\"verdict\":\"genuine\",\"rationale\":\"Twenty outside people filed issues and pull requests after launch, development continued on seven active days after the first 48 hours, and thirteen releases shipped since launch. Stars keep arriving at a steady daily rate despite minimal HN attention (3 points, no comments).\",\"key_risks\":[\"Zero outside pull requests merged and no outside commits; the project is effectively single-maintainer.\",\"Maintainer response rate is low, so outside interest may go unanswered.\",\"Relies on reverse-engineered Apple web services that Apple could break or block.\",\"Antivirus false-positive report (Trojan) could hurt trust; the 1051 stars were not clearly earned by the HN launch.\"],\"durability_argument\":\"A real cross-platform gap, steady releases, and a growing stream of outside feature requests suggest lasting interest. Sustainability depends on one maintainer and on Apple not breaking the unofficial interface.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5256,
+    "output_tokens": 471,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A free, GPL-licensed native Rust app that syncs iCloud Notes, Reminders, Calendar, Contacts, Drive and Photos to Windows, Linux and Android using Apple's web services.",
+  "problem_solved": "Gives non-Apple device users two-way access to their iCloud data without a browser tab or any third-party server.",
+  "category": "end-user application",
+  "verdict": "genuine",
+  "rationale": "Twenty outside people filed issues and pull requests after launch, development continued on seven active days after the first 48 hours, and thirteen releases shipped since launch. Stars keep arriving at a steady daily rate despite minimal HN attention (3 points, no comments).",
+  "key_risks": [
+   "Zero outside pull requests merged and no outside commits; the project is effectively single-maintainer.",
+   "Maintainer response rate is low, so outside interest may go unanswered.",
+   "Relies on reverse-engineered Apple web services that Apple could break or block.",
+   "Antivirus false-positive report (Trojan) could hurt trust; the 1051 stars were not clearly earned by the HN launch."
+  ],
+  "durability_argument": "A real cross-platform gap, steady releases, and a growing stream of outside feature requests suggest lasting interest. Sustainability depends on one maintainer and on Apple not breaking the unofficial interface.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

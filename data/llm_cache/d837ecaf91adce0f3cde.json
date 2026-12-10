@@ -1,0 +1,83 @@
+{
+ "repo": "cpendery/console.tty",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:28:19+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "cpendery/console.tty",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 9,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 11,
+   "stars_total": 5,
+   "forks_total": 0,
+   "new_stars_since_launch": 5,
+   "new_stars_first_48h": 5,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 6,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 1,
+   "releases_after_launch": 0,
+   "momentum_score": 1,
+   "momentum_rank_percentile": 3,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Console.tty – terminal emulator in browser console",
+   "repo_description": "the terminal emulator for the browser console",
+   "readme_excerpt": "# console.tty\n\n`console.tty` is a real terminal built into your web browser's console. `console.tty` supports Windows, Linux, & macOS using a browser extension and rust executable for managing terminal sessions.\n\nhttps://github.com/user-attachments/assets/3b3dd8c2-a683-4cc1-8400-d8149b8cdbb5\n\n## Get started\n\n### Install CLI & Browser Extension\n\nmacOS and Linux:\n\n```sh\ncurl -fsSL https://raw.githubusercontent.com/cpendery/console.tty/main/install.sh | sh\n```\n\nWindows:\n\n```powershell\nirm https://raw.githubusercontent.com/cpendery/console.tty/main/install.ps1 | iex\n```\n\n### Browser setup\n\n1. Open `chrome://extensions` (or `edge://extensions`)\n2. Enable Developer mode\n3. Select **Load unpacked** and select the extension folder provided in the install script's output\n4. After loading, select **Details** on the extension and copy the extension id\n5. Run `console-tty native-host install YOUR_EXTENSION_ID` (add `--browser edge` for edge)\n\n## Usage\n\n1. On any website, run `console.tty.pair()` to get a new session id (required during each browser restart)\n2. Run `console-tty pair SESSION_ID` in the CLI\n3. Run `console.tty(\"SHELL\")` to start a new browser shell. Shell is optional and supports `bash`, `zsh`, `fish`, `nu`, `xonsh`, `sh`, `pwsh`, `cmd` (Windows exclusive), and `powershell` (Windows exclusive)\n\nFocus the main webpage and type **Control-Shift-9** to activate the input detection for the terminal.\n\n## Configuration\n\nCreate and locate your [toml](https://toml.io/) configuration:\n\n```powershell\nconsole-tty config init\nconsole-tty config path\n```\n\n### Configuration\n\n```toml\nschema_version = 1\n\n[terminal]\ncols = 100\nrows = 30\nscrollback_lines = 5000\nshell = \"pwsh\"  # defaults to \"cmd\" on Windows and sh (or $SHELL) on macOS & Linux\ncwd = 'C:\\projects' # defaults to homedir, must be absolute path\n\n[render]\nmax_fps = 15\nresponsive = true # autofits when devtools is docked\npadding_cols = 2\npadding_rows = 1\nframe_spacing = true\n\n[input]\ndim_opacity = 0.12\nshow_key_hints = true\n\n[limits]\nmax_live_sessions = 8\nmax_live_sessions_per_tab = 2\nmax_start_requests_per_minute = 10\n```",
+   "top_hn_comments": [],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Chrome/Edge extension plus Rust native host that renders a working local terminal inside the browser devtools console.\",\"problem_solved\":\"Lets developers run shell sessions directly in the browser console without switching windows, though the need is niche and largely novelty-driven.\",\"category\":\"developer tool\",\"verdict\":\"inflated\",\"rationale\":\"All five post-launch stars arrived in the first 48 hours, and there were no commits after launch. No outside person opened an issue or pull request, and the project has one contributor. The Show HN drew modest points and zero comments, so nothing shows ongoing use.\",\"key_risks\":[\"No development since launch; the repo appears dormant\",\"No outside users, issues, or pull requests\",\"Complex install (extension, native host, curl-pipe scripts) limits adoption\",\"Novelty concept with unclear day-to-day utility\"],\"durability_argument\":\"With no follow-up commits, no external engagement, and a stars spike entirely within 48 hours, there is no evidence of lasting interest. It reads as a one-off demo-style project.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 3560,
+    "output_tokens": 380,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Chrome/Edge extension plus Rust native host that renders a working local terminal inside the browser devtools console.",
+  "problem_solved": "Lets developers run shell sessions directly in the browser console without switching windows, though the need is niche and largely novelty-driven.",
+  "category": "developer tool",
+  "verdict": "inflated",
+  "rationale": "All five post-launch stars arrived in the first 48 hours, and there were no commits after launch. No outside person opened an issue or pull request, and the project has one contributor. The Show HN drew modest points and zero comments, so nothing shows ongoing use.",
+  "key_risks": [
+   "No development since launch; the repo appears dormant",
+   "No outside users, issues, or pull requests",
+   "Complex install (extension, native host, curl-pipe scripts) limits adoption",
+   "Novelty concept with unclear day-to-day utility"
+  ],
+  "durability_argument": "With no follow-up commits, no external engagement, and a stars spike entirely within 48 hours, there is no evidence of lasting interest. It reads as a one-off demo-style project.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "repo": "sao-coding/locus",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:29:52+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "sao-coding/locus",
+  "signals": {
+   "days_since_launch": 12,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 11,
+   "stars_total": 292,
+   "forks_total": 10,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 11.05,
+   "commits_before_launch": 44,
+   "commits_after_launch": 53,
+   "commits_after_first_48h": 53,
+   "active_days_after_launch": 10,
+   "active_days_after_first_48h": 10,
+   "commit_authors_after_launch": 2,
+   "outside_contributors_with_commits": 1,
+   "contributors_total": 2,
+   "top_contributor_share_percent": 91,
+   "outside_people": 1,
+   "outside_issues": 0,
+   "outside_pull_requests": 9,
+   "outside_pull_requests_merged": 8,
+   "maintainer_response_rate_percent": 89,
+   "median_maintainer_response_hours": 11,
+   "releases_total": 18,
+   "releases_after_launch": 9,
+   "momentum_score": 78,
+   "momentum_rank_percentile": 93,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Locus – A fast Windows database client built with Rust and GPUI",
+   "repo_description": "A fast, smooth database client for Windows. Built with Rust and GPUI.",
+   "readme_excerpt": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/assets/logo-dark.svg\">\n    <img src=\".github/assets/logo.svg\" alt=\"Locus\" width=\"360\">\n  </picture>\n</p>\n\n<p align=\"center\"><b>A database client for Windows that stays smooth.</b><br>GPU-rendered, written in Rust, one small exe.</p>\n\n<p align=\"center\">\n  <a href=\"../../releases\"><img alt=\"Release\" src=\"https://img.shields.io/github/v/release/sao-coding/locus?include_prereleases\"></a>\n  <a href=\"../../actions/workflows/ci.yml\"><img alt=\"CI\" src=\"https://img.shields.io/github/actions/workflow/status/sao-coding/locus/ci.yml?branch=main&label=CI\"></a>\n  <img alt=\"Windows 10 and 11\" src=\"https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4\">\n  <a href=\"LICENSE\"><img alt=\"License: AGPL-3.0\" src=\"https://img.shields.io/badge/license-AGPL--3.0-blue\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"../../releases/latest\"><b>Download</b></a> ·\n  <a href=\"#features\">Features</a> ·\n  <a href=\"#faq\">FAQ</a> ·\n  <a href=\"README.zh-CN.md\">简体中文</a> ·\n  <a href=\"README.zh-TW.md\">繁體中文</a> ·\n  <a href=\"README.ja.md\">日本語</a>\n</p>\n\n<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/assets/screenshots/hero-dark.gif\">\n    <img src=\".github/assets/screenshots/hero-light.gif\" alt=\"Streaming 300,000 rows, then switching between three Spaces with Ctrl+2, Ctrl+3 and Ctrl+1\" width=\"900\">\n  </picture>\n  <br>\n  <sub>300,000 rows stream in, then <code>Ctrl+1…3</code> switches Spaces. Each Space keeps its own connections, tabs and results.</sub>\n</p>\n\n- **No freezing.** Results stream into the grid while the query is still running. A slow query or\n  a huge table does not block typing, scrolling or switching tabs, and Cancel really stops the\n  query on the server.\n- **Production is locked by default.** A connection marked Production is read-only. Writes need\n  a timed unlock, every writing statement asks for its own confirmation, and each one lands in\n  an audit log.\n- **One window.** Spaces, vertical tabs, split panes, and a command palette for everything else.\n\n## Download\n\nGet the latest build from [Releases](../../releases/latest). All three need Windows 10 or 11, 64-bit.\n\n| File | |\n|---|---|\n| `locus-<version>-windows-x64-setup.exe` | Installer. Per user, no admin, with a Start menu entry and an uninstaller. |\n| `locus-<version>-windows-x64-portable.zip` | Portable. Unzip anywhere and run `locus.exe`; keep `sidecar.exe` in the same folder. |\n| `locus-<version>-windows-x64.exe` | Single file, nothing to install. Some antivirus tools flag it because it unpacks a helper on first use; pick another build if yours does. |\n\nThe builds are not code-signed, so SmartScreen may warn the first time.\n\n<details>\n<summary>Checking a download</summary>\n\n```powershell\n# compare with the .sha256 file on the release page\nGet-FileHash .\\locus-<version>-windows-x64.exe -Algorithm SHA256\n\n# build provenance, with the GitHub CLI\ngh attestation verify .\\locus-<version>-windows-x64.exe --repo sao-coding/locus\n\n# minisign signature (the key is also in minisign.pub)\nminisign -Vm .\\locus-<version>-windows-x64.exe -P RWRDNREpYa8EZ59rUGsAnTVNIMjNfUWhciyq6SgS2MpNZvMGj0yVAZ0s\n```\n\n</details>\n\n## Supported databases\n\n| Database | How Locus connects |\n|---|---|\n| MySQL / MariaDB | Built in (Rust) |\n| PostgreSQL | Built in (Rust) |\n| SQLite | Built in (Rust), opens a file path |\n| Redis | Built in (Rust), with a key browser and command window |\n| Oracle | Bundled",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "UI layout sweep and connection dialog redesign (#136)",
+    "feat(connections): real engine logos and a larger icon picker (#134)",
+    "docs(readme): add LinuxDo community acknowledgement (#135)",
+    "feat(tabs): setting to open new tabs at the top (#129)",
+    "test(ui): automatic layout sweep and ui-inspect guide (#126)",
+    "fix(grid): use ui::menu path after the menu component move (#133)",
+    "feat(grid): copy a column name from the header right-click menu (#128)",
+    "feat(menu): local menu component so menus match the design (#132)",
+    "feat(menu): larger right-click menus (32 px rows) (#131)",
+    "fix(grid): keep row colors visible under the pointer (#127)",
+    "ci: tag untagged version even when prerelease changesets remain (#125)",
+    "ci: fetch tags and compute next prerelease version for 0.x minor bumps (#123)",
+    "ci: support prerelease_label in version workflow (#122)",
+    "feat(prod): show how many rows an UPDATE / DELETE matches in the confirm dialog (#120)",
+    "feat(grid): pick whole rows from a row-number column (#119)"
+   ],
+   "recent_outside_issue_titles": [
+    "fix(grid): keep row colors visible under the pointer",
+    "feat(prod): show how many rows an UPDATE / DELETE matches in the confirm dialog",
+    "feat(grid): pick whole rows from a row-number column",
+    "fix(statusbar): show only the file name for file databases",
+    "feat(connections): compare the structure of two schemas",
+    "fix(query): drop the pinned session when the connection is edited",
+    "fix(results): read-only connections give read-only results",
+    "feat(connections): import connections from DBeaver",
+    "docs: list what Locus uses and follows in ACKNOWLEDGEMENTS.md"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Rust and GPUI desktop database client for Windows supporting MySQL, PostgreSQL, SQLite, Redis and Oracle, with streaming results and a locked-by-default production mode.\",\"problem_solved\":\"Gives Windows developers a fast, non-freezing database client with safety guards for production connections.\",\"category\":\"end-user application\",\"verdict\":\"genuine\",\"rationale\":\"Development continued on 10 days after launch with 53 commits and 9 releases after launch. An outside contributor has 9 pull requests, 8 merged, with 89% maintainer response and a median response of 11 hours. Stars keep arriving at about 11 per day after the first 48 hours.\",\"key_risks\":[\"One outside person accounts for all outside activity; the top contributor writes 91% of commits\",\"No outside issues, so broader user adoption is unproven\",\"Pre-1.0 builds are unsigned, which may hinder adoption\",\"Launch spike is unknown, so star totals may partly reflect it\"],\"durability_argument\":\"A responsive maintainer, frequent releases and a merged outside contributor suggest a real product with a clear user. Durability depends on attracting more than one outside contributor and keeping up the current pace.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5182,
+    "output_tokens": 433,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Rust and GPUI desktop database client for Windows supporting MySQL, PostgreSQL, SQLite, Redis and Oracle, with streaming results and a locked-by-default production mode.",
+  "problem_solved": "Gives Windows developers a fast, non-freezing database client with safety guards for production connections.",
+  "category": "end-user application",
+  "verdict": "genuine",
+  "rationale": "Development continued on 10 days after launch with 53 commits and 9 releases after launch. An outside contributor has 9 pull requests, 8 merged, with 89% maintainer response and a median response of 11 hours. Stars keep arriving at about 11 per day after the first 48 hours.",
+  "key_risks": [
+   "One outside person accounts for all outside activity; the top contributor writes 91% of commits",
+   "No outside issues, so broader user adoption is unproven",
+   "Pre-1.0 builds are unsigned, which may hinder adoption",
+   "Launch spike is unknown, so star totals may partly reflect it"
+  ],
+  "durability_argument": "A responsive maintainer, frequent releases and a merged outside contributor suggest a real product with a clear user. Durability depends on attracting more than one outside contributor and keeping up the current pace.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

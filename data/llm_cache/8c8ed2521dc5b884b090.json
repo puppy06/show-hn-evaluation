@@ -1,0 +1,103 @@
+{
+ "repo": "damms005/devdb-vscode",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:26+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "damms005/devdb-vscode",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 1201,
+   "stars_total": 1466,
+   "forks_total": 40,
+   "new_stars_since_launch": 8,
+   "new_stars_first_48h": 4,
+   "first_48h_share_of_new_stars_percent": 50,
+   "stars_per_day_after_first_48h": 0.26,
+   "commits_before_launch": 979,
+   "commits_after_launch": 6,
+   "commits_after_first_48h": 6,
+   "active_days_after_launch": 4,
+   "active_days_after_first_48h": 4,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 4,
+   "top_contributor_share_percent": 100,
+   "outside_people": 1,
+   "outside_issues": 0,
+   "outside_pull_requests": 1,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 0,
+   "median_maintainer_response_hours": null,
+   "releases_total": 65,
+   "releases_after_launch": 1,
+   "momentum_score": 40,
+   "momentum_rank_percentile": 67,
+   "inflation_flags": [
+    "old_project_repost"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: DevDb, a database client for VS Code that needs no connection setup",
+   "repo_description": "A zero-config VS Code database extension with affordances to aid development and debugging.",
+   "readme_excerpt": "# DevDb\n\n<p align=\"center\">\n    <a href=\"https://github.com/damms005/devdb-vscode/actions\"><img alt=\"Tests passing\" src=\"https://img.shields.io/github/actions/workflow/status/damms005/devdb-vscode/deploy.yml?style=for-the-badge&logo=github&label=TESTS\"></a>\n    <a href=\"https://marketplace.visualstudio.com/items?itemName=damms005.devdb\"><img alt=\"VS Code Marketplace Installs\" src=\"https://vsmarketplacebadges.dev/installs-short/damms005.devdb.svg?style=for-the-badge\"></a>\n    <a href=\"https://marketplace.visualstudio.com/items?itemName=damms005.devdb&ssr=false#review-details\"><img alt=\"VS Code Marketplace Rating\" src=\"https://vsmarketplacebadges.dev/rating-short/damms005.devdb.svg?style=for-the-badge\"></a>\n    <a href=\"https://github.com/sponsors/damms005\"><img alt=\"Sponsor\" src=\"https://img.shields.io/badge/Sponsor-%E2%9D%A4-%23db61a2.svg?&logo=github&logoColor=white&labelColor=181717&style=for-the-badge\"></a>\n</p>\n\n<p align=\"center\">\n    <a href=\"https://docs.devdbpro.com\"><strong>Documentation</strong></a>\n    ⋅\n    <a href=\"https://marketplace.visualstudio.com/items?itemName=damms005.devdb\">VS Code Marketplace</a>\n    ⋅\n    <a href=\"https://open-vsx.org/extension/damms005/devdb\">Open VSX Registry</a>\n</p>\n\nDevDb finds the database of your project and shows it in a panel in VS Code, Cursor and Windsurf. You do not write a connection.\n\n![DevDb panel](resources/screenshots/new/main-light-dark.png)\n\n<p align=\"center\"><sub>FEATURED IN</sub></p>\n\n<p align=\"center\">\n    <a title=\"Laravel News\" href=\"https://laravel-news.com/devdb\"><img alt=\"Laravel News\" height=\"32\" src=\"resources/featured/laravel-new.png\" /></a>\n&nbsp;&nbsp;&nbsp;\n    <a title=\"DDEV documentation\" href=\"https://ddev.readthedocs.io/en/latest/users/usage/database-management/#database-guis\"><img alt=\"DDEV documentation\" height=\"32\" src=\"resources/featured/ddev.png\" /></a>\n&nbsp;&nbsp;&nbsp;\n    <a title=\"Daily dev\" href=\"https://app.daily.dev/posts/JAhlsLY2E\"><img alt=\"Daily dev\" height=\"18\" src=\"resources/featured/daily-dev.png\" /></a>\n&nbsp;&nbsp;&nbsp;\n    <a title=\"TestDevTools\" href=\"https://testdev.tools/dev-db\"><img alt=\"TestDevTools\" height=\"32\" src=\"resources/featured/test-dev-tools.png\" /></a>\n</p>\n\n## Features\n\n- **Zero-config detection.** DevDb reads Laravel, Rails, Django, AdonisJS, DDEV, Supabase, Prisma, Drizzle, docker-compose, Wrangler and `DATABASE_URL` setups. [More](https://docs.devdbpro.com/zero-config.html)\n- **Browse and edit.** Filter rows, edit values, set `null`, delete rows. Undo, redo and save with `Cmd+Z`, `Cmd+Y` and `Cmd+S`. [More](https://docs.devdbpro.com/getting-started.html#use-the-panel)\n- **Editor features.** Go to a table (`Cmd+K Cmd+G`), open the table at the cursor, generate Laravel factories from real data, explain MySQL queries, export as JSON or SQL. [More](https://docs.devdbpro.com/features.html)\n- **MCP server.** Claude Code, Cursor, Windsurf and other MCP clients can read your schema and run queries. Localhost only, with a token, read-only by default. [More](https://docs.devdbpro.com/mcp.html)\n- **Remote connections** (Pro). Direct with TLS, SSH tunnels with host key checks, and MongoDB. [More](https://docs.devdbpro.com/remote-connections.html)\n\n## Supported datastores\n\n| Datastore | Free | Pro |\n|---|---|---|\n| SQLite, MySQL, MariaDB, PostgreSQL, SQL Server | Yes | Yes |\n| MongoDB that zero-config detection finds | Yes | Yes |\n| [Cloudflare D1](https://docs.devdbpro.com/datastores/d1.html) local | Yes | Yes |\n| Remote MySQL, Mari",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Apply tar advisory ignores to npm audit step; bump tar lock to 7.5.24",
+    "Ignore build-time tar advisories in CI bun audit",
+    "Override cross-spawn and ws to clear audit advisories",
+    "Block MySQL LOAD_FILE in MCP read-only queries",
+    "Update dev dependencies to clear npm audit advisories",
+    "Add DevWorkspace Pro Black Friday full page"
+   ],
+   "recent_outside_issue_titles": [
+    "Honour enableMcpServer while the extension is running"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A VS Code extension that auto-detects a project's database from framework config and lets developers browse, edit and query it, with an MCP server and a paid Pro tier.\",\"problem_solved\":\"Saves developers from writing database connection settings by hand when inspecting and debugging a project's database inside the editor.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"This is a mature project (about 1,200 days old at launch, 65 releases), so its star count was not earned by this launch. Solo maintenance continues (6 commits, one release after launch), but only one outside person has appeared, with an unmerged pull request and no maintainer response.\",\"key_risks\":[\"Old project reposted; launch earned only 8 new stars and 1 HN point\",\"One author makes all commits; no outside contributor commits landed\",\"The only outside pull request is unmerged and the response rate is 0%\",\"Recent commits are mostly dependency and audit maintenance, plus Pro promotion\"],\"durability_argument\":\"A long-lived, actively released extension with real marketplace presence and framework-doc mentions should keep going as a solo, partly commercial project. The Show HN itself added little, so any growth must come from the marketplace, not launch buzz.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4715,
+    "output_tokens": 434,
+    "stop_reason": "end_turn"
+   },
+   "problems": [
+    "these numbers are not in the dossier: 1,200. Quote exactly or use words"
+   ]
+  },
+  {
+   "response": "{\"what_it_is\":\"A VS Code extension that auto-detects a project's database from framework config and lets developers browse, edit and query it, with an MCP server and a paid Pro tier.\",\"problem_solved\":\"Saves developers from writing database connection settings by hand when inspecting and debugging a project's database inside the editor.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"This is a mature project (over three years old at launch, 65 releases), so its star count was not earned by this launch. Solo maintenance continues (6 commits, one release after launch), but only one outside person has appeared, with an unmerged pull request and no maintainer response.\",\"key_risks\":[\"Old project reposted; launch earned only 8 new stars and 1 HN point\",\"One author makes all commits; no outside contributor commits landed\",\"The only outside pull request is unmerged and the response rate is 0%\",\"Recent commits are mostly dependency and audit maintenance, plus Pro promotion\"],\"durability_argument\":\"A long-lived, actively released extension with real marketplace presence and framework-doc mentions should keep going as a solo, partly commercial project. The Show HN itself added little, so any growth must come from the marketplace, not launch buzz.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5192,
+    "output_tokens": 430,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "fixed_on_retry",
+ "result": {
+  "what_it_is": "A VS Code extension that auto-detects a project's database from framework config and lets developers browse, edit and query it, with an MCP server and a paid Pro tier.",
+  "problem_solved": "Saves developers from writing database connection settings by hand when inspecting and debugging a project's database inside the editor.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "This is a mature project (over three years old at launch, 65 releases), so its star count was not earned by this launch. Solo maintenance continues (6 commits, one release after launch), but only one outside person has appeared, with an unmerged pull request and no maintainer response.",
+  "key_risks": [
+   "Old project reposted; launch earned only 8 new stars and 1 HN point",
+   "One author makes all commits; no outside contributor commits landed",
+   "The only outside pull request is unmerged and the response rate is 0%",
+   "Recent commits are mostly dependency and audit maintenance, plus Pro promotion"
+  ],
+  "durability_argument": "A long-lived, actively released extension with real marketplace presence and framework-doc mentions should keep going as a solo, partly commercial project. The Show HN itself added little, so any growth must come from the marketplace, not launch buzz.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

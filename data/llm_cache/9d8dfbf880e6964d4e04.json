@@ -1,0 +1,101 @@
+{
+ "repo": "ParamThakkar123/simulusion",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:05+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "ParamThakkar123/simulusion",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 2,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 375,
+   "stars_total": 48,
+   "forks_total": 11,
+   "new_stars_since_launch": 1,
+   "new_stars_first_48h": 0,
+   "first_48h_share_of_new_stars_percent": 0,
+   "stars_per_day_after_first_48h": 0.07,
+   "commits_before_launch": 744,
+   "commits_after_launch": 15,
+   "commits_after_first_48h": 15,
+   "active_days_after_launch": 8,
+   "active_days_after_first_48h": 8,
+   "commit_authors_after_launch": 2,
+   "outside_contributors_with_commits": 1,
+   "contributors_total": 6,
+   "top_contributor_share_percent": 99,
+   "outside_people": 1,
+   "outside_issues": 0,
+   "outside_pull_requests": 1,
+   "outside_pull_requests_merged": 1,
+   "maintainer_response_rate_percent": 100,
+   "median_maintainer_response_hours": 1,
+   "releases_total": 11,
+   "releases_after_launch": 0,
+   "momentum_score": 63,
+   "momentum_rank_percentile": 84,
+   "inflation_flags": [
+    "old_project_repost"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Simulusion – DreamerV3, IRIS, Genie and other world models in PyTorch",
+   "repo_description": "A modular PyTorch library designed for learning, training, and deploying world models across various environments.",
+   "readme_excerpt": "<h1 align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/ParamThakkar123/simulusion/main/docs/source/_static/simulusion-logo-dark.svg\">\n    <img alt=\"Simulusion\" src=\"https://raw.githubusercontent.com/ParamThakkar123/simulusion/main/docs/source/_static/simulusion-logo-light.svg\" height=\"56\">\n  </picture>\n</h1>\n\n<div align=\"center\">\n  <p>\n    <a href=\"https://pypi.org/project/simulusion/\"><img alt=\"PyPI version\" src=\"https://badge.fury.io/py/simulusion.svg\"></a>\n    <a href=\"https://pypi.org/project/simulusion/\"><img alt=\"PyPI downloads\" src=\"https://img.shields.io/pypi/dm/simulusion.svg\"></a>\n    <a href=\"https://opensource.org/licenses/MIT\"><img alt=\"License: MIT\" src=\"https://img.shields.io/badge/License-MIT-yellow.svg\"></a>\n    <a href=\"https://paramthakkar123.github.io/simulusion/\"><img alt=\"Documentation\" src=\"https://img.shields.io/badge/docs-link-blue.svg\"></a>\n    <a href=\"https://github.com/paramthakkar123/simulusion/actions/workflows/test.yml\"><img alt=\"CI\" src=\"https://github.com/paramthakkar123/simulusion/actions/workflows/test.yml/badge.svg\"></a>\n  </p>\n  <p><strong>Modular PyTorch library for world models — many algorithms, one consistent API.</strong></p>\n</div>\n\n> **Formerly TorchWM.** The project was renamed to Simulusion for 1.0 and is\n> published on PyPI as `simulusion`: `pip install simulusion`, then `import simulusion`.\n\n**Simulusion brings the major world-model families together under a single PyTorch API.** Train Dreamer, PlaNet, JEPA, IRIS, DIAMOND, DiT, and Genie agents through `create_config` / `create_model` / `make_env`, or drop down to their encoders, decoders, and latent-dynamics backbones to compose your own architecture. Environment adapters (Gym/Gymnasium, DeepMind Control, MuJoCo, Brax, Atari, Unity ML-Agents) and ONNX / TorchScript / TensorRT export come built in.\n\n## See it in action\n\nEvery model ships with a demo that trains from scratch on a laptop GPU (RTX\n3050, 4 GB) and records what it learned. Most are one-to-two-hour runs, not\npaper-scale results: the point is to show what each model does. DreamerV3's\njoint-state run follows the paper's protocol for its task.\n\n<table>\n<tr>\n<td width=\"50%\" valign=\"top\"><a href=\"https://paramthakkar123.github.io/simulusion/gallery.html#gallery-dreamer\"><img src=\"https://raw.githubusercontent.com/ParamThakkar123/simulusion/main/docs/source/_static/gallery/dreamer_dream.gif\" alt=\"Dreamer\" width=\"100%\"></a><br><b>Dreamer</b>: the real environment (left) beside the world model imagining it open loop (right).</td>\n<td width=\"50%\" valign=\"top\"><a href=\"https://paramthakkar123.github.io/simulusion/gallery.html#gallery-diamond\"><img src=\"https://raw.githubusercontent.com/ParamThakkar123/simulusion/main/docs/source/_static/gallery/diamond_dream.gif\" alt=\"DIAMOND\" width=\"100%\"></a><br><b>DIAMOND</b>: Breakout in the emulator beside a diffusion model generating every frame itself.</td>\n</tr>\n<tr>\n<td width=\"50%\" valign=\"top\"><a href=\"https://paramthakkar123.github.io/simulusion/gallery.html#gallery-dreamer-v3\"><img src=\"https://raw.githubusercontent.com/ParamThakkar123/simulusion/main/docs/source/_static/gallery/dreamer_v3_dream.gif\" alt=\"DreamerV3 from pixels\" width=\"100%\"></a><br><b>DreamerV3</b> from pixels: its world model tracks the cart and pole through 45 imagined steps.</td>\n<td width=\"50%\" valign=\"top\"><a href=\"https://paramthakkar123.github.io/simulusion/gallery.html#gallery-dreamer-v3\"><img src=\"ht",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Merge pull request #235 from ParamThakkar123/feature/platform-dashboard",
+    "Report training runs to Simulusion Platform's dashboard",
+    "Merge pull request #234 from ParamThakkar123/feature/dashboard",
+    "Add a local dashboard with imagined-vs-real rollouts",
+    "Merge pull request #233 from ParamThakkar123/feature/reproduction-table",
+    "Check for a terminal with sys.stdout, which mypy can type",
+    "Write the reproduction report as UTF-8 when redirected",
+    "Commit the recorded reproduction results",
+    "Add a reproduction table with computed statuses",
+    "Merge pull request #232 from chenyangsu/fix/gmm-loss-singleton-batch",
+    "fix: preserve singleton batch dims in gmm_loss",
+    "Merge pull request #229 from Vamsi-2581/feat/dit-muon-optimizer-138",
+    "Merge remote-tracking branch 'origin/main' into pr-229",
+    "Merge pull request #230 from ParamThakkar123/feature/goal-envs",
+    "Keep Reacher goal's random poses inside the wrist's joint limit"
+   ],
+   "recent_outside_issue_titles": [
+    "fix: preserve singleton batch dims in gmm_loss"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A modular PyTorch library implementing several world-model algorithms (Dreamer, IRIS, DIAMOND, Genie, JEPA) behind one API, with environment adapters and model export.\",\"problem_solved\":\"Gives researchers and learners a single consistent codebase for training and comparing world-model architectures instead of juggling separate repositories.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Development continued steadily after launch, with commits on 8 separate days after the first 48 hours, quick maintainer responses, and one outside pull request merged. But one author wrote almost all commits, stars barely grew after launch, there are no outside issues and no releases since launch, and it was an old project reposted.\",\"key_risks\":[\"Single maintainer wrote nearly all commits, so bus-factor risk is high\",\"Only one outside contributor and no outside issues, so real user base is unproven\",\"Almost no star growth and no Hacker News discussion after the post\",\"Broad scope (many algorithms) may outpace one maintainer's capacity\"],\"durability_argument\":\"Consistent solo development, an existing PyPI package, docs, CI and an outside PR merged within hours suggest the project will persist. Widespread adoption is not yet evidenced, and it depends on one person's continued effort.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4976,
+    "output_tokens": 464,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A modular PyTorch library implementing several world-model algorithms (Dreamer, IRIS, DIAMOND, Genie, JEPA) behind one API, with environment adapters and model export.",
+  "problem_solved": "Gives researchers and learners a single consistent codebase for training and comparing world-model architectures instead of juggling separate repositories.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "Development continued steadily after launch, with commits on 8 separate days after the first 48 hours, quick maintainer responses, and one outside pull request merged. But one author wrote almost all commits, stars barely grew after launch, there are no outside issues and no releases since launch, and it was an old project reposted.",
+  "key_risks": [
+   "Single maintainer wrote nearly all commits, so bus-factor risk is high",
+   "Only one outside contributor and no outside issues, so real user base is unproven",
+   "Almost no star growth and no Hacker News discussion after the post",
+   "Broad scope (many algorithms) may outpace one maintainer's capacity"
+  ],
+  "durability_argument": "Consistent solo development, an existing PyPI package, docs, CI and an outside PR merged within hours suggest the project will persist. Widespread adoption is not yet evidenced, and it depends on one person's continued effort.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

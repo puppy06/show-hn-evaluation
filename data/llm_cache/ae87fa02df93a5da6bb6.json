@@ -1,0 +1,97 @@
+{
+ "repo": "Lab700xOrg/aisbom",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:31+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "Lab700xOrg/aisbom",
+  "signals": {
+   "days_since_launch": 13,
+   "hn_points": 2,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 355,
+   "stars_total": 86,
+   "forks_total": 7,
+   "new_stars_since_launch": 2,
+   "new_stars_first_48h": 0,
+   "first_48h_share_of_new_stars_percent": 0,
+   "stars_per_day_after_first_48h": 0.18,
+   "commits_before_launch": 248,
+   "commits_after_launch": 20,
+   "commits_after_first_48h": 20,
+   "active_days_after_launch": 4,
+   "active_days_after_first_48h": 4,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 55,
+   "releases_after_launch": 1,
+   "momentum_score": 31,
+   "momentum_rank_percentile": 51,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: AIsbom – ML model scanner, now with a public list of what it misses",
+   "repo_description": "Static security scanner for ML model files — detects pickle bombs, Keras Lambda RCE and GGUF template injection, and generates CycloneDX / SPDX AI-BOMs (AIBOM) as EU AI Act, CRA and FDA §524B evidence.",
+   "readme_excerpt": "# AIsbom: The Supply Chain for Artificial Intelligence\n\n[![PyPI version](https://img.shields.io/pypi/v/aisbom-cli.svg)](https://pypi.org/project/aisbom-cli/)\n[![Downloads](https://img.shields.io/pypi/dm/aisbom-cli.svg)](https://pypistats.org/packages/aisbom-cli)\n[![GitHub Marketplace](https://img.shields.io/badge/GitHub-Marketplace-2088FF?logo=github)](https://github.com/marketplace/actions/aisbom-security-scanner)\n![License](https://img.shields.io/badge/license-Apache%202.0-blue)\n![Python](https://img.shields.io/badge/python-3.11%2B-blue)\n![Compliance](https://img.shields.io/badge/standard-CycloneDX-green)\n\n**Detect malware and license risks hidden inside ML model files — statically, before you load them.**\n\nAIsbom disassembles Pickle bytecode, inspects Keras configs for code-executing `Lambda` layers, reads GGUF chat templates for Jinja sandbox escapes, walks ONNX graphs for custom operators and escaping external-data paths, and parses SafeTensors / GGUF binary headers — surfacing RCE-capable payloads and restrictive licenses that generic SBOM tools miss. Pure static analysis: **no model is ever loaded, and no payload is ever executed, rendered, or unmarshalled.**\n\n> 💡 Also available as a [**GitHub Action**](#use-as-a-github-action) that posts an idempotent PR comment on every commit. See it on the [Marketplace →](https://github.com/marketplace/actions/aisbom-security-scanner)\n\n![AIsbom CLI demo](assets/aisbom_cli_demo_v1.0.gif)\n\n---\n\n## Try it in one command\n\nZero-install — [pipx](https://pipx.pypa.io/) fetches the latest release, runs it, then cleans up:\n\n```bash\npipx run --spec aisbom-cli aisbom scan hf://google-bert/bert-base-uncased\n```\n\nThat scans BERT directly **over HTTP**, without downloading 400 MB of weights to disk. You'll see a security + legal risk table in your terminal and a `sbom.json` file in your current directory. \n\n**Want to see the same scan visualized?** [Open the live demo →](https://aisbom.io/?ref=cli-readme)\n\nFor persistent install:\n\n```bash\npipx install aisbom-cli           # or: pip install aisbom-cli\naisbom scan hf://google-bert/bert-base-uncased\n```\n\n> The PyPI package name is `aisbom-cli`, but the command you run is `aisbom`. That's why `pipx run` needs `--spec aisbom-cli`.\n\n---\n\n## What it finds\n\nA typical scan against a project with mixed artifacts:\n\n```text\n                                    🧠 AI Model Artifacts Found\n┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓\n┃ Filename                     ┃ Framework   ┃ Security Risk                                  ┃ Legal Risk                   ┃\n┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩\n│ bert_finetune.pt             │ PyTorch     │ CRITICAL (RCE Detected: posix.system)          │ UNKNOWN                      │\n│ classifier.h5                │ Keras       │ CRITICAL (Keras Lambda Code Execution — Lambda │ UNKNOWN                      │\n│                              │             │ layer(s): exfil_lambda; 1 embedded code        │                              │\n│                              │             │ object(s))                                     │                              │\n│ backdoored-chat.gguf         │ GGUF        │ CRITICAL (Chat Template Code Execution:        │ PASS                         │\n│                              │             │ __class__, __mro__, __subclasses__)     ",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "fix: an object NEWOBJ builds from an allowlisted class is not an import name (#174)",
+    "fix: check names a pickle fetches or builds at load time (#173)",
+    "fix: read pickle imports the way loaders do (#172)",
+    "fix(scanner): accept two ordinary chat-template shapes (#171)",
+    "docs(changelog): note the packaging 26.4 parsing change (#170)",
+    "fix(scanner): rate raw binaries that cannot run on load MEDIUM, not CRITICAL (#168)",
+    "fix(scanner): report nameless requirements and bound requirements.txt parsing (#169)",
+    "chore(deps): allow typer 0.28, stay below 0.29 (#167)",
+    "fix(scanner): read chat-template names written as strings (#164)",
+    "fix(scanner): report requirements.txt lines that cannot be read (#165)",
+    "test: keep suite subprocesses out of the real ~/.aisbom (#166)",
+    "fix(scanner): check chat-template code, not the text around it (#163)",
+    "fix(scanner): report a non-text safetensors license instead of crashing (#162)",
+    "fix(cli): show scanned text literally in terminal output (#161)",
+    "docs(changelog): add the 1.8.1 release section (#160)"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Python CLI and GitHub Action that statically scans ML model files for pickle, Keras and GGUF code-execution risks and emits CycloneDX/SPDX AI bills of materials.\",\"problem_solved\":\"Helps ML and security teams detect malicious payloads and license risks in model files before loading them, and produce compliance evidence.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Single-author development continued after launch (20 commits on 4 active days, a new release), and the project is mature with 55 releases. But there are no outside issues, pull requests or contributors, almost no new stars, and the Show HN drew 2 points and no comments.\",\"key_risks\":[\"No outside users have filed issues or pull requests, so real adoption is unverified\",\"Solo maintainer with all commits from one author (bus factor of one)\",\"Launch drew almost no attention, so awareness is minimal\",\"Niche compliance-driven positioning may limit organic growth\"],\"durability_argument\":\"A year-old project with a steady release cadence and active fixes by its maintainer will likely persist, and PyPI/Marketplace distribution offers a channel independent of HN. Durability rests on one person, and community pull is unproven.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4705,
+    "output_tokens": 435,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Python CLI and GitHub Action that statically scans ML model files for pickle, Keras and GGUF code-execution risks and emits CycloneDX/SPDX AI bills of materials.",
+  "problem_solved": "Helps ML and security teams detect malicious payloads and license risks in model files before loading them, and produce compliance evidence.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Single-author development continued after launch (20 commits on 4 active days, a new release), and the project is mature with 55 releases. But there are no outside issues, pull requests or contributors, almost no new stars, and the Show HN drew 2 points and no comments.",
+  "key_risks": [
+   "No outside users have filed issues or pull requests, so real adoption is unverified",
+   "Solo maintainer with all commits from one author (bus factor of one)",
+   "Launch drew almost no attention, so awareness is minimal",
+   "Niche compliance-driven positioning may limit organic growth"
+  ],
+  "durability_argument": "A year-old project with a steady release cadence and active fixes by its maintainer will likely persist, and PyPI/Marketplace distribution offers a channel independent of HN. Durability rests on one person, and community pull is unproven.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

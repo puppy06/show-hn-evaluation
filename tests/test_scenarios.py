@@ -1,6 +1,7 @@
 """Synthetic repositories covering the cases the analysis has to tell apart."""
 from datetime import datetime, timedelta, timezone
 
+from showhn.dossier import build_dossier
 from showhn.signals import compute_repo_signals
 
 POST = datetime(2026, 11, 24, 12, tzinfo=timezone.utc)
@@ -91,3 +92,12 @@ def test_unavailable_repo():
     b["meta"] = {"_status": 404}
     s = compute_repo_signals(b, SNAP)
     assert s["data_completeness"] < 0.2 and "stars_total" not in s
+
+
+def test_dossier_issue_titles_exclude_bots_and_team():
+    mine = {**issue(1, 2, "alice", "CONTRIBUTOR"), "title": "my own PR"}
+    bot = {**issue(2, 2, "dependabot[bot]"), "title": "Bump deps"}
+    user = {**issue(3, 2, "stranger"), "title": "Crash on start"}
+    b = make(commits=[commit(-1, "alice")], issues=[mine, bot, user])
+    d = build_dossier({"repo": "owner/x", **compute_repo_signals(b, SNAP), "momentum_score": 1.0}, b, 50, SNAP)
+    assert d["untrusted_text"]["recent_outside_issue_titles"] == ["Crash on start"]

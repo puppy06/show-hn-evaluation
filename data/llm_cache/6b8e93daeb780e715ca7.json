@@ -1,0 +1,93 @@
+{
+ "repo": "blmarket/wwwet",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:34+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "blmarket/wwwet",
+  "signals": {
+   "days_since_launch": 12,
+   "hn_points": 9,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 1,
+   "stars_total": 4,
+   "forks_total": 0,
+   "new_stars_since_launch": 4,
+   "new_stars_first_48h": 4,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 20,
+   "commits_after_launch": 11,
+   "commits_after_first_48h": 4,
+   "active_days_after_launch": 4,
+   "active_days_after_first_48h": 2,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 16,
+   "momentum_rank_percentile": 24,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Wwwet – web based webauthn and SSH and et client",
+   "repo_description": null,
+   "readme_excerpt": "# wwwet\n\nA quite secure(?) web based [et](https://eternalterminal.dev) client, as it\nuses your hardware backed key for auth + zero-code, config only server setup.\n\n![wwwet demo: WebAuthn key registration, SSH bootstrap, attaching to a running tiri session, and Eternal Terminal resuming automatically after a network drop](docs/demo.gif)\n\n## Motivation - why `wwwet`?\n\nIn a world of long-running coding agents and remote dev boxes, you often want\nto check in on a `tmux` session (or [tiri](https://github.com/blmarket/tiri))\nfrom devices outside your main workstation — like a Chromebook, tablet, or\nphone where native Eternal Terminal isn't available.\n\nMost web-based SSH tools force you to run a custom backend that terminates SSH\non the server side (introducing a trusted middleman) and/or drop your session\nthe moment Wi-Fi blinks. `wwwet` avoids both.\n\n- **Zero custom server code** — Runs against stock `sshd`, `etserver`,\n  and `websockify` behind a static file server like Caddy.\n- **Hardware-backed auth directly to `sshd`** — Uses native OpenSSH\n  `[email]` (`ES256` / P-256). Private keys\n  never leave your security key or device secure enclave.\n- **True end-to-end encryption** — Both SSH (`curve25519-sha256` /\n  `[email]`) and Eternal Terminal (`xsalsa20poly1305`) terminate\n  inside the browser. `websockify` is just a dumb TCP-to-WebSocket pipe.\n- **Session roaming** — Backed by Eternal Terminal, so sessions survive network\n  switches, sleep/wake cycles, and flaky mobile connections.\n- **Lightweight static PWA** — Pure TypeScript + WebCrypto + `xterm.js` (no\n  heavy Go/C WASM runtime), installable as a standalone web app.\n\nSee [docs/market-comparison.md](docs/market-comparison.md) for a detailed\ncomparison against `sshterm`, Chrome Secure Shell (`nassh`), Teleport,\nCloudflare Access, Tailscale SSH, and self-hosted web terminals.\n\n## How It Works\n\n```mermaid\nflowchart LR\n  subgraph Browser[\"Browser (Static PWA)\"]\n    UI[\"xterm.js\"]\n    SSH[\"SSH-2 Client<br/>(WebCrypto + WebAuthn)\"]\n    ET[\"ET Client<br/>(XSalsa20-Poly1305)\"]\n    Key[\"FIDO2 / Passkey<br/>(P-256)\"]\n    Key -.->|Signs SSH userauth| SSH\n    UI <--> ET\n  end\n\n  subgraph Server[\"Your Server (Stock Services Only)\"]\n    Caddy[\"Caddy (HTTPS + Static Assets)\"]\n    WS[\"websockify (WS ↔ TCP)\"]\n    SSHD[\"sshd :22\"]\n    ETD[\"etserver :2022\"]\n    Caddy -->|/ws| WS\n    WS -->|localhost-ssh| SSHD\n    WS -->|localhost-et| ETD\n  end\n\n  SSH ==>|\"1. Auth & bootstrap etterminal\"| Caddy\n  ET ==>|\"2. Roaming encrypted terminal\"| Caddy\n```\n\n1. **Register once**: Generate a P-256 WebAuthn credential in the browser and\n   paste the resulting `[email]` line into\n   `~/.ssh/authorized_keys` on your server.\n2. **SSH bootstrap**: On connect, `wwwet` opens an E2E-encrypted SSH-2\n   connection through `websockify` to `sshd`, verifies your pinned host key\n   fingerprint, authenticates with your hardware key, and launches `etterminal`\n   to obtain a one-time session ID and passkey.\n3. **Roaming terminal**: `wwwet` disconnects SSH and attaches directly to\n   `etserver` over a second WebSocket. If your network drops, Eternal Terminal\n   automatically reconnects and catches up seamlessly.\n\n## Security Model\n\n`wwwet` requires a WebAuthn authenticator supporting P-256 (`ES256`, OpenSSH's\n`[email]`). Private keys never leave your\nauthenticator, and `sshd` cryptographically verifies the hardware signature on\nevery new session bootstrap.\n\n**Best practices you should still follow:**\n- **Pin your SSH host key fingerprin",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Add Post-Q key exchanges",
+    "Merge pull request #4 from blmarket/wasm-csp-warning",
+    "Show warning when CSP blocks WebAssembly or blob: images",
+    "Add image support",
+    "Update README",
+    "Handle iPad viewport",
+    "Fixup: previous commit was not sufficient for translucent top bar",
+    "Do not use translucent status bar",
+    "User name should not be capitalized",
+    "Add copy button to copy public key",
+    "Reset term after disconnect"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A static browser-based Eternal Terminal client that authenticates to stock sshd with a WebAuthn hardware key and talks end-to-end encrypted through a websockify pipe.\",\"problem_solved\":\"Lets people reach remote tmux or dev sessions from Chromebooks, tablets and phones that lack a native Eternal Terminal client, without a trusted middleman server.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Steady solo development continued after launch (11 commits, a handful after the first 48 hours), but all 4 stars came in the first 48 hours and there are zero outside issues, pull requests or contributors. The repo was one day old at launch, with no releases.\",\"key_risks\":[\"No outside users or contributors yet\",\"All stars arrived in the launch spike, with none since\",\"Single author, no releases\",\"Niche audience: needs an et server plus websockify setup\"],\"durability_argument\":\"The author keeps shipping real fixes, such as iPad handling and image support, which suggests personal use, but there is no evidence yet of a user base beyond the author. Durability depends on the maintainer's own continued need.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4406,
+    "output_tokens": 409,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A static browser-based Eternal Terminal client that authenticates to stock sshd with a WebAuthn hardware key and talks end-to-end encrypted through a websockify pipe.",
+  "problem_solved": "Lets people reach remote tmux or dev sessions from Chromebooks, tablets and phones that lack a native Eternal Terminal client, without a trusted middleman server.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Steady solo development continued after launch (11 commits, a handful after the first 48 hours), but all 4 stars came in the first 48 hours and there are zero outside issues, pull requests or contributors. The repo was one day old at launch, with no releases.",
+  "key_risks": [
+   "No outside users or contributors yet",
+   "All stars arrived in the launch spike, with none since",
+   "Single author, no releases",
+   "Niche audience: needs an et server plus websockify setup"
+  ],
+  "durability_argument": "The author keeps shipping real fixes, such as iPad handling and image support, which suggests personal use, but there is no evidence yet of a user base beyond the author. Durability depends on the maintainer's own continued need.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

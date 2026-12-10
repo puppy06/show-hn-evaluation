@@ -1,0 +1,88 @@
+{
+ "repo": "oktana-coop/allume-web-export",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:28:10+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "oktana-coop/allume-web-export",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 1,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 26,
+   "stars_total": 6,
+   "forks_total": 0,
+   "new_stars_since_launch": 0,
+   "new_stars_first_48h": 0,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 133,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 1,
+   "releases_after_launch": 0,
+   "momentum_score": 3,
+   "momentum_rank_percentile": 7,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Export Allume (formerly Muse) boards for the web",
+   "repo_description": "Web exporting tool for Allume",
+   "readme_excerpt": "# Allume Web Export\n\n`allume-web-export` turns an [Allume](https://allume.com/) board export into a static website: a\npage for every board, which visitors can pan, zoom and move between as they would in Allume.\n\nAllume (formerly Muse) is a spatial canvas for thinking and organizing ideas. This tool lets you\npublish those boards on the open web, either as a standalone website or embedded in an existing\nsite.\n\n**See it in action:** [Fragments & Flows](https://fragmentsandflows.com/garden/boards/home-l0tzup/),\na digital garden that uses the exporter.\n\nFor the motivation behind the project, read [Opening the Pensieve: Web Exporting for\nAllume](https://oktana.dev/blog/opening-the-pensieve-web-exporting-for-allume/).\n\n## Demos\n\n- Deployed as a standalone website in [Programming](https://allume-export-website.netlify.app).\n- Embedded within the [Fragments & Flows](https://fragmentsandflows.com/garden/boards/home-l0tzup/)\n  digital garden.\n\n## Install\n\nThe tool runs on macOS 14 or later.\n\n### With Homebrew\n\n```sh\nbrew install oktana-coop/tap/allume-web-export\n```\n\n### From a Release\n\nEach [release](https://github.com/oktana-coop/allume-web-export/releases) has the tool as a zip: the\ncommand and its resource bundle, which the command needs beside it.\n\n### From Source\n\nWith Xcode 26 or later, build the tool from this repository:\n\n```sh\nswift build -c release\n```\n\nThe command is then `.build/release/allume-web-export`.\n\n## Usage\n\n### Run\n\n1. In Allume, export the board to publish with **Export Board As › Allume Bundle…**. The boards\n   inside it are exported with it, into a zip archive named after the board, such as\n   `Programming.muse`.\n2. Run the tool on the bundle, with one of its two commands, which publish the boards in two ways:\n   `site` as a website of their own, and `embed` for an existing site to show in its own pages.\n   Either way, PDFs are never published: their cards show only their title. A folder decompressed\n   from the bundle, with `contents.json`, `metadata.json` and `files/` in it, works too.\n\n#### Site\n\n```sh\nallume-web-export site path/to/bundle.muse --out site\n```\n\nThe site's folder then holds:\n\n- `index.html`, the exported board's page;\n- a page for every board inside it, named after its label with a short code, such as\n  `functional-q5tbqj.html`;\n- `files/`, with the images, handwriting, avatars and favicons the pages show. Images in a format\n  browsers can't show, such as HEIC, are published as JPEG instead, or as PNG when they have\n  transparent pixels. In `previews/`, it has the previews board cards show: each board as a first\n  visit opens it, from its top left at 100% in a window 1440 px wide, its own board cards showing\n  their previews, scaled down to the card. They're images in the light and dark palettes, such as\n  `<board-id>-light.jpg`, and for a colored card on its color, such as\n  `<board-id>-purple-light.jpg`. WebKit draws them, and when it can't, the board's cards show an\n  empty panel, with a warning;\n- `allume.css` and `allume.js`, the viewer.\n\n#### Embed\n\n```sh\nallume-web-export embed path/to/bundle.muse --out allume\n```\n\nIts folder holds:\n\n- `boards.json`, which lists the boards, each with its label, a suggested slug, the boards it's on\n  and its view's path, and gives the preview images' paths;\n- `boards/`, each board's view, an element for a page to include, whose links and images are\n  `allume:` references for the site to replace with its own URLs, as\n  [References](docs/References.md) explains;\n- `p",
+   "top_hn_comments": [
+    {
+     "by_submitter": true,
+     "text": "Hi HN! I'm Aris, co-founder of Oktana, a small software co-op. We've built an open-source tool that exports Allume (formerly Muse) boards to the web, either as standalone websites or as content embedded in existing ones. Here's the result in my digital garden: https://fragmentsandflows.com/garden/boards/home-l0tzup/ To try it with your own boards: brew install oktana-coop/tap/allume-web-export allume-web-export site path/to/export --out site We wrote about the motivation behind this work, along "
+    }
+   ],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A macOS command-line tool that converts Allume (formerly Muse) board exports into static websites or embeddable content for existing sites.\",\"problem_solved\":\"Lets Allume users publish their spatial canvas boards on the open web, which the app itself doesn't support.\",\"category\":\"developer tool\",\"verdict\":\"inflated\",\"rationale\":\"There were no commits after launch, no new stars, and zero outside issues or pull requests in 16 days. The Show HN drew a single point and one comment (the author's own). The repo is a single-author project with no observable adoption beyond the author's own digital garden.\",\"key_risks\":[\"No development activity at all since the Show HN\",\"No outside users, issues or pull requests\",\"Niche audience limited to Allume/Muse users on macOS 14+\",\"Single contributor; dependent on a third-party app's export format\"],\"durability_argument\":\"The tool serves a real but very small niche and is tied to a proprietary app's export format. With development stopped and no community signals, there's little evidence of lasting traction, though it may simply be feature-complete for the author's needs.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4165,
+    "output_tokens": 385,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A macOS command-line tool that converts Allume (formerly Muse) board exports into static websites or embeddable content for existing sites.",
+  "problem_solved": "Lets Allume users publish their spatial canvas boards on the open web, which the app itself doesn't support.",
+  "category": "developer tool",
+  "verdict": "inflated",
+  "rationale": "There were no commits after launch, no new stars, and zero outside issues or pull requests in 16 days. The Show HN drew a single point and one comment (the author's own). The repo is a single-author project with no observable adoption beyond the author's own digital garden.",
+  "key_risks": [
+   "No development activity at all since the Show HN",
+   "No outside users, issues or pull requests",
+   "Niche audience limited to Allume/Muse users on macOS 14+",
+   "Single contributor; dependent on a third-party app's export format"
+  ],
+  "durability_argument": "The tool serves a real but very small niche and is tied to a proprietary app's export format. With development stopped and no community signals, there's little evidence of lasting traction, though it may simply be feature-complete for the author's needs.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

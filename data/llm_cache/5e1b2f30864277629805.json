@@ -1,0 +1,81 @@
+{
+ "repo": "HimitsuShell/HimitsuShell",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:44+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "HimitsuShell/HimitsuShell",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 3,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 268,
+   "stars_total": 95,
+   "forks_total": 10,
+   "new_stars_since_launch": 16,
+   "new_stars_first_48h": 1,
+   "first_48h_share_of_new_stars_percent": 6,
+   "stars_per_day_after_first_48h": 0.99,
+   "commits_before_launch": 35,
+   "commits_after_launch": 2,
+   "commits_after_first_48h": 2,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 2,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 2,
+   "releases_after_launch": 0,
+   "momentum_score": 30,
+   "momentum_rank_percentile": 47,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: HimitsuShell – shell scripts to obfuscated binaries, interpreter inside",
+   "repo_description": "Shell script protector (obfuscation, embedded interpreter, DRM) - invisible to kernel tracing",
+   "readme_excerpt": "<p align=\"center\">\n  <a href=\"https://himitsushell.com/\" target=\"blank\"><img src=\"https://avatars.githubusercontent.com/u/264618628?s=200&v=4\" width=\"100\" alt=\"HimitsuShell Logo\" /></a>\n</p>\n<p align=\"center\">\n  <a href=\"https://github.com/HimitsuShell/Himitsu/releases\"><img src=\"https://img.shields.io/github/v/release/HimitsuShell/Himitsu?color=2da44e\" alt=\"Latest Release\" /></a>\n  <a href=\"https://github.com/HimitsuShell/Himitsu/blob/main/LICENSE\"><img src=\"https://img.shields.io/badge/license-PolyForm%20NC-blue\" alt=\"PolyForm Noncommercial 1.0.0 License\" /></a>\n  <a href=\"https://github.com/HimitsuShell/Himitsu/releases\"><img src=\"https://img.shields.io/github/downloads/HimitsuShell/Himitsu/total.svg\" alt=\"GitHub Total Downloads\" /></a>\n</p>\n\n**README:** [English](README.md) | [中文](README.zh-CN.md) | [日本語](README.ja.md) | [한국어](README.ko.md)\n\n# HimitsuShell\nConverts shell scripts into single static binaries with an embedded interpreter, llvm-based obfuscation, and anti-debug protections (shc alternative).\n\n[HackTricks: Static embedded-shell execution](https://book.hacktricks.wiki/en/generic-methodologies-and-resources/basic-forensic-methodology/anti-forensic-techniques.html#static-embedded-shell-execution)\n\n<img src=\"assets/features_obfuscation.png\" width=\"180\"><br>\n<sub><b>Advanced Obfuscation Techniques (Block Flow Graph - Ghidra)</b></sub>  \n<sub>Features instruction substitution, control flow flattening, basic block splitting, function annotations, and bogus control flow.</sub>\n\n<img src=\"assets/features_os.png\" width=\"180\"><br>\n<sub><b>OS-Level Logging & Hooking Protection</b></sub>  \n<sub>Executes shell scripts using its own embedded shell interpreter instead of the system shell (e.g., `/bin/bash`). Shell scripts are not exposed even by OS-level logging and hooking (`auditd`, `bpftrace`).</sub>\n\n<img src=\"assets/features_encryption.png\" width=\"180\"><br>\n<sub><b>String & Constant Encryption</b></sub>  \n<sub>All strings and constants in the binary are encrypted, making static analysis more difficult (e.g., `IDA`, `Ghidra`).</sub>\n\n<img src=\"assets/features_debugger.png\" width=\"180\"><br>\n<sub><b>Debugger Detection</b></sub>  \n<sub>Continuously detects debuggers during execution, making dynamic analysis more difficult (e.g., `gdb`, `ptrace`, `strace`).</sub>\n\n<img src=\"assets/features_license.png\" width=\"180\"><br>\n<sub><b>Expiration Date Verification</b></sub>  \n<sub>Automatically blocks shell script execution after the expiration date.</sub>\n\n## Usage\n```shell\n# 1. download docker image (x86_64_linux_musl)\ncurl -LO https://github.com/HimitsuShell/Himitsu/releases/download/v2.1.0/himitsu_core_x86_64_linux_musl.tar.gz\ndocker load -i himitsu_core_x86_64_linux_musl.tar.gz\n\n# 2. start container\ndocker run --name himitsu_core -d -it himitsu_core\n\n# 3. upload your shell script (must be named launcher.sh)\ndocker cp launcher.sh himitsu_core:/var/work/\n\n# 4. build and download binary (10–20 seconds)\ndocker exec himitsu_core /var/work/compile.sh\ndocker cp himitsu_core:/var/work/safeLauncher .\n```\n\n#### Obfuscation Options (LLVM-based)\n```shell\n- fla         # control flow flattening\n- bcf         # bogus control flow (slow build, larger binary)\n  - bcf_prob  # probability (1–100, default: 30)\n  - bcf_loop  # number of iterations (default: 1)\n- sub         # instruction substitution (add/and/sub/or/xor)\n  - sub_loop  # number of iterations (default: 1)\n- sobf        # string encryption\n- split       # basic block splitting\n  - split_num # num",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Update README.md",
+    "Create features_obfuscation_2.png"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "",
+   "usage": {
+    "input_tokens": 4506,
+    "output_tokens": 0,
+    "stop_reason": "refusal"
+   },
+   "problems": [
+    "invalid output: substring not found"
+   ]
+  },
+  {
+   "response": "",
+   "usage": {
+    "input_tokens": 4535,
+    "output_tokens": 0,
+    "stop_reason": "refusal"
+   },
+   "problems": [
+    "invalid output: substring not found"
+   ]
+  }
+ ],
+ "number_check": "clean",
+ "result": null
+}

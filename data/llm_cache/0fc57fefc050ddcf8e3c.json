@@ -1,0 +1,103 @@
+{
+ "repo": "robertothais/softfpu",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:42+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "robertothais/softfpu",
+  "signals": {
+   "days_since_launch": 12,
+   "hn_points": 3,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 0,
+   "stars_total": 3,
+   "forks_total": 1,
+   "new_stars_since_launch": 4,
+   "new_stars_first_48h": 4,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 1,
+   "commits_after_launch": 16,
+   "commits_after_first_48h": 2,
+   "active_days_after_launch": 4,
+   "active_days_after_first_48h": 2,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 1,
+   "outside_issues": 2,
+   "outside_pull_requests": 3,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 60,
+   "median_maintainer_response_hours": 1,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 29,
+   "momentum_rank_percentile": 46,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Softfpu – a software x87 FPU in Rust, verified against Intel hardware",
+   "repo_description": "32-, 64- and 80-bit floating-point arithmetic in safe Rust, including Intel x87 transcendental functions",
+   "readme_excerpt": "# softfpu\n\nsoftfpu implements 32-, 64- and 80-bit floating-point arithmetic in safe Rust.\nAddition, subtraction, multiplication, division and square root are correctly\nrounded and report exception flags. The library uses only `core` and requires no\nallocation or global state.\n\n**Intel x87 transcendentals.** softfpu computes the results of all eight x87\ntranscendental instructions. Its result bits and status flags matched Intel\nhardware on every operand tested, even when Intel's `fsin` differed from the\ncorrectly rounded sine in the last bit. In the\n[x87 survey](https://x87survey.org/results), every reported Intel processor,\nfrom the original Pentium onward, matches softfpu.\n[Hardware evidence](doc/transcendentals.md#delivery-and-evidence)\n\n**Arithmetic throughput.** In benchmarks of 64- and 80-bit addition,\nmultiplication, division and square root, softfpu matched or beat Berkeley\nSoftFloat 3e in every native comparison and was faster in every wasm32\ncomparison under V8. For 80-bit multiplication, softfpu delivered 1.57–2.98×\nBerkeley's throughput natively and 1.11–2.37× in wasm32.\n[Benchmarks](doc/performance.md)\n\n## Basic arithmetic\n\nAdd the crate with `cargo add softfpu`. The\n[API documentation](https://docs.rs/softfpu) covers operand requirements, result\nflags and examples.\n\n```rust\nuse softfpu::{Double, Flags, math};\n\nlet one = Double::from_i32(1);\nlet ten = Double::from_i32(10);\nlet quotient = math::divide(one, ten);\n\nassert_eq!(quotient.value, Double(0.1_f64.to_bits()));\nassert_eq!(quotient.flags, Flags::INEXACT);\n```\n\n`math` works with both `Single` and `Double` and rounds to nearest, ties to\neven. The lower-level API lets you choose the rounding mode, tininess rule, and\nNaN policy.\n\n## Features\n\n- **Bit-pattern formats.** `Single`, `Double` and `Extended` store raw\n  encodings, not host `f32` or `f64` values. They preserve NaN payloads, signed\n  zeros and noncanonical 80-bit encodings: unnormals, pseudo-NaNs,\n  pseudo-infinities, pseudo-denormals and MMX-aliased bit patterns.\n- **Computation separated from rounding.** A core operation returns either a\n  finished value with flags or an intermediate the caller can round. The caller\n  can round the same intermediate for masked and unmasked x87 exceptions.\n- **Complete rounding metadata.** A `Rounded` result reports its value and its\n  exception flags. It also reports whether rounding increased the magnitude,\n  which the x87 status word needs for `C1`, and whether the result was tiny\n  under the selected `Tininess` rule.\n- **NaN policies.** Core arithmetic methods take a `nan::NanPolicy` type\n  parameter. The policy supplies the default NaN, quiets signalling NaNs and\n  selects the result when one or both operands are NaNs.\n- **The `x86` layer.**\n  - x86 NaN selection. SSE operations on 32 and 64 bits prefer the first\n    operand. x87 operations on 80 bits choose by signalling state, significand\n    and sign.\n  - Integer-indefinite results for failed conversions.\n  - x87 precision control at 24, 53 and 64 bits over the 15-bit extended\n    exponent.\n  - The values of `fscale`, `fxtract`, `fprem`, `fprem1` and the packed BCD\n    instructions, including the progress of a partial remainder.\n  - The x87 constants of `fld1`, `fldl2t`, `fldl2e`, `fldpi`, `fldlg2`, `fldln2`\n    and `fldz`, rounded under the rounding control.\n  - x87 transcendentals: `sin` (`fsin`), `cos` (`fcos`), `sin_cos` (`fsincos`),\n    `tan` (`fptan`), `atan2` (`fpatan`), `exp2m1` (`f2xm1`), `y_log2` (`fyl2x`)\n    and",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Cite the x87 survey",
+    "softfpu 0.3.0",
+    "softfpu 0.2.4",
+    "Consolidate shared SoftFPU methods and documentation",
+    "softfpu 0.2.3",
+    "Clarify cold paths and operand order in the design note",
+    "Explain softfpu inlining choices in the design guide",
+    "softfpu 0.2.2",
+    "softfpu 0.2.1",
+    "Clarify the description and README",
+    "State who softfpu is for",
+    "Add a benchmark, simplify the first example and link the API docs",
+    "Add a benchmark of softfpu's operations",
+    "Add the Berkeley SoftFloat comparison and a new README opening",
+    "softfpu 0.2.0"
+   ],
+   "recent_outside_issue_titles": [
+    "tools/x87-kmod: read-only kernel-mode x87 control-state probe",
+    "tools/x87-diff: asm! hardware differential harness",
+    "x86: FXAM classes, constant loads, FABS, FCHS and compare codes",
+    "Proposal: asm! hardware differential harness (tools/x87-diff) and the API it needs",
+    "FSCALE by an exact zero count with UE unmasked: Intel and AMD differ"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A no_std safe-Rust software floating-point library for 32/64/80-bit arithmetic that reproduces Intel x87 transcendental results bit-for-bit, benchmarked against Berkeley SoftFloat.\",\"problem_solved\":\"Gives emulators, wasm runtimes and numerics tools a portable, hardware-faithful x87/IEEE soft-float implementation that is faster than Berkeley SoftFloat.\",\"category\":\"infrastructure or library\",\"verdict\":\"mixed\",\"rationale\":\"Steady solo development continued after launch (16 commits, several releases to 0.3.0, activity past 48 hours), and an outside person filed issues and pull requests on hardware-differential testing. But stars were all in the first 48 hours, none of the outside PRs were merged, and there are no outside commits.\",\"key_risks\":[\"Very niche audience (x87 emulation); adoption beyond a few specialists is uncertain\",\"Outside pull requests were not merged and no outside commits landed, so collaboration is unproven\",\"Single maintainer; stars stopped after the first 48 hours\",\"Correctness and performance claims are self-reported in the README\"],\"durability_argument\":\"A rigorously verified, well-documented library fills a real niche and should stay useful to emulator authors even without star growth. Longevity depends on the maintainer engaging with the technically deep outside contributor.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4535,
+    "output_tokens": 489,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A no_std safe-Rust software floating-point library for 32/64/80-bit arithmetic that reproduces Intel x87 transcendental results bit-for-bit, benchmarked against Berkeley SoftFloat.",
+  "problem_solved": "Gives emulators, wasm runtimes and numerics tools a portable, hardware-faithful x87/IEEE soft-float implementation that is faster than Berkeley SoftFloat.",
+  "category": "infrastructure or library",
+  "verdict": "mixed",
+  "rationale": "Steady solo development continued after launch (16 commits, several releases to 0.3.0, activity past 48 hours), and an outside person filed issues and pull requests on hardware-differential testing. But stars were all in the first 48 hours, none of the outside PRs were merged, and there are no outside commits.",
+  "key_risks": [
+   "Very niche audience (x87 emulation); adoption beyond a few specialists is uncertain",
+   "Outside pull requests were not merged and no outside commits landed, so collaboration is unproven",
+   "Single maintainer; stars stopped after the first 48 hours",
+   "Correctness and performance claims are self-reported in the README"
+  ],
+  "durability_argument": "A rigorously verified, well-documented library fills a real niche and should stay useful to emulator authors even without star growth. Longevity depends on the maintainer engaging with the technically deep outside contributor.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

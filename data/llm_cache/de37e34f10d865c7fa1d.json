@@ -1,0 +1,97 @@
+{
+ "repo": "Takashiidobe/slate",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:19+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "Takashiidobe/slate",
+  "signals": {
+   "days_since_launch": 14,
+   "hn_points": 3,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 130,
+   "stars_total": 8,
+   "forks_total": 1,
+   "new_stars_since_launch": 4,
+   "new_stars_first_48h": 4,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 4092,
+   "commits_after_launch": 216,
+   "commits_after_first_48h": 178,
+   "active_days_after_launch": 12,
+   "active_days_after_first_48h": 10,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 10,
+   "releases_after_launch": 1,
+   "momentum_score": 33,
+   "momentum_rank_percentile": 56,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Slate, a C to Rust Transpiler for multiple targets",
+   "repo_description": "A C to Rust transpiler",
+   "readme_excerpt": "# <img src=\"assets/pumpkin.png\" width=\"40\" alt=\"Slate icon\"> Slate - an idiomatic C23 to Rust Transpiler\n\nSlate is an idiomatic C to Rust transpiler inspired by\n[C2Rust](https://c2rust.com/).\n\nSlate follows the path set by other C to Rust transpilers like C2Rust; First, by\nlowering to Rust, and then running a set of \"rewrite\" passes on the generated\nRust in order to produce better Rust with only information known statically.\nThis generates better rust than machine translation.\n\nSlate supports all versions of C, from C89 to C2y, as well as non-standard\nfeatures like inline asm, long double, bitsets, nested functions, and many more.\n\nSee the [Slate user guide](docs/src/users.md) for translation workflows.\n\n## Installation\n\nInstall [`slate-c2rust`](https://crates.io/crates/slate-c2rust) from crates.io\nwith Rust nightly:\n\n```sh\ncargo +nightly install slate-c2rust --locked\n```\n\n(the package is named `slate-c2rust`; the executable is named `slate`).\n\nTo avoid compilation from source, use\n[cargo-binstall](https://github.com/cargo-bins/cargo-binstall) to install\nbinaries directly. Prebuilt binaries are available for x86_64 Linux, x86_64 and\nAarch64 mac, and x86_64 Windows:\n\n```sh\ncargo binstall slate-c2rust\n```\n\nTo build from source:\n\n```sh\ngit clone https://github.com/takashiidobe/slate\ncd slate\ncargo +nightly build --release # build the workspace\n```\n\n## Setup\n\nWhen you translate for the machine you are on, Slate asks the native `clang` for\nits system include directories, so no setup is needed beyond having `clang` on\n`PATH`. Check what it finds with `slate sysroot doctor native`.\n\nTo translate for another target, or to pin headers for reproducible output,\ninstall a sysroot. Setting `SLATE_SYSROOTS` makes Slate use installed sysroots\nonly, even for the host. Some common ones include:\n\nSlate supports Android and Freebsd targets as well.\n\n| Target                        | Command                                          |\n| ----------------------------- | ------------------------------------------------ |\n| macOS aarch64 (Apple Silicon) | `slate sysroot install aarch64-apple-darwin`     |\n| Linux x86_64 (glibc)          | `slate sysroot install x86_64-unknown-linux-gnu` |\n| Windows x86_64 (MSVC)         | `slate sysroot install x86_64-pc-windows-msvc`   |\n\nLinux and Windows sysroots download the headers. On macOS, Slate uses the local\nApple SDK instead; install it with `xcode-select --install` if needed, then run\nthe sysroot command above.\n\nSee [sysroot documentation](crates/slate-sysroots/README.md) for other targets\nand SDK configuration.\n\n## Usage\n\n### Single-File Translation\n\nFor simple one file usage, there's also `translate`, which translates one C file\ninto Rust. Note that this won't work for all files (because some files will\nrequire shims, like long doubles as f80s for x86_64 linux).\n\n```sh\nslate translate add.c # translates add.c, prints to stdout\n```\n\nYou can also use `--flavor=msvc|clang|gcc` to have slate compile your code while\nemulating another compiler. Without a flavor, slate emulates `clang`.\n\n### Multi-target/feature builds\n\nFor a multi-target build, you'll need one compile_commands.json per target plus\nthe Cargo features to expose. The manifest commands are under `slate project`,\nand take relative filepaths.\n\n```sh\ncmake -S ~/zlib -B ~/zlib/build-clang -DCMAKE_EXPORT_COMPILE_COMMANDS=ON\ncd ~/zlib\nslate project target add zlib.json linux-x86_64 build-clang/compile_commands.json --triple x86_64-unknown-linux-gnu\nslate project ",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Support gcc __builtin_{add,sub,mul}_overflow_p with a place-less IR overflow op (slate-parser-cxg.12.1)",
+    "Lower gcc __builtin_speculation_safe_value to its argument with a speculation-barrier warning (slate-parser-cxg.10.6)",
+    "Accept C23 same-tag redefinitions with matching anonymous struct/union members (slate-parser-cxg.10.5)",
+    "Support gcc type-generic __builtin_parityg and __builtin_clrsbg (slate-parser-cxg.12.2)",
+    "Handle GCC builtin argument count mismatches (slate-parser-cxg.10.3)",
+    "Decay a gcc library builtin named outside a call to its library function (slate-parser-cxg.10.1)",
+    "Accept an implicit-int declaration with an array declarator ('a[];') when implicit int is allowed (slate-parser-cxg.10.4",
+    "Warn on a const/volatile enum fixed underlying type in the clang flavor (slate-parser-dyd.49.3)",
+    "Diagnose alloc_size argument indices out of the parameter range: clang error, gcc -Wattributes warning (slate-parser-dyd",
+    "Fold constant __builtin_shufflevector and __builtin_convertvector in static vector initializers (slate-e36k.31)",
+    "Promote gcc-dg designated-initializer tests that pass after slate-parser-cxg.59",
+    "Decompose a string-literal array initializer into per-element constants so a later designator can override one element (",
+    "Generate clang's driver-only x86 -march aliases from X86TargetParser Processors[] (slate-parser-6x05.34)",
+    "Resolve prototype array bounds that name earlier parameters as fixed arrays (slate-parser-cxg.57)",
+    "Accept C23 enum redefinitions with reordered enumerators and gcc flexible-array vs zero-length trailing members (slate-p"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A C-to-Rust transpiler that lowers C (C89 to C2y, plus GCC/clang extensions) to Rust, then applies rewrite passes, with multi-target sysroot support.\",\"problem_solved\":\"Helps developers migrate C codebases to more idiomatic Rust, across multiple targets and compiler flavors, beyond what C2Rust produces.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Single author keeps committing heavily after launch (178 commits after the first 48 hours across 10 active days, plus a release), so development is real and sustained. But there are no outside issues, pull requests, or contributors, only 3 HN points and no comments, and all new stars arrived in the first 48 hours.\",\"key_risks\":[\"No outside users or contributors yet; adoption is unproven\",\"Bus factor of one; all commits come from a single author\",\"Star growth stopped after the first 48 hours\",\"Crowded niche dominated by the established C2Rust\"],\"durability_argument\":\"The author's sustained, substantive work on a technically deep project suggests it will keep progressing. Without outside users or contributors, it is unclear whether it will find an audience beyond the author.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4726,
+    "output_tokens": 428,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A C-to-Rust transpiler that lowers C (C89 to C2y, plus GCC/clang extensions) to Rust, then applies rewrite passes, with multi-target sysroot support.",
+  "problem_solved": "Helps developers migrate C codebases to more idiomatic Rust, across multiple targets and compiler flavors, beyond what C2Rust produces.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Single author keeps committing heavily after launch (178 commits after the first 48 hours across 10 active days, plus a release), so development is real and sustained. But there are no outside issues, pull requests, or contributors, only 3 HN points and no comments, and all new stars arrived in the first 48 hours.",
+  "key_risks": [
+   "No outside users or contributors yet; adoption is unproven",
+   "Bus factor of one; all commits come from a single author",
+   "Star growth stopped after the first 48 hours",
+   "Crowded niche dominated by the established C2Rust"
+  ],
+  "durability_argument": "The author's sustained, substantive work on a technically deep project suggests it will keep progressing. Without outside users or contributors, it is unclear whether it will find an audience beyond the author.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

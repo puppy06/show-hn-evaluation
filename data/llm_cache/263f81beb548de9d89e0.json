@@ -1,0 +1,84 @@
+{
+ "repo": "devaland-ai/open-deal-kit",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:28:08+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "devaland-ai/open-deal-kit",
+  "signals": {
+   "days_since_launch": 14,
+   "hn_points": 2,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 160,
+   "stars_total": 6,
+   "forks_total": 2,
+   "new_stars_since_launch": 2,
+   "new_stars_first_48h": 2,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 19,
+   "commits_after_launch": 2,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 3,
+   "momentum_rank_percentile": 9,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Open Deal Kit – free agents for the steps of buying a business",
+   "repo_description": "Twenty Claude agents for acquirers, one for every job in a deal, from first teaser to IC memo. Every claim cited to its source or it gets cut. MIT.",
+   "readme_excerpt": "# The Deal Kit\n\n**The complete Claude kit for buying a business. 100+ prompts, 50+ skills, 20 agents and 4 systems, for every stage of an acquisition, from the first teaser to the day you sign.**\n\nBuilt for searchers, independent sponsors and small funds who don't have a ten-person deal team behind them. You're not outgunned on capital, you're outgunned on people: the seller has advisors who built the CIM to look its best, and you have you, a highlighter, and a deadline. This kit is the next best thing to a deal team.\n\n> **One rule runs through all of it: every factual claim is cited back to the page it came from, or it gets cut before you ever see it.**\n\nMost people use Claude to *summarize* a document. In a deal, the summary is the one thing you can't afford to trust, if it invents an EBITDA figure or quietly softens a customer-concentration risk, that's not a typo, it's a blown deal. So this kit is built the other way round: tools that show their work, cite their source, and tell you when something they need is missing rather than guessing. It's the same thinking that runs inside [Deal OS](https://devaland.com), open-sourced so you can run it yourself.\n\n---\n\n## The kit, in four parts\n\n| | Part | What it is |\n|---|------|------------|\n| **I** | [The Prompt Library](prompts/) | **100+ prompts**, copy-paste, for every deal moment: thesis, CIM, financials, teasers, data room, red flags, valuation, questions and close. |\n| **II** | [The Diligence Skills](skills/) | **50+ named tools**, one job each, across financial, red-flags, commercial, process-legal and decision. |\n| **III** | [The Deal Team](agents/) | **20 agents**, one for every job in a deal, sourcing to close, each an installable skill with a copy-ready prompt. |\n| **IV** | [The Systems](systems/) | **4 systems** that tie it together: the Cited Brief System, the Quick-Screen Scorecard, the Diligence Question Bank and the IC Memo Builder. |\n\n**What's the difference?** Prompts are what you ask in the moment, copy, paste, go. Skills are named tools for one recurring job. Agents are roles you set up once and reuse across a deal. Systems tie it all together into a repeatable method. Use them in any combination.\n\nThe flagship is the **[Cited Brief System](systems/cited-brief-system/SKILL.md)** paired with the **[Citation Checker](agents/citation-checker/SKILL.md)**: produce a fully-cited brief on a deal, then audit it back against the source so nothing unverifiable reaches your decision. Start there.\n\n> Tested by StrategistKit: blind paired runs on v1.4, subtle set 3/3, regression 4/4, 0 false positives (run on Claude).\n\n---\n\n## How to use it\n\n**1. Copy-paste (no setup).** Open [claude.ai](https://claude.ai), grab any prompt (from the [prompt library](prompts/), an [agent](agents/), or a [system](systems/)), paste it as your first message, then attach or paste the deal (teaser, CIM, P&L, your thesis). For anything you'll reuse, create a Claude Project and paste the prompt into the project's custom instructions, then every chat in that project *is* that agent.\n\n**2. Install as Claude skills.** Every agent and system is a self-contained Claude skill. Drop the ones you want into your skills directory (e.g. `~/.claude/skills/` for [Claude Code](https://claude.com/claude-code)) and Claude reaches for the right one when you describe what you're doing.\n\n```bash\ngit clone https://github.com/devaland-ai/open-deal-kit.git\nmkdir -p ~/.claude/skills\ncp -r open-deal-kit/agents/*/  ~/.claude/skills/",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Links: os.devaland.com moved to getdealos.tech; list the four Sentinel PDFs instead of a directory URL",
+    "README: clone URL points to the devaland-ai organization"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A collection of Claude prompts, skills and agents for acquirers doing small-business deal diligence, with a rule that every claim must be cited to its source.\",\"problem_solved\":\"Helps searchers, independent sponsors and small funds do acquisition diligence without a large deal team, by giving them reusable prompts and agents that cite their sources.\",\"category\":\"AI/agent tooling\",\"verdict\":\"inflated\",\"rationale\":\"All post-launch stars came in the first 48 hours, then none followed. No commits landed after the first 48 hours, no outside person has opened an issue or pull request, and the repo has one contributor and no releases. The Hacker News post drew 2 points and no comments.\",\"key_risks\":[\"No development after the first 48 hours\",\"No outside users, issues or pull requests\",\"Single contributor and no releases\",\"Appears to be marketing for the commercial Deal OS product; content is prompts, not software\"],\"durability_argument\":\"Interest is unlikely to last: stars stopped after the first two days and development has stalled. The kit also seems to be a funnel for a commercial product, so maintenance may stay minimal.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4006,
+    "output_tokens": 399,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A collection of Claude prompts, skills and agents for acquirers doing small-business deal diligence, with a rule that every claim must be cited to its source.",
+  "problem_solved": "Helps searchers, independent sponsors and small funds do acquisition diligence without a large deal team, by giving them reusable prompts and agents that cite their sources.",
+  "category": "AI/agent tooling",
+  "verdict": "inflated",
+  "rationale": "All post-launch stars came in the first 48 hours, then none followed. No commits landed after the first 48 hours, no outside person has opened an issue or pull request, and the repo has one contributor and no releases. The Hacker News post drew 2 points and no comments.",
+  "key_risks": [
+   "No development after the first 48 hours",
+   "No outside users, issues or pull requests",
+   "Single contributor and no releases",
+   "Appears to be marketing for the commercial Deal OS product; content is prompts, not software"
+  ],
+  "durability_argument": "Interest is unlikely to last: stars stopped after the first two days and development has stalled. The kit also seems to be a funnel for a commercial product, so maintenance may stay minimal.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

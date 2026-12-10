@@ -1,0 +1,104 @@
+{
+ "repo": "oim-media/oim",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:27+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "oim-media/oim",
+  "signals": {
+   "days_since_launch": 14,
+   "hn_points": 1,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 26,
+   "stars_total": 2,
+   "forks_total": 1,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 0.09,
+   "commits_before_launch": 234,
+   "commits_after_launch": 102,
+   "commits_after_first_48h": 80,
+   "active_days_after_launch": 12,
+   "active_days_after_first_48h": 9,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 39,
+   "releases_after_launch": 9,
+   "momentum_score": 36,
+   "momentum_rank_percentile": 61,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: OIM – Multilingual interactive images inside a signed PNG (Apache-2.0)",
+   "repo_description": "OIM — open format for interactive images: contract, core library and web players.",
+   "readme_excerpt": "# OIM\n\n[![ci](https://github.com/oim-media/oim/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/oim-media/oim/actions/workflows/ci.yml)\n[![npm](https://img.shields.io/npm/v/@oim-media/player-oim?label=npm)](https://www.npmjs.com/package/@oim-media/player-oim)\n[![pub.dev](https://img.shields.io/pub/v/oim_flutter?label=pub.dev)](https://pub.dev/packages/oim_flutter)\n[![crates.io](https://img.shields.io/crates/v/oim-media?label=crates.io)](https://crates.io/crates/oim-media)\n[![Maven Central](https://img.shields.io/maven-central/v/media.oim/oim-sdk?label=maven)](https://central.sonatype.com/artifact/media.oim/oim-sdk)\n[![license](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)\n\nDocumentation: [English](https://oim.media/docs/) · [Español](https://oim.media/docs/es/)\n\nOIM is an open format for interactive images. An `.oim` file is a PNG that also\ncarries signed, layered and animated content in a metadata chunk. It still opens\nas an ordinary image anywhere; OIM-aware players compose the layers, animations\nand interactions on top of it.\n\n![The same file shown by an img tag and by oim-player, which cycles its embedded languages](.github/assets/oim-vs-png.gif)\n\nBoth panels load the same file, [`la-luz.oim.png`](https://oim.media/la-luz.oim.png).\nDownload it and open it in any image viewer: it is a normal PNG. The ten\ntranslations travel inside it. Live demos: [oim.media](https://oim.media) ·\n[shop.oim.media](https://shop.oim.media) · [mark.oim.media](https://mark.oim.media).\n\n## Packages & Applications\n\n| Package / App | What it is |\n|---|---|\n| [`@oim-media/core`](packages/core/README.md) | Contract schema, binary reader, canonical form and the render rules shared by every player. |\n| [`@oim-media/player-oim`](packages/player-oim/README.md) | `<oim-player>` web component for `.oim` images. |\n| [`@oim-media/spec`](packages/spec/README.md) | Language-neutral contract: JSON Schema, binary and canonical specifications, conformance vectors and the public player keys. |\n| [`@oim-media/cli`](packages/cli/README.md) | Command-line tool (`oim`) to inspect, verify, extract, pack and upgrade `.oim` files to 2.0. |\n| [`@oim-media/remark-oim`](packages/remark-oim/README.md) | Zero-dependency Markdown plugins (`remark` / MDX and `markdown-it` / VitePress) that render `.oim.png` and `.oim` images as `<oim-player>` with `<img>` fallback. |\n| [`@oim-media/react`](packages/react/README.md) | SSR-safe React component (`<OimPlayer />`) for Next.js, React 18/19, and Remix with typed events, `Blob`/`File` support, and `<img>` fallback. |\n| [`@oim-media/viewer-desktop`](apps/viewer-desktop/README.md) | Native desktop viewer (Windows, macOS, Linux) built with Tauri v2, `@oim-media/player-oim`, and `@oim-media/core`. |\n| [`oim_flutter`](sdks/flutter/README.md) | Native Dart/Flutter SDK: reads, verifies offline and renders `.oim` files with the `OimPlayer` widget. |\n| [`oim-media` (Rust)](sdks/rust/README.md) | Rust crate (`oim` library): reads, verifies offline and interprets `.oim` files. No renderer. |\n| [`viewer-flutter`](apps/viewer-flutter/README.md) | Native viewer for Android, iOS and Windows built on `oim_flutter`. |\n| [`oim-sdk` (Android)](sdks/android/README.md) | Native Kotlin/Jetpack Compose SDK: reads, verifies, caches and renders `.oim` files with `OimAsyncPlayer`. |\n| [`viewer-android`](apps/viewer-android/README.md) | Sample Android viewer built on the Android SDK: library gallery, full-screen viewer, device-language",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "It reminds me of flash SWF files."
+    }
+   ],
+   "recent_commit_messages": [
+    "docs: mention @oim-media/react in root and player-oim READMEs (#357)",
+    "feat(react): add SSR-safe @oim-media/react component package (#356)",
+    "build(release): 1.38.7 (#355)",
+    "fix(scene): do not paint canvas.fills over base PNG when document has oim:base (#354)",
+    "docs(readme): list @oim-media/remark-oim package and live demos (#352)",
+    "fix(deps): remove duplicated @tauri-apps/api@2.13.0 keys in pnpm-lock.yaml (#353)",
+    "ci(release): add remark_oim OIDC trusted publishing job to release.yml (#351)",
+    "feat(remark-oim): add zero-dependency Markdown plugins for remark/MDX and markdown-it/VitePress (#349)",
+    "build(release): 1.38.6 (#348)",
+    "feat(core): export the animation frames and timing the player plays (#347)",
+    "build(release): 1.38.5 (#346)",
+    "fix(android): honour group visibility and group action targets (#345)",
+    "build(release): 1.38.4 (#344)",
+    "fix(android): apply media filter presets and hue rotation (#343)",
+    "build(release): 1.38.3 (#342)"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An open format that embeds signed, layered, multilingual interactive content in a PNG metadata chunk, with a core library, web component, CLI and several SDKs.\",\"problem_solved\":\"Lets creators ship one image file that still opens anywhere as a normal PNG but shows layers, animations and translations in OIM-aware players.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"A single author has kept shipping: 102 commits after launch across 12 active days, with 9 releases since the post. But there are zero outside people, no outside issues or pull requests, and only 2 stars with 1 Hacker News point, so no independent adoption is visible.\",\"key_risks\":[\"No outside issues, pull requests or contributors; one author wrote all the work\",\"Almost no audience: 2 stars, 1 forks, 1 HN point and 1 comment\",\"A format only matters if others adopt it, and no third-party players or tooling are visible yet\",\"Star history gap means the launch spike is unknown, though total stars are tiny anyway\"],\"durability_argument\":\"The author's sustained, multi-platform effort (npm, pub.dev, crates.io, Maven) suggests it will keep being developed, but without outside users or a standards-adoption path interest may stay one-person. Durability depends on someone else building on the format.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4664,
+    "output_tokens": 464,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An open format that embeds signed, layered, multilingual interactive content in a PNG metadata chunk, with a core library, web component, CLI and several SDKs.",
+  "problem_solved": "Lets creators ship one image file that still opens anywhere as a normal PNG but shows layers, animations and translations in OIM-aware players.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "A single author has kept shipping: 102 commits after launch across 12 active days, with 9 releases since the post. But there are zero outside people, no outside issues or pull requests, and only 2 stars with 1 Hacker News point, so no independent adoption is visible.",
+  "key_risks": [
+   "No outside issues, pull requests or contributors; one author wrote all the work",
+   "Almost no audience: 2 stars, 1 forks, 1 HN point and 1 comment",
+   "A format only matters if others adopt it, and no third-party players or tooling are visible yet",
+   "Star history gap means the launch spike is unknown, though total stars are tiny anyway"
+  ],
+  "durability_argument": "The author's sustained, multi-platform effort (npm, pub.dev, crates.io, Maven) suggests it will keep being developed, but without outside users or a standards-adoption path interest may stay one-person. Durability depends on someone else building on the format.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

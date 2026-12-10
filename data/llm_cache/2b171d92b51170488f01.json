@@ -1,0 +1,92 @@
+{
+ "repo": "emilioSp/pi-maestro",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:06+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "emilioSp/pi-maestro",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 67,
+   "stars_total": 58,
+   "forks_total": 3,
+   "new_stars_since_launch": 7,
+   "new_stars_first_48h": 3,
+   "first_48h_share_of_new_stars_percent": 43,
+   "stars_per_day_after_first_48h": 0.28,
+   "commits_before_launch": 330,
+   "commits_after_launch": 10,
+   "commits_after_first_48h": 2,
+   "active_days_after_launch": 3,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 23,
+   "momentum_rank_percentile": 36,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Pi-maestro – spec driven development for Pi",
+   "repo_description": "Pi extension to manage a spec driven multiagent development workflow",
+   "readme_excerpt": "<p align=\"center\">\n  <img src=\"pi-maestro-logo.png\" alt=\"Pi Maestro logo\" width=\"200\">\n</p>\n\n# pi-maestro\n\n[![Coverage](https://img.shields.io/codecov/c/github/emiliosp/pi-maestro?logo=codecov)](https://codecov.io/gh/emiliosp/pi-maestro)\n\nPi extension for writing a specification and optionally implementing it through a spec-driven multiagent workflow.\n\n## How it works\n\nEvery change starts with a `spec`. `Maestro` helps the `owner` to define a specification (`spec`) for a change, including clear requirements and acceptance criteria.\n\nTwo ways of working with `Maestro` are available:\n\n- **Spec only:** Stop after approval and use the `spec` in another workflow.\n- **Spec and implementation:** The `builder` implements the approved `spec`. Three optional steps can follow: the `verifier` independently checks every\n  `acceptance criterion`, the `simplifier` improves the code without changing its behavior, and the [`scorer`](#llm-as-judge) rates the result and the quality of the\n  verification evidence. These steps can be enabled independently. See [Phase selection](docs/configuration.md#phase-selection) for setup and defaults.\n\nEach agent has a separate job. No agent approves its own work and the `owner` makes decisions when questions come up and reviews the final code.\n\nRead [The Pi Maestro Manifesto](MANIFESTO.md) for the motivation behind the project.\n\nhttps://github.com/user-attachments/assets/dffa8bc7-6c79-491f-95df-2ee95b6447aa\n\n## Inspirations\n\nPi Maestro is inspired by concepts from [OpenSpec](https://github.com/Fission-AI/OpenSpec) and [GitHub Spec Kit](https://github.com/github/spec-kit). It adapts those\nconcepts to a sequential multiagent workflow in Pi. See [Inspirations](docs/inspiration.md) for details and sources.\n\n## The roles\n\n| Role         | Responsibility                                                                                                          |\n| ------------ | ----------------------------------------------------------------------------------------------------------------------- |\n| `Owner`      | Brings the problem, approves the `spec`, decides questions, and reviews the final code.                                 |\n| `Maestro`    | Works directly with the `owner`, prepares the `spec`, runs the other agents, records decisions, and summarizes results. |\n| `Builder`    | Implements the approved `spec`.                                                                                         |\n| `Verifier`   | Independently checks the implementation against the approved `spec` and reports any technical issues it finds.          |\n| `Simplifier` | Refactors accepted code for clarity without changing behavior or introducing check failures.                            |\n| `Scorer`     | Optional classifier invoked by `Maestro` to score correctness and verification quality.                                 |\n\n## Prerequisites\n\n- Node.js 26 or later.\n- Pi 1.5.0 or later.\n- Access to the models for enabled agents.\n\n## Installation\n\nThe `owner` installs `Maestro`:\n\n```bash\npi install npm:@emiliosp/pi-maestro\n```\n\n## Usage\n\nThe `owner` starts Pi from the project directory:\n\n```bash\ncd /path/to/project\npi\n```\n\nActivate `Maestro`:\n\n```text\n/maestro\n```\n\nChoose \"New spec\" to start or [\"Restart spec\"](docs/workflow.md#restart-an-existing-spec) to revisit an existing `spec`.\n\nIf the configuration is invalid or a model for an enabled implementation role is unavailable, `Maestro` stays off and reports the problem.\n\nThe `owner` fo",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "update changelog.md",
+    "feat: show recent agent actions during foreground runs (#65)",
+    "0.24.0",
+    "update CHANGELOG.md",
+    "feat: allow Maestro to edit project docs during spec drafting (#64)",
+    "0.23.3",
+    "chore: documentation",
+    "0.23.2",
+    "update pi-maestro logo",
+    "update pi-maestro logo"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Pi coding-agent extension that guides an owner through writing a spec, then optionally runs builder, verifier, simplifier and scorer agents to implement it.\",\"problem_solved\":\"Gives Pi users a structured, spec-driven multiagent workflow so AI-generated changes are checked against explicit acceptance criteria instead of ad hoc prompting.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Solo development is real: 330 commits before launch, 10 after, versioned releases and a changelog. But no outside issues or pull requests, a single contributor, only a handful of new stars since launch, and almost all post-launch activity in the first days. No adoption evidence yet.\",\"key_risks\":[\"No outside people have filed issues or pull requests, so real usage is unconfirmed\",\"Single maintainer with a 100% commit share; bus-factor risk\",\"Depends on the niche Pi agent ecosystem and on fast-moving model tooling\",\"Post-launch commits dropped off after the first 48 hours (only one active day)\"],\"durability_argument\":\"The author has maintained it consistently for months and ships versioned npm releases, so it may persist as a personal tool. Without outside users or contributors, and with a niche host platform, broader traction looks uncertain.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4068,
+    "output_tokens": 461,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Pi coding-agent extension that guides an owner through writing a spec, then optionally runs builder, verifier, simplifier and scorer agents to implement it.",
+  "problem_solved": "Gives Pi users a structured, spec-driven multiagent workflow so AI-generated changes are checked against explicit acceptance criteria instead of ad hoc prompting.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "Solo development is real: 330 commits before launch, 10 after, versioned releases and a changelog. But no outside issues or pull requests, a single contributor, only a handful of new stars since launch, and almost all post-launch activity in the first days. No adoption evidence yet.",
+  "key_risks": [
+   "No outside people have filed issues or pull requests, so real usage is unconfirmed",
+   "Single maintainer with a 100% commit share; bus-factor risk",
+   "Depends on the niche Pi agent ecosystem and on fast-moving model tooling",
+   "Post-launch commits dropped off after the first 48 hours (only one active day)"
+  ],
+  "durability_argument": "The author has maintained it consistently for months and ships versioned npm releases, so it may persist as a personal tool. Without outside users or contributors, and with a niche host platform, broader traction looks uncertain.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

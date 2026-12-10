@@ -1,0 +1,84 @@
+{
+ "repo": "abdallah-swe/layerpool",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:37+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "abdallah-swe/layerpool",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 4,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 3,
+   "stars_total": 22,
+   "forks_total": 4,
+   "new_stars_since_launch": 8,
+   "new_stars_first_48h": 2,
+   "first_48h_share_of_new_stars_percent": 25,
+   "stars_per_day_after_first_48h": 0.46,
+   "commits_before_launch": 4,
+   "commits_after_launch": 2,
+   "commits_after_first_48h": 1,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 5,
+   "releases_after_launch": 2,
+   "momentum_score": 30,
+   "momentum_rank_percentile": 48,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Layerpool – library that combines your devices' memory to train models",
+   "repo_description": "⚡ Train or fine-tune large models across all your devices by pooling their memory",
+   "readme_excerpt": "<div align=\"center\">\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/abdallah-swe/layerpool/main/docs/logo-dark.svg\">\n  <img src=\"https://raw.githubusercontent.com/abdallah-swe/layerpool/main/docs/logo.svg\" alt=\"layerpool\" width=\"100\">\n</picture>\n\n# layerpool\n\n### Pool your devices. Train bigger models for free.\n\nOne model, split by layers across all your machines. Their memory is pooled, and they train it as one.\n\n[![PyPI](https://img.shields.io/pypi/v/layerpool.svg?v=1)](https://pypi.org/project/layerpool/) [![Python](https://img.shields.io/pypi/pyversions/layerpool.svg?v=1)](https://pypi.org/project/layerpool/) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/abdallah-swe/layerpool/blob/main/LICENSE)\n\n</div>\n\n<p align=\"center\">\n<img src=\"https://raw.githubusercontent.com/abdallah-swe/layerpool/main/docs/demo.webp\" width=\"75%\" alt=\"A model too big to train on any single machine is split by its layers across a gaming PC, a desktop, a laptop and a cloud GPU, and they train it together. When the laptop drops out, the others take over its layers.\">\n</p>\n\n<div align=\"center\">\n\n| 💻 Laptop | 🖥️ Desktop | 🎮 Gaming PC | ☁️ Cloud GPU | | ⚡ Your pool |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| 16 GB | 24 GB | 12 GB | 16 GB | **=** | **68 GB** |\n\n</div>\n\n## Your code doesn't change\n\n```python\nimport layerpool.hf as lp\nfrom transformers import Trainer\n\nmodel = lp.AutoModelForCausalLM.from_pretrained(\"Qwen/Qwen3-14B\")   # spread over all your devices\nTrainer(model=model, args=args, train_dataset=data).train()          # everything else stays the same\n```\n\n## How it works\n\n<p align=\"center\">\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/abdallah-swe/layerpool/main/docs/how-it-works-dark.svg\">\n  <img src=\"https://raw.githubusercontent.com/abdallah-swe/layerpool/main/docs/how-it-works.svg\" width=\"100%\" alt=\"Your computer runs the training code and keeps the embeddings and the output head. The devices, any number of GPUs, Macs or CPUs, hold consecutive layers. Activations go forward from device to device, the last device's output comes back for the loss, and gradients go back the same way.\">\n</picture>\n</p>\n\n- Your computer runs your training code and keeps the parts of the model around its repeated blocks: the embeddings, the\n  output head, and any image or audio encoder.\n- The blocks are split across the devices in order. In each step, activations go from device to device and gradients come back.\n- Every device downloads only the weights of its own blocks, and the split follows each device's memory and measured speed.\n- Devices keep checkpoints of their part. If one drops out, the others take over its blocks and redo the lost steps from\n  those checkpoints, so no training is lost.\n\n## Features\n\n- **Any hardware, mixed.** NVIDIA GPUs, Apple Silicon (with MLX or PyTorch) and plain CPUs, on Linux, Windows and macOS, in one model.\n- **Full control of each device.** Its memory cap, which of its GPUs to use, how many layers it takes, its place in the chain,\n  and RAM for layers that do not fit its GPU. Or leave everything to layerpool.\n- **Over the internet.** Devices on the same network talk directly; the rest join through a cloudflared tunnel, with a token on\n  every connection. No port forwarding.\n- **Survives disconnects.** If a device drops out, the others take over its layers and training goes on.\n",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "layerpool 0.1.4: fix running out of memory on long sequences",
+    "layerpool 0.1.3: fix slow 4-bit training on GPUs without bfloat16"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Python library that splits a large model by layers across several heterogeneous devices, pooling their memory so it can be trained or fine-tuned using standard Hugging Face code.\",\"problem_solved\":\"Lets people with several modest machines fine-tune models too big for any single device, without buying a larger GPU or renting expensive hardware.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Solo author shipped two releases after launch, with commits continuing on a second day beyond the first 48 hours, so development is real but thin. No outside issues, pull requests or contributors, no HN discussion, and only a few new stars. Momentum score sits mid-pack.\",\"key_risks\":[\"No outside users have filed issues or pull requests, so real adoption is unproven\",\"Single maintainer with all commits; very low post-launch commit volume\",\"Technically hard problem (cross-device pipeline training over tunnels) with many unverified performance and reliability claims\",\"Pipeline-parallel training over consumer networks may be too slow to matter in practice\"],\"durability_argument\":\"Releases that fix real training problems (out-of-memory on long sequences, slow 4-bit training) suggest the author is using it seriously, but without outside users or contributors, sustained interest depends on one person. The idea is appealing, but evidence of traction is absent so far.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4231,
+    "output_tokens": 471,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Python library that splits a large model by layers across several heterogeneous devices, pooling their memory so it can be trained or fine-tuned using standard Hugging Face code.",
+  "problem_solved": "Lets people with several modest machines fine-tune models too big for any single device, without buying a larger GPU or renting expensive hardware.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Solo author shipped two releases after launch, with commits continuing on a second day beyond the first 48 hours, so development is real but thin. No outside issues, pull requests or contributors, no HN discussion, and only a few new stars. Momentum score sits mid-pack.",
+  "key_risks": [
+   "No outside users have filed issues or pull requests, so real adoption is unproven",
+   "Single maintainer with all commits; very low post-launch commit volume",
+   "Technically hard problem (cross-device pipeline training over tunnels) with many unverified performance and reliability claims",
+   "Pipeline-parallel training over consumer networks may be too slow to matter in practice"
+  ],
+  "durability_argument": "Releases that fix real training problems (out-of-memory on long sequences, slow 4-bit training) suggest the author is using it seriously, but without outside users or contributors, sustained interest depends on one person. The idea is appealing, but evidence of traction is absent so far.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

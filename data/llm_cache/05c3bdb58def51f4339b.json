@@ -1,0 +1,99 @@
+{
+ "repo": "lifan-builds/faster-mac-use",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:24:57+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "lifan-builds/faster-mac-use",
+  "signals": {
+   "days_since_launch": 14,
+   "hn_points": 6,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 19,
+   "stars_total": 29,
+   "forks_total": 3,
+   "new_stars_since_launch": 28,
+   "new_stars_first_48h": 25,
+   "first_48h_share_of_new_stars_percent": 89,
+   "stars_per_day_after_first_48h": 0.26,
+   "commits_before_launch": 56,
+   "commits_after_launch": 77,
+   "commits_after_first_48h": 72,
+   "active_days_after_launch": 12,
+   "active_days_after_first_48h": 11,
+   "commit_authors_after_launch": 2,
+   "outside_contributors_with_commits": 1,
+   "contributors_total": 2,
+   "top_contributor_share_percent": 99,
+   "outside_people": 1,
+   "outside_issues": 0,
+   "outside_pull_requests": 1,
+   "outside_pull_requests_merged": 1,
+   "maintainer_response_rate_percent": 100,
+   "median_maintainer_response_hours": 29,
+   "releases_total": 30,
+   "releases_after_launch": 20,
+   "momentum_score": 69,
+   "momentum_rank_percentile": 87,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Faster Mac Use – Background Chrome/macOS MCP and 5-lane routing skill",
+   "repo_description": "Background-first, multi-cursor browser and native macOS computer-use engine for AI agents",
+   "readme_excerpt": "# Faster Mac Use (`fmu`)\n\n[中文说明 (README_ZH.md)](README_ZH.md)\n\n[![PyPI](https://img.shields.io/pypi/v/faster-mac-use)](https://pypi.org/project/faster-mac-use/) [![Downloads](https://img.shields.io/pypi/dm/faster-mac-use)](https://pypi.org/project/faster-mac-use/) [![GitHub stars](https://img.shields.io/github/stars/lifan-builds/faster-mac-use?style=flat)](https://github.com/lifan-builds/faster-mac-use/stargazers) [![Glama Score](https://glama.ai/mcp/servers/lifan-builds/faster-mac-use/badges/score.svg)](https://glama.ai/mcp/servers/lifan-builds/faster-mac-use) ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![macOS](https://img.shields.io/badge/platform-macOS-lightgrey)\n\n`fmu` lets AI agents drive your logged-in Chrome tabs and native macOS apps in the background — now bundled with the **[`browser-routing` skill](.agents/skills/browser-routing/SKILL.md)** and a **one-command Antigravity plugin**. Your mouse stays where you left it (`0.0 px` drift), your active window keeps focus, Chrome 144 shows zero remote-debugging popups, and each step returns a few hundred tokens of `+`/`~`/`-` `@uid` text diffs instead of a screenshot.\n\n> **Highly recommended for Antigravity users:** Antigravity's built-in computer-use / browser subagent runs inside a slow, isolated webview that cannot share your logged-in Chrome sessions. Installing the `faster-mac-use` + `browser-routing` bundle wires the MCP engine, the 5-lane routing skill, and an always-on routing rule as a single native Antigravity plugin — turning real-world browser and macOS interaction into sub-150 ms background calls.\n\n![Faster Mac Use + Browser Routing 5-Lane Agent Harness](https://raw.githubusercontent.com/lifan-builds/faster-mac-use/main/docs/assets/browser-routing-bundle.png)\n\n## Quickstart (Engine + `browser-routing` Skill Bundle)\n\n### 1. Antigravity (Recommended — 1-command native plugin)\n\nInstalls the complete Antigravity plugin to `~/.gemini/config/plugins/faster-mac-use/` (`faster-mac-use` MCP + `browser-routing` skill + always-on routing rule; loads live on the next turn without touching `config.json`):\n\n```bash\nuvx --from faster-mac-use fmu setup --antigravity\n\n# Or install the full 'Agent Hands + Vault' bundle (faster-mac-use + Agent Autofill):\nuvx --from faster-mac-use fmu setup --antigravity --with-autofill\n```\n\n### 2. Claude Code, Codex, or Cursor\n\nInstall the bundled `browser-routing` skill (add `--with-autofill` to wire [`agent-autofill`](https://github.com/lifan-builds/agent-autofill) MCP + `agent-autofill` skill) and register the MCP server:\n\n```bash\n# Install skill into ~/.agents/skills + detected harnesses (--claude, --codex, --cursor, --all, --with-autofill)\nuvx --from faster-mac-use fmu setup --all --with-autofill\n\n# Register MCP server\nclaude mcp add faster-mac-use -- uvx --from faster-mac-use fmu mcp\ncodex mcp add faster-mac-use -- uvx --from faster-mac-use fmu mcp\n```\n\nOr drop it into any MCP client config (and copy [`.agents/skills/browser-routing/SKILL.md`](.agents/skills/browser-routing/SKILL.md) into your skills folder):\n\n```json\n{\n  \"mcpServers\": {\n    \"faster-mac-use\": { \"command\": \"uvx\", \"args\": [\"--from\", \"faster-mac-use\", \"fmu\", \"mcp\"] }\n  }\n}\n```\n\n### 3. DeepSeek Harness (dsh) desktop users\n\nInstall the bundled `browser-routing` skill (`~/.agents/skills`) and register `faster-mac-use` in `~/.dsh/profiles/desktop/cordis.patch.yml` (hot-reloaded on save, no restart; new sessions get the `mcp__faster-mac-use__cua` tool):\n\n```bash\nuvx --from f",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "docs: add machine-readable llms.txt for AI crawlers and agent discovery",
+    "chore(release): bump version to 0.9.3",
+    "skill-loop(browser-routing): track CDP upload change on window across SPA unmount and preserve multi-upload UIDs per bat",
+    "feat(extensions): add installExtension, in-place reloadExtension, and triggerExtensionAction via on-demand CDP",
+    "feat(telemetry): add deterministic error, p95 latency, and CAPTCHA spike alerts to perf report",
+    "chore: prune agent prose, remove comment slop, and narrow swallowed catches",
+    "fix(downloads): eliminate sticky Save As dialogs via pre-nav Fetch streaming, OOPIF blob capture, and prompt guard",
+    "fix(bridge): pin deterministic default Chrome profile, add profile selector, and guard partial reconnects",
+    "feat(tabs): auto-mute audible background agent tabs by default",
+    "skill-loop(browser-routing): marshal Playwright browser/session checks to worker thread in direct-MV3 paths",
+    "feat(bridge): support multiple simultaneous Chrome profiles on MV3 /ext",
+    "chore(release): bump version to 0.9.2",
+    "skill-loop(browser-routing): scale daemon wait budget for range loops and time.sleep",
+    "feat(verify): add proven project verification skill and feature map",
+    "chore(legal): add OSS hardening baseline, MIT skill boundary, Dockerfile, and CI check"
+   ],
+   "recent_outside_issue_titles": [
+    "docs(readme): add DeepSeek Harness (dsh) desktop install steps"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A macOS MCP server and routing skill that lets AI agents control logged-in Chrome tabs and native macOS apps in the background using compact text diffs.\",\"problem_solved\":\"Agents using built-in computer-use tools are slow, steal mouse and focus, and cannot reuse a user's logged-in Chrome sessions; this offers fast background control.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Development continued after launch (72 commits after the first 48 hours across 11 active days, 20 releases after launch), but 89% of new stars came in the first 48 hours and there is only one outside person, whose single PR was merged. Adoption is very early.\",\"key_risks\":[\"Single maintainer writes nearly all commits (top contributor share 99%); bus factor is one\",\"Only one outside participant, and no outside issues, so real user demand is unproven\",\"Star growth has largely stalled after the launch spike (89% in the first 48 hours)\",\"Many commits appear agent-generated 'skill-loop' churn, which inflates activity versus real adoption\"],\"durability_argument\":\"Steady releases and a responsive maintainer suggest the project will keep evolving, and the niche of background macOS/Chrome agent control is real. Without more outside users, durability depends on one author's continued effort.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":true,\"disagreement_reason\":\"A momentum score of 69 (87th percentile) rates this higher than the evidence supports; the activity is mostly solo, possibly automated development with one merged outside PR and a fading star curve, so mixed fits better.\"}",
+   "usage": {
+    "input_tokens": 4803,
+    "output_tokens": 535,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A macOS MCP server and routing skill that lets AI agents control logged-in Chrome tabs and native macOS apps in the background using compact text diffs.",
+  "problem_solved": "Agents using built-in computer-use tools are slow, steal mouse and focus, and cannot reuse a user's logged-in Chrome sessions; this offers fast background control.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "Development continued after launch (72 commits after the first 48 hours across 11 active days, 20 releases after launch), but 89% of new stars came in the first 48 hours and there is only one outside person, whose single PR was merged. Adoption is very early.",
+  "key_risks": [
+   "Single maintainer writes nearly all commits (top contributor share 99%); bus factor is one",
+   "Only one outside participant, and no outside issues, so real user demand is unproven",
+   "Star growth has largely stalled after the launch spike (89% in the first 48 hours)",
+   "Many commits appear agent-generated 'skill-loop' churn, which inflates activity versus real adoption"
+  ],
+  "durability_argument": "Steady releases and a responsive maintainer suggest the project will keep evolving, and the niche of background macOS/Chrome agent control is real. Without more outside users, durability depends on one author's continued effort.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": true,
+  "disagreement_reason": "A momentum score of 69 (87th percentile) rates this higher than the evidence supports; the activity is mostly solo, possibly automated development with one merged outside PR and a fading star curve, so mixed fits better."
+ }
+}

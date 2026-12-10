@@ -1,0 +1,89 @@
+{
+ "repo": "John99101/claude-code-project-template",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:44+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "John99101/claude-code-project-template",
+  "signals": {
+   "days_since_launch": 13,
+   "hn_points": 4,
+   "hn_comments": 3,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 20,
+   "stars_total": 7,
+   "forks_total": 0,
+   "new_stars_since_launch": 4,
+   "new_stars_first_48h": 2,
+   "first_48h_share_of_new_stars_percent": 50,
+   "stars_per_day_after_first_48h": 0.18,
+   "commits_before_launch": 49,
+   "commits_after_launch": 2,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 1,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 2,
+   "top_contributor_share_percent": 94,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 9,
+   "releases_after_launch": 0,
+   "momentum_score": 12,
+   "momentum_rank_percentile": 20,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Hooks that stop Claude Code from faking tests and inventing packages",
+   "repo_description": "Make Claude Code know your project in 5 minutes. One command detects your stack and writes CLAUDE.md, rules, hooks, skills, agents and MCP config, plus a safety guard, a done gate that runs your tests, and /pr, /start-issue and /handoff commands. Plugin or installer; Linux, macOS, Windows.",
+   "readme_excerpt": "<div align=\"center\">\n\n# Claude Code Project Kit\n\n### Make Claude Code actually know your project, in five minutes.\n\nOne command, and Claude reads your repo, asks a few multiple-choice questions, and writes the whole setup for you:\n`CLAUDE.md`, rules, permissions, hooks, skills, agents and MCP servers, all matched to your real stack.\n\n[![CI](https://github.com/John99101/claude-code-project-template/actions/workflows/ci.yml/badge.svg)](https://github.com/John99101/claude-code-project-template/actions/workflows/ci.yml)\n[![Release](https://img.shields.io/github/v/release/John99101/claude-code-project-template)](CHANGELOG.md)\n[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)\n[![Claude Code](https://img.shields.io/badge/built%20for-Claude%20Code-D97757)](https://docs.claude.com/en/docs/claude-code)\n[![Linux · macOS · Windows](https://img.shields.io/badge/tested%20on-Linux%20·%20macOS%20·%20Windows-555)](.github/workflows/ci.yml)\n[![M8ven Score](https://m8ven.ai/badge/mcp/john99101-claude-code-project-template-1leowc?v=0c6c47e43b32dc4a84be76945ec8ab42)](https://m8ven.ai/mcp/john99101-claude-code-project-template-1leowc?s=readme)\n\n<img src=\".github/demo/demo.gif\" alt=\"Setup in one command, then the kit blocks a made-up npm package, asks before a test is skipped, and sends Claude back when it claims tests pass without running them\" width=\"800\">\n\n<sub>Illustrative session. Every message from the kit in it is the hooks' real output.</sub>\n\n```text\n/plugin install cct --marketplace John99101/claude-code-project-template\n/cct:setup\n```\n\n[Quick start](#quick-start) · [What you get](#what-you-get) · [A day with the kit](#a-day-with-the-kit) · [FAQ](#faq) · [Full guide](docs/GUIDE.md)\n\n</div>\n\n---\n\n## Why\n\nOut of the box, Claude Code doesn't know how your tests run, which folders are generated, what your team's commit style is, or that it must never touch `.env`. So it guesses, and you correct it over and over.\n\nClaude Code can learn all of this through `CLAUDE.md`, rules, settings, hooks, skills, agents and MCP. Setting them up by hand takes hours per project, is easy to get wrong, and goes stale. **This kit does it for you, and keeps it current.**\n\n| Without the kit | With the kit |\n|---|---|\n| Claude guesses `npm test` while your repo uses `pnpm vitest` | `CLAUDE.md` lists the real commands, detected from `package.json`, `Makefile` and CI |\n| \"Done!\" … and the tests fail | The **done gate** runs your checks before Claude finishes, and only the tests related to the change |\n| Lint errors show up in CI an hour later | Every edited file is **formatted and linted**, and problems go straight back to Claude |\n| One `rm -rf` or force-push away from a bad day | A **guard** blocks destructive commands and secret-file edits, and asks before risky ones |\n| Claude installs a package whose name it made up | The **dependency check** blocks names that don't exist on npm, PyPI or crates.io, and asks before brand-new ones |\n| \"All tests pass!\" … but nothing ran | The **claim check** sends Claude back when it claims a check it never ran |\n| \"Don't touch the API\" is forgotten after compaction | **`/pin`** keeps it in Claude's context and the guard enforces path pins |\n| Claude rewrites a helper you already have | **Duplicate hints** point it to the existing function |\n| Cursor, Copilot and Claude follow different instructions | **One `AGENTS.md`** feeds every tool; generated copies can't drift |\n| Commands and hooks break for the Windows half ",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "I went through this; the rules written in the instruction text were ignored repeatedly. I asked Claude to register all its mistakes in a ledger, ended up with 900+ entries so that didn't help by itself. At the current step, i am transforming the repeated mistakes into hooks that stop the action. From my ledger: \"said something without reading the context first\" appears 56 times in 30 days. Do your hooks check also what the agent runs in the shell, or only checks the files?"
+    }
+   ],
+   "recent_commit_messages": [
+    "Merge pull request #17 from John99101/fix/review-findings",
+    "Hooks: fix the Python review findings"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Claude Code plugin and installer that detects a project's stack and generates CLAUDE.md, rules, hooks, skills and safety checks such as a test-claim check and a dependency existence check.\",\"problem_solved\":\"Saves Claude Code users hours of manual configuration and curbs agent mistakes like faked test results, invented packages and destructive commands.\",\"category\":\"AI/agent tooling\",\"verdict\":\"inflated\",\"rationale\":\"Almost no follow-through since launch: only two commits, none after the first 48 hours, and a single active day. There are no outside issues, pull requests or contributors, and no forks. Stars are minimal (seven total). The one HN comment is a general question, not usage.\",\"key_risks\":[\"No outside users or contributors after launch\",\"Development essentially stopped after the first 48 hours\",\"Crowded space where Claude Code's own features or competing templates may absorb the idea\",\"Roughly nine releases, but pre-launch and solo-driven, so not evidence of adoption\"],\"durability_argument\":\"The idea addresses a real pain point and the work before launch was substantial. But with no outside engagement and no development after the first 48 hours, there is no sign of momentum that will last.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4354,
+    "output_tokens": 426,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Claude Code plugin and installer that detects a project's stack and generates CLAUDE.md, rules, hooks, skills and safety checks such as a test-claim check and a dependency existence check.",
+  "problem_solved": "Saves Claude Code users hours of manual configuration and curbs agent mistakes like faked test results, invented packages and destructive commands.",
+  "category": "AI/agent tooling",
+  "verdict": "inflated",
+  "rationale": "Almost no follow-through since launch: only two commits, none after the first 48 hours, and a single active day. There are no outside issues, pull requests or contributors, and no forks. Stars are minimal (seven total). The one HN comment is a general question, not usage.",
+  "key_risks": [
+   "No outside users or contributors after launch",
+   "Development essentially stopped after the first 48 hours",
+   "Crowded space where Claude Code's own features or competing templates may absorb the idea",
+   "Roughly nine releases, but pre-launch and solo-driven, so not evidence of adoption"
+  ],
+  "durability_argument": "The idea addresses a real pain point and the work before launch was substantial. But with no outside engagement and no development after the first 48 hours, there is no sign of momentum that will last.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

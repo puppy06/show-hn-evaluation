@@ -1,0 +1,90 @@
+{
+ "repo": "gwf/x2c",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:28:10+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "gwf/x2c",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 3,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 79,
+   "stars_total": 12,
+   "forks_total": 1,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 8142,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 10,
+   "releases_after_launch": 0,
+   "momentum_score": 3,
+   "momentum_rank_percentile": 8,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: x2c, a superset of C I've been building for 20 years",
+   "repo_description": "compiler and runtime for the x2c programming language",
+   "readme_excerpt": "# x2c\n\nC with batteries, without bullshit.\n\nx2c extends C with collections, dynamic values, pattern matching, scoped\nallocation, exceptions, threads, and compile-time macros written in x2c. It\ncompiles to C and uses ordinary C compilers and libraries. You can use the\nadded features where they help and keep ordinary C elsewhere.\n\nThe compiler and runtime are written in x2c. You can read their source, change\nit, and rebuild the language itself.\n\n## A small example\n\nSave this as `hello.x`:\n\n```x2c\nint main(void) {\n  Array names = [\"Ada\", \"Grace\", \"Linus\"];\n  foreach (String name in names)\n    printf(\"Hello, %s!\\n\", name);\n  return 0;\n}\n```\n\nArray literals and iteration work alongside ordinary C functions. The core\nruntime types need no include; other library modules name their `#include`\non their [reference page](docs/src/library/modules/index.md). The\n[language walkthrough](examples/tours/language/) progresses from values to\nclasses, operators, patterns, macros, and threads. The shorter\n[essentials walkthrough](examples/tours/essentials/) explains the key\ndistinctions and gotchas.\n\n## Install a release\n\nx2c runs on macOS 15 or later and on Linux with glibc 2.38 or later, on arm64\nand x86_64, and on Windows through WSL2. It needs a C compiler named `cc`.\nInstall the latest release into `~/.local/x2c` and run the example:\n\n```sh\ncurl -fsSL https://x2c-lang.dev/install.sh | sh\nexport PATH=\"$HOME/.local/x2c/bin:$PATH\"\nx2c run -q hello.x\n```\n\n```text\nHello, Ada!\nHello, Grace!\nHello, Linus!\n```\n\n`run` compiles and executes the program, and `-q` omits the build report.\nTo keep an executable instead:\n\n```sh\nx2c build -q hello.x -o hello\n./hello\n```\n\n## Build from source\n\nA source build needs a GCC- or Clang-compatible C compiler, `ar`, GNU Make,\nGit, and Bash. You do not need an existing x2c compiler: the checkout\ncontains generated C for the bootstrap.\n\n```sh\ngit clone https://github.com/gwf/x2c.git\ncd x2c\ngit checkout main\nmake build-safe\nmake commands\n./x2c run -q examples/foreach.x\n```\n\n`make build-safe` builds the compiler as `./x2c`. `make commands` builds the\ncommands it runs, such as `x2c new`, `x2c test`, and `x2c repl`. The\n[installation guide](docs/src/guide/installation.md) lists supported\nplatforms and covers installing from source, a first project, and upgrades.\n\n`make build-safe` runs `make configure`, which sets this clone's\n`core.hooksPath` to `tools/hooks` if it is unset; that maintainer pre-push\nhook needs Python 3. To remove it, delete the `core.hooksPath` entry from\n`.git/config`.\n\n## What to explore\n\n- [Examples](examples/README.md): small programs and larger applications you\n  can run and modify.\n- [The book](docs/src/index.md): language guide, reference, standard library,\n  and compiler internals. Start with [values](docs/src/guide/values.md) and\n  [idioms](docs/src/guide/idioms.md), or download the\n  [book PDF](https://x2c-lang.dev/x2c-book.pdf).\n- Cheat sheet: [printable PDF](https://x2c-lang.dev/x2c-cheatsheet.pdf) /\n  [web version](https://x2c-lang.dev/cheatsheet/).\n- [C libraries](packages/README.md): optional packages for databases, graphics,\n  networking, parsing, and other native libraries.\n- [Command-line reference](docs/src/reference/cli.md): compilation, projects,\n  scripts, inspection, and build options. `./x2c --help` lists commands.\n- [Editor support](docs/src/reference/cli.md#editors): the\n  [VS Code extension](https://marketplace.visualstudio.com/items?itemName=x2c-lang.x2c-syntax)\n  highlights x2c source a",
+   "top_hn_comments": [
+    {
+     "by_submitter": true,
+     "text": "Here's a one-pager cheatsheet of the language additions: https://x2c-lang.dev/cheatsheet/"
+    }
+   ],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A superset of C adding collections, pattern matching, exceptions and macros, with a self-hosted compiler and runtime that compile to C, built by a solo author over twenty years.\",\"problem_solved\":\"Gives C programmers higher-level conveniences such as dynamic values, scoped allocation and pattern matching without leaving the C toolchain and ecosystem.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Long-running solo project with many commits before launch, ten releases, docs and a license, which shows real depth. But there were no commits or releases after launch, no outside issues or pull requests, and one contributor. Launch interest was minimal, with only a few HN points.\",\"key_risks\":[\"No commits or releases since the Show HN, so post-launch development is stalled\",\"No outside users, issues or pull requests; single contributor owns everything\",\"Niche language with little community, so adoption is a steep climb\",\"Star history does not reach the launch, so the spike size is unknown\"],\"durability_argument\":\"The author's two decades of sustained work suggest the project will persist as a personal tool, but nothing shows growing external uptake. Durability depends on one maintainer, and the quiet period after launch is a warning sign.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":true,\"disagreement_reason\":\"The score places it near the bottom, but a mature, documented, released compiler with a deep pre-launch history is more than inflated hype. The right label is mixed, because the substance is real and only the adoption evidence is missing.\"}",
+   "usage": {
+    "input_tokens": 4200,
+    "output_tokens": 501,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A superset of C adding collections, pattern matching, exceptions and macros, with a self-hosted compiler and runtime that compile to C, built by a solo author over twenty years.",
+  "problem_solved": "Gives C programmers higher-level conveniences such as dynamic values, scoped allocation and pattern matching without leaving the C toolchain and ecosystem.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Long-running solo project with many commits before launch, ten releases, docs and a license, which shows real depth. But there were no commits or releases after launch, no outside issues or pull requests, and one contributor. Launch interest was minimal, with only a few HN points.",
+  "key_risks": [
+   "No commits or releases since the Show HN, so post-launch development is stalled",
+   "No outside users, issues or pull requests; single contributor owns everything",
+   "Niche language with little community, so adoption is a steep climb",
+   "Star history does not reach the launch, so the spike size is unknown"
+  ],
+  "durability_argument": "The author's two decades of sustained work suggest the project will persist as a personal tool, but nothing shows growing external uptake. Durability depends on one maintainer, and the quiet period after launch is a warning sign.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": true,
+  "disagreement_reason": "The score places it near the bottom, but a mature, documented, released compiler with a deep pre-launch history is more than inflated hype. The right label is mixed, because the substance is real and only the adoption evidence is missing."
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "repo": "BrightRaider/universal-gpu-unlock",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:15+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "BrightRaider/universal-gpu-unlock",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 27,
+   "stars_total": 99,
+   "forks_total": 15,
+   "new_stars_since_launch": 54,
+   "new_stars_first_48h": 12,
+   "first_48h_share_of_new_stars_percent": 22,
+   "stars_per_day_after_first_48h": 3.24,
+   "commits_before_launch": 232,
+   "commits_after_launch": 54,
+   "commits_after_first_48h": 36,
+   "active_days_after_launch": 10,
+   "active_days_after_first_48h": 8,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 2,
+   "top_contributor_share_percent": 100,
+   "outside_people": 8,
+   "outside_issues": 11,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 100,
+   "median_maintainer_response_hours": 2,
+   "releases_total": 61,
+   "releases_after_launch": 9,
+   "momentum_score": 58,
+   "momentum_rank_percentile": 81,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Stickless NVIDIA FP16 Tensor Unlock via UEFI with S3 Sleep (v2.0)",
+   "repo_description": "Universal one-click UEFI pre-boot rate-limiter unlock for NVIDIA GeForce RTX 40 & 30 & 20 Series (Ada Lovelace & Ampere & Turing). Uncaps full tensor performance across Windows, PyTorch, CUDA, and WSL2.",
+   "readme_excerpt": "<div align=\"center\">\n\n# Universal GPU Unlock\n\n**English** | [简体中文](docs/README.zh-CN.md) | [Deutsch](docs/README.de.md)\n\nPre-boot UEFI Tensor Core unlocker for NVIDIA RTX 40 (Ada), RTX 30 (Ampere) & RTX 20 (Turing) GPUs.\n\n[![GitHub Release](https://img.shields.io/github/v/release/BrightRaider/universal-gpu-unlock?color=blue&logo=github)](https://github.com/BrightRaider/universal-gpu-unlock/releases/latest)\n[![Release Version](https://img.shields.io/badge/Release-v2.3.0-blue?logo=github)](https://github.com/BrightRaider/universal-gpu-unlock/releases/tag/v2.3.0)\n[![Downloads](https://img.shields.io/github/downloads/BrightRaider/universal-gpu-unlock/total?color=green&logo=github)](https://github.com/BrightRaider/universal-gpu-unlock/releases)\n[![Stars](https://img.shields.io/github/stars/BrightRaider/universal-gpu-unlock?style=social)](https://github.com/BrightRaider/universal-gpu-unlock)\n[![Safety](https://img.shields.io/badge/Safety-RAM--Only-success.svg)](#safety--anti-cheat)\n[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20Me%20A%20Coffee-ff5e5b?style=flat&logo=kofi&logoColor=white)](https://ko-fi.com/brightraider)\n\n<p>\n  Persistent ACPI S3 Sleep · Stickless Auto-Boot · Secure Boot &amp; Vanguard Tested · PyTorch, CUDA &amp; WSL2\n</p>\n\n<img src=\"docs/images/dashboard-v2.0.0.png\" alt=\"Universal GPU Unlock Dashboard — Live S3 ARMED Status &amp; Power-Limit Control\" width=\"760\" />\n\n</div>\n\n---\n\nI built Universal GPU Unlock as a PC gamer who runs local AI workloads on the same machine. NVIDIA limits **`FP16/BF16 -> FP32`** Tensor Core matrix accumulation (`FMLA32`) in consumer GeForce firmware *(while native **`FP16 -> FP16`** accumulation, `FMLA16`, remains unthrottled at stock)*. My focus since `v2.0.0` has been solving daily-driver blockers: stickless cold boots (`[I]`), surviving Windows ACPI S3 sleep (`[P]` / `[I]`), Secure Boot + Riot Vanguard compatibility without VBIOS flashing (`0` permanent writes, `0%` gaming impact), and a native Windows CLI (`bin\\gpu-unlock.exe`).\n\n## Quick Start\n\n1. **Prepare (`Setup.bat`):** Download and extract **[Universal_GPU_Unlock_v2.3.0.zip](https://github.com/BrightRaider/universal-gpu-unlock/releases/latest)**, plug in a FAT32 USB flash drive, and run **`Setup.bat`**:\n   - `[1]` **New USB setup** / `[2]` **Update existing USB** *(checks BitLocker, Secure Boot, S0ix, BIOS CSM, ReBAR & Stickless `[I]` upgrade status)*\n   - `[3]` **Create hidden `512 MB` `GPU_UNLOCK` partition** *(optional — enables stickless boot on `100 MB` Windows ESPs)*\n   - `[4]` **Open Dashboard Cockpit** / `[5]` **Export Latest Boot Log** *(copies `RUN*.TXT` into `Boot-Logs\\`)*\n2. **Boot & Unlock (`F8` / `F11` / `F12`):** The scaled UEFI menu checks live **BIOS CSM** and read-only **Resizable BAR**, supports **`[L]`** (`EN` / `简体中文` / `DE`, auto-pauses countdown) and **`[Space]`** pause:\n   - `[U]` **Standard Unlock:** Volatile RAM-only unlock *(reverts to stock on power-off)*.\n   - `[P]` **S3 Persistence:** Keeps the unlock active across Windows ACPI S3 sleep *(disabled on Turing; use `[U]`, or `[I]` + S4 Hibernate / `Fast-Resume Setup`)*.\n   - `[I]` **Stickless Auto-Unlock (`NVRAM`):** Installs `AdaUnlockDxe.efi` (`Driver####`) for automatic unlocking on cold boots, reboots, & S4 Hibernate with no USB attached, and arms ACPI S3 wake persistence on **Ampere/Ada** *(Turing S3 is unsupported; confirm by typing `INSTALL` + Enter)*.\n   - `[R]` **Remove DXE Driver** *(type `REMOVE` + Enter)* / `[S]` **Stock Windows** *(",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "hardening(v2.3.0): hide [P] on Turing-only systems, update PyTorch bounds & sync docs",
+    "feat(v2.3.0): verify/add 0x2689 (RTX 4070 Ti SUPER AD102) and finalize cu128 PyTorch hints (refs #34)",
+    "fix(v2.3.0): replace obsolete cu121 PyTorch instructions with cu128 and Dashboard guidance (refs #34)",
+    "docs(v2.3.0): showcase RTX 3080 Laptop 73.72 TFLOPS screenshot from discussions/26",
+    "docs(v2.3.0): clarify Turing S3 limitation and S4 Hibernate note in READMEs (refs #33)",
+    "fix(v2.3.0): use valid Windows SUB_PCIEXPRESS/ASPM GUIDs in idle-guard powercfg",
+    "harden(v2.3.0): review fixes, laptop idle-guard status, Turing S3 UI & cap walks (refs #33)",
+    "v2.3.0: Add Multi-GPU S3 chaining, Stickless upgrade preflight, mobile D3cold UI hints & OCuLink/Ada diagnostics",
+    "v2.2.2: Add 0x25e0/0x28a1 mobile IDs, Root-Port D3cold guard, and laptop/ReBAR/BOOTAPP docs",
+    "fix(v2.2.1): harden USB uninstall/rollback/format safety, DXE slot names, and [R]/[I] asset cleanup",
+    "tests: handle GPU-less Windows runners in Run-WindowsHostTests.ps1 tweak gsp check",
+    "docs: standardize plain-language release notes with collapsible technical section",
+    "feat(v2.2.0): add BootCurrent/DriverOrder NVRAM diagnostics and Turing Mobile 0x1e91 (refs #15, refs #27, refs #31)",
+    "docs: streamline trilingual READMEs and update community benchmarks (refs #15, refs #31)",
+    "Document verified Turing #31 unlock and warn on Code 43 without GSP"
+   ],
+   "recent_outside_issue_titles": [
+    "[BUG]: Trying to install the benchmark doesnt work",
+    "[BUG]: Unlock disappears after S3 sleep",
+    "[QUESTION]: OCuLink RTX 3090 on an AMD laptop with PCI Memory Space disabled at UEFI entry",
+    "[BUG]: Benchmark always show UNLOCKED",
+    "[BUG]: \"Path has an illigal form\" creating bootable flash drive on v2.1.3",
+    "[BUG]: Error during installation in ver 2.1.3",
+    "[QUESTION]: Improve UEFI Boot Menu Safety by Separating Critical Keyboard Shortcut",
+    "[BUG]: Stickless Auto-Unlock [I] fails despite successful manual DXE execution — v2.1.1 & v2.1.2",
+    "[BUG]: Unlock does not survive S3 sleep despite dashboard confirms S3 unlock",
+    "[BUG]: Stickless Auto-Unlock: EFI_UNSUPPORTED",
+    "[BUG]: VeraCrypt 1.25.9 system encryption compatibility issue – EFI image staging fails with EFI_COMPROMISED_DATA"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A UEFI pre-boot tool that removes NVIDIA's firmware throttle on FP16-to-FP32 tensor accumulation for GeForce RTX 20/30/40 GPUs, with USB setup, a dashboard and a Windows CLI.\",\"problem_solved\":\"Lets gamers and local AI users get full tensor-core throughput from consumer NVIDIA GPUs without flashing the VBIOS.\",\"category\":\"developer tool\",\"verdict\":\"genuine\",\"rationale\":\"Eight outside people filed eleven issues after launch, and the maintainer answered every one, with a median reply of about two hours. Development continued past the first 48 hours across eight active days, with nine releases after launch. Stars kept arriving after the spike (22 percent in the first 48 hours).\",\"key_risks\":[\"Single committer; no outside pull requests or commits, so bus-factor risk is high\",\"Depends on low-level NVIDIA firmware behavior that a driver or firmware update could close\",\"Many open bugs (S3 persistence, install failures) suggest fragility and hardware-specific support burden\",\"Trust and safety concerns inherent to pre-boot code and a gray-area firmware workaround\"],\"durability_argument\":\"Users hitting real hardware edge cases and a maintainer iterating quickly suggest sustained interest. Durability depends on NVIDIA not patching the throttle and on the maintainer keeping up, since one person does all the work.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5705,
+    "output_tokens": 513,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A UEFI pre-boot tool that removes NVIDIA's firmware throttle on FP16-to-FP32 tensor accumulation for GeForce RTX 20/30/40 GPUs, with USB setup, a dashboard and a Windows CLI.",
+  "problem_solved": "Lets gamers and local AI users get full tensor-core throughput from consumer NVIDIA GPUs without flashing the VBIOS.",
+  "category": "developer tool",
+  "verdict": "genuine",
+  "rationale": "Eight outside people filed eleven issues after launch, and the maintainer answered every one, with a median reply of about two hours. Development continued past the first 48 hours across eight active days, with nine releases after launch. Stars kept arriving after the spike (22 percent in the first 48 hours).",
+  "key_risks": [
+   "Single committer; no outside pull requests or commits, so bus-factor risk is high",
+   "Depends on low-level NVIDIA firmware behavior that a driver or firmware update could close",
+   "Many open bugs (S3 persistence, install failures) suggest fragility and hardware-specific support burden",
+   "Trust and safety concerns inherent to pre-boot code and a gray-area firmware workaround"
+  ],
+  "durability_argument": "Users hitting real hardware edge cases and a maintainer iterating quickly suggest sustained interest. Durability depends on NVIDIA not patching the throttle and on the maintainer keeping up, since one person does all the work.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

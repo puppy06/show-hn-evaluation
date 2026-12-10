@@ -1,0 +1,113 @@
+{
+ "repo": "Shreyas123g/AutumnDeck",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:10+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "Shreyas123g/AutumnDeck",
+  "signals": {
+   "days_since_launch": 13,
+   "hn_points": 3,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 5,
+   "stars_total": 52,
+   "forks_total": 4,
+   "new_stars_since_launch": 50,
+   "new_stars_first_48h": 1,
+   "first_48h_share_of_new_stars_percent": 2,
+   "stars_per_day_after_first_48h": 4.27,
+   "commits_before_launch": 27,
+   "commits_after_launch": 54,
+   "commits_after_first_48h": 37,
+   "active_days_after_launch": 9,
+   "active_days_after_first_48h": 7,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 4,
+   "outside_issues": 17,
+   "outside_pull_requests": 1,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 67,
+   "median_maintainer_response_hours": 1,
+   "releases_total": 19,
+   "releases_after_launch": 15,
+   "momentum_score": 59,
+   "momentum_rank_percentile": 81,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: AutumnDeck – Native Rust Windows 11 taskbar and widget suite",
+   "repo_description": "Native Windows 11 Taskbar Styler, PBR Docks, Modular Desktop Widgets & Live Wallpaper Engine in Rust & C++",
+   "readme_excerpt": "# AutumnDeck\n\n<p align=\"center\">\n  <a href=\"https://apps.microsoft.com/detail/9P6NTH74WSMD\"><img src=\"https://get.microsoft.com/images/en-us%20dark.svg\" alt=\"Get it from Microsoft Store\" height=\"52\" /></a>\n  &nbsp;\n  <a href=\"https://alternativeto.net/software/autumndeck/\"><img src=\"https://img.shields.io/badge/AlternativeTo-AutumnDeck-007ACC?style=for-the-badge\" alt=\"AutumnDeck on AlternativeTo\" height=\"36\" /></a>\n</p>\n\n<p align=\"center\">\n  <strong>Native Windows 11 Taskbar Styler, Interactive PBR Docks, Modular Desktop Widgets &amp; Live Wallpaper Suite</strong><br/>\n  Built from scratch in <strong>Rust + Win32 + Direct2D + DirectComposition</strong> for near-zero memory footprint (&lt;50 MB RAM) and zero Chromium/Electron bloat.\n</p>\n\n<p align=\"center\">\n  <img src=\"assets/screenshots/showcase-liquid-glass-dock.jpg\" alt=\"AutumnDeck OS26 Liquid Glass Dock and Floating Search on Windows 11\" width=\"100%\" /><br/>\n  <strong>▶ <a href=\"https://github.com/Shreyas123g/AutumnDeck/blob/main/assets/screenshots/autumndeck-demo.mp4\">Watch 13-Second Live Showcase Video (MP4)</a></strong>\n</p>\n\n---\n\n## Showcase\n\n<table>\n  <tr>\n    <td align=\"center\" width=\"50%\">\n      <img src=\"assets/screenshots/showcase-alpine-topbar.jpg\" alt=\"Paired Top Menu Bar and Pure Dock on Windows 11\" width=\"100%\" /><br/>\n      <sub><b>Top Menu Bar &amp; Pure Dock</b> — Paired macOS-style top bar, system tray, floating clock &amp; dock</sub>\n    </td>\n    <td align=\"center\" width=\"50%\">\n      <img src=\"assets/screenshots/showcase-custom-rainmeter.jpg\" alt=\"Frameless Rainmeter Ageo Script Clock and Ocean Wave Visualizer\" width=\"100%\" /><br/>\n      <sub><b>Custom Rainmeter Skins</b> — Frameless Ageo calligraphy clock, Ocean Wave ribbon, Top Bar &amp; dock</sub>\n    </td>\n  </tr>\n  <tr>\n    <td align=\"center\" width=\"50%\">\n      <img src=\"assets/screenshots/showcase-zen-water-widgets.jpg\" alt=\"Interactive Live Water PBR Desktop Widgets and Dock\" width=\"100%\" /><br/>\n      <sub><b>Interactive Water PBR Widgets</b> — Live water ripples across clock, quote, weather, calendar, Pomodoro &amp; player</sub>\n    </td>\n    <td align=\"center\" width=\"50%\">\n      <img src=\"assets/screenshots/showcase-glacial-snow-widgets.jpg\" alt=\"Glacial Snowfall Physics Desktop Widgets and Dynamic Island Player\" width=\"100%\" /><br/>\n      <sub><b>Glacial Snow Physics Suite</b> — Snowfall frost across clock, weather, Dynamic Island player &amp; calendar</sub>\n    </td>\n  </tr>\n</table>\n\n---\n\n## Theme Previews (96 Taskbar & Dock Themes)\n\nBrowse and filter all **96 themes** across **9 folders** instantly in-app using the built-in **Live Theme Search** bar in Taskbar Studio, Desktop Widgets, and Suite Gallery.\n\n<p align=\"center\">\n  <img src=\"assets/screenshots/themes-clean-minimal.png\" alt=\"AutumnDeck Clean & Minimal Docks — All 20 Themes\" width=\"100%\" /><br/>\n  <sub><b>Clean &amp; Minimal Docks (All 20 Themes)</b> — OS26 Liquid Glass Light/Dark, Matter Tiles, One UI Chips, Bubbles, Pills &amp; Frosted Squircles</sub>\n</p>\n\n<p align=\"center\">\n  <img src=\"assets/screenshots/themes-interactive-os.png\" alt=\"AutumnDeck Interactive & OS Docks\" width=\"100%\" /><br/>\n  <sub><b>Interactive &amp; OS Docks</b> — macOS Glass, Cyberpunk HUD, Vaporwave, Kumiko Wood, Aero Glass &amp; Dynamic Island</sub>\n</p>\n\n<p align=\"center\">\n  <img src=\"assets/screenshots/themes-realistic-classic.png\" alt=\"AutumnDeck Crystal, PBR Materials & Music Themes\" width=\"100%\" /><br/>\n  <sub><b>Autumn Crystal, Realistic PBR Materials &amp; Musi",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "fix: WhatsApp-style Store auto-update, on-open update check, automation footer & debug tap fallback",
+    "fix: make all 4 App Name Display modes distinct and add Hover Preview ON/OFF toggle",
+    "fix: prevent Windows taskbar popping over Dock and harden v2.2.1 stability",
+    "fix: preserve Soundscapes and non-widget settings when dragging widgets",
+    "Release v2.2.1: Live Wallpaper Studio, Ambient Soundscapes, Multi-Monitor, Smart Rules & Core Fixes",
+    "Release v1.7.0: Quick Settings menu, Artisan Collector themes, bug fixes, and unsigned GitHub docs",
+    "Replace README showcase screenshots while keeping theme and widget previews",
+    "Bump version to v2.1.5 across app, resources, installer, and packages",
+    "Fix 130% Studio scale DWM gap, Custom skin drag bugs, distinct Dock animations, and showcase Rainmeter skins",
+    "Add Rainmeter Custom tab, Top Bar customizer, Dock Animations, macOS popovers, and smooth widget drag",
+    "v2.1.4: Studio UI overhaul, unified secondary display, dock hit-testing, tray overflow cutout & issue #3/#5/#6 fixes",
+    "Fix multi-monitor secondary taskbar XAML tap, overlay z-order, and live wallpaper",
+    "Fix Center Icons and Split Tray Right toggles across all Dock shapes",
+    "Fix tray overflow overlay stability, icon hover box, and Taskbar Theme watchdog restore",
+    "Remove hover tint box behind icons in Super Taskbar"
+   ],
+   "recent_outside_issue_titles": [
+    "Reduce dock click latency and speed up verified Velopack launches",
+    "Bug:  Focused Window stops Live Wallpaper and Widgets on Multi-Monitor Setup",
+    "Bug: Maximized app window does not come back full screen maximized.",
+    "Clicking of the Wifi icon on the right hand side of the dock does not bring up Windows' normal settings menu.",
+    "Permission opt in settings (was: Bug:  Right clicking a hidden icon behaviour.)",
+    "Feature Request: Option to start minimized to system tray",
+    "Feature Request: Option to start minimized to system tray",
+    "Portable mode option with all files, downloads etc. in the app directory and no registry entries",
+    "Feature request: Bring the 'hidden icons' to a second bar on top of the taskbar",
+    "Feature request: Ability to search through the settings options available",
+    "Documentation request. Release notes and changelog with each release.",
+    "Option to add a spacer in the dock in all the themes.",
+    "Occasional app crash on start",
+    "Settings screen 'AutumnStudio' UI fine tuning with a search option for settings.",
+    "Colours of the pop up right click menu and app name"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Rust and Win32 Windows 11 desktop customization suite offering a taskbar styler, themed docks, widgets and live wallpapers, distributed via the Microsoft Store and GitHub releases.\",\"problem_solved\":\"Gives Windows 11 users a lightweight, native alternative to Electron-based or fragmented tools for restyling the taskbar and desktop.\",\"category\":\"end-user application\",\"verdict\":\"genuine\",\"rationale\":\"Four outside people filed 17 issues after launch, with a 1-hour median maintainer response and 15 releases since launch. Stars kept arriving after the spike (only 2% in the first 48 hours), and development continued across 7 active days after the first 48 hours. Feature requests suggest real users.\",\"key_risks\":[\"Single committer; zero outside contributors with commits and the lone outside PR is unmerged\",\"Only four distinct outside people, so the user base may be small and concentrated\",\"Heavy release cadence and one-author churn can signal instability rather than maturity\",\"Windows-only niche; the Hacker News post got almost no discussion (3 points, 0 comments)\"],\"durability_argument\":\"Real users file detailed bugs and feature requests while a responsive maintainer ships rapidly, and the Store listing gives it distribution beyond HN. Longevity hinges on the solo maintainer sustaining pace and on Windows 11 internals not breaking the styling hooks.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5854,
+    "output_tokens": 504,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Rust and Win32 Windows 11 desktop customization suite offering a taskbar styler, themed docks, widgets and live wallpapers, distributed via the Microsoft Store and GitHub releases.",
+  "problem_solved": "Gives Windows 11 users a lightweight, native alternative to Electron-based or fragmented tools for restyling the taskbar and desktop.",
+  "category": "end-user application",
+  "verdict": "genuine",
+  "rationale": "Four outside people filed 17 issues after launch, with a 1-hour median maintainer response and 15 releases since launch. Stars kept arriving after the spike (only 2% in the first 48 hours), and development continued across 7 active days after the first 48 hours. Feature requests suggest real users.",
+  "key_risks": [
+   "Single committer; zero outside contributors with commits and the lone outside PR is unmerged",
+   "Only four distinct outside people, so the user base may be small and concentrated",
+   "Heavy release cadence and one-author churn can signal instability rather than maturity",
+   "Windows-only niche; the Hacker News post got almost no discussion (3 points, 0 comments)"
+  ],
+  "durability_argument": "Real users file detailed bugs and feature requests while a responsive maintainer ships rapidly, and the Store listing gives it distribution beyond HN. Longevity hinges on the solo maintainer sustaining pace and on Windows 11 internals not breaking the styling hooks.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

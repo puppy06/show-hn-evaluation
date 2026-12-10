@@ -1,0 +1,86 @@
+{
+ "repo": "ScarfazeCompany/scar-script",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:38+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "ScarfazeCompany/scar-script",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 42,
+   "stars_total": 15,
+   "forks_total": 2,
+   "new_stars_since_launch": 0,
+   "new_stars_first_48h": 0,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 33,
+   "commits_after_launch": 4,
+   "commits_after_first_48h": 2,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 3,
+   "top_contributor_share_percent": 92,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 4,
+   "releases_after_launch": 0,
+   "momentum_score": 14,
+   "momentum_rank_percentile": 23,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: ScarScript – A statically typed language that compiles to Go",
+   "repo_description": "ScarScript is Pakistan’s first high-performance, statically typed compiled programming language. Built with an intuitive, Express.js-like syntax, it brings developer friendliness and clean architecture to low-level system performance by compiling directly to fast native binaries.",
+   "readme_excerpt": "<table>\n  <tr>\n    <td width=\"220\" align=\"center\" valign=\"middle\">\n      <img src=\"scar_script.png\" alt=\"ScarScript Logo\" width=\"180\">\n    </td>\n    <td valign=\"middle\">\n      <h1>ScarScript</h1>\n      <p>\n        <strong>Pakistan's First High-Performance Compiled Programming Language with Express-Like Syntax</strong>\n      </p>\n      <p>\n        <a href=\"https://scarscript.scarfaze.com/\">\n          <img src=\"https://img.shields.io/badge/Website-scarscript.scarfaze.com-0A66C2?style=flat-square\" alt=\"Official website\">\n        </a>\n        <a href=\"https://scarscript.scarfaze.com/playground\">\n          <img src=\"https://img.shields.io/badge/Playground-Wasm%20Beta-00ADD8?style=flat-square\" alt=\"WebAssembly playground\">\n        </a>\n        <a href=\"https://github.com/ScarfazeCompany/scar-script/actions\">\n          <img src=\"https://img.shields.io/github/actions/workflow/status/ScarfazeCompany/scar-script/ci.yml?branch=main&style=flat-square\" alt=\"CI status\">\n        </a>\n        <a href=\"https://github.com/ScarfazeCompany/scar-script/releases\">\n          <img src=\"https://img.shields.io/github/v/release/ScarfazeCompany/scar-script?style=flat-square\" alt=\"Latest release\">\n        </a>\n        <a href=\"https://github.com/ScarfazeCompany/scar-script/blob/main/LICENSE\">\n          <img src=\"https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg?style=flat-square\" alt=\"MIT or Apache-2.0 license\">\n        </a>\n      </p>\n      <blockquote>\n        <strong>Roadmap Update (v2.0.0):</strong> We are currently working on a major evolution for <strong>v2.0.0</strong> focused on execution speed, runtime security, and powerful new language features—full details will be announced soon. Until then, regular incremental updates will continue from <strong>v1.0.x through v1.0.9</strong>.<br><br>\n        <strong>Note on Website &amp; Docs:</strong> Because ScarScript is currently built and maintained independently by a solo founder-engineer, primary development focus is dedicated to core compiler and language engineering. Website content and documentation updates are temporarily delayed—thank you for your patience, full docs updates are coming soon!\n      </blockquote>\n    </td>\n  </tr>\n</table>\n\n<p align=\"center\">\n  <img src=\"https://scarscript.scarfaze.com/api/media/mw800shr-595fe8e70c.png\" alt=\"ScarScript v1.0.3 release banner\" width=\"100%\">\n</p>\n\n---\n\n## Language Status\n\n**ScarScript v1.0.3 is officially released by Team Scarfaze.**\n\nBuilding on v1.0.2, which introduced initial Language Server Protocol (LSP) support for VS Code, v1.0.3 adds:\n\n- Loop control statements: `continue`, `break`, and `stop`\n- User-defined `struct` types and field mutation\n- `Option<T>` and `Result<T, E>` for explicit optional-value and error handling\n- A file-based module system using `import`, `export`, and `from`\n- Circular-dependency detection for imported modules\n\nSee the [Version Notes & Migration Guide](https://scarscript.scarfaze.com/docs/reference/migration) and the [Engineering Blog](https://scarscript.scarfaze.com/blog) for more information.\n\n**Performance benchmarks:** [View the official v1.0.2 benchmark results](./BENCHMARKS.md).\n\n---\n\n## Try ScarScript Online\n\nYou can experiment with ScarScript in your browser without installing the CLI.\n\nThe interactive playground is powered by WebAssembly (Wasm) and includes built-in Emmet support.\n\n**[Open the ScarScript Playground](https://scarscript.scarfaze.com/playground)**\n\n---\n\n## What Is ScarScript?\n\nScarScrip",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Revise roadmap and documentation notes in README",
+    "Revise README layout and add new content",
+    "Configure GitHub Linguist attributes for ScarScript files",
+    "Add The Compiler Dungeon multi-file CLI RPG example"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A statically typed programming language with Express.js-like syntax that compiles to Go, maintained mostly by a solo founder, with a VS Code LSP and a WebAssembly playground.\",\"problem_solved\":\"Offers a friendlier, JavaScript-style syntax for writing statically typed programs that compile to fast native binaries via Go.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Development is real: 33 commits before launch and four releases. But after launch there are only 4 commits from a single author, no stars gained since launch, no outside issues or pull requests, and no new releases. Solo steady work, with no evidence of outside adoption.\",\"key_risks\":[\"No outside users or contributors: zero outside issues or pull requests\",\"Development slowed sharply after launch, with one author active on only two days\",\"Roughly nine-tenths of commits come from one person, a bus-factor risk\",\"New language with a tiny audience and heavy competition from established languages\"],\"durability_argument\":\"The solo maintainer has shipped four releases and a roadmap for v2.0.0, so work may continue, but with no community pull, no star growth and no outside engagement, interest in the project itself is unlikely to build without a visible user base.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4452,
+    "output_tokens": 435,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A statically typed programming language with Express.js-like syntax that compiles to Go, maintained mostly by a solo founder, with a VS Code LSP and a WebAssembly playground.",
+  "problem_solved": "Offers a friendlier, JavaScript-style syntax for writing statically typed programs that compile to fast native binaries via Go.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Development is real: 33 commits before launch and four releases. But after launch there are only 4 commits from a single author, no stars gained since launch, no outside issues or pull requests, and no new releases. Solo steady work, with no evidence of outside adoption.",
+  "key_risks": [
+   "No outside users or contributors: zero outside issues or pull requests",
+   "Development slowed sharply after launch, with one author active on only two days",
+   "Roughly nine-tenths of commits come from one person, a bus-factor risk",
+   "New language with a tiny audience and heavy competition from established languages"
+  ],
+  "durability_argument": "The solo maintainer has shipped four releases and a roadmap for v2.0.0, so work may continue, but with no community pull, no star growth and no outside engagement, interest in the project itself is unlikely to build without a visible user base.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

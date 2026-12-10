@@ -1,0 +1,83 @@
+{
+ "repo": "skorotkiewicz/library-of-babel",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:28:19+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "skorotkiewicz/library-of-babel",
+  "signals": {
+   "days_since_launch": 12,
+   "hn_points": 3,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 160,
+   "stars_total": 0,
+   "forks_total": 0,
+   "new_stars_since_launch": 0,
+   "new_stars_first_48h": 0,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 57,
+   "commits_after_launch": 1,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 1,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 2,
+   "momentum_rank_percentile": 4,
+   "inflation_flags": [],
+   "has_license": false,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Get lost with friends in an infinite 3D Library of Babel",
+   "repo_description": "A SvelteKit and Three.js exploration of a deterministic hexagonal library",
+   "readme_excerpt": "# Library of Babel\n\nA SvelteKit and Three.js exploration of a deterministic hexagonal library.\n\nWalk between generated rooms, open volumes, search pages, and share a room with other connected readers through WebSocket presence and chat.\n\n## Library layout\n\nShort hallways connect the hexagonal reading rooms on each floor. Every fourth hallway has stairs to the floors above and below.\n\n![Library floor plan showing reading rooms, connecting hallways, and stairs between floors](./library-layout.svg)\n\n## Run\n\n```sh\nbun i\nbun run dev\n```\n\nOpen `http://127.0.0.1:5173/`.\n\nMultiplayer is disabled by default. To start with chat or reader presence, set `BABEL_WEBSOCKET=1`.\n\n```sh\nBABEL_WEBSOCKET=1 bun run dev\n```\n\nThe same flag works with `bun run preview`.\n\nOn Vercel, set `BABEL_WEBSOCKET=1` for the deployment and enable [Fluid compute](https://vercel.com/docs/functions/websockets). Room presence, chat, and guestbook entries are shared by readers connected to the same Function instance. Vercel can put readers on different instances, and each instance's memory is cleared when it stops.\n\n## Scripts\n\n```sh\nbun run check\nbun run build\nbun run preview\n```\n\n## Notes\n\n- Rooms use axial hex coordinates: `q`, `r`, and calculated `s`.\n- Book text is generated from room, wall, shelf, volume, and page address.\n- When enabled, room presence and chat use `/babel-ws` in Vite dev and preview or on Vercel.\n",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Fix stairwell sign direction and target calculation"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A SvelteKit and Three.js 3D walkable version of the Library of Babel with generated rooms, page search, and optional WebSocket chat and presence.\",\"problem_solved\":\"Offers a playful, explorable visualization of the Library of Babel concept for curious visitors; there is no practical user need beyond novelty.\",\"category\":\"demo or experiment\",\"verdict\":\"inflated\",\"rationale\":\"Zero stars, zero forks, no HN comments, and no outside issues or pull requests after launch. Only one commit landed after launch and none after the first 48 hours. A single author wrote everything, and the repo has no license or releases.\",\"key_risks\":[\"No stars, forks, or outside users after launch\",\"Single maintainer with development stalled after launch\",\"Multiplayer is off by default and unreliable on serverless hosting\",\"No license, which discourages reuse and contribution\"],\"durability_argument\":\"A novelty art or demo project with no traction and a stalled commit history is unlikely to sustain interest. Its concept is fun, but nothing shows people returning to it or building on it.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 3202,
+    "output_tokens": 385,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A SvelteKit and Three.js 3D walkable version of the Library of Babel with generated rooms, page search, and optional WebSocket chat and presence.",
+  "problem_solved": "Offers a playful, explorable visualization of the Library of Babel concept for curious visitors; there is no practical user need beyond novelty.",
+  "category": "demo or experiment",
+  "verdict": "inflated",
+  "rationale": "Zero stars, zero forks, no HN comments, and no outside issues or pull requests after launch. Only one commit landed after launch and none after the first 48 hours. A single author wrote everything, and the repo has no license or releases.",
+  "key_risks": [
+   "No stars, forks, or outside users after launch",
+   "Single maintainer with development stalled after launch",
+   "Multiplayer is off by default and unreliable on serverless hosting",
+   "No license, which discourages reuse and contribution"
+  ],
+  "durability_argument": "A novelty art or demo project with no traction and a stalled commit history is unlikely to sustain interest. Its concept is fun, but nothing shows people returning to it or building on it.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

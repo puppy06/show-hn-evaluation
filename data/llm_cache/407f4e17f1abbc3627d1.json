@@ -1,0 +1,121 @@
+{
+ "repo": "petabyt/clanker-rkqemu",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:18+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "petabyt/clanker-rkqemu",
+  "signals": {
+   "days_since_launch": 12,
+   "hn_points": 60,
+   "hn_comments": 36,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 46,
+   "stars_total": 52,
+   "forks_total": 2,
+   "new_stars_since_launch": 49,
+   "new_stars_first_48h": 46,
+   "first_48h_share_of_new_stars_percent": 94,
+   "stars_per_day_after_first_48h": 0.32,
+   "commits_before_launch": 15,
+   "commits_after_launch": 8,
+   "commits_after_first_48h": 2,
+   "active_days_after_launch": 4,
+   "active_days_after_first_48h": 2,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 1,
+   "outside_issues": 1,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 0,
+   "median_maintainer_response_hours": null,
+   "releases_total": 1,
+   "releases_after_launch": 0,
+   "momentum_score": 33,
+   "momentum_rank_percentile": 56,
+   "inflation_flags": [],
+   "has_license": false,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+   "repo_description": "Rockchip RK3588 platform implemented in Qemu",
+   "readme_excerpt": "# rkqemu\n\nQemu platform support implemented for the RK3588. Goal is to get unmodified Armbian Ubuntu images booting to desktop.\n\nMostly done by GLM5.3. I gave it the RK3588 TRM (thanks [Axl Rose](https://github.com/axlrose/rkdocs)) and ARM v8a profile spec split up into text files for referencing.\n\n- [x] Emulate 16gb LPDDR5 + DDR training\n- [x] HDMI, eDP (mostly a no-op; framebuffer is read directly from VOP2)\n- [x] Limited VOP2 emulation of layer systems\n- [x] GPIO, IOMUX, PMU, sha256 crypto, etc\n- [x] VirtIO GPU acceleration through PCI bus (Mali is not implemented)\n- [x] Limited rkvdec h264 emulation through host libavcodec\n- [ ] NPU - possibly incorporate research from https://github.com/widgetii/orangepi5plus-npu\n- [ ] RK3399\n- [x] RK3538/RK3539\n- [ ] RK3528/RK3518\n- [ ] RK3568\n\nThe most difficult parts of working with the RK3588, like PHY setup, DRAM training, clocks, power managements, and HDMI drivers, are basically no-ops\nand have next to no emulation. Everything else can be modelled after kernel and ATF drivers, which is pretty easy to do.\n\nMilestones I gave the LLM:\n1. Get my [rk bootloader](https://github.com/petabyt/rk) working\n2. Get the proprietary DDR image working\n  - This is only naively implemented, in order to pass through the code. It doesn't emulate a DRAM controller.\n3. Get EDKII working\n4. Get ATF working\n5. Get minimal Linux/busybox working\n6. Boot unmodified Armbian images\n\n![booting armbian](notes/Screenshot_20261105_013558.png)\n\nBuild system is setup so that a small patch (qemu.patch) is applied to the qemu submodule, and src/ is symlinked to `qemu/hw/arm/rk3588`\n\n```\n# Run a genbook image (based on the rk bootloader)\n./rk3588-qemu-x86_64.AppImage -M rk3588 -bios rk/genbook_demo.img -display gtk -serial stdio\n\n# Run a stock Armbian image with a GPU attached to PCI bus (native HDMI disconnected)\n./rk3588-qemu-x86_64.AppImage \\\n  -M rk3588,pcie-experimental=on,hdmi-connected=off \\\n  -device virtio-gpu-gl-pci,id=vgpu,bus=dw-pcie,addr=0.0,multifunction=on,xres=1280,yres=720 \\\n  -device virtio-keyboard-pci,bus=dw-pcie,addr=0.1 \\\n  -device virtio-tablet-pci,bus=dw-pcie,addr=0.2 \\\n  -netdev user,id=net0 \\\n  -device virtio-net-pci,netdev=net0,bus=dw-pcie,addr=0.3 \\\n  -drive if=sd,format=raw,file=Armbian_26.8.1_Orangepi5_resolute_current_6.18.43_kde-plasma_desktop.img \\\n  -display gtk,gl=on -serial stdio -monitor none\n\n```\n\n16gb Orange Pi 5 is the current testing device. The Armbian image I tested with can be downloaded [here](https://armbian.com/boards/orangepi5).\n",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "Yeah but can it run the DDR training blobs? Do that and I'll really be impressed. edit > Get the proprietary DDR image working Wow, shit did you really do this? Or are you simply ignoring the DDR image's writes and feeding it plausible-enough values that it believes \"the DDR is trained\" and proceeds to the next stage? Actually emulating the DDR controller would be impressive. The DDR controller is from Synopsys; most of their DDR controllers are in fact a tiny ARC core (different instruction set"
+    },
+    {
+     "by_submitter": false,
+     "text": "> I gave it the leaked RK3588 TRM Heh, not even reverse engineered. OP had the TRM. Writing an emulator while having a TRM is a simple job for a persistent 16 year old (source: i did things like that when i was 16)"
+    },
+    {
+     "by_submitter": false,
+     "text": "Can someone explain the ramifications of this"
+    },
+    {
+     "by_submitter": false,
+     "text": "Sorry to be harsh, but the only thing worth demo'ing is getting such emulation accepted by upstream Qemu. That would be awesome!"
+    },
+    {
+     "by_submitter": false,
+     "text": "> Mostly done by GLM5.3 cool cool, are there plans for ongoing maintenance"
+    },
+    {
+     "by_submitter": false,
+     "text": "Does TI PocketBeagle 2 has any equivalent?"
+    },
+    {
+     "by_submitter": false,
+     "text": "Yes, LLM are pretty nice for writing machine emulators in qemu. So far I have gotten them to do a mips32 based payment terminal emulation, mips32 voip phone, arm voip phones, etc. You get a working machine up in about 2-3 hours usually. If you work with embedded HW, this is very nice for testing."
+    }
+   ],
+   "recent_commit_messages": [
+    "Replace jinky xhci controller with usb-ip server for connecting to otg gadgets",
+    "maskrom test system, additional boot testing fixes",
+    "Properly map and config 4/8/16gb ram",
+    "forgot to update qemu.patch",
+    "disable werror",
+    "gh workflow",
+    "Improvements for RK3539 Android",
+    "add basic rk3538/rk3539 support"
+   ],
+   "recent_outside_issue_titles": [
+    "Enable booting from emulated SPI ROM and NVME"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A QEMU machine model for the Rockchip RK3588 SoC, largely LLM-generated from the technical reference manual, able to boot unmodified Armbian images.\",\"problem_solved\":\"Lets embedded and ARM developers run and test RK3588 board images (e.g. Orange Pi 5) without physical hardware.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Nearly all new stars came in the first 48 hours, and later development is thin: only two commits after that window from a single author. There is one outside issue, no outside pull requests, no maintainer reply, and no license. The tool is technically real, but adoption is unproven.\",\"key_risks\":[\"Solo maintainer with no outside commits and development slowing after launch\",\"No license, which blocks reuse and upstream QEMU acceptance\",\"Largely LLM-generated emulation, with DDR training and PHY setup effectively stubbed\",\"Only one outside issue, and it has had no maintainer response\"],\"durability_argument\":\"A niche but real use case (hardware-free RK3588 testing) could attract hobbyists, but the star spike has faded and development is tapering. Without a license, a second contributor or upstream path, interest will likely stay small.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4650,
+    "output_tokens": 437,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A QEMU machine model for the Rockchip RK3588 SoC, largely LLM-generated from the technical reference manual, able to boot unmodified Armbian images.",
+  "problem_solved": "Lets embedded and ARM developers run and test RK3588 board images (e.g. Orange Pi 5) without physical hardware.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Nearly all new stars came in the first 48 hours, and later development is thin: only two commits after that window from a single author. There is one outside issue, no outside pull requests, no maintainer reply, and no license. The tool is technically real, but adoption is unproven.",
+  "key_risks": [
+   "Solo maintainer with no outside commits and development slowing after launch",
+   "No license, which blocks reuse and upstream QEMU acceptance",
+   "Largely LLM-generated emulation, with DDR training and PHY setup effectively stubbed",
+   "Only one outside issue, and it has had no maintainer response"
+  ],
+  "durability_argument": "A niche but real use case (hardware-free RK3588 testing) could attract hobbyists, but the star spike has faded and development is tapering. Without a license, a second contributor or upstream path, interest will likely stay small.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

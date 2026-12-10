@@ -1,0 +1,101 @@
+{
+ "repo": "OgnjenAdzic28/hush",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:03+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "OgnjenAdzic28/hush",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 3,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 11,
+   "stars_total": 32,
+   "forks_total": 5,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 91,
+   "commits_after_launch": 97,
+   "commits_after_first_48h": 92,
+   "active_days_after_launch": 9,
+   "active_days_after_first_48h": 7,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 1,
+   "outside_issues": 1,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 0,
+   "median_maintainer_response_hours": null,
+   "releases_total": 7,
+   "releases_after_launch": 2,
+   "momentum_score": 36,
+   "momentum_rank_percentile": 62,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Hush, the fastest computer use for AI agents",
+   "repo_description": "The fastest computer use for AI agents. Drive any desktop app in the background, 178 ms per action.",
+   "readme_excerpt": "# Hush\n\n**The fastest computer use for AI agents.**\n\n[![OgnjenAdzic28/hush MCP server](https://glama.ai/mcp/servers/OgnjenAdzic28/hush/badges/score.svg)](https://glama.ai/mcp/servers/OgnjenAdzic28/hush)\n\nhttps://github.com/user-attachments/assets/d415d27b-6906-4f0c-a700-dbc79e826e34\n\nHush lets any agent see and drive the apps on your computer, in the background, while you keep working.\nRead a window, click, type, read it again: **178 ms**. The next fastest tool takes 653 ms.\n\nThat's fast enough to win one-minute bullet against a 2200 chess.com bot, to play the third\nmovement of the Moonlight Sonata at full tempo with every note on time, and to run ten agents on ten\napps at once on one machine, all without anything coming to the front.\n\n## How it compares\n\nSame window, same machine, one round of read, click, type, read\n([details](docs/comparison.md)):\n\n| Tool | Round | Works hidden | Works on another Space | Tool list (MCP) |\n|---|---|---|---|---|\n| **Hush** | **178 ms** | yes | yes | **972 tokens**[^tools] |\n| agent-desktop | 653 ms | yes | no | 10,514 tokens |\n| cua-driver | 1,134 ms | yes | mostly | 50,397 tokens |\n| Peekaboo | 3,506 ms | no | no | 13,847 tokens |\n| open-computer-use | 4,297 ms | yes | yes | 2,654 tokens |\n\nOn all eight of [Cua Driver Bench v2](docs/benchmark.md)'s background tasks, three runs each,\nagents on Hush passed **88%** with Claude Sonnet 5.5 and with Claude Opus 5.5: every single-app\ntask, 11 of 12 trials of the two multi-app tasks without GnuCash, and 1 of 6 of the one with it.\nThey disturbed the user in 3 of 48 trials, each time when GnuCash brought itself to the front for\nunder 0.1 s. Sonnet took a median 19.2 s per task.\n\n[^tools]: All seven tools, measured at 0.3.0. The other tool lists were measured on 15 Nov 2026.\n\n## Hush Bench\n\n[Hush Bench](docs/hush-bench.md) measures the tool layer against an app that logs the truth:\nwhether an answer already shows the result and how long after the app finished it came, refs\nthat survive a list changing, typing that arrives exactly (emoji, right-to-left, combining marks),\nwhat a big window costs, how on time scheduled keys land, and whether the user was disturbed.\nLatest run: 0 disturbances, 8/8 typing samples exact, every ref kept, and with `wait` every slow\nreaction caught 23 to 46 ms after the app finished.\n\n```sh\ncargo run --release -p hush-bench --\n```\n\n## What an agent sees\n\nAn agent reads a window as a short outline, sends a batch of steps, and gets back only what changed:\n\n```text\nobserve TextEdit\n# TextEdit · window \"Notes.rtf\" 800x600 · focus t1\ne1 window \"Notes.rtf\"\n  e2 toolbar\n    b1 button \"Bold\"\n    p1 popup \"Font\" = \"Helvetica\"\n  t1 textarea = \"Meeting notes, 13 Nov. Ship the…\" (412 chars)\n\nact TextEdit [\"type t1 \\\" Done.\\\"\", \"key cmd+s\"]\n# 2/2 steps · 0.09 s · settled in 31 ms\n~ t1 textarea: = \"Meeting notes, 13 Nov. Ship the…\" (412 chars) → = \"Meeting notes, 13 Nov. Ship the…\" (418 chars)\n+ e3 sheet \"Do you want to save changes?\"\n+   b2 button \"Save\"\n```\n\n- **Never waits for nothing.** Hush listens to the app's accessibility events and answers the\n  moment they stop. It learns each app's pace, so a fast native app is never made to wait like a\n  web view.\n- **Tiny on tokens.** Short refs that survive re-renders, then only the diffs. A repeat read of an\n  unchanged window is 12 tokens.\n- **Stays in the background.** Events go to the target app only. Your front app keeps focus, your\n  pointer stays put, your clipboard is untouched.\n- **Any agent har",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "fix(engine): the report follows a dialog to the window that opens as it closes (#403)",
+    "fix(macos): hush open returns even when the open command never finishes (#399)",
+    "perf(lane): listing the user's own apps doesn't touch the lane (#397)",
+    "fix(lane): a dialog an agent's app opens later goes to the lane (#395)",
+    "fix(bench): a hung hush open is sampled and tried once more (#393)",
+    "fix(bench): the watchdog reads the memory macOS charges to Hush (#389)",
+    "fix(engine): only a newer window takes the place of one that closed (#385)",
+    "fix(engine): a window replaced by one with the same title is followed and shown (#383)",
+    "fix(macos): a click on a LibreOffice sheet tab shows its sheet (#381)",
+    "perf(engine): after a click on a menu item, wait at most 500 ms for its menu to close (#379)",
+    "fix(engine): pick waits for its menu to open; a step after a menu item waits for the menu to close (#375)",
+    "fix(lane): unlane leaves agent-opened apps off the user's screen; ask hands windows over (#371)",
+    "feat(bench): watch system resources during each trial and stop a run that would overload the Mac (#373)",
+    "fix(engine): refuse steps on elements behind a dialog attached to the window (#369)",
+    "docs(lane): existing() gets its doc comment back (#367)"
+   ],
+   "recent_outside_issue_titles": [
+    "macOS Hot Corners stop responding while the Hush daemon is running"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Rust tool that lets AI agents read and drive desktop apps in the background on macOS, exposed via MCP, with claimed 178 ms action latency.\",\"problem_solved\":\"Gives AI agents fast, token-cheap computer control of desktop apps without taking over the user's screen, focus, pointer or clipboard.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Development is intense and sustained: 97 commits after launch across 9 active days, with 2 releases after launch. But there is a single commit author, no outside contributors, and only 1 outside issue, which got no maintainer response. No HN discussion (0 comments), and star growth is flat.\",\"key_risks\":[\"Single-author project; bus factor of one and no outside pull requests\",\"Only one outside user (a bug report about Hot Corners) and 0% maintainer response rate\",\"Headline performance and benchmark claims are self-reported against self-built benchmarks\",\"Crowded, fast-moving computer-use space; platform-specific (macOS) scope limits audience\"],\"durability_argument\":\"The author is clearly committed and shipping steady fixes and releases, which suggests the project will keep moving. Durability depends on attracting real users beyond the author, which has barely begun.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4755,
+    "output_tokens": 451,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Rust tool that lets AI agents read and drive desktop apps in the background on macOS, exposed via MCP, with claimed 178 ms action latency.",
+  "problem_solved": "Gives AI agents fast, token-cheap computer control of desktop apps without taking over the user's screen, focus, pointer or clipboard.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "Development is intense and sustained: 97 commits after launch across 9 active days, with 2 releases after launch. But there is a single commit author, no outside contributors, and only 1 outside issue, which got no maintainer response. No HN discussion (0 comments), and star growth is flat.",
+  "key_risks": [
+   "Single-author project; bus factor of one and no outside pull requests",
+   "Only one outside user (a bug report about Hot Corners) and 0% maintainer response rate",
+   "Headline performance and benchmark claims are self-reported against self-built benchmarks",
+   "Crowded, fast-moving computer-use space; platform-specific (macOS) scope limits audience"
+  ],
+  "durability_argument": "The author is clearly committed and shipping steady fixes and releases, which suggests the project will keep moving. Durability depends on attracting real users beyond the author, which has barely begun.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

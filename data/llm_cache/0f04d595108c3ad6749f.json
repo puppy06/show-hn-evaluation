@@ -1,0 +1,92 @@
+{
+ "repo": "AnonimusShamshiAlex/FLEYAI",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:28+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "AnonimusShamshiAlex/FLEYAI",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 1,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 17,
+   "stars_total": 3,
+   "forks_total": 1,
+   "new_stars_since_launch": 2,
+   "new_stars_first_48h": 0,
+   "first_48h_share_of_new_stars_percent": 0,
+   "stars_per_day_after_first_48h": 0.13,
+   "commits_before_launch": 73,
+   "commits_after_launch": 5,
+   "commits_after_first_48h": 5,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 2,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 7,
+   "releases_after_launch": 0,
+   "momentum_score": 32,
+   "momentum_rank_percentile": 52,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: FLEY AI-Voce – Open-source PC control via voice and commands",
+   "repo_description": "FLEY AI is a lightweight, futuristic voice interface written in C++, designed to interact with large language models (LLMs) and control a personal computer's operating system.",
+   "readme_excerpt": "FLEY AI-Voce - a voice AI assistant that will not only talk with you but can also control your PC: open links, websites, \nand programs, create files, presentations, write code, and even shut down and turn on your PC, work with a printer, and do just about anything.\n\nIt talks with you and controls your computer and phone: opens sites and apps, creates files, presentations and code, works with the printer, shuts down and boots the PC. One phrase and it is done.\n\nSite Download https://fleyai.base44.app Основной сайт\n\nnew link https://fleyaidownloadlink.netlify.app Скачать\n\nЯ не могу дать свой API, потому что сервис меня заблокирует за превышение лимитов. Но ты можешь прямо сейчас за 1 минуту получить свой собственный бесплатный ключ вот здесь: https://console.groq.com/keys и вставить в настройках\n\nI can't give you mine API because the service will block me for exceeding the limits. But you can get your own free key right now in just 1 minute here: https://console.groq.com/keys\n\nin settings\n\n# Веб Версия WEB\n\nВеб-версия FLEY AI: зелёный «хакерский» интерфейс, чат со стримингом, голос, зрение, терминал с Python в браузере, инструменты безопасности и база из 1526 команд.\n\nhttps://fleyaiweb.netlify.app — классический текстовый чат. Отлично подойдет для тех, кто не хочет разговаривать вслух.\n\nhttps://fleyaiwebvoice.netlify.app — версия с голосовым интерфейсом. Идеальный выбор для тех, кто любит поболтать.\n\n**FLEY AI-Voce** — голосовой AI-ассистент, который не только будет с вами разговаривать, но и сможет управлять вашим ПК: открывать ссылки, сайты и программы, создавать файлы, презентации, писать код и даже выключать и включать ПК, работать с принтером и делать практически что угодно.\n\nДобавил функцию, позволяющую ИИ видеть весь экран Windows, распознавать его содержимое и взаимодействовать\n\nРежим «Зрение» позволяет делать скриншот экрана, распознавать текст, кнопки и элементы интерфейса, а затем автоматически кликать, вводить текст или перемещать курсор. Он работает в реальном времени, каждый ваш запрос может вызвать `see`, после чего я получаю описание того, что видно, и совершаю нужные действия. Это упрощает поиск ошибок, чтение сообщений, открытие файлов и управление программами без вашего вмешательства.\n\nвот силка для него https://mega.nz/file/ivBwQI4R#wBgfTlrvm6D0A0UBKG029An29W7NAHFfgw2o9JWayuE\n\nНужно разработать функцию, позволяющую ИИ видеть весь экран Windows, распознавать его содержимое и взаимодействовать с ним, аналогично возможности смартфона.\n\nДобавил https://fileknot.io/1f4410ab016d2e4d/FLEY_AI_Setup1.2.exe вот\n\nhttps://mega.nz/file/GqAxjZCS#71-1xMWCGWR6ZJt4XtwJeU2KENl6kB0x32elmKzWKbc 👈Download\n\nhttps://drtoolparadox.base44.app/fley-ai\n\nhttps://www.mediafire.com/file/t5iyktxorbhz0lv/FLEY_AI_Setup.exe/file\n\n![Image description](photo/7.jpg)\n\n![Image description](photo/8.jpg)\n\n[https://github.com/AnonimusShamshiAlex/FLEYAI/blob/main/FLEY_AI_Setup.exe](https://github.com/AnonimusShamshiAlex/FLEYAI/blob/main/FLEY_AI_Setup.exe) Download\n\nDownload https://drive.google.com/file/d/19O_UKn-xjBEumWeXcayYNwwAy2dfpmSh/view?usp=sharing FleyAISetup\n\nDownload https://drive.google.com/file/d/12uNn00gpSSgWfs_6ZK1oeR9RyAvFX4Nl/view?usp=sharing FleyAI0.6v\n\nhttps://www.mediafire.com/file/rmt3d3on7x8a6ez/FLEY_AI_Setup.exe/file\n\nhttps://gofile.io/d/SIi592M8\n\n\nhttps://drive.google.com/file/d/1GHgqU9uAYTgml9OQGolxmw_q9jkBPD1h/view?usp=sharing FULLV\n\nhttps://drive.google.com/file/d/1T_FHpUp1k1h8NlmZqGL_OB-WtuE45enO/view?usp=sharing FEULLVUPG\n\n## Новый ф",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "start with the windows build, check permissions, and test commands safely. github also helps track issues and compare updates across platforms."
+    }
+   ],
+   "recent_commit_messages": [
+    "Update README.md",
+    "Update README.md",
+    "Update README.md",
+    "Add files via upload",
+    "Add files via upload"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A C++ Windows voice assistant that uses a Groq LLM API key to control the PC, distributed mainly as scattered .exe download links.\",\"problem_solved\":\"Aims to let users operate their computer hands-free by voice, though the pitch is vague and the practical advantage over existing assistants is not shown.\",\"category\":\"end-user application\",\"verdict\":\"inflated\",\"rationale\":\"No outside issues, pull requests or contributors after launch; a single author made all commits, and recent ones are only README edits and file uploads. Only two new stars arrived, and no release followed the launch. The Show HN drew one point and one generic comment.\",\"key_risks\":[\"Distribution via many mirror links to binary installers (Mega, MediaFire, Drive, an .exe committed in the repo) is a safety and trust concern\",\"Little visible source-level development after launch; recent commits are README edits and uploads\",\"No evidence of any user beyond the author\",\"Claims of broad OS control and a 1526-command database are unverified, and the code is closed to scrutiny if only installers are provided\"],\"durability_argument\":\"Without outside users, meaningful code development, or credible adoption signals, interest is unlikely to last. The README reads as promotion and download link accumulation rather than a maintained project.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4443,
+    "output_tokens": 445,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A C++ Windows voice assistant that uses a Groq LLM API key to control the PC, distributed mainly as scattered .exe download links.",
+  "problem_solved": "Aims to let users operate their computer hands-free by voice, though the pitch is vague and the practical advantage over existing assistants is not shown.",
+  "category": "end-user application",
+  "verdict": "inflated",
+  "rationale": "No outside issues, pull requests or contributors after launch; a single author made all commits, and recent ones are only README edits and file uploads. Only two new stars arrived, and no release followed the launch. The Show HN drew one point and one generic comment.",
+  "key_risks": [
+   "Distribution via many mirror links to binary installers (Mega, MediaFire, Drive, an .exe committed in the repo) is a safety and trust concern",
+   "Little visible source-level development after launch; recent commits are README edits and uploads",
+   "No evidence of any user beyond the author",
+   "Claims of broad OS control and a 1526-command database are unverified, and the code is closed to scrutiny if only installers are provided"
+  ],
+  "durability_argument": "Without outside users, meaningful code development, or credible adoption signals, interest is unlikely to last. The README reads as promotion and download link accumulation rather than a maintained project.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

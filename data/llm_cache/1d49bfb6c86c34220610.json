@@ -1,0 +1,97 @@
+{
+ "repo": "EdonZo/sidemoon",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:14+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "EdonZo/sidemoon",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 3,
+   "stars_total": 14,
+   "forks_total": 1,
+   "new_stars_since_launch": 15,
+   "new_stars_first_48h": 5,
+   "first_48h_share_of_new_stars_percent": 33,
+   "stars_per_day_after_first_48h": 0.71,
+   "commits_before_launch": 13,
+   "commits_after_launch": 16,
+   "commits_after_first_48h": 4,
+   "active_days_after_launch": 4,
+   "active_days_after_first_48h": 2,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 11,
+   "releases_after_launch": 6,
+   "momentum_score": 35,
+   "momentum_rank_percentile": 58,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: I've become the dumb one, so I made a shortcut to ask Claude",
+   "repo_description": "A floating companion for macOS that sends what is on your screen to a Claude Code session with one key.",
+   "readme_excerpt": "# Sidemoon\n\nPress Control-Option-A in any app: the window you are looking at goes to your Claude Code session, and the answer appears beside your work.\n\nSidemoon is a small floating companion for macOS.\n\n![Sidemoon: press Control-Option-A, the active window goes to a Claude Code session, and the answer appears next to the page](docs/demo.gif)\n\n**A real task**: stuck on a settings page while setting up an API key, one key press, and the answer says what to click.\n\n[![Sidemoon on a real task: press Control-Option-A on a settings page and the answer says what to click](docs/tutorial.gif)](https://www.sidemoon.app/sidemoon-tutorial.mp4)\n\n[Watch the full 53 seconds with narration](https://www.sidemoon.app/sidemoon-tutorial.mp4)\n\nFree and open source (MIT). Requires macOS 14 or later and [Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview). Works with Claude Code only, for now.\n\nSidemoon is an independent project and is not affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic.\n\n## What it does\n\n- **One key sends your screen.** Send the active window, drag over a region, or write a note first and then pick a region. The capture goes to the session you chose.\n- **The answer appears beside your work.** A small window next to the mascot shows the reply, formatted (lists, code, tables), so you do not switch to the terminal.\n- **Talk back right there.** Type questions or replies in the companion window, or drag files onto it.\n- **One thread per session.** Each Claude Code session keeps its own conversation, and the conversations are kept across restarts.\n- **Start a session from Sidemoon.** The **+** beside \"Send to\" in the session list (and the main button when there are no sessions yet) opens a short form: pick a folder, from the folders of your recent sessions or with \"Choose folder…\", and type the first message. Return starts it. Sidemoon starts a Claude Code background session there, makes it the session your captures go to, and its answer shows up in the thread. No terminal, launcher or extra setup is involved. Your home folder is allowed with a one-line caution, except on a Mac where Claude Code has refused to reopen a session there (see below).\n- **Hide sessions you do not need.** Point at a session in the list (or move to it with the arrow keys) and choose **Hide**, or press Delete. Nothing is done to the session itself: it only leaves Sidemoon's list. **Undo** shows for a few seconds, **Show hidden** lists them again with **Unhide**, and a hidden session comes back by itself as soon as it answers or needs you. Hidden sessions are not counted on the mascot and are never picked as the session to send to.\n- **Knows when you are needed.** A counter on the mascot shows when a session has a new answer or is waiting for you.\n- **Messages wait their turn.** If a session is busy, what you send waits until it is free (up to 30 minutes) instead of getting lost.\n- **Files named in an answer become buttons.** When a reply mentions a file on your Mac, it shows up as a button that opens it.\n- **Short replies, if you want them.** On by default: each message carries a `[via Sidemoon]` tag and, now and then, a note asking the session to answer those messages briefly. Messages typed elsewhere are answered as usual. Turn it off in Settings.\n- Themes (Paper, Terminal, Mono), adjustable size, and an option to open at login.\n\n## Install\n\n**Download.** Get the latest version from [sidemoon.app](https://ww",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Merge pull request #10 from EdonZo/release-1.0.10",
+    "Version 1.0.10: General keeps its place across a restart",
+    "Merge pull request #9 from EdonZo/release-1.0.9",
+    "Version 1.0.9: drag by the header, General without the connect banner, images after a restart",
+    "Merge pull request #8 from EdonZo/release-1.0.8",
+    "Sidemoon 1.0.8",
+    "Merge pull request #7 from EdonZo/release-1.0.7",
+    "Sidemoon 1.0.7",
+    "Merge pull request #6 from EdonZo/release-1.0.6",
+    "Sidemoon 1.0.6: sidemoon.rb",
+    "Sidemoon 1.0.6: CompanionConstants.swift",
+    "Sidemoon 1.0.6: PanelController.swift",
+    "Merge pull request #5 from EdonZo/release-1.0.5",
+    "Sidemoon 1.0.5: sidemoon.rb",
+    "Sidemoon 1.0.5: CompanionConstants.swift"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A macOS floating companion app that sends the active window or a screen region to a Claude Code session with a hotkey and shows the reply beside your work.\",\"problem_solved\":\"Saves Claude Code users from switching to the terminal and manually copying context when they need help with what is on their screen.\",\"category\":\"end-user application\",\"verdict\":\"mixed\",\"rationale\":\"One author keeps shipping: sixteen commits and six releases after launch. But there are no outside issues, pull requests or contributors, and the Hacker News post drew one point and no comments. Stars are modest and trickle in at under one per day. Steady solo development, no evidence of independent users yet.\",\"key_risks\":[\"No outside users, issues or contributors, so real adoption is unproven\",\"Depends entirely on Claude Code and macOS, a narrow audience that Anthropic could subsume\",\"Single maintainer; development bursts could stop and later activity is mostly release bumps\",\"Hacker News launch got almost no traction, so discovery is limited\"],\"durability_argument\":\"The author is actively iterating and the tool has a clear niche, so development may continue. Without outside users or contributors, and tied to one vendor's tool, lasting interest is uncertain.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4210,
+    "output_tokens": 427,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A macOS floating companion app that sends the active window or a screen region to a Claude Code session with a hotkey and shows the reply beside your work.",
+  "problem_solved": "Saves Claude Code users from switching to the terminal and manually copying context when they need help with what is on their screen.",
+  "category": "end-user application",
+  "verdict": "mixed",
+  "rationale": "One author keeps shipping: sixteen commits and six releases after launch. But there are no outside issues, pull requests or contributors, and the Hacker News post drew one point and no comments. Stars are modest and trickle in at under one per day. Steady solo development, no evidence of independent users yet.",
+  "key_risks": [
+   "No outside users, issues or contributors, so real adoption is unproven",
+   "Depends entirely on Claude Code and macOS, a narrow audience that Anthropic could subsume",
+   "Single maintainer; development bursts could stop and later activity is mostly release bumps",
+   "Hacker News launch got almost no traction, so discovery is limited"
+  ],
+  "durability_argument": "The author is actively iterating and the tool has a clear niche, so development may continue. Without outside users or contributors, and tied to one vendor's tool, lasting interest is uncertain.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

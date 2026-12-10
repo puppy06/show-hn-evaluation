@@ -1,0 +1,117 @@
+{
+ "repo": "rxliuli/sim-drop",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:19+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "rxliuli/sim-drop",
+  "signals": {
+   "days_since_launch": 14,
+   "hn_points": 64,
+   "hn_comments": 21,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 10,
+   "stars_total": 77,
+   "forks_total": 1,
+   "new_stars_since_launch": 76,
+   "new_stars_first_48h": 58,
+   "first_48h_share_of_new_stars_percent": 76,
+   "stars_per_day_after_first_48h": 1.5,
+   "commits_before_launch": 14,
+   "commits_after_launch": 4,
+   "commits_after_first_48h": 2,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 1,
+   "outside_issues": 1,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 100,
+   "median_maintainer_response_hours": 10,
+   "releases_total": 8,
+   "releases_after_launch": 1,
+   "momentum_score": 33,
+   "momentum_rank_percentile": 55,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: SimDrop – Running iOS simulators in the macOS Finder sidebar",
+   "repo_description": "Drag files into iOS simulators from the Finder sidebar",
+   "readme_excerpt": "# SimDrop\n\nShows running iOS simulators in the Finder sidebar so you can drag files in and out of them.\n\n![Finder showing an iPhone Duo simulator's Photos and Videos folder under SimDrop in the sidebar](./Design/screenshot.png)\n\n```\nSimDrop                      ← Finder sidebar › Locations\n└── iPhone Duo/              ← one folder per *booted* simulator\n    ├── Photos and Videos/   ← simulator Photos library\n    └── Downloads/           ← Files app › On My iPhone › Downloads\n```\n\nSimulators appear when they boot and disappear when they shut down (duplicate names are\ndisambiguated by runtime). Everything is also reachable from the terminal:\n\n```sh\ncp config.json ~/Library/CloudStorage/SimDrop-SimDrop/iPhone\\ Duo/Downloads/\n```\n\n## Install\n\n```sh\nbrew install --cask rxliuli/tap/sim-drop\n```\n\nOr download `SimDrop-macos.dmg` from\n[GitHub Releases](https://github.com/rxliuli/sim-drop/releases). Requires macOS 15 or\nlater. It is Developer ID signed and notarized. SimDrop isn't on the Mac App Store and\ncan't be: the app and its helper must run unsandboxed to drive `simctl` and the\nsimulators' folders.\n\n## Setup\n\nOpen SimDrop once. The window is a settings page showing status for:\n\n1. **Background Service** (required): allow SimDrop in System Settings › General › Login\n   Items.\n2. **Finder Extension** (required): click **Enable** in the Finder banner (or turn on\n   SimDrop under File Providers in System Settings).\n3. **Notifications** (optional): notifies you when a non-media file dropped into\n   `Photos and Videos` is redirected to `Downloads`.\n\nAfter that it works silently in the background, including after a restart, and the window\ncan be closed.\n\n**After installing or upgrading, open SimDrop once.** Replacing the app makes macOS drop\nits Finder extension and stop the background helper until the new version has been\nlaunched (see *Upgrades* under Architecture for details).\n\n## Behavior to know about\n\n### Dragging in moves by default; dragging out copies\n\nFinder moves files when you drag within the same volume and copies only across volumes.\nFile Provider locations live in `~/Library/CloudStorage` on your startup disk, so\n**dragging a file from the Desktop into SimDrop moves it**. iCloud Drive and Google Drive\nbehave the same way, and File Provider has no API to change this.\n\n- Hold **⌥ Option** while dragging **into** SimDrop to copy instead.\n- Dragging **out of** SimDrop (from either `Photos and Videos` or `Downloads`) **copies\n  by default**, because items don't expose `allowsReparenting`. To remove a file from the\n  simulator, delete it in Finder (**Move to Trash** / `⌘⌫`).\n\nMaking drops into SimDrop copy by default like a USB drive would require it to be a\nseparate volume (e.g. an FSKit file system), which would be a rewrite.\n\n### Photos and Videos\n\n- Images show previews in Finder without materializing the full files first (the\n  extension generates downscaled JPEG thumbnails).\n- Dropped images and videos are imported with `simctl addmedia`, so they show up in the\n  Photos app. iOS renames them (e.g. `IMG_0007.JPG`), and Finder updates the name to\n  match.\n- Finder can't reject drops by file type, so **anything that isn't an image or video is\n  saved in the same simulator's `Downloads` folder instead**. Finder moves it there too.\n- When that happens SimDrop posts a notification saying where the file went (rapid drops\n  are grouped per simulator). Known issue: clicking the notification doesn't open Finder\n  yet.\n- Photos can't be edited",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "I recently learned that you can now use .json project files in Xcode starting with 27. Why xcodegen? Backwards compatibility with older Xcode versions? https://developer.apple.com/documentation/xcode/updating-you..."
+    },
+    {
+     "by_submitter": false,
+     "text": "That's pretty cool! With simulators, I guess it really just drops them in the Xcode dev directory that holds the simulator runtime, so I guess this is really a file copy/move? I would like it as an easy way to browse the simulator files, sort of like iMazing."
+    },
+    {
+     "by_submitter": false,
+     "text": "Things like these need at least one screenshot!"
+    },
+    {
+     "by_submitter": false,
+     "text": "Interesting choice to use a Finder extension. Why that instead of FSKit?"
+    },
+    {
+     "by_submitter": false,
+     "text": "Does dragging a photo out of the sim also delete it there? For test fixtures I'd want copy both ways, so a toggle would be nice."
+    },
+    {
+     "by_submitter": false,
+     "text": "Interesting. Does it detect changes and send notifications whenever the simulator files are updated?"
+    },
+    {
+     "by_submitter": false,
+     "text": "Nice that dropping a file that isn't an image or video into Photos and Videos redirects it to that simulator's Downloads, with a notification saying where it went."
+    }
+   ],
+   "recent_commit_messages": [
+    "chore: bump version to 0.0.8",
+    "chore: migrate from XcodeGen project.yml to Xcode JSON project.xcproj",
+    "docs: sync README with current behavior and architecture",
+    "docs: add screenshot to README"
+   ],
+   "recent_outside_issue_titles": [
+    "Feature Request: Browse and Export Core Data / SwiftData Stores in the Simulator"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A macOS app with a Finder File Provider extension that lists booted iOS simulators in the sidebar, so users can drag files and media in and out.\",\"problem_solved\":\"iOS developers get a faster way to move test files and photos into simulators than simctl or manual folder digging.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"A real developer tool with a clear user, signed and notarized, with a Homebrew cask and eight releases, and the maintainer responded to the one outside issue. But 76 percent of new stars came in the first 48 hours, there are only two active days after launch, one author, no outside commits, and only one outside person.\",\"key_risks\":[\"Single maintainer; no outside code contributors\",\"Development tapered off quickly after the launch spike\",\"Reliance on Finder extension and File Provider quirks on macOS may cause fragile behavior\",\"Niche audience limited to iOS developers on recent macOS\"],\"durability_argument\":\"It solves a concrete, recurring annoyance and has a polished install path, so a small steady user base is plausible. The post-launch drop in commits and the lone outside issue suggest modest, solo-driven momentum rather than strong growth.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4595,
+    "output_tokens": 424,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A macOS app with a Finder File Provider extension that lists booted iOS simulators in the sidebar, so users can drag files and media in and out.",
+  "problem_solved": "iOS developers get a faster way to move test files and photos into simulators than simctl or manual folder digging.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "A real developer tool with a clear user, signed and notarized, with a Homebrew cask and eight releases, and the maintainer responded to the one outside issue. But 76 percent of new stars came in the first 48 hours, there are only two active days after launch, one author, no outside commits, and only one outside person.",
+  "key_risks": [
+   "Single maintainer; no outside code contributors",
+   "Development tapered off quickly after the launch spike",
+   "Reliance on Finder extension and File Provider quirks on macOS may cause fragile behavior",
+   "Niche audience limited to iOS developers on recent macOS"
+  ],
+  "durability_argument": "It solves a concrete, recurring annoyance and has a polished install path, so a small steady user base is plausible. The post-launch drop in commits and the lone outside issue suggest modest, solo-driven momentum rather than strong growth.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

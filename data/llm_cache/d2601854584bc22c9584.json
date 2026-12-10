@@ -1,0 +1,97 @@
+{
+ "repo": "graphvein/graphvein",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:43+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "graphvein/graphvein",
+  "signals": {
+   "days_since_launch": 14,
+   "hn_points": 3,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 0,
+   "stars_total": 2,
+   "forks_total": 0,
+   "new_stars_since_launch": 2,
+   "new_stars_first_48h": 2,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 5,
+   "commits_after_launch": 10,
+   "commits_after_first_48h": 2,
+   "active_days_after_launch": 5,
+   "active_days_after_first_48h": 2,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 7,
+   "releases_after_launch": 6,
+   "momentum_score": 17,
+   "momentum_rank_percentile": 26,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
+   "repo_description": "From any route, call, handler or table to what it connects to, across your frontends, backends and database. Local, labelled, no LLM.",
+   "readme_excerpt": "# Graphvein\n\n<!-- site:lead -->\n**Trace any route, call or table across your stack.**\n\nFrontend calls behind a route, its handler, the tables it may read or\nwrite, and what a change reaches.\n<!-- /site:lead -->\n\nGraphvein maps a codebase from its architecture overview down to the exact\nfunction or line. It builds a deterministic graph of code facts and keeps\ndesign rationale, assessments and human decisions attached to the code they\ndescribe.\n\nGraphvein runs locally and uses no LLM. It opens no network connection\nexcept to what you configure yourself, such as a team Postgres database\nor the Try it out environment you select\n([FAQ](docs/guide/4-faq.md#does-graphvein-need-an-llm-or-send-my-code-anywhere)).\n\n## Status\n\n<!-- site:status -->\n**Preview release (v0.3.1); contributions welcome** under the contributor licence agreement ([CONTRIBUTING.md](CONTRIBUTING.md)). What works today:\n`graphvein index` builds the index of a repository, and `graphvein serve`\nopens a local web UI on it with the sections Overview (a summary of the\nrepository), API (routes and their callers), Changes (what a change reaches), Architecture, Schema, Explorer\n(API documentation and a guarded \"Try it out\"), Project and What Graphvein\ncouldn't read. Two or more repositories can be indexed and served as one\nproject, and `graphvein mcp` is a read-only MCP server over the same index\nfor coding agents. The same questions work from the command line, with\n`--json` for scripts: `graphvein callers 'GET /api/items' --json`\n([queries](docs/cli/queries.md)). Help in the app explains every section and label\n([guide](docs/guide/1-start-here.md)). What Graphvein does not see or\nmodel today is listed in [known gaps](docs/known-gaps.md).\n<!-- /site:status -->\n\n<p>\n  <img src=\"docs/images/api-callers-plain.png\" width=\"49%\" alt=\"The API section of Graphvein on the full-stack FastAPI template: the route GET /api/v1/items/ with its one caller, ItemsService.readItems in frontend/src/client/sdk.gen.ts, labelled 'Exact path match · 0.9'; the route reads 'Fact · 1.0'.\">\n  <img src=\"docs/images/api-callers-technical.png\" width=\"49%\" alt=\"The same view in the technical label style: the caller's label reads 'inferred 0.9 exact' and the route's 'fact 1.0'.\">\n</p>\n\nThe same route of the public\n[full-stack FastAPI template](https://github.com/fastapi/full-stack-fastapi-template)\nin the plain label style (left), and in the technical style (right).\nHovering a label explains it: the number is a fixed rank per match rule,\nnot a probability.\n\n<!-- site:status-table -->\n| Area | What is read | Measured evidence |\n|---|---|---|\n| Routes and their callers | Routes: Express, FastAPI, Axum, Go `net/http`, chi, gin, echo and gorilla/mux, Next.js App Router, Angular and Tauri commands. Calls: `fetch`, axios, Angular `HttpClient`, hey-api and Orval generated clients and the Supabase JS client ([routes](docs/extract/routes.md), [clients](docs/extract/clients.md)). | Route-to-caller links on three messy open-source repositories (langflow, owncast, seerr): 766 of 766 links correct in the current state, every link adjudicated, precision 100.0% [Wilson 95%: 99.5%, 100.0%] (the first measurement found 22 false links, 94.6%, since fixed). Recall in application code: 98.8% (langflow) and 93.5% (seerr); owncast reaches 92.6% of the calls Graphvein recognises, but its admin console calls the API through a `fetchData` helper that Graphvein does not recognise unless the repository declares it. Counting every call, langf",
+   "top_hn_comments": [
+    {
+     "by_submitter": true,
+     "text": "Binaries are available on the release page on GitHub, and the website has details of how the numbers were measured."
+    }
+   ],
+   "recent_commit_messages": [
+    "Release v0.3.1: Rust call precision, fetch options, CLI and MCP found not read, appearance setting (#42)",
+    "Release v0.3.0: client-call depth, FastAPI factories, echo and gorilla/mux, Rust method calls (#39)",
+    "Release v0.2.1: default soft memory limit, small UI follow-ups (#37)",
+    "Release v0.2.0: the UX pass, indexes outside the repository, smaller stores (#34)",
+    "Add a Dependabot triage workflow for pinned oracle directories (#33)",
+    "Add a Code scanning triage workflow and the reviewed dismissal list; accept ADR 0092 (#32)",
+    "Start a release from a workflow dispatch: Tag release creates the tag and starts the release (#30)",
+    "Release v0.1.2: dependency and security updates, CodeQL fixes, Rust and TypeScript reading fixes (#27)",
+    "Release in about five minutes after a merge; export text one line per paragraph (#24)",
+    "Open the web UI when graphvein runs with no arguments; release state for v0.1.1 (#22)"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A local, deterministic code-graph tool that traces routes, frontend calls, handlers and database tables across repositories without using an LLM, with a web UI, CLI and MCP server.\",\"problem_solved\":\"Helps developers see what a route or table connects to and what a change reaches across frontend, backend and database code.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Steady solo development continued after launch (six releases, activity on several days after the first 48 hours), but there are no outside issues, pull requests or contributors. Stars are two, both in the first 48 hours, and HN attention was minimal.\",\"key_risks\":[\"No outside users or contributors yet; one author makes all commits\",\"Essentially no star growth or community pickup after the spike\",\"Narrow supported framework list and self-reported accuracy numbers not independently verified\",\"Release cadence may reflect solo polish rather than demand\"],\"durability_argument\":\"The author is clearly committed and the product is substantial and well documented, so it will likely keep evolving. Without any outside adoption, lasting momentum depends on the author finding users beyond a nearly unnoticed HN post.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4489,
+    "output_tokens": 408,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A local, deterministic code-graph tool that traces routes, frontend calls, handlers and database tables across repositories without using an LLM, with a web UI, CLI and MCP server.",
+  "problem_solved": "Helps developers see what a route or table connects to and what a change reaches across frontend, backend and database code.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Steady solo development continued after launch (six releases, activity on several days after the first 48 hours), but there are no outside issues, pull requests or contributors. Stars are two, both in the first 48 hours, and HN attention was minimal.",
+  "key_risks": [
+   "No outside users or contributors yet; one author makes all commits",
+   "Essentially no star growth or community pickup after the spike",
+   "Narrow supported framework list and self-reported accuracy numbers not independently verified",
+   "Release cadence may reflect solo polish rather than demand"
+  ],
+  "durability_argument": "The author is clearly committed and the product is substantial and well documented, so it will likely keep evolving. Without any outside adoption, lasting momentum depends on the author finding users beyond a nearly unnoticed HN post.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "repo": "AdityaJandu/rpc-dart",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:46+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "AdityaJandu/rpc-dart",
+  "signals": {
+   "days_since_launch": 14,
+   "hn_points": 3,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 12,
+   "stars_total": 2,
+   "forks_total": 0,
+   "new_stars_since_launch": 0,
+   "new_stars_first_48h": 0,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 26,
+   "commits_after_launch": 1,
+   "commits_after_first_48h": 1,
+   "active_days_after_launch": 1,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 1,
+   "releases_after_launch": 1,
+   "momentum_score": 11,
+   "momentum_rank_percentile": 19,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Dart-TS Bridge",
+   "repo_description": null,
+   "readme_excerpt": "# rpc-dart\n\nEnd-to-end type safety for tRPC v11 and oRPC backends consumed from Dart and Flutter. The `rpc-dart` CLI reads your TypeScript router and generates plain, build-tool-free Dart bindings; the `trpc_dart` runtime calls your server over the real tRPC and oRPC wire protocols with a composable link pipeline and a built-in, state-management-agnostic query cache.\n\nRename a procedure or change a Zod field on the server: the Dart bindings regenerate in milliseconds and the Dart analyzer breaks at every stale call site. No route strings, no hand-written models, no `build_runner`, no `freezed`.\n\n```\nTypeScript router ──► rpc-dart CLI ──► generated Dart bindings ──► trpc_dart runtime ──► your tRPC server\n```\n\n## Core Features\n\n- **Zero manual route strings.** Nested routers compile to nested typed getters: `api.user.getById.query(...)`.\n- **Compile-time safety across languages.** Renaming a procedure or changing a Zod input field triggers a Dart analyzer error at every affected call site after regeneration.\n- **No Dart build step.** Generated code is plain Dart 3: const constructors, `copyWith`, value equality, `fromJson`/`toJson`. AOT-compatible. `build_runner`, `freezed`, and `json_serializable` are never required.\n- **Input vs output correctness.** Zod `.transform()`, `.default()`, and `.coerce()` are handled correctly: wire input models come from `z.input`, response models from `z.output`.\n- **Three-state PATCH semantics.** `RpcOpt<T>` distinguishes an omitted key, an explicit `null`, and a value — no silent merge bugs on partial updates.\n- **Unknown-safe enums and unions.** Server-side enum additions decode to `$unknown` sentinels instead of crashing the app; discriminated unions become sealed Dart classes.\n- **State-management agnostic.** Direct calls (`.query()`, `.mutate()`, `.safeQuery()`, `.safeMutate()`), structural query keys, a zero-dependency `RpcQueryCache` with invalidation streams and `.watch()`, and a native Flutter `ValueListenable` bridge. Works with `setState`, BLoC, Provider, Riverpod, or nothing at all.\n- **Real-time subscriptions.** Generated `.subscribe()` streams over SSE or WebSocket with `tracked()` resume, exponential-backoff reconnect, and single-flight auth refresh (`HttpSubscriptionLink`, `WsSubscriptionLink`, `SplitLink`).\n- **Composable middleware.** A link pipeline (`AuthLink`, `RetryLink`, `HttpBatchLink`, ...) with per-call context: headers, timeouts, cancellation, idempotency keys.\n- **Real protocol support.** HTTP batching with index-correlated responses, SuperJSON envelopes (`Date`, `BigInt`, `NaN`, ...), SSE subscriptions, the full tRPC error-code table as typed exceptions.\n- **oRPC support.** The `@rpc-dart/orpc-adapter` extracts `oc` contracts and `os` / `implement()` routers (Standard Schema v1: Zod, Valibot, ArkType), including handler-inferred outputs, `eventIterator` subscriptions, and `.errors()` typed error maps. `OrpcLink` speaks the RPCHandler wire: `{json, meta}` envelopes, multipart file maps, and SSE event iterators.\n- **Binary & file transfers.** `RpcFile`, `Uint8List`, and `RpcByteStream` flow end-to-end with `onSendProgress` / `onReceiveProgress` callbacks, cancellation, and zero casts — native multipart on oRPC, a SuperJSON `registerCustom` convention on tRPC.\n\n## Quickstart\n\n### 1. Backend: install the CLI\n\nRequires Node.js 20+ and a tRPC v11 router or an oRPC contract/router (with or\nwithout Zod — oRPC accepts any Standard Schema v1 library: Zod, Valibot, ArkType).\n\n```bash\nnpm ",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "feat(release): v1.0.0 stable monorepo hardening, compiler fixes, and release gates (#11)"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A TypeScript-to-Dart code generator and runtime that gives Dart and Flutter apps typed access to tRPC v11 and oRPC backends.\",\"problem_solved\":\"Flutter and Dart developers calling tRPC or oRPC servers otherwise hand-write route strings and models, losing type safety when the server changes.\",\"category\":\"developer tool\",\"verdict\":\"inflated\",\"rationale\":\"Attention was minimal and nothing followed it. There are no new stars since launch, no outside issues or pull requests, and one commit by a single author after launch. The only follow-through is a single release. A solo author wrote everything, with no signs of independent users.\",\"key_risks\":[\"No outside users, issues or pull requests after launch\",\"Single author wrote all commits, so a bus factor of one\",\"Niche audience: Dart/Flutter developers using tRPC or oRPC\",\"Hacker News drew almost no engagement, so the launch gave little validation\"],\"durability_argument\":\"The idea is technically substantive and may suit a small niche, but with no stars gained, no outside engagement and almost no post-launch development, there is no evidence of growing interest. It could take off later through discovery, but nothing in the data supports that yet.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4072,
+    "output_tokens": 431,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A TypeScript-to-Dart code generator and runtime that gives Dart and Flutter apps typed access to tRPC v11 and oRPC backends.",
+  "problem_solved": "Flutter and Dart developers calling tRPC or oRPC servers otherwise hand-write route strings and models, losing type safety when the server changes.",
+  "category": "developer tool",
+  "verdict": "inflated",
+  "rationale": "Attention was minimal and nothing followed it. There are no new stars since launch, no outside issues or pull requests, and one commit by a single author after launch. The only follow-through is a single release. A solo author wrote everything, with no signs of independent users.",
+  "key_risks": [
+   "No outside users, issues or pull requests after launch",
+   "Single author wrote all commits, so a bus factor of one",
+   "Niche audience: Dart/Flutter developers using tRPC or oRPC",
+   "Hacker News drew almost no engagement, so the launch gave little validation"
+  ],
+  "durability_argument": "The idea is technically substantive and may suit a small niche, but with no stars gained, no outside engagement and almost no post-launch development, there is no evidence of growing interest. It could take off later through discovery, but nothing in the data supports that yet.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

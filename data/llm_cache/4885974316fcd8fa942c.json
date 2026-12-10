@@ -1,0 +1,104 @@
+{
+ "repo": "xhjkl/please",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:43+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "xhjkl/please",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 3,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 389,
+   "stars_total": 26,
+   "forks_total": 0,
+   "new_stars_since_launch": 3,
+   "new_stars_first_48h": 3,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 124,
+   "commits_after_launch": 65,
+   "commits_after_first_48h": 54,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 30,
+   "releases_after_launch": 1,
+   "momentum_score": 19,
+   "momentum_rank_percentile": 30,
+   "inflation_flags": [
+    "old_project_repost"
+   ],
+   "has_license": false,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: `please-cli`, a local LLM with SSH socket bridging and a Metal 4 engine",
+   "repo_description": "A polite LLM for CLI 🙏",
+   "readme_excerpt": "# 🙏🙏🙏\n\nA command-line tool that lets you interact with your terminal in natural language.\nAll inference stays local.\n\n*The name is chosen so that the invocation reads like a natural-language phrase.*\n\n<picture>\n  <source media=\"(max-width: 900px)\" srcset=\"./assets/please-demo-narrow.webp 3x\">\n  <source srcset=\"./assets/please-demo.webp 2x\">\n  <img src=\"./assets/please-demo.webp\" alt=\"Please writes a commit message from a staged Git diff, creates a Bun script, and finds a server setting.\">\n</picture>\n\n# Installation\n\nFirst, install the tool itself.\nYou can get it from Homebrew:\n```\n$ brew install xhjkl/made/please\n```\n\nOr with the installer script:\n```\n# either the above, or this:\n$ curl -fsSL xhjkl.xyz/please | sh\n```\n\nThen, download the weights just once:\n```\n$ please load\n```\n\nAnd, optionally, verify them:\n```\n$ cd ~/.please/weights\n$ shasum -a 256 Inkling-2-Mini-IQ4_NL.gguf\ncbdf3fa9dc50a4124977980f37da4f1fa764b0cfe800d275cd43d26ce2a81af4  Inkling-2-Mini-IQ4_NL.gguf\n```\n\n# Usage\n\n```\n$ git diff --cached | please summarize to a concise commit message\n$ please take the creds from Justfile and make a fuzzer one-off script > fuzz.ts\n$ please format all the git-staged files\n$ please tar the current folder but without git-ignored files\n$ please resolve all the merge conflicts in the current folder\n$ please fix all clippy diagnostics\n```\n\n# Bridging\n\nYou can run `please` in a different environment, such as a remote shell or a container, while keeping inference and weights on your machine.\nThis avoids copying weights around and lets you keep using your local compute power. For a remote machine, set up SSH socket forwarding as described in [BRIDGING.md](BRIDGING.md); for a Docker container, mount the host socket into the container as described in [DOCKER.md](DOCKER.md).\n",
+   "top_hn_comments": [
+    {
+     "by_submitter": true,
+     "text": "Hey HN, First off, why build yet another CLI LLM tool when there are plenty already? Two reasons, actually. One is that since the LLM wave hit, I've started to actully spend more time sitting in the CLI, not less. It's just so much more convenient to `git diff | rg ...` than to wade through the endless fiddly windows and menus, and most of the time I want to see everything across a repo, not a one file at a time. I also spend a lot of time on remote linux boxes over `ssh`, and it's a drag to loo"
+    }
+   ],
+   "recent_commit_messages": [
+    "2611.0.28",
+    "harmony declares tools from typed specs",
+    "dialects' shared types live in dialect",
+    "all_tools is probe_tools",
+    "compaction and step get their own modules",
+    "a room reads back as transcript, conversation, or history",
+    "an epoch is the conversation's own id",
+    "Frame::Stop is EndOfReply",
+    "a restart says how it went",
+    "the answer's destination is an enum",
+    "please load calls download_checkpoint",
+    "occupancy is admission",
+    "large test modules get their own tests.rs",
+    "bench measures in-process and speaks tsv",
+    "the head is the cacheable prefix"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A command-line tool that runs a local LLM so you can drive your terminal in natural language, with SSH/Docker socket bridging to reuse local weights remotely.\",\"problem_solved\":\"Lets terminal users run natural-language commands with fully local inference, including from remote machines or containers, without copying model weights around.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Solo development continues (many commits after launch, one release after launch, 30 releases total), but all post-launch stars came in the first 48 hours and there are no outside issues, pull requests, or contributors. It is an old project reposted, with minimal HN reception.\",\"key_risks\":[\"No outside users: zero issues, pull requests, or external contributors after launch\",\"Stars flat after the initial spike and total attention is very small\",\"No license file, which discourages adoption and contribution\",\"Commit activity is concentrated on very few days and mostly internal refactoring by one author\"],\"durability_argument\":\"The author has a long, steady track record (hundreds of commits, many releases) so the project will likely keep evolving, but with no sign of outside adoption it risks remaining a personal tool. Without a license and with little traction, community growth looks unlikely soon.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 3817,
+    "output_tokens": 430,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A command-line tool that runs a local LLM so you can drive your terminal in natural language, with SSH/Docker socket bridging to reuse local weights remotely.",
+  "problem_solved": "Lets terminal users run natural-language commands with fully local inference, including from remote machines or containers, without copying model weights around.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Solo development continues (many commits after launch, one release after launch, 30 releases total), but all post-launch stars came in the first 48 hours and there are no outside issues, pull requests, or contributors. It is an old project reposted, with minimal HN reception.",
+  "key_risks": [
+   "No outside users: zero issues, pull requests, or external contributors after launch",
+   "Stars flat after the initial spike and total attention is very small",
+   "No license file, which discourages adoption and contribution",
+   "Commit activity is concentrated on very few days and mostly internal refactoring by one author"
+  ],
+  "durability_argument": "The author has a long, steady track record (hundreds of commits, many releases) so the project will likely keep evolving, but with no sign of outside adoption it risks remaining a personal tool. Without a license and with little traction, community growth looks unlikely soon.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

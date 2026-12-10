@@ -1,0 +1,83 @@
+{
+ "repo": "zytocc/upnext",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:47+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "zytocc/upnext",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 4,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 41,
+   "stars_total": 4,
+   "forks_total": 1,
+   "new_stars_since_launch": 2,
+   "new_stars_first_48h": 2,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 113,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 5,
+   "releases_after_launch": 0,
+   "momentum_score": 3,
+   "momentum_rank_percentile": 8,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: UpNext – Game backlog decider. Play what you own",
+   "repo_description": "Pick what to play next from the games you already own. Reads Steam, GOG, Epic and more, and suggests a few that fit your mood, with your AI or without. Local, no accounts.",
+   "readme_excerpt": "# UpNext\n\n**Pick what to play next from the games you already own.**\n\nLaunchers like Playnite and Heroic gather your games in one place. UpNext tells you which one to play tonight.\n\nWebsite: [upnext.games](https://upnext.games)\n\n<img src=\"docs/images/pick.png\" width=\"800\" alt=\"The Pick page: a request, and a lineup of three games with why each fits and what players say about it\">\n\n*The Pick page on the made-up library from `upnext mock-library`. The cover art belongs to the games' publishers.*\n\n## How it works\n\n1. UpNext reads your libraries from Steam, Epic, GOG, Amazon, the EA app, Ubisoft Connect and the Xbox app, and merges them into one list.\n2. It looks up what each game is like: genres, length, review scores and what players say.\n3. You say what you're in the mood for, such as \"about an hour, something calm with a bit of story\". It suggests a few games from your backlog that fit, and says why.\n\nThe suggestions come from an AI you choose: your Claude or ChatGPT subscription, an API key, or a model on your own machine. Without an AI, UpNext ranks your games itself.\n\nIt runs on your own computer and keeps everything in a local database. There are no accounts and no analytics; [Privacy](docs/privacy.md) lists every service it talks to.\n\n## Try it\n\n[The online demo](https://demo.upnext.games) runs in your browser on a made-up library, with nothing to install.\n\nWith Docker:\n\n```sh\ngit clone https://github.com/zytocc/upnext && cd upnext\ndocker compose -f contrib/docker/compose.yaml up -d\ndocker logs upnext      # shows the address and a code to pair your browser\n```\n\nOr install it:\n\n| Platform | Get it |\n|---|---|\n| Windows 10 and 11 | [The installer](https://github.com/zytocc/upnext/releases/latest/download/upnext-x86_64-pc-windows-msvc.msi) ([guide](docs/install/windows.md)) |\n| Linux | `curl -fsSL https://upnext.games/install.sh \\| sh` ([guide](docs/install/linux.md), with `.deb`, `.rpm`, Arch and archive downloads) |\n| Steam Deck, any Linux | [The Flatpak](docs/install/flatpak.md) |\n| Home server, NAS | [The container image](docs/install/docker.md) |\n| Android | [The app](docs/install/android.md), to use UpNext on your computer from a phone or TV |\n| From source | [Rust and Node](docs/install/source.md) |\n\nThe first time it opens, a short setup asks for your stores and your AI. `upnext doctor` prints the paths it uses and anything missing.\n\n## What else it does\n\n- **One library.** A game you own on two stores shows once.\n- **Picks that fit.** Ask for a length, a mood or \"something I can actually finish\". Turn a lineup down and say why, rate the picks, or have it decide between two games.\n- **A taste profile you can read and edit.** Favourites, likes and hard nos, each with where it came from, plus routines for nights with friends or on the couch.\n- **More ways in.** Second chances for games you abandoned, hidden gems, genres new to you and a roll of the dice.\n- **Everywhere in the house.** A web UI, an app window, a big-screen mode for a controller, an Android app and a command line.\n\n[The documentation](docs/README.md) covers everything else.\n\n## Contributing\n\nBug reports, ideas and pull requests are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) has the setup and the checks; [SECURITY.md](SECURITY.md) says how to report a vulnerability privately.\n\nUpNext is developed with AI coding assistants, mostly Claude Code. Every change goes through the same tests and CI as any other.\n\n## Code signing policy\n\nFree code signing provided by [Sign",
+   "top_hn_comments": [],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A local, cross-store game backlog picker that merges Steam, Epic, GOG and other libraries and suggests what to play using an optional AI or its own ranking.\",\"problem_solved\":\"Helps gamers with large unplayed libraries decide what to play tonight, instead of just aggregating game lists like other launchers.\",\"category\":\"end-user application\",\"verdict\":\"inflated\",\"rationale\":\"There have been no commits since the Show HN post, no later active days, and no releases after launch. Outside people filing issues or pull requests: none. Both new stars came in the first 48 hours, and Hacker News discussion was nil. The momentum score is in the bottom tenth.\",\"key_risks\":[\"Development stopped completely after launch despite 113 earlier commits\",\"No outside users, issues or pull requests, so adoption is unproven\",\"Single contributor, so a stall leaves no one else to continue it\",\"Broad scope (many stores, AI backends, Android app) is hard for one person to maintain\"],\"durability_argument\":\"The product is polished and clearly useful, but with no activity since launch and no community, there is no sign interest will last. It would need renewed maintenance and real users to change that.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4016,
+    "output_tokens": 414,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A local, cross-store game backlog picker that merges Steam, Epic, GOG and other libraries and suggests what to play using an optional AI or its own ranking.",
+  "problem_solved": "Helps gamers with large unplayed libraries decide what to play tonight, instead of just aggregating game lists like other launchers.",
+  "category": "end-user application",
+  "verdict": "inflated",
+  "rationale": "There have been no commits since the Show HN post, no later active days, and no releases after launch. Outside people filing issues or pull requests: none. Both new stars came in the first 48 hours, and Hacker News discussion was nil. The momentum score is in the bottom tenth.",
+  "key_risks": [
+   "Development stopped completely after launch despite 113 earlier commits",
+   "No outside users, issues or pull requests, so adoption is unproven",
+   "Single contributor, so a stall leaves no one else to continue it",
+   "Broad scope (many stores, AI backends, Android app) is hard for one person to maintain"
+  ],
+  "durability_argument": "The product is polished and clearly useful, but with no activity since launch and no community, there is no sign interest will last. It would need renewed maintenance and real users to change that.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

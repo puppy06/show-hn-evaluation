@@ -1,0 +1,90 @@
+{
+ "repo": "raycollabs/laiaric",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:20+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "raycollabs/laiaric",
+  "signals": {
+   "days_since_launch": 11,
+   "hn_points": 3,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 0,
+   "stars_total": 1,
+   "forks_total": 0,
+   "new_stars_since_launch": 1,
+   "new_stars_first_48h": 1,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 35,
+   "commits_after_launch": 3,
+   "commits_after_first_48h": 2,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 2,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 19,
+   "momentum_rank_percentile": 31,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: laiaric-open – Fast, open-weight text-to-JSON model",
+   "repo_description": "System one model for unstructured text input to JSON output similar to clairic,  post trained specifically for coding and agentic use cases.",
+   "readme_excerpt": "---\nlicense: apache-2.0\nbase_model: numind/NuExtract3\npipeline_tag: text-generation\ntags:\n- structured-extraction\n- text-to-json\n- information-extraction\n- system-1\n- coding\n- agentic\n- agents\n- tool-calling\n- qwen3_5\n- json-schema\n- gguf\n- open-weights\nmetrics:\n- f1\n- accuracy\nlanguage:\n- en\n---\n\n# laiaric-open: System 1 Model for Unstructured Text to JSON\n\n[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)\n[![Live Demo Space](https://img.shields.io/badge/Live%20Demo-Hugging%20Face%20Space-pink?logo=huggingface)](https://huggingface.co/spaces/xeditai/laiaric-demo)\n[![Agensi Skill](https://img.shields.io/badge/Agensi-Grounded%20Text--to--JSON-blueviolet?logo=sparkles)](https://agensi.io/skills/grounded-text-to-json-extractor)\n[![GitHub Repository](https://img.shields.io/badge/GitHub-raycollabs%2Flaiaric-black?logo=github)](https://github.com/raycollabs/laiaric)\n[![Hugging Face Base](https://img.shields.io/badge/Hugging%20Face-xeditai%2Flaiaric--open-yellow?logo=huggingface)](https://huggingface.co/xeditai/laiaric-open)\n[![Hugging Face GGUF](https://img.shields.io/badge/Hugging%20Face-xeditai%2Flaiaric--open--GGUF-orange?logo=huggingface)](https://huggingface.co/xeditai/laiaric-open-GGUF)\n[![System 1 Text-to-JSON](https://img.shields.io/badge/Role-System_1_Text--to--JSON-blueviolet.svg)](#overview)\n[![Input: Text Only](https://img.shields.io/badge/Input-Text_Only-green.svg)](#overview)\n[![Focus: Coding & Agents](https://img.shields.io/badge/Focus-Coding_&_Agentic-purple.svg)](#overview)\n[![Field F1](https://img.shields.io/badge/Field_F1-97.4%25-brightgreen.svg)](#evaluation-results)\n[![Schema Validity](https://img.shields.io/badge/Schema_Validity-100%25-success.svg)](#evaluation-results)\n[![Evidence Accuracy](https://img.shields.io/badge/Evidence_Grounding-100%25-blueviolet.svg)](#evaluation-results)\n[![Throughput](https://img.shields.io/badge/Throughput-46_tok%2Fs-orange.svg)](#specifications)\n\n`laiaric-open` is an open-weight 4.3B parameter model. It functions as a **System 1 model for unstructured text to JSON**, similar in design philosophy to Cloudflare's Clairic model. \n\nThe model is trained specifically for **coding and agentic purposes**. It reads raw text with a target JSON schema and outputs strict, calibrated, verbatim-grounded JSON without hallucination.\n\n```mermaid\nflowchart TD\n    subgraph \"Agentic System 1 vs System 2 Architecture\"\n        subgraph \"Autonomous Agent / Coding System\"\n            A[\"Agent Reasoning Core\\n(System 2 LLM / Planner)\"]\n            T[\"Unstructured Tool Output\\n• Stack Traces\\n• API Payloads\\n• Code Diffs\\n• GitHub Issues\"]\n        end\n        subgraph \"Fast Perception Layer\"\n            T --> B[\"laiaric-open\\n(System 1 Fast Parser)\"]\n            S[\"Target JSON Schema\\n(Strict Envelope)\"] --> B\n            B --> |\"< 1 sec, 46 tok/s\"| C[\"Validated JSON Output\\n• exact values\\n• verbatim evidence spans\\n• logprob confidence (0.999)\"]\n        end\n        C --> |\"Deterministic Action\"| A\n    end\n```\n\n---\n\n## 1. Key Principles (ASD-STE100)\n\n### 1.1 Input is Text Only\n- The input to `laiaric-open` is **strictly text**.\n- The model accepts a JSON schema and unstructured text in the user prompt.\n- The model uses no image tokens or visual encoders.\n- This design maximizes generation speed and minimizes memory usage.\n\n### 1.2 System 1 Reflex for Agents\n- Traditional reasoning models (System 2) generate extensive chain-of-thought toke",
+   "top_hn_comments": [
+    {
+     "by_submitter": true,
+     "text": "`Show HN: laiaric-open – Fast, open-weight text-to-JSON model with verbatim grounding (Apache-2.0)` *Link*: ` https://github.com/raycollabs/laiaric ` *Submission Text / Top Comment (Post this immediately upon submitting)*: ```markdown Hi HN! We built *laiaric-open*, an Apache-2.0 4.3B parameter model designed as a \"System 1\" reflex model for converting unstructured text into strict JSON. ### The Problem Almost everyone building agent workflows or data pipelines today sends raw text to giant reas"
+    }
+   ],
+   "recent_commit_messages": [
+    "Document the Laiaric-24B Ollama release",
+    "Add laiaric-open JSONSchemaBench results",
+    "Add Agensi skill badge to documentation"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An open-weight 4.3B text-to-JSON extraction model post-trained from NuExtract3, packaged with README, benchmark claims, and GGUF/demo links for agent and coding pipelines.\",\"problem_solved\":\"Gives agent builders a fast, small model that turns unstructured text like stack traces or API payloads into schema-valid JSON, instead of sending it to large reasoning models.\",\"category\":\"AI/agent tooling\",\"verdict\":\"inflated\",\"rationale\":\"Only one star, all within the first 48 hours, with no stars since. There are no outside issues, pull requests or contributors, one author holds all commits, and there are no releases. Post-launch activity is just three commits over two days, mostly documentation.\",\"key_risks\":[\"No independent users or outside contributors after eleven days\",\"Self-reported benchmark numbers (F1, schema validity) are unverified by anyone else\",\"Derived from an existing base model, with the repo mainly serving as documentation\",\"HN reception was minimal and the only comment is the submitter's own\"],\"durability_argument\":\"With no external engagement and sparse, documentation-heavy follow-up, there is little evidence interest will persist. Durability depends on the model being adopted via Hugging Face, which this repo cannot show.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4608,
+    "output_tokens": 448,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An open-weight 4.3B text-to-JSON extraction model post-trained from NuExtract3, packaged with README, benchmark claims, and GGUF/demo links for agent and coding pipelines.",
+  "problem_solved": "Gives agent builders a fast, small model that turns unstructured text like stack traces or API payloads into schema-valid JSON, instead of sending it to large reasoning models.",
+  "category": "AI/agent tooling",
+  "verdict": "inflated",
+  "rationale": "Only one star, all within the first 48 hours, with no stars since. There are no outside issues, pull requests or contributors, one author holds all commits, and there are no releases. Post-launch activity is just three commits over two days, mostly documentation.",
+  "key_risks": [
+   "No independent users or outside contributors after eleven days",
+   "Self-reported benchmark numbers (F1, schema validity) are unverified by anyone else",
+   "Derived from an existing base model, with the repo mainly serving as documentation",
+   "HN reception was minimal and the only comment is the submitter's own"
+  ],
+  "durability_argument": "With no external engagement and sparse, documentation-heavy follow-up, there is little evidence interest will persist. Durability depends on the model being adopted via Hugging Face, which this repo cannot show.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

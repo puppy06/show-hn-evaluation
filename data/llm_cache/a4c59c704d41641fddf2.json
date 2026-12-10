@@ -1,0 +1,85 @@
+{
+ "repo": "ericwang915/agent-hive",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:52+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "ericwang915/agent-hive",
+  "signals": {
+   "days_since_launch": 18,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 6,
+   "stars_total": 32,
+   "forks_total": 0,
+   "new_stars_since_launch": 9,
+   "new_stars_first_48h": 6,
+   "first_48h_share_of_new_stars_percent": 67,
+   "stars_per_day_after_first_48h": 0.19,
+   "commits_before_launch": 78,
+   "commits_after_launch": 3,
+   "commits_after_first_48h": 3,
+   "active_days_after_launch": 3,
+   "active_days_after_first_48h": 3,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 19,
+   "releases_after_launch": 3,
+   "momentum_score": 26,
+   "momentum_rank_percentile": 42,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Run Mult AI Agents (Claude, Gemini, etc.) as a team of bees, maids",
+   "repo_description": "🐝 One Queen, many bees: an open-source Mac app that turns Claude Code, Codex, Gemini CLI and Cursor Agent into a hive. Schedules, event triggers, squads with review loops, a honeycomb view. No API keys.",
+   "readme_excerpt": "<p align=\"center\"><img src=\"icon.png\" width=\"112\" alt=\"Agent Hive logo: a queen bee on a honeycomb\"></p>\n<h1 align=\"center\">Agent Hive 🐝</h1>\n<p align=\"center\"><b>One Queen. Many bees. Your coding agents, working as a hive.</b><br>\nA free, open-source Mac app that turns Claude Code, Codex, Gemini CLI, Antigravity, DeepSeek Harness and Cursor Agent<br>into a small, friendly team you can watch, schedule and steer.</p>\n<p align=\"center\">\n  <a href=\"https://github.com/ericwang915/agent-hive/releases/latest\"><img src=\"https://img.shields.io/github/v/release/ericwang915/agent-hive?label=release&color=F0A93B\" alt=\"latest release\"></a>\n  <a href=\"https://github.com/ericwang915/agent-hive/releases\"><img src=\"https://img.shields.io/github/downloads/ericwang915/agent-hive/total?label=downloads&color=F0A93B\" alt=\"total downloads\"></a>\n  <a href=\"https://github.com/ericwang915/agent-hive/stargazers\"><img src=\"https://img.shields.io/github/stars/ericwang915/agent-hive?label=stars&color=F0A93B\" alt=\"GitHub stars\"></a>\n  <a href=\"https://github.com/ericwang915/agent-hive/actions/workflows/test.yml\"><img src=\"https://github.com/ericwang915/agent-hive/actions/workflows/test.yml/badge.svg\" alt=\"tests\"></a>\n  <img src=\"https://img.shields.io/badge/platform-macOS%2012%2B-lightgrey\" alt=\"macOS 12 or later\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-blue\" alt=\"MIT license\"></a>\n</p>\n<p align=\"center\">\n  <a href=\"https://github.com/ericwang915/agent-hive/releases/latest\"><b>⬇️ Download for Mac</b></a> · <a href=\"#install\">Install</a> · <a href=\"#what-you-can-do-with-it\">Features</a> · <a href=\"#how-it-compares\">How it compares</a> · <a href=\"#faq\">FAQ</a> · <a href=\"https://ericwang915.github.io/agent-hive/\">Website</a> · <a href=\"README.zh-CN.md\">中文</a>\n</p>\n\n<p align=\"center\"><img src=\"docs/bees.svg\" width=\"860\" alt=\"Seven cartoon bees in a row: Queen with a crown, then Hazel, Buzz, Mochi, Puff, Nori and a sleeping Olive, each with a line about its job\"></p>\n\n<p align=\"center\"><i>Every agent is a bee with a name, a face and a job. They bob while they work, doze when they are idle,<br>and earn a new look as they climb from Bronze to Master.</i></p>\n\n<p align=\"center\"><img src=\"docs/skins.svg\" width=\"860\" alt=\"Three rows of eight stickers in the eight bee colours: honey bees on top, anime maids with pigtails in the middle, anime butlers in tailcoats below, each with a different face\"></p>\n\n<p align=\"center\"><i>Sticker bees by default, maids or butlers if you like: pick a skin in Settings → Appearance.<br>Honey bee, Maid café and the classic bee above come with the app; Butler is installed from More skins.</i></p>\n\n![Agent Hive's honeycomb running a relay team of coding agents: one bee writes, another reviews and sends it back, a third tests](docs/relay.gif)\n\n<p align=\"center\">If the bees make you smile, a ⭐ helps other people find the hive.</p>\n\n## What is Agent Hive?\n\nAgent Hive is a macOS app that runs several coding-agent CLIs at once and lets them work as a team. Each agent is a **bee**: Claude Code, Codex, Gemini CLI, Antigravity (`agy`), DeepSeek Harness (`dsh`), Cursor Agent, or any command you like, working in its own folder. You can talk to each bee, put it on a schedule, chain bees into a relay where one writes and another reviews, or pull them into a group and let **Queen** hand out the work.\n\nIt uses the CLIs and logins you already have, including a Claude or ChatGPT subscription. It ships no API keys, stores none, has ",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "A sign-in Claude Code turns away is tried once more, then says how to sign in; window buttons stay clear when zoomed out",
+    "A bee's report to Queen shows as a label in its chat",
+    "A damaged saved session no longer stops a bee; a run's cost is what it added"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A free macOS app that runs multiple coding-agent CLIs (Claude Code, Codex, Gemini CLI, Cursor Agent) as a scheduled team of named bee agents.\",\"problem_solved\":\"Lets developers orchestrate, schedule, and monitor several coding agents at once using their existing CLI logins instead of API keys.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Solo author shows steady post-launch development (3 commits on 3 separate days, 3 releases after launch), but there are no outside issues, pull requests or contributors, no forks, and stars are small and mostly arrived in the first 48 hours. Real effort, no evidence of users yet.\",\"key_risks\":[\"No outside people have filed issues or pull requests; no evidence of real users beyond the author\",\"Single contributor holds all commits, so continuity rests on one person\",\"Star growth after the first two days is very slow and the Hacker News post drew almost no response\",\"Crowded space of agent orchestrators, and it is macOS-only\"],\"durability_argument\":\"The author ships frequent releases and keeps polishing, so the project will likely stay alive. Without outside users or a clear pull beyond the novelty theme, wider adoption is unproven.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4615,
+    "output_tokens": 446,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A free macOS app that runs multiple coding-agent CLIs (Claude Code, Codex, Gemini CLI, Cursor Agent) as a scheduled team of named bee agents.",
+  "problem_solved": "Lets developers orchestrate, schedule, and monitor several coding agents at once using their existing CLI logins instead of API keys.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Solo author shows steady post-launch development (3 commits on 3 separate days, 3 releases after launch), but there are no outside issues, pull requests or contributors, no forks, and stars are small and mostly arrived in the first 48 hours. Real effort, no evidence of users yet.",
+  "key_risks": [
+   "No outside people have filed issues or pull requests; no evidence of real users beyond the author",
+   "Single contributor holds all commits, so continuity rests on one person",
+   "Star growth after the first two days is very slow and the Hacker News post drew almost no response",
+   "Crowded space of agent orchestrators, and it is macOS-only"
+  ],
+  "durability_argument": "The author ships frequent releases and keeps polishing, so the project will likely stay alive. Without outside users or a clear pull beyond the novelty theme, wider adoption is unproven.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

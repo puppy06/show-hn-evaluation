@@ -1,0 +1,99 @@
+{
+ "repo": "iray-tno/hozo",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:17+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "iray-tno/hozo",
+  "signals": {
+   "days_since_launch": 14,
+   "hn_points": 5,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 106,
+   "stars_total": 5,
+   "forks_total": 1,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 0.56,
+   "commits_before_launch": 4160,
+   "commits_after_launch": 517,
+   "commits_after_first_48h": 428,
+   "active_days_after_launch": 15,
+   "active_days_after_first_48h": 13,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 8,
+   "releases_after_launch": 2,
+   "momentum_score": 45,
+   "momentum_rank_percentile": 72,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Hozo compiles React Native to native UI and semantic HTML",
+   "repo_description": "A Rust-powered universal UI compiler and accessibility-first layer for React Native.",
+   "readme_excerpt": "# Hozo\n\n[![npm](https://img.shields.io/npm/v/@hozo/core?label=npm&color=c8a882)](https://www.npmjs.com/package/@hozo/core)\n[![crates.io](https://img.shields.io/crates/v/hozo_parser?color=c8a882)](https://crates.io/crates/hozo_parser)\n[![CI](https://github.com/iray-tno/hozo/actions/workflows/ci.yml/badge.svg)](https://github.com/iray-tno/hozo/actions/workflows/ci.yml)\n[![Native](https://github.com/iray-tno/hozo/actions/workflows/native.yml/badge.svg)](https://github.com/iray-tno/hozo/actions/workflows/native.yml)\n[![Security Audit](https://github.com/iray-tno/hozo/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/iray-tno/hozo/actions/workflows/security.yml)\n[![Conformance](https://img.shields.io/badge/conformance-matrix-556348)](https://iray-tno.github.io/hozo/conformance/)\n[![License: MIT](https://img.shields.io/badge/license-MIT-9e3d31)](LICENSE)\n\n> Write React Native. Ship semantic HTML on the Web and native UI on iOS and Android.\n\nHozo is a universal UI framework for React Native, compiled by a compiler\nwritten in Rust. You write components with React Native's vocabulary (`View`,\n`Text`, `Pressable`, and semantic primitives such as `Heading` and `Section`)\nand Tailwind classes, or take them ready-made from `@hozo/ui`. The build turns\nthem into semantic HTML, CSS and ARIA on the Web, and into React Native\ncomponents and `StyleSheet` values on iOS and Android. What the build can read\nis compiled; only what it cannot read is left to a small runtime. Along the way\nit checks semantics and accessibility, and tells whoever runs it, a person or\nan agent, what to change.\n\n**[Documentation](https://iray-tno.github.io/hozo/docs/)** · [Website](https://iray-tno.github.io/hozo/) · [REPL](https://iray-tno.github.io/hozo/repl/) · [Storybook](https://iray-tno.github.io/hozo/storybook/) · [Conformance](https://iray-tno.github.io/hozo/conformance/) · [Releases](https://github.com/iray-tno/hozo/releases)\n\n## What it does\n\n```tsx\nimport { Heading, Section, Text } from '@hozo/core'\n\nexport function Welcome() {\n  return (\n    <Section accessibilityLabel=\"Welcome\" className=\"gap-2 p-6\">\n      <Heading level={2} className=\"text-xl font-bold\">Hello</Heading>\n      <Text className=\"text-gray-600\">Compiled at build time.</Text>\n    </Section>\n  )\n}\n```\n\nOn the Web, the build writes this (compiler output, unedited):\n\n```tsx\n<section className=\"hozo-view hozo-9hei4i-r0-0\" aria-label={\"Welcome\"}><h2 className=\"hozo-9hei4i-r0-1\">Hello</h2><span className=\"hozo-9hei4i-r0-2\">Compiled at build time.</span></section>\n```\n\n```css\n.hozo-9hei4i-r0-0 { gap: 8px; padding-top: 24px; padding-right: 24px; padding-bottom: 24px; padding-left: 24px; }\n.hozo-9hei4i-r0-1 { font-size: 20px; line-height: var(--tw-leading, 28px); font-weight: 700; }\n.hozo-9hei4i-r0-2 { color: oklch(44.6% 0.03 256.802); }\n```\n\nA `<section>` with a name is a region landmark, the heading is an `<h2>`, and\nthe classes are real CSS. No React Native for Web and no style runtime is\ninvolved. On React Native the same source becomes `View` and `Text` with\n`StyleSheet` values, and the heading a `Text` with the `header` role. The\n[REPL](https://iray-tno.github.io/hozo/repl/) shows both outputs for anything\nyou type.\n\n## What's in it\n\nBeyond the compiler and the primitives in `@hozo/core`:\n\n- **[Components](https://iray-tno.github.io/hozo/docs/components/)**: `@hozo/ui`,\n  43 styled components shipped as source, so your build compiles them with\n  your theme. The unstyled widgets they are",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "feat(ui,patterns): add Carousel (#2683)",
+    "fix(web,primitives): treat React Native's touch and layout props on a compiled host as uncompiled (#2679)",
+    "fix(compiler): preserve caret colors on compiled Web TextInput (#2682)",
+    "feat(ui,patterns): add Carousel",
+    "test(primitives): type and format caret parity cases",
+    "fix(compiler): preserve caret colors on compiled Web TextInput",
+    "fix(web): drop React Native's touch and layout props from a compiled host",
+    "docs(ui): regenerate the components reference with NumberInput after the rebase",
+    "style(web): keep the keyboard props' comment on their own constant",
+    "test(native-demo): raise the Hozo bundle budget to 615 KB for NumberInput's messages",
+    "feat(ui): add NumberInput",
+    "feat(ui,patterns): add ContextMenu (#2677)",
+    "fix(web,primitives): keep React Native's accessible and accessibility actions off the DOM (#2676)",
+    "fix(web): keep React Native's accessible and accessibility actions off the DOM",
+    "feat(ui,patterns): add ContextMenu"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Rust-based compiler that turns React Native components with Tailwind classes into semantic HTML/CSS/ARIA on the Web and native components on iOS and Android.\",\"problem_solved\":\"Lets React Native developers ship accessible, semantic web output without React Native for Web or a style runtime, while checking accessibility at build time.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Development is relentless: 517 commits after launch from a single author, 13 active days after the first 48 hours, and 2 new releases. But there are no outside issues, pull requests or contributors, and only 5 stars total, so independent adoption is unproven.\",\"key_risks\":[\"No outside users or contributors: zero outside issues or pull requests after launch\",\"Solo-maintainer project with very high commit volume, which looks like activity rather than adoption\",\"Tiny audience: 5 stars, 5 HN points and no HN comments\",\"Large, ambitious scope (compiler, 43 components, native and web targets) that one person must sustain\"],\"durability_argument\":\"The author is clearly committed and ships steadily with releases, CI and docs, so the project is unlikely to vanish quickly. Without any outside users, durability depends entirely on one maintainer's continued effort.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4707,
+    "output_tokens": 449,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Rust-based compiler that turns React Native components with Tailwind classes into semantic HTML/CSS/ARIA on the Web and native components on iOS and Android.",
+  "problem_solved": "Lets React Native developers ship accessible, semantic web output without React Native for Web or a style runtime, while checking accessibility at build time.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Development is relentless: 517 commits after launch from a single author, 13 active days after the first 48 hours, and 2 new releases. But there are no outside issues, pull requests or contributors, and only 5 stars total, so independent adoption is unproven.",
+  "key_risks": [
+   "No outside users or contributors: zero outside issues or pull requests after launch",
+   "Solo-maintainer project with very high commit volume, which looks like activity rather than adoption",
+   "Tiny audience: 5 stars, 5 HN points and no HN comments",
+   "Large, ambitious scope (compiler, 43 components, native and web targets) that one person must sustain"
+  ],
+  "durability_argument": "The author is clearly committed and ships steadily with releases, CI and docs, so the project is unlikely to vanish quickly. Without any outside users, durability depends entirely on one maintainer's continued effort.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

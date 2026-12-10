@@ -1,0 +1,88 @@
+{
+ "repo": "wakeshift/server",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:41+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "wakeshift/server",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 5,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 1,
+   "stars_total": 8,
+   "forks_total": 0,
+   "new_stars_since_launch": 8,
+   "new_stars_first_48h": 5,
+   "first_48h_share_of_new_stars_percent": 62,
+   "stars_per_day_after_first_48h": 0.22,
+   "commits_before_launch": 4,
+   "commits_after_launch": 1,
+   "commits_after_first_48h": 1,
+   "active_days_after_launch": 1,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 0,
+   "top_contributor_share_percent": null,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 19,
+   "momentum_rank_percentile": 31,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Wakeshift – Open-Source MCP Events for Claude Code, Codex and More",
+   "repo_description": "Wakeshift lets an MCP server wake the AI agents that use it. The open-source server delivers MCP Events per the spec and wakes agents that can't subscribe yet. Run it yourself or use the hosted service.",
+   "readme_excerpt": "<h1 align=\"center\">\n  <a href=\"https://wakeshift.ai\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/wakeshift-dark.svg\">\n      <img alt=\"Wakeshift\" src=\"docs/images/wakeshift.svg\" width=\"320\">\n    </picture>\n  </a>\n</h1>\n\n<p align=\"center\">Wakeshift lets an MCP server wake the AI agents that use it.<br>This is its server: run it yourself, or use the hosted service at <a href=\"https://wakeshift.ai\">wakeshift.ai</a>.</p>\n\n<p align=\"center\">\n  <a href=\"https://wakeshift.ai/docs\">Docs</a> ·\n  <a href=\"https://wakeshift.ai/docs/how-it-works\">How it works</a> ·\n  <a href=\"#try-it-with-your-agent\">Try it</a> ·\n  <a href=\"docs/self-hosting.md\">Self-hosting</a> ·\n  <a href=\"docs/harnesses.md\">Agents</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"LICENSE\"><img alt=\"License: Apache-2.0\" src=\"https://img.shields.io/badge/license-Apache--2.0-blue\"></a>\n  <a href=\"https://github.com/wakeshift/server/actions/workflows/ci.yml\"><img alt=\"CI\" src=\"https://github.com/wakeshift/server/actions/workflows/ci.yml/badge.svg\"></a>\n</p>\n\n[![How Wakeshift works. Your app is on the left: your MCP server with the Wakeshift SDK attached, where defineEvent names the event, call.subscribe() runs in your MCP tool and emit() runs from your backend. Their agent is on the right, Wakeshift in the middle. 1, subscribe: the agent calls your tool, which subscribes its conversation with Wakeshift. 2, emit: your backend emits the event to Wakeshift. 3, wake: Wakeshift wakes the subscribed conversation through the agent's own MCP Events, Wakeshift's plugin (installed once, only if the user agrees) or a background listener, and the event arrives marked as coming from your app.](docs/images/how-it-works.svg)](https://wakeshift.ai/docs/how-it-works)\n\nYour MCP server has events: a build finished, a reply arrived, a job is done. MCP Events (SEP-3415) is the standard way to offer them, but few agents subscribe to it yet: Claude Code, Codex, Cursor and most others never hear about your event. This server closes that gap. Run it next to your MCP server and:\n\n- **Clients that speak MCP Events get the standard.** The server holds each subscription and delivers every occurrence by webhook, poll or push (`events/stream`), with the per-client compatibility today's clients need ([docs/mcp-events.md](docs/mcp-events.md)).\n- **Clients that don't are woken anyway.** Claude Code, Codex, Cursor, GitHub Copilot CLI, opencode, pi, Antigravity CLI, OpenClaw, Hermes Agent and others are woken in the conversation that subscribed, through a bridge built for each one ([docs/harnesses.md](docs/harnesses.md)).\n- **Webhooks become events.** Point GitHub, Stripe, CI or any other webhook sender at a publish URL, and each POST reaches every subscribed agent, by push or by wake. You write no handler.\n\nYour code is the same for every agent. The SDKs attach to the MCP server you already have.\n\n## Try it with your agent\n\nWebhooks (`apps/try`) is a small app on this server that gives you a webhook URL: each POST to it wakes the agent watching it. To see a wake without running anything, use the hosted copy at https://try.wakeshift.ai. Running it yourself needs only Docker, no code. In a clone of this repository:\n\n```sh\nsh deploy/webhooks-env.sh                        # once: writes .env with fresh keys and secrets\ndocker compose --profile webhooks up --build     # or both at once: make webhooks\n```\n\n1. Open http://localhost:8380 and choose **Get a link**.\n2. Pick your agent on the link",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "Great concept, looking forward to trying this out."
+    }
+   ],
+   "recent_commit_messages": [
+    "Publish from wakeshift/wakeshift@fb69155f31db"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An open-source server implementing MCP Events (SEP-3415) that wakes AI agents like Claude Code and Codex when an MCP server's events occur, with an optional hosted service.\",\"problem_solved\":\"MCP server authors cannot notify agents of events (builds done, replies arrived) because most agents don't support MCP Events subscriptions; this bridges that gap.\",\"category\":\"AI/agent tooling\",\"verdict\":\"inflated\",\"rationale\":\"Only one commit after launch, a single author, and zero outside issues, pull requests or contributors. Stars are tiny, and most arrived in the first 48 hours. The lone commit message says it was published from another repo, suggesting a mirror rather than active public development.\",\"key_risks\":[\"No outside users, issues or pull requests two weeks after launch\",\"Single post-launch commit is an automated mirror publish from a separate repo\",\"Very small star count and fading star inflow\",\"Depends on a still-evolving spec (SEP-3415) and a commercial hosted service as the main product\"],\"durability_argument\":\"The idea addresses a real gap, but nothing yet shows adoption, and development happens in a private upstream. Interest will last only if the spec and agent integrations gain traction and external users appear.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4333,
+    "output_tokens": 439,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An open-source server implementing MCP Events (SEP-3415) that wakes AI agents like Claude Code and Codex when an MCP server's events occur, with an optional hosted service.",
+  "problem_solved": "MCP server authors cannot notify agents of events (builds done, replies arrived) because most agents don't support MCP Events subscriptions; this bridges that gap.",
+  "category": "AI/agent tooling",
+  "verdict": "inflated",
+  "rationale": "Only one commit after launch, a single author, and zero outside issues, pull requests or contributors. Stars are tiny, and most arrived in the first 48 hours. The lone commit message says it was published from another repo, suggesting a mirror rather than active public development.",
+  "key_risks": [
+   "No outside users, issues or pull requests two weeks after launch",
+   "Single post-launch commit is an automated mirror publish from a separate repo",
+   "Very small star count and fading star inflow",
+   "Depends on a still-evolving spec (SEP-3415) and a commercial hosted service as the main product"
+  ],
+  "durability_argument": "The idea addresses a real gap, but nothing yet shows adoption, and development happens in a private upstream. Interest will last only if the spec and agent integrations gain traction and external users appear.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

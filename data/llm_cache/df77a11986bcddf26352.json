@@ -1,0 +1,115 @@
+{
+ "repo": "naxhq/NexQ",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:24:29+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "naxhq/NexQ",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 242,
+   "stars_total": 205,
+   "forks_total": 59,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 3.49,
+   "commits_before_launch": 789,
+   "commits_after_launch": 886,
+   "commits_after_first_48h": 716,
+   "active_days_after_launch": 12,
+   "active_days_after_first_48h": 10,
+   "commit_authors_after_launch": 10,
+   "outside_contributors_with_commits": 9,
+   "contributors_total": 19,
+   "top_contributor_share_percent": 94,
+   "outside_people": 15,
+   "outside_issues": 23,
+   "outside_pull_requests": 42,
+   "outside_pull_requests_merged": 33,
+   "maintainer_response_rate_percent": 71,
+   "median_maintainer_response_hours": 18,
+   "releases_total": 52,
+   "releases_after_launch": 12,
+   "momentum_score": 88,
+   "momentum_rank_percentile": 97,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: NexQ – Live call transcription with answers from your notes",
+   "repo_description": "Open-source AI meeting assistant for Windows, with macOS and Linux betas. Transcribes both sides of a call live and answers from your own notes, with local models or the AI you already use. https://getnexq.com",
+   "readme_excerpt": "<div align=\"center\">\n\n<a href=\"https://getnexq.com/\">\n  <img src=\"docs/images/banner.png\" alt=\"NexQ: one call, two voices. One sound wave splits into Them and You.\" width=\"100%\">\n</a>\n\n# NexQ\n\n**Free, open-source AI meeting assistant, with a workspace for every client, class and project.**\nIt transcribes both sides of a call live and answers from your own notes, with local models or the AI you already use. No bot joins.\n\n<!-- Badges are drawn by the site (website/src/pages/badges), rebuilt daily, because shields.io's often time out. -->\n[![Latest release](https://getnexq.com/badges/release.svg)](https://github.com/naxhq/NexQ/releases/latest)\n[![Installer downloads](https://getnexq.com/badges/downloads.svg)](https://github.com/naxhq/NexQ/releases)\n[![CI](https://github.com/naxhq/NexQ/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/naxhq/NexQ/actions/workflows/ci.yml)\n[![License: MIT](https://getnexq.com/badges/license.svg)](LICENSE)\n[![Platform](https://getnexq.com/badges/platform.svg)](https://github.com/naxhq/NexQ/releases/latest)\n[![Built with Tauri 2](https://getnexq.com/badges/tauri.svg)](https://tauri.app)\n[![Stars](https://getnexq.com/badges/stars.svg)](https://github.com/naxhq/NexQ/stargazers)\n[![Discussions](https://getnexq.com/badges/discussions.svg)](https://github.com/naxhq/NexQ/discussions)\n\n**[Website](https://getnexq.com/)** ·\n**[Download](https://github.com/naxhq/NexQ/releases/latest)** ·\n**[Docs](docs/user-guide/getting-started.md)** ·\n**[Guides](https://getnexq.com/guides/)** ·\n**[Changelog](CHANGELOG.md)** ·\n**[Report a bug](https://github.com/naxhq/NexQ/issues/new?template=bug_report.yml)**\n\n<br>\n\n<a href=\"https://getnexq.com/\">\n  <img src=\"website/public/screenshots/v3/workspace-home.webp\" alt=\"NexQ 3.0: the workspace Acme renewal, with its meetings on the left, a chat with sources in the middle, and its Library, talking points and memory on the right (demo data)\" width=\"900\">\n</a>\n\n<sub>A workspace in NexQ 3.0 with invented demo data. <a href=\"https://getnexq.com/\">Try the interactive demo</a> on the website.</sub>\n\n</div>\n\n---\n\n<details>\n<summary><b>Table of contents</b></summary>\n\n- [Why NexQ](#why-nexq)\n- [What's new in 3.0](#whats-new-in-30)\n- [Quick start](#quick-start)\n- [Features](#features)\n- [See it](#see-it)\n- [How it works](#how-it-works)\n- [Providers](#providers)\n- [Privacy](#privacy)\n- [Use it responsibly](#use-it-responsibly)\n- [How NexQ compares](#how-nexq-compares)\n- [Keyboard shortcuts](#keyboard-shortcuts)\n- [Development](#development)\n- [Contributing](#contributing)\n- [Community and support](#community-and-support)\n\n</details>\n\n## Why NexQ\n\n- **Two sides, one transcript.** Your mic (\"You\") and the call audio (\"Them\") are separate streams. Each has its own speech engine, language and mute, so answers know who said what.\n- **Answers in the moment.** Questions are caught as they are asked. Press one key, or turn on Auto-Answer, and the answer streams in, grounded in your notes, slides or other files.\n- **A workspace for each piece of work.** Keep a client's meetings, files, notes and memory together and apart from everything else. Ask across all of it afterwards, with sources.\n- **Yours to run.** Free, MIT licensed, no account and no usage caps. No bot joins your call. Use fully offline engines or the cloud providers you pick.\n- **Bring your own models.** 13 speech-to-text engines and 10 LLM providers, including your existing Claude or ChatGPT subscription.\n- **Private notes while",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "chore: release v3.8.0",
+    "Merge pull request #261 from naxhq/w39/integration",
+    "Merge branch 'w39/review-fixes' into w39/integration",
+    "fix(w39): review fixes for the folder move, the brief, the shell PATH, the player and doubled names",
+    "fix(ui): keep a notice's icon on the sentence's first line when it wraps",
+    "Merge branch 'w39/brief' into w39/integration",
+    "Merge branch 'w39/memory' into w39/integration",
+    "feat(brief): one status surface at a time, one compact Notice, a quiet no-facts line",
+    "fix(brief): show a repeated source breadcrumb once (Guide > Guide becomes Guide)",
+    "fix(brief): keep earlier topics, never title a topic with a keyword list, and treat a reply with no facts as nothing fou",
+    "fix(live): a run that works again leaves Paused(Failures), and Stop on the limit prompt pauses",
+    "fix(memory): a quote of function words proves nothing, and German meetings are not flagged for capitalised nouns",
+    "fix(memory): check suggestions against the whole transcript, not a window around a guessed time",
+    "fix(paths): flush the copy through a handle that can write (Windows refuses a read-only one)",
+    "feat(linux): fit the portal shortcuts to the hotkey model"
+   ],
+   "recent_outside_issue_titles": [
+    "Read saved AI answers aloud after a meeting",
+    "feat(meetings): add an optional readiness check",
+    "feat(interview): add candidate profiles and interview stages",
+    "feat(ask): read screen text into the draft on Windows",
+    "feat(context): import visible Excel worksheets",
+    "fix(ollama): retry only empty chat streams",
+    "feat(calllog): show latency percentiles and sample counts",
+    "[Bug]: Transcript time stays at 0:00 with OpenAI whisper-1 (Cloud)",
+    "fix(linux): play recordings back on Linux",
+    "Linux: recordings don't play back (no player in the AppImage, play does nothing in the .deb)",
+    "feat(linux): global shortcuts through the desktop portal on Wayland",
+    "fix(paths): keep recordings and context documents in the data folder on macOS and Linux",
+    "fix(claude): find the Claude CLI on the login shell PATH on macOS",
+    "[Bug]: macOS release build does not find the Claude Code CLI when launched from Finder",
+    "[Feature]: Text-to-Speech (TTS)"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A free, MIT-licensed desktop AI meeting assistant that live-transcribes both sides of a call and answers questions from the user's own notes, using local or cloud models.\",\"problem_solved\":\"Gives professionals real-time, source-grounded answers during calls without a meeting bot, an account, or usage caps.\",\"category\":\"end-user application\",\"verdict\":\"genuine\",\"rationale\":\"Fifteen outside people opened issues and pull requests after launch, 33 outside pull requests were merged, and nine outsiders landed commits. Development continued on 10 active days after the first 48 hours, with 12 releases since launch and stars still arriving daily. HN attention was negligible, so this is adoption, not hype.\",\"key_risks\":[\"One author makes 94 percent of commits, so the project depends heavily on one maintainer\",\"Some outside pull requests may be coordinated or low-stakes feature adds rather than organic user reports\",\"The launch spike is unknown because star history does not reach back to launch\",\"Existing 242-day-old project, so total stars were not earned by this launch\"],\"durability_argument\":\"Frequent releases, merged external pull requests and a maintainer who responds within hours point to an active community and a product with real users. Durability depends on the lead maintainer sustaining a very fast pace.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5167,
+    "output_tokens": 454,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A free, MIT-licensed desktop AI meeting assistant that live-transcribes both sides of a call and answers questions from the user's own notes, using local or cloud models.",
+  "problem_solved": "Gives professionals real-time, source-grounded answers during calls without a meeting bot, an account, or usage caps.",
+  "category": "end-user application",
+  "verdict": "genuine",
+  "rationale": "Fifteen outside people opened issues and pull requests after launch, 33 outside pull requests were merged, and nine outsiders landed commits. Development continued on 10 active days after the first 48 hours, with 12 releases since launch and stars still arriving daily. HN attention was negligible, so this is adoption, not hype.",
+  "key_risks": [
+   "One author makes 94 percent of commits, so the project depends heavily on one maintainer",
+   "Some outside pull requests may be coordinated or low-stakes feature adds rather than organic user reports",
+   "The launch spike is unknown because star history does not reach back to launch",
+   "Existing 242-day-old project, so total stars were not earned by this launch"
+  ],
+  "durability_argument": "Frequent releases, merged external pull requests and a maintainer who responds within hours point to an active community and a product with real users. Durability depends on the lead maintainer sustaining a very fast pace.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

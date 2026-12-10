@@ -1,0 +1,89 @@
+{
+ "repo": "Maxteabag/turbotap",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:12+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "Maxteabag/turbotap",
+  "signals": {
+   "days_since_launch": 12,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 5,
+   "stars_total": 101,
+   "forks_total": 10,
+   "new_stars_since_launch": 15,
+   "new_stars_first_48h": 7,
+   "first_48h_share_of_new_stars_percent": 47,
+   "stars_per_day_after_first_48h": 0.78,
+   "commits_before_launch": 90,
+   "commits_after_launch": 7,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 32,
+   "releases_after_launch": 0,
+   "momentum_score": 21,
+   "momentum_rank_percentile": 34,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Turbotap – Open-Source CLI for AI Agents to Drive an iPhone over Wi-Fi",
+   "repo_description": "Fast, headless CLI & multi-step flow runner for physical iPhones over Wi-Fi",
+   "readme_excerpt": "<p align=\"center\">\n  <img src=\"assets/logo.png\" alt=\"turbotap\" width=\"140\" />\n</p>\n\n<h1 align=\"center\">turbotap</h1>\n\n<p align=\"center\">\n  Fast CLI for driving a real iPhone over Wi-Fi from your terminal or an AI agent (Claude Code, Codex, OpenClaw).\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/Maxteabag/turbotap/releases/download/v0.2.0/turbotap-live-demo.mp4\">\n    <img src=\"assets/demo-thumb.jpg\" alt=\"turbotap demo: an agent drives a real iPhone over Wi-Fi through Settings, Spotify, Weather, and the App Store\" width=\"720\" />\n  </a>\n  <br />\n  <sub>Click to watch the 39-second demo on a real iPhone over Wi-Fi (Settings, Spotify, Weather, and the App Store).</sub>\n</p>\n\nDriving an iPhone one screenshot per LLM turn is slow: grab a frame, wait for the model to pick coordinates, send one action, and repeat. `turbotap` runs an entire sequence of UI steps in one local Rust command against a patched WebDriverAgent on the phone and returns JSON with the text and interactive controls on screen.\n\n## What it does\n\nAll numbers below were measured on 28 Nov 2026 on a real iPhone 17 (iOS 26.6.2) over home Wi-Fi using released **v1.6.7**; full methodology, ranges, and reproduction scripts are in [docs/benchmarks.md](docs/benchmarks.md).\n\n- **One-command multi-step flows:** batches taps, scrolls, text entry, and reads in one local Rust process instead of taking a screenshot per LLM turn. On the Settings → General → About → read iOS version task (v1.6.7), a single flow ran in **5.4 s median** (4.8–10.4 s; 13/16 succeeded), while a screenshot-per-step Claude Sonnet loop took **22.0 s median** wall clock (16.1–26.8 s, 6/6 succeeded; an agent using `turbotap` still spends one model turn writing the flow).\n- **Patched WebDriverAgent (`wda-turbo`):** on v1.6.7 (n=6), cold app launch (`launch:APP`) measured **175 ms median** (141–461 ms), raw tap (`tapxy:`) **449 ms** (400–543 ms), exact element tap (`tapel:`) **793 ms** (723–898 ms), and typing 28 characters (`type:`) **902 ms** (876–1,001 ms). Reaction-verified label taps (`tap:LABEL`, including iOS transition wait) measured **1,286 ms** (1,084–3,922 ms, n=16 on v1.6.7, which included an upfront `/alert/text` check since removed for normal in-app taps on `main`). Automatically falls back to stock WDA when unpatched.\n- **Dual screen reading (OCR + UI tree):** on v1.6.7 (n=6), combined `read` (OCR + interactive controls) measured **180 ms median** (153–607 ms), accessibility tree (`ui`) **142 ms** (113–266 ms), 200 pt band OCR (`read:Y0-Y1`) **66 ms** (55–168 ms), full-screen `read:ocr` **492 ms** (297–591 ms), and on-device Apple Vision OCR (`read:vision`) **372 ms** (338–412 ms).\n- **Single standalone binary for agents and scripts:** no Python runtime, bundled agent skills (`turbotap install-skill`), step-level timing receipts (`turbotap timings --receipt`), and an optional warm daemon (`--daemon`, cutting separate `turbotap ocr` calls from **237 ms** (177–401 ms) to **148 ms median** (122–295 ms), v1.6.7, n=10 each).\n\n## Examples\n\n```bash\n# Open the App Store, search \"Angry Birds\", tap Get, and wait until Open appears\nturbotap flow --timeout 90 open:com.apple.AppStore tap:Search 'search:Angry Birds' 'tap:Angry Birds 2' tap:Get waitcontrol:Open\n\n# Open Spotify -> Your Library -> Liked Songs, read the list, and swipe back\nturbotap flow open:Spotify 'tap:Your Library' 'tap:Liked Songs@y>150' wait:songs read:ocr back\n\n# Open Weather and read the forecast\nturbotap flow open:Weather read\n\n# Open Sett",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Merge pull request #48 from Maxteabag/fix/turbotap-audit-sweep",
+    "fix(scripts,docs): isolate deploy_wda_mac.sh, remove private leaks, reconcile benchmarks",
+    "fix(flow): skip upfront /alert/text on in-app taps and guard CR in type:",
+    "fix(wda): bound fast synthesis, check result, validate args, support orientation and redact",
+    "fix(security): harden otp-type, read-only stop_file, apps cache, ping, and unlock",
+    "fix(daemon): isolate request env without process-global set_var",
+    "feat: pymobiledevice3 bootstrap/recover for WDA + --input scaffold (#47)"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Rust CLI that runs multi-step UI flows on a physical iPhone over Wi-Fi via a patched WebDriverAgent, returning screen text and controls as JSON for AI agents.\",\"problem_solved\":\"Cuts the slowness of agents driving an iPhone one screenshot per LLM turn by batching taps, reads and typing into one local command.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Solo project with substantial pre-launch work (90 commits, 32 releases) and a clear use case, but after launch there were no commits after the first 48 hours, no outside people, no outside issues or pull requests, and no new releases. Roughly half of post-launch stars came in the first two days.\",\"key_risks\":[\"No outside users, issues, or pull requests after launch\",\"Development stalled after the first 48 hours\",\"Single contributor owns all commits, a bus-factor risk\",\"Niche setup: needs a physical iPhone and a patched WebDriverAgent, and depends on Apple tooling\"],\"durability_argument\":\"The technical niche is real and the author has shipped steadily, so it may keep growing slowly among agent tinkerers. But the lack of outside engagement and post-spike development means durability is unproven.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4541,
+    "output_tokens": 448,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Rust CLI that runs multi-step UI flows on a physical iPhone over Wi-Fi via a patched WebDriverAgent, returning screen text and controls as JSON for AI agents.",
+  "problem_solved": "Cuts the slowness of agents driving an iPhone one screenshot per LLM turn by batching taps, reads and typing into one local command.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "Solo project with substantial pre-launch work (90 commits, 32 releases) and a clear use case, but after launch there were no commits after the first 48 hours, no outside people, no outside issues or pull requests, and no new releases. Roughly half of post-launch stars came in the first two days.",
+  "key_risks": [
+   "No outside users, issues, or pull requests after launch",
+   "Development stalled after the first 48 hours",
+   "Single contributor owns all commits, a bus-factor risk",
+   "Niche setup: needs a physical iPhone and a patched WebDriverAgent, and depends on Apple tooling"
+  ],
+  "durability_argument": "The technical niche is real and the author has shipped steadily, so it may keep growing slowly among agent tinkerers. But the lack of outside engagement and post-spike development means durability is unproven.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

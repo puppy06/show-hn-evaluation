@@ -1,0 +1,108 @@
+{
+ "repo": "swperb/anvilcad",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:25:33+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "swperb/anvilcad",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 2,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 42,
+   "stars_total": 23,
+   "forks_total": 1,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 0.66,
+   "commits_before_launch": 131,
+   "commits_after_launch": 88,
+   "commits_after_first_48h": 45,
+   "active_days_after_launch": 9,
+   "active_days_after_first_48h": 7,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 1,
+   "outside_issues": 3,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 0,
+   "median_maintainer_response_hours": null,
+   "releases_total": 3,
+   "releases_after_launch": 1,
+   "momentum_score": 46,
+   "momentum_rank_percentile": 73,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: AnvilCAD, a FOSS Solidworks Alternative",
+   "repo_description": "Free and open source parametric 3D CAD in Rust, with an exact B-rep kernel and SOLIDWORKS-style workflow",
+   "readme_excerpt": "# AnvilCAD\n\n[![Discord](https://img.shields.io/discord/1574423192205004920?label=Discord&logo=discord&logoColor=white&color=5865F2)](https://discord.gg/B3tnQ7e9bx)\n[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/swperb/anvilcad/badge)](https://scorecard.dev/viewer/?uri=github.com/swperb/anvilcad)\n\nFree and open source parametric 3D CAD, written in Rust, with its own geometry kernels.\nIf you know SOLIDWORKS, the workflow will feel familiar: a feature tree, sketches on planes\nor faces, fully defined sketches, extrudes and revolves, equations, custom properties and\ntemplates. AnvilCAD is an independent project, not affiliated with Dassault Systèmes, and\nit works without SOLIDWORKS installed (see [INTEROPERABILITY.md](INTEROPERABILITY.md)).\n\nThe goal is a complete, free engineering stack: CAD now, then CAM, PDM and PLM (see\n[ROADMAP.md](ROADMAP.md)).\n\n![AnvilCAD showing the sample part](docs/screenshot.png)\n\nStatus: early (0.2). The core modelling loop works end to end. Large parts of a full CAD\nsystem are still ahead; see the roadmap.\n\nQuestions, ideas and show-and-tell: join the [AnvilCAD Discord](https://discord.gg/B3tnQ7e9bx). Bugs and feature\nrequests go in [GitHub issues](https://github.com/swperb/anvilcad/issues).\n\n## Install\n\nDownload the package for your system from the\n[latest release](https://github.com/swperb/anvilcad/releases/latest). No Rust toolchain\nis needed.\n\n| System | Package |\n|---|---|\n| macOS 11 or later, Apple Silicon or Intel | `AnvilCAD-<version>-macos-universal.dmg` |\n| Windows 10 or 11, x64 | `AnvilCAD-<version>-windows-x64.msi` (or the `.zip`) |\n| Linux x86_64, glibc 2.35 or later | `AnvilCAD-<version>-linux-x86_64.AppImage` (or the `.tar.gz`) |\n\nWith a package manager:\n\n```bash\n# macOS (Homebrew); also links anvilcad-agent and anvil-bulk into your PATH\nbrew install --cask swperb/tap/anvilcad\n```\n\n```powershell\n# Windows (winget)\nwinget install AnvilCAD.AnvilCAD\n```\n\nThe winget package is in review at [microsoft/winget-pkgs#456878](https://github.com/microsoft/winget-pkgs/pull/456878). Until it is accepted, use the\n`.msi`. How releases reach both package managers is in\n[packaging/README.md](packaging/README.md).\n\n- **macOS**: open the `.dmg` and drag AnvilCAD to Applications. The app is signed with a\n  Developer ID and notarized by Apple, so it opens like any other downloaded app. (The 0.1.0\n  `.dmg` was not signed. If macOS says it cannot verify the developer, click Done, open\n  System Settings > Privacy & Security, click Open Anyway next to AnvilCAD and confirm, or\n  upgrade to a newer release.)\n\nThe Windows and Linux packages are not code-signed yet, so their first launch takes one\nextra step:\n\n- **Windows**: SmartScreen says \"Windows protected your PC\". Click More info, then Run\n  anyway. The installer adds AnvilCAD to the Start menu and puts `anvilcad-agent`,\n  `anvil-bulk` and `anvil-migrate` on the PATH.\n- **Linux**: `chmod +x AnvilCAD-*.AppImage`, then run it. The bundled tools run as\n  `./AnvilCAD-*.AppImage anvilcad-agent ...` and `./AnvilCAD-*.AppImage anvil-bulk ...`.\n  If the AppImage does not start, install your distribution's `fuse3` package or add\n  `--appimage-extract-and-run`.\n\nThe `.tar.gz` and `.zip` archives hold the plain binaries, for scripts and servers. On\nmacOS the command-line tools are also inside the app, in\n`/Applications/AnvilCAD.app/Contents/MacOS/`.\n\n## What works today\n\n**Sketching**\n- Line (chained), centerline, point\n- Rectangles: corner, center, 3 point co",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "Been using SolidWorks for 26 years and have the exact same love/hate relationship with it. A real FOSS alternative would be incredible, though silent errors in CAD output are a lot more expensive than a glitch in Photoshop—a bad fillet or slightly off STEP export means a scrapped billet or mold. I'm curious how you are testing model accuracy and STEP export/import round trips early on?"
+    }
+   ],
+   "recent_commit_messages": [
+    "CAM plan: spot drill before drilling when the library has a spot drill (#270)",
+    "CAM drilling: peck depth and cycle from the material (#269)",
+    "CAM post: do not repeat a spindle or coolant stop already in effect (#268)",
+    "CAM: drill holes undersize on purpose, and say when a hole is left undrilled (#266)",
+    "CAM: recognise holes whose wall is split into several faces (#262)",
+    "CAM posts: FADAL fixture offsets (E1-E48) and a FADAL VMC example post (#256) (#267)",
+    "CAM: side contact under the tolerance is not a gouge (#264)",
+    "CAM: judge cylindrical pocket walls by their exact axis (#263)",
+    "CAM: cut keyways with a ramped slot operation (#254) (#265)",
+    "Snap Hook: cantilever snap-fit hooks with a root strain check (part of #63) (#248)",
+    "Lip and groove for mating shells (part of #64) (#246)",
+    "Drag stops exactly on a limit's bound, whatever positions are solved (#247)",
+    "Fastener Boss: screw and heat-set insert bosses (part of #65) (#244)",
+    "Sheet metal: parameters, base flange, flange and hem (part of #91) (#245)",
+    "Limit, width and mechanical mates (#95) (#238)"
+   ],
+   "recent_outside_issue_titles": [
+    "Rounding a spline prism's top rim runs about 90 s, then refuses with \"too many sections\"",
+    "Rounding every edge of a half cylinder gives flat corner faces and a volume 0.35% high",
+    "Fillet of 2 on the rim of a radius-8 blend is refused as too large at 392a498 (passed at 1b82ac4)"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A solo-developed, open-source parametric 3D CAD application in Rust with its own B-rep geometry kernel, a SOLIDWORKS-style workflow, and a growing CAM module.\",\"problem_solved\":\"Gives engineers and hobbyists a free, open-source alternative to expensive proprietary CAD (SOLIDWORKS), with CAM, PDM and PLM planned.\",\"category\":\"end-user application\",\"verdict\":\"mixed\",\"rationale\":\"Development is very active: 88 commits after launch, 45 after the first 48 hours, on 7 later active days. But it is a single author, with no outside commits and no merged outside pull requests. One outsider filed 3 substantive bug reports, yet maintainer response rate is 0%. HN reception was minimal (2 points).\",\"key_risks\":[\"Single maintainer with 100% of commits; bus-factor and burnout risk for a very ambitious scope (CAD, CAM, PDM, PLM)\",\"No outside pull requests; only one outside person has engaged, and the maintainer response rate to their issues is 0%\",\"Geometry kernel correctness (fillets, STEP round trips) is unproven; the issues filed already show fillet failures and volume errors\",\"Low HN traction (2 points, 1 comment) and only 23 stars suggest limited reach\"],\"durability_argument\":\"Sustained daily-pace development, releases (including one after launch), and detailed bug reports from a real user suggest the author will keep going. Adoption will likely stay thin until kernel robustness improves and other contributors join.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5036,
+    "output_tokens": 549,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A solo-developed, open-source parametric 3D CAD application in Rust with its own B-rep geometry kernel, a SOLIDWORKS-style workflow, and a growing CAM module.",
+  "problem_solved": "Gives engineers and hobbyists a free, open-source alternative to expensive proprietary CAD (SOLIDWORKS), with CAM, PDM and PLM planned.",
+  "category": "end-user application",
+  "verdict": "mixed",
+  "rationale": "Development is very active: 88 commits after launch, 45 after the first 48 hours, on 7 later active days. But it is a single author, with no outside commits and no merged outside pull requests. One outsider filed 3 substantive bug reports, yet maintainer response rate is 0%. HN reception was minimal (2 points).",
+  "key_risks": [
+   "Single maintainer with 100% of commits; bus-factor and burnout risk for a very ambitious scope (CAD, CAM, PDM, PLM)",
+   "No outside pull requests; only one outside person has engaged, and the maintainer response rate to their issues is 0%",
+   "Geometry kernel correctness (fillets, STEP round trips) is unproven; the issues filed already show fillet failures and volume errors",
+   "Low HN traction (2 points, 1 comment) and only 23 stars suggest limited reach"
+  ],
+  "durability_argument": "Sustained daily-pace development, releases (including one after launch), and detailed bug reports from a real user suggest the author will keep going. Adoption will likely stay thin until kernel robustness improves and other contributors join.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

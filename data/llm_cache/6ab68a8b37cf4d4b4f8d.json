@@ -1,0 +1,105 @@
+{
+ "repo": "kunkka19xx/look",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:02+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "kunkka19xx/look",
+  "signals": {
+   "days_since_launch": 11,
+   "hn_points": 2,
+   "hn_comments": 3,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 239,
+   "stars_total": 1398,
+   "forks_total": 86,
+   "new_stars_since_launch": 49,
+   "new_stars_first_48h": 24,
+   "first_48h_share_of_new_stars_percent": 49,
+   "stars_per_day_after_first_48h": 2.67,
+   "commits_before_launch": 567,
+   "commits_after_launch": 3,
+   "commits_after_first_48h": 3,
+   "active_days_after_launch": 3,
+   "active_days_after_first_48h": 3,
+   "commit_authors_after_launch": 3,
+   "outside_contributors_with_commits": 3,
+   "contributors_total": 22,
+   "top_contributor_share_percent": 86,
+   "outside_people": 7,
+   "outside_issues": 4,
+   "outside_pull_requests": 6,
+   "outside_pull_requests_merged": 3,
+   "maintainer_response_rate_percent": 60,
+   "median_maintainer_response_hours": 27,
+   "releases_total": 69,
+   "releases_after_launch": 0,
+   "momentum_score": 68,
+   "momentum_rank_percentile": 87,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: macOS Spotlight Replacement",
+   "repo_description": "An open-source, cross OS, community-driven launcher. A lightweight alternative to Spotlight and Raycast. Made with ❤️ from Viet Nam 🇻🇳",
+   "readme_excerpt": "# look\n\n<img src=\"assets/icon.png\" alt=\"look icon\" width=\"96\" />\n\nA keyboard-first, local-first launcher for macOS, Windows, and Linux. Open apps, files, folders, clipboard history, and quick commands without leaving the keyboard.\n\n[![Install](https://img.shields.io/badge/install-555)](#install)\n[![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white)](#macos)\n[![Linux](https://img.shields.io/badge/Linux-brightgreen?logo=linux&logoColor=white)](#linux)\n[![Windows](https://img.shields.io/badge/Windows-0078D4)](#windows)\n[![Latest release](https://img.shields.io/github/v/release/kunkka19xx/look)](https://github.com/kunkka19xx/look/releases/latest)\n[![Downloads](https://img.shields.io/github/downloads/kunkka19xx/look/total)](https://github.com/kunkka19xx/look/releases)\n[![License: GPLv3](https://img.shields.io/badge/license-GPLv3-blue)](LICENSE)\n[![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/vJSpNpeFBn)\n\n📘 [Docs](https://noah-code.com/docs/look) · 📖 [User guide](docs/user-guide.md) · 🧩 [lookbook](#extend-it-with-lookbook) · 💬 [Discord](https://discord.gg/vJSpNpeFBn)\n\nhttps://github.com/user-attachments/assets/a0907691-d99b-48a7-862c-8bc43cfa3a2e\n\n\n\nResults land as fast as you can type. A Rust core under a native SwiftUI app on macOS, and a GPU-drawn gpui shell on Windows and Linux, with no browser engine in the process. No background daemons. Your index, clipboard, and history stay on your machine; no telemetry.\n\n<details>\n<summary><b>How it compares</b></summary>\n\n|                    | **look**                | Spotlight    | Raycast                 | Alfred            | ulauncher  | rofi       |\n| ------------------ | ----------------------- | ------------ | ----------------------- | ----------------- | ---------- | ---------- |\n| Platform           | macOS · Windows · Linux | macOS only   | macOS · Windows         | macOS only        | Linux only | Linux only |\n| Open source        | ✅ GPLv3                | ❌           | ❌                      | ❌                | ✅         | ✅         |\n| Free, no paid tier | ✅                      | ✅           | ❌ Pro $8-10/mo         | ❌ Powerpack £34  | ✅         | ✅         |\n| No account needed  | ✅                      | ✅           | ✅ core, ❌ sync and AI | ✅                | ✅         | ✅         |\n| Clipboard history  | ✅ text and images      | ✅ macOS 26+ | ✅ (free: 3 months)     | ❌ Powerpack only | ❌         | ❌         |\n| Extension store    | ✅ lookbook             | ❌           | ✅                      | ✅ Workflows      | ✅         | ❌         |\n\n</details>\n\n> If this is useful, ⭐ star the repo - it's the single biggest signal that helps the project keep shipping.\n\n## Install\n\n### macOS\n\n```bash\nbrew install --cask look\n```\n\nLook listens on `Cmd+Space` from the first launch, a key Spotlight also holds.\n\nFree it from Spotlight in `System Settings > Keyboard > Keyboard Shortcuts > Spotlight`, or leave Spotlight alone and give Look a different chord with `launcher_hotkey` in `~/.look/config`. Settings are a panel inside the launcher, on `Cmd+,`.\n\nRelease builds are signed and notarized - no Gatekeeper bypass needed. Releases ship one build per architecture, Apple Silicon and Intel, and Homebrew installs the one that matches your Mac.\n\n\n**Nix (flake):**\n\n```bash\nnix profile install 'github:kunkka19xx/look'\n```\n\nThe same signed, notarized bundle Homebrew ships, so the Accessibility and Automation grants",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "This looks good, I was a alfred user, its paid thing in some sense from powerpack, I switched to Look. You gain one customer buddy. Hope you won't charge me future that much ;-)"
+    },
+    {
+     "by_submitter": true,
+     "text": "It's cross OS, here is how it works on Linux (niri) https://www.youtube.com/watch?v=a0wlPiNT_6U"
+    }
+   ],
+   "recent_commit_messages": [
+    "perf(gpui): run searches on one worker instead of a thread per keystroke (#767)",
+    "fix(linows): open the launcher on the pointer's monitor on X11 (#769)",
+    "fix(nix): use top-level X11 package attributes (#772)"
+   ],
+   "recent_outside_issue_titles": [
+    "feat(linows): launch a new instance of the selected app with Ctrl+N",
+    "[feature] engine: rank the result you picked for a query higher the next time you type it",
+    "fix(linows): hide the launcher when another window takes the foreground on Windows",
+    "[bug] [macOS] App launches silently (process runs) but window never opens, no menu bar icon, and ~/.look is not created ",
+    "[bug] Windows Defender blocks / quarantines Look 0.7.6 Windows installer",
+    "ui: add ui_row_weight for result row titles",
+    "fix(nix): use top-level X11 package attributes",
+    "fix(linows): open the launcher on the pointer's monitor on X11",
+    "[bug] Linux X11: launcher opens split across two monitors",
+    "perf(gpui): run searches on one worker instead of a thread per keystroke"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A free, open-source, keyboard-first local launcher for macOS, Windows and Linux with a Rust core, clipboard history and an extension store called lookbook.\",\"problem_solved\":\"Gives users a free, privacy-respecting, cross-platform alternative to Spotlight, Raycast and Alfred without paid tiers or accounts.\",\"category\":\"end-user application\",\"verdict\":\"genuine\",\"rationale\":\"Seven outside people opened issues or pull requests after launch, and three outside contributors landed commits, with three outside pull requests merged. Stars keep arriving after the first 48 hours, and the project predates launch with a long commit history. Weakness: only three commits after launch and no new release.\",\"key_risks\":[\"Only three commits and no releases after launch despite 69 prior releases\",\"One author accounts for most contributions, so bus-factor risk is high\",\"Windows Defender quarantine and macOS launch bugs could hurt trust and adoption\",\"Crowded market with Raycast, Alfred and Spotlight\"],\"durability_argument\":\"The project is long-lived with a large release history, real cross-platform users filing bugs and features, and external contributors merging fixes. Momentum comes from existing users rather than the Show HN spike, which was small.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4721,
+    "output_tokens": 443,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A free, open-source, keyboard-first local launcher for macOS, Windows and Linux with a Rust core, clipboard history and an extension store called lookbook.",
+  "problem_solved": "Gives users a free, privacy-respecting, cross-platform alternative to Spotlight, Raycast and Alfred without paid tiers or accounts.",
+  "category": "end-user application",
+  "verdict": "genuine",
+  "rationale": "Seven outside people opened issues or pull requests after launch, and three outside contributors landed commits, with three outside pull requests merged. Stars keep arriving after the first 48 hours, and the project predates launch with a long commit history. Weakness: only three commits after launch and no new release.",
+  "key_risks": [
+   "Only three commits and no releases after launch despite 69 prior releases",
+   "One author accounts for most contributions, so bus-factor risk is high",
+   "Windows Defender quarantine and macOS launch bugs could hurt trust and adoption",
+   "Crowded market with Raycast, Alfred and Spotlight"
+  ],
+  "durability_argument": "The project is long-lived with a large release history, real cross-platform users filing bugs and features, and external contributors merging fixes. Momentum comes from existing users rather than the Show HN spike, which was small.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

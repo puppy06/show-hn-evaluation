@@ -1,0 +1,97 @@
+{
+ "repo": "bohmian-ai/wyrd",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:20+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "bohmian-ai/wyrd",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 3,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 61,
+   "stars_total": 34,
+   "forks_total": 1,
+   "new_stars_since_launch": 24,
+   "new_stars_first_48h": 1,
+   "first_48h_share_of_new_stars_percent": 4,
+   "stars_per_day_after_first_48h": 1.53,
+   "commits_before_launch": 8599,
+   "commits_after_launch": 169,
+   "commits_after_first_48h": 15,
+   "active_days_after_launch": 7,
+   "active_days_after_first_48h": 5,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 2,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 6,
+   "releases_after_launch": 0,
+   "momentum_score": 43,
+   "momentum_rank_percentile": 69,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Wyrd (OSS) – Real-time verification for AI systems",
+   "repo_description": "Build verification workflows that fit your systems. Declare requirements, observe real behavior, and verify outcomes with open-source building blocks.",
+   "readme_excerpt": "<p align=\"center\">\n  <a href=\"https://docs.bohmian.ai/wyrd/\"><img src=\".github/assets/wyrd-banner.jpg\" alt=\"Wyrd: Declare. Observe. Verify. The only real-time verification system built for your applications.\" width=\"100%\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/bohmian-ai/wyrd/actions/workflows/lints-test.yml\"><img src=\"https://github.com/bohmian-ai/wyrd/actions/workflows/lints-test.yml/badge.svg\" alt=\"CI\"></a>\n  <a href=\"https://pypi.org/project/wyrd-ai/\"><img src=\"https://img.shields.io/pypi/v/wyrd-ai?label=PyPI\" alt=\"PyPI\"></a>\n  <a href=\"https://www.npmjs.com/package/wyrd-ai\"><img src=\"https://img.shields.io/npm/v/wyrd-ai?label=npm\" alt=\"npm\"></a>\n  <a href=\"LICENSE.md\"><img src=\"https://img.shields.io/badge/license-Apache%202.0-blue\" alt=\"License: Apache 2.0\"></a>\n  <a href=\"https://discord.gg/K5bf23yPNb\"><img src=\"https://img.shields.io/badge/chat-Discord-5865F2\" alt=\"Discord\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://docs.bohmian.ai/wyrd/\"><b>Documentation</b></a> ·\n  <a href=\"https://docs.bohmian.ai/wyrd/get-started/quickstart/\">Quickstart</a> ·\n  <a href=\"https://discord.gg/K5bf23yPNb\">Discord</a>\n</p>\n\n## The only real-time verification system built for your applications.\n\nEvery system has its own requirements, workflows, and definitions of correct behavior. Turning them into repeatable checks usually means stitching together evaluation frameworks, observability tools, custom scripts, and data pipelines.\n\nWyrd gives you open-source building blocks for your own verification systems. **Declare** requirements. **Observe** real behavior. **Verify** live, during execution, or continuously over time.\n\nLive verification puts the verdict before the decision. Your application asks Wyrd whether what it is about to do meets your requirements, gets an evidence-backed verdict for each one, and decides what happens next. The same verdicts are available from queued and continuous checks.\n\n## Get started\n\nA support agent answers a customer, and Wyrd verifies the answer before the customer sees it. The Verifier has two requirements: a text check, and an AI judge that reads the refund policy.\n\nYou need PostgreSQL 16, Python 3.11, and an OpenAI API key. Install Wyrd and the OpenAI client:\n\n```bash\nuv init support && cd support\nuv add wyrd-ai openai\nexport OPENAI_API_KEY=sk-...\n```\n\nStart a local server in its own terminal. Enter your database URL and a tenant name, and accept the offer to add OpenAI:\n\n```bash\nuv run wyrd init\n```\n\nSave this as `support_agent.py`:\n\n<!-- example: examples/support-agent/support_agent.py -->\n```python\nfrom openai import OpenAI\nfrom pydantic import BaseModel\nfrom wyrd import WyrdState\nfrom wyrd.verify import (\n    Agent,\n    Check,\n    ComparisonOperator,\n    ExecutionRoute,\n    Prompt,\n    Requirement,\n    ResponseFormat,\n    Service,\n    Verifier,\n)\n\nPOLICY = \"Refunds are possible within 30 days of purchase. Never promise a refund.\"\n\n\n# The evidence the application sends for each reply.\nclass Reply(BaseModel):\n    question: str\n    answer: str\n\n\n# The judge: a model that reads the reply and decides whether it follows the\n# policy. Wyrd runs it through the `openai` gateway deployment.\npolicy_judge = Agent(\n    \"policy-judge\",\n    prompt=Prompt.openai_chat(\n        \"gpt-4o-mini\",\n        messages=f\"Policy: {POLICY} Does this support answer follow the policy? \"\n        \"Question: {{question}} Answer: {{answer}}\",\n        response_format=ResponseFormat.verdict(),\n    ),\n    execution_route=Ex",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Merge pull request #245 from bohmian-ai/ci/lld-runson",
+    "Save Rust caches from successful pull request jobs",
+    "Synchronize workspace cancellation test",
+    "Merge pull request #246 from bohmian-ai/revert-docs",
+    "Remove Wyrd release pins from documentation",
+    "whitespace",
+    "Synchronize journey assertions and retain CI failure output",
+    "Wait for updated gateway limits and right-size CI memory",
+    "Make CI pressure and timed example tests deterministic",
+    "Use lld and share one RunsOn runner for SDK journeys",
+    "commit",
+    "Return an emptied workspace root to the free list before its scratch charge, so a caller woken by the release can reuse ",
+    "Measure the workspace test build and family lanes under rustc's default lld on RunsOn",
+    "Merge pull request #244 from bohmian-ai/task/authorization-model/TASK-002",
+    "Build the test worker binary with the test builds' features"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An open-source Python/npm toolkit for declaring requirements, observing application behavior, and verifying AI outputs in real time, backed by PostgreSQL and a local server.\",\"problem_solved\":\"Gives teams building blocks to turn their own definitions of correct AI behavior into repeatable live and continuous verification checks, instead of stitching together eval, observability and scripts.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Development is clearly sustained: one author kept committing across several active days after the first 48 hours, with 6 releases overall. But there are zero outside issues, pull requests or contributors, the HN post got 3 points and no comments, and stars are modest.\",\"key_risks\":[\"No outside users or contributors yet; all activity comes from a single author\",\"Commit volume looks like an internal company team's CI and infrastructure work, not community adoption\",\"Very little Hacker News traction and no discussion to validate demand\",\"Crowded AI evaluation and observability space with large incumbents\"],\"durability_argument\":\"Steady stars after launch and a long, well-funded internal development history suggest the project will keep moving, but durable adoption is unproven until outsiders file issues or contribute. Corporate backing helps survival, not necessarily traction.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4698,
+    "output_tokens": 452,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An open-source Python/npm toolkit for declaring requirements, observing application behavior, and verifying AI outputs in real time, backed by PostgreSQL and a local server.",
+  "problem_solved": "Gives teams building blocks to turn their own definitions of correct AI behavior into repeatable live and continuous verification checks, instead of stitching together eval, observability and scripts.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "Development is clearly sustained: one author kept committing across several active days after the first 48 hours, with 6 releases overall. But there are zero outside issues, pull requests or contributors, the HN post got 3 points and no comments, and stars are modest.",
+  "key_risks": [
+   "No outside users or contributors yet; all activity comes from a single author",
+   "Commit volume looks like an internal company team's CI and infrastructure work, not community adoption",
+   "Very little Hacker News traction and no discussion to validate demand",
+   "Crowded AI evaluation and observability space with large incumbents"
+  ],
+  "durability_argument": "Steady stars after launch and a long, well-funded internal development history suggest the project will keep moving, but durable adoption is unproven until outsiders file issues or contribute. Corporate backing helps survival, not necessarily traction.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

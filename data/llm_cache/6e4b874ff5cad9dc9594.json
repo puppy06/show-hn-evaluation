@@ -1,0 +1,108 @@
+{
+ "repo": "RitualDev-Lab/poly",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:00+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "RitualDev-Lab/poly",
+  "signals": {
+   "days_since_launch": 13,
+   "hn_points": 2,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 12,
+   "stars_total": 4,
+   "forks_total": 4,
+   "new_stars_since_launch": 4,
+   "new_stars_first_48h": 3,
+   "first_48h_share_of_new_stars_percent": 75,
+   "stars_per_day_after_first_48h": 0.09,
+   "commits_before_launch": 42,
+   "commits_after_launch": 42,
+   "commits_after_first_48h": 42,
+   "active_days_after_launch": 6,
+   "active_days_after_first_48h": 6,
+   "commit_authors_after_launch": 6,
+   "outside_contributors_with_commits": 4,
+   "contributors_total": 6,
+   "top_contributor_share_percent": 79,
+   "outside_people": 4,
+   "outside_issues": 0,
+   "outside_pull_requests": 10,
+   "outside_pull_requests_merged": 5,
+   "maintainer_response_rate_percent": 60,
+   "median_maintainer_response_hours": 6,
+   "releases_total": 8,
+   "releases_after_launch": 3,
+   "momentum_score": 71,
+   "momentum_rank_percentile": 90,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Poly – One CLI and PURL syntax across 26 language package managers",
+   "repo_description": "AI-agent-native polyglot package & task orchestrator across 60 ecosystems — ~80% fewer LLM tokens via compact JSON, 24h quarantine cooldown & postinstall sandbox for Claude Code & Cursor.",
+   "readme_excerpt": "# poly ⚡\n\n> **The AI-Agent-Native Polyglot Package & Task Orchestrator (`v0.7.2`)**  \n> Built for **Claude Code, Cursor, Windsurf, and polyglot teams**: cut **~80% of dependency LLM context tokens** with 3-line structured JSON, enforce a **24-Hour Quarantine Cooldown firewall** against zero-day npm/PyPI attacks, and sandbox unsafe lifecycle/build hooks across **60 ecosystems** in a single `poly.lock`.\n\n[![CI](https://github.com/RitualDev-Lab/poly/actions/workflows/ci.yml/badge.svg)](https://github.com/RitualDev-Lab/poly/actions)\n[![Open in GitHub Codespaces](https://img.shields.io/badge/Playground-GitHub_Codespaces-181717?style=flat-square&logo=github)](https://codespaces.new/RitualDev-Lab/poly?quickstart=1)\n[![Open in StackBlitz](https://img.shields.io/badge/Playground-StackBlitz-1389FD?style=flat-square&logo=stackblitz&logoColor=white)](https://stackblitz.com/github/RitualDev-Lab/poly/tree/main/examples/polyglot-playground?file=poly.toml&terminal=npx%20-y%20@ritualdev-lab/poly%20doctor)\n[![npm](https://img.shields.io/npm/v/@ritualdev-lab/poly?style=flat-square&color=cb3837&logo=npm)](https://www.npmjs.com/package/@ritualdev-lab/poly)\n[![PyPI](https://img.shields.io/pypi/v/poly-build?style=flat-square&color=3775A9&logo=pypi&logoColor=white)](https://pypi.org/project/poly-build/)\n[![GitHub Marketplace](https://img.shields.io/badge/GitHub_Marketplace-Poly_Orchestrator-2563eb?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/marketplace/actions/poly-dependency-orchestrator)\n[![Glama MCP](https://img.shields.io/badge/Glama-MCP_Server-8b5cf6?style=flat-square)](https://glama.ai/mcp/servers/@RitualDev-Lab/poly)\n[![Web Platform](https://img.shields.io/badge/Docs-poly.ritualdev.in-38bdf8?style=flat-square)](https://poly.ritualdev.in)\n[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)\n[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-RitualDev--Lab-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/RitualDev-Lab)\n\n---\n\n### 10-Second AI Agent & Supply-Chain Security Demo (No Clone Required)\n\n- **Supported Runtimes & Platforms:** Node.js `>= 20.0.0` (`@ritualdev-lab/poly`), Python `>= 3.9` (`poly-build`), Linux, macOS, and Windows across 60 package ecosystems.\n- **Run vs Install:** Run once with `npx -y @ritualdev-lab/poly ...` / `uvx poly-build ...`, or install globally (`npm i -g @ritualdev-lab/poly` / `pip install poly-build`). Minimal config (`poly.toml`): `ecosystems = [\"npm\", \"pypi\"]`.\n\n```bash\n# 1. Agent-safe dependency install: compact JSON + 24h quarantine + sandbox\nnpx -y @ritualdev-lab/poly agent add npm:zod\n# Expected output: {\"status\":\"ok\",\"added\":\"npm:zod\",\"quarantine\":\"passed\",\"tokensSaved\":\"~80%\"}\n\n# 2. Check package age, 24-hour quarantine status & copyleft license firewall\nnpx -y @ritualdev-lab/poly firewall check pypi:fastapi --agent\n\n# 3. 1-command MCP setup for Claude Code/Desktop, Cursor, Windsurf, Cline, Copilot, Codex & Antigravity\nnpx -y @ritualdev-lab/poly setup-mcp\n\n# 4. Diagnose all local runtimes & auto-fix toolchain hints\nnpx -y @ritualdev-lab/poly doctor --fix\n```\n\n<p align=\"center\">\n  <img src=\"assets/demo.gif\" alt=\"Side-by-side comparison: raw npm logs vs poly agent add 3-line JSON and blocked postinstall\" width=\"900\" />\n</p>\n\n> Recorded flow ([`assets/demo.tape`](assets/demo.tape)): left pane shows verbose `npm` output (`~18,400` tokens) executing an unvetted `postinstall` script; right pane shows",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "docs(seo): Phase 4 metadata cleanup, first-screen README clarity & canonical Q&A recipes (#46)",
+    "chore(ci): harden pull_request_target, release verification & checksums (#45)",
+    "fix: link SARIF rules to advisory documentation (#44)",
+    "feat: complete agent and MCP setup commands across shells (#43)",
+    "chore(seo): optimize poly npm & PyPI metadata and README structure (#42)",
+    "docs(positioning): lead with AI-agent defense, side-by-side demo GIF & playground (#41)",
+    "fix(security): resolve CodeQL command injection, ReDoS, URL sanitization, and Scorecard alerts (#33)",
+    "docs(readme): add <15s terminal demo, 30s quickstart, and benchmark table (#32)",
+    "chore(deps): upgrade typescript 7.0.2, @types/node 26.6.11, biome 2.6.10, setup-node 7.2.0 (#31)",
+    "chore(release): sync manifests to v0.7.2, add LICENSE/SLSA/Cosign & Marketplace badges (#30)",
+    "feat: incremental task caching in poly run, poly doctor --fix, and poly setup-mcp (#29)",
+    "feat(sandbox): expand build-hook scanning beyond npm and unify pre-install gate (#28)",
+    "Merge pull request #23 from RitualDev-Lab/dependabot/github_actions/softprops/action-gh-release-3.0.5",
+    "ci(security): add CodeQL, OpenSSF Scorecard, security scan, Dependabot, security issue template, and SHA-pin all actions",
+    "refactor(core): modularize CLI/engines/outdated/workspace and harden cloud keychain, OIDC, firewall & MCP containment (#"
+   ],
+   "recent_outside_issue_titles": [
+    "Add a native Gleam workspace adapter",
+    "feat: add an optional Go gateway to the polyglot playground",
+    "feat: configure and preview the Poly MCP entry for Zed",
+    "fix: detect a removed native lockfile during verification",
+    "fix: link SARIF rules to advisory documentation",
+    "feat: complete agent and MCP setup commands across shells",
+    "feat(completion): add Fish shell completion support (#10)",
+    "test(doctor): add --json output coverage for toolchain checks (#11)",
+    "docs: add poly-mcp JSON-RPC payload examples to README",
+    "fix(outdated): improve table column alignment and NO_COLOR fallback"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A CLI that unifies package management across many language ecosystems using PURL syntax, adding a quarantine cooldown, sandboxing and compact JSON output aimed at AI coding agents.\",\"problem_solved\":\"Gives polyglot teams and AI coding agents one safer, lower-token interface for installing dependencies across ecosystems, with protection against fresh malicious packages.\",\"category\":\"AI/agent tooling\",\"verdict\":\"genuine\",\"rationale\":\"Four outside people sent 10 pull requests after launch, with 5 merged and a 6-hour median maintainer response. Development continued on 6 active days beyond the first 48 hours, with 3 post-launch releases. Stars are tiny (4), but follow-through is strong.\",\"key_risks\":[\"Only 4 stars and 2 HN points: little proven end-user demand beyond contributors\",\"Zero outside issues, so the outside pull requests may reflect contributor-friendly labeled tasks rather than real product usage\",\"Top contributor wrote 79% of commits, so the project depends heavily on one maintainer\",\"Ambitious claims (60 ecosystems, ~80% token savings) are unverified in the dossier\"],\"durability_argument\":\"Steady multi-author development, merged outside pull requests and frequent releases suggest a maintained project rather than a launch spike. Lasting relevance depends on whether real users, not just contributors, adopt it.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5324,
+    "output_tokens": 499,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A CLI that unifies package management across many language ecosystems using PURL syntax, adding a quarantine cooldown, sandboxing and compact JSON output aimed at AI coding agents.",
+  "problem_solved": "Gives polyglot teams and AI coding agents one safer, lower-token interface for installing dependencies across ecosystems, with protection against fresh malicious packages.",
+  "category": "AI/agent tooling",
+  "verdict": "genuine",
+  "rationale": "Four outside people sent 10 pull requests after launch, with 5 merged and a 6-hour median maintainer response. Development continued on 6 active days beyond the first 48 hours, with 3 post-launch releases. Stars are tiny (4), but follow-through is strong.",
+  "key_risks": [
+   "Only 4 stars and 2 HN points: little proven end-user demand beyond contributors",
+   "Zero outside issues, so the outside pull requests may reflect contributor-friendly labeled tasks rather than real product usage",
+   "Top contributor wrote 79% of commits, so the project depends heavily on one maintainer",
+   "Ambitious claims (60 ecosystems, ~80% token savings) are unverified in the dossier"
+  ],
+  "durability_argument": "Steady multi-author development, merged outside pull requests and frequent releases suggest a maintained project rather than a launch spike. Lasting relevance depends on whether real users, not just contributors, adopt it.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

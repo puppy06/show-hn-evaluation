@@ -1,0 +1,83 @@
+{
+ "repo": "kunko-ai-labs/judge-audit",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:28:00+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "kunko-ai-labs/judge-audit",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 2,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 66,
+   "stars_total": 17,
+   "forks_total": 1,
+   "new_stars_since_launch": 5,
+   "new_stars_first_48h": 4,
+   "first_48h_share_of_new_stars_percent": 80,
+   "stars_per_day_after_first_48h": 0.07,
+   "commits_before_launch": 149,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 14,
+   "releases_after_launch": 0,
+   "momentum_score": 5,
+   "momentum_rank_percentile": 12,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Judge-audit – open-source calibration audits for AI judges",
+   "repo_description": "Independent calibration audits for AI judges. The Moody's for AI judgment.",
+   "readme_excerpt": "<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/kunko-ai-labs/judge-audit/v0.6.3/docs/assets/logo-dark.png\">\n  <img src=\"https://raw.githubusercontent.com/kunko-ai-labs/judge-audit/v0.6.3/docs/assets/logo.png\" alt=\"judge-audit — calibration audits for AI judges\" width=\"720\">\n</picture>\n\n[![CI](https://github.com/kunko-ai-labs/judge-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/kunko-ai-labs/judge-audit/actions/workflows/ci.yml) [![Release](https://github.com/kunko-ai-labs/judge-audit/actions/workflows/release.yml/badge.svg)](https://github.com/kunko-ai-labs/judge-audit/actions/workflows/release.yml) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/kunko-ai-labs/judge-audit/blob/v0.6.3/LICENSE) [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://github.com/kunko-ai-labs/judge-audit/blob/v0.6.3/pyproject.toml)\n\n## Turn AI confidence into a defensible decision boundary\n\n**Before an AI judge acts alone, show with evidence where autonomy is earned.** judge-audit replays decisions your people already made and tells you which share an AI judge can take over at the error you accept, with the confidence threshold to deploy, a held-out check and the bound attached (approximate, for traffic like the decisions you labelled). Open source, runs in CI, no LLM inside the measurement, and every published number recomputes from committed evidence.\n\n**What we contribute.**\n- **An independent audit, not a model.** judge-audit measures the confidence an AI judge declares against decisions people already made. It judges nothing itself.\n- **Evidence anyone can recompute.** Every published figure regenerates from committed checkpoints, and CI fails when a report or this README drifts from its evidence (`scripts/verify_published.py`, `scripts/verify_readme.py`).\n- **Pre-registered studies, separate reviews.** The v0.5 and v0.6 studies were pre-registered before their first model call (v0.6: the plan's sha256 committed at the freeze; amendments A1–A4 hashed before the calls or the analysis they govern, A5, an erratum on wording, at publication). Each pull request goes through a separate review and QA pass before it merges, by AI review agents that did not write the change, with the verdicts posted on each pull request. No external human reviewer has read the study plans.\n- **Our own security advisories.** We publish the weaknesses we find in our own tools: [GHSA-52xj-j738-jpm3](https://github.com/kunko-ai-labs/judge-audit/security/advisories/GHSA-52xj-j738-jpm3) (judge-audit: an API key in error output, or sent on a redirect) and [GHSA-f7jx-f5h6-pmx7](https://github.com/kunko-ai-labs/agent-assurance/security/advisories/GHSA-f7jx-f5h6-pmx7) (agent-assurance).\n\n![judge-audit in 25 seconds: the question, the audit run, the share each judge can decide alone on 3,080 real banking queries, the CI gate failing below the minimum](https://raw.githubusercontent.com/kunko-ai-labs/judge-audit/v0.6.3/docs/demo.gif)\n\n| | |\n|---|---|\n| 🎯 **Safe automation rate** | The share of decisions a judge can take alone at the error you accept (1, 2, 5, 10 %), with the confidence threshold to deploy and an out-of-sample check. |\n| 🌡️ **Calibration** | When it says 90 %, is it right 90 % of the time? ECE, Brier score, reliability diagram, with intervals. |\n| 🚦 **CI gate** | `judge-audit check` fails the build when the judge drifts or the rate",
+   "top_hn_comments": [],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An open-source Python tool that audits whether an AI judge's stated confidence matches human-labelled decisions, reporting safe automation rates, calibration metrics and a CI gate.\",\"problem_solved\":\"Helps teams decide what share of decisions an AI judge can handle alone at an acceptable error rate, with evidence rather than trusting its declared confidence.\",\"category\":\"AI/agent tooling\",\"verdict\":\"inflated\",\"rationale\":\"No commits landed after launch, no outside people opened issues or pull requests, and 80 percent of the few new stars arrived in the first 48 hours. The work was a single-author effort that stopped at launch; the HN post drew 2 points and no comments.\",\"key_risks\":[\"Development stopped entirely after the Show HN post, with no commits and no releases since launch\",\"No outside users, issues or pull requests; the sole contributor wrote all the code\",\"Very small audience (17 stars total, 2 HN points, no comments) gives little evidence of demand\",\"Studies were reviewed only by AI agents, with no external human review\"],\"durability_argument\":\"The project had a long pre-launch build (many commits and 14 releases), so it is not a throwaway, but it has gone quiet and has no external users to sustain it. Without renewed maintainer activity or adopters, interest is unlikely to grow.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4076,
+    "output_tokens": 467,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An open-source Python tool that audits whether an AI judge's stated confidence matches human-labelled decisions, reporting safe automation rates, calibration metrics and a CI gate.",
+  "problem_solved": "Helps teams decide what share of decisions an AI judge can handle alone at an acceptable error rate, with evidence rather than trusting its declared confidence.",
+  "category": "AI/agent tooling",
+  "verdict": "inflated",
+  "rationale": "No commits landed after launch, no outside people opened issues or pull requests, and 80 percent of the few new stars arrived in the first 48 hours. The work was a single-author effort that stopped at launch; the HN post drew 2 points and no comments.",
+  "key_risks": [
+   "Development stopped entirely after the Show HN post, with no commits and no releases since launch",
+   "No outside users, issues or pull requests; the sole contributor wrote all the code",
+   "Very small audience (17 stars total, 2 HN points, no comments) gives little evidence of demand",
+   "Studies were reviewed only by AI agents, with no external human review"
+  ],
+  "durability_argument": "The project had a long pre-launch build (many commits and 14 releases), so it is not a throwaway, but it has gone quiet and has no external users to sustain it. Without renewed maintainer activity or adopters, interest is unlikely to grow.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

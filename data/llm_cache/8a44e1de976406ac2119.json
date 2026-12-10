@@ -1,0 +1,93 @@
+{
+ "repo": "Marvinviverge/virtum",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:22+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "Marvinviverge/virtum",
+  "signals": {
+   "days_since_launch": 13,
+   "hn_points": 2,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 10,
+   "stars_total": 12,
+   "forks_total": 1,
+   "new_stars_since_launch": 9,
+   "new_stars_first_48h": 5,
+   "first_48h_share_of_new_stars_percent": 56,
+   "stars_per_day_after_first_48h": 0.37,
+   "commits_before_launch": 64,
+   "commits_after_launch": 11,
+   "commits_after_first_48h": 6,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 7,
+   "releases_after_launch": 1,
+   "momentum_score": 32,
+   "momentum_rank_percentile": 55,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Virtum – Docker-like CLI for local KVM VMs and multi-VM labs",
+   "repo_description": "Docker-like CLI for local KVM VMs and multi-VM labs, described in a YAML Virtumfile.",
+   "readme_excerpt": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/readme/hero-dark.png\">\n    <img alt=\"Virtum — VMs, made simple. A Virtumfile describes a two-VM lab; virtum up creates it, virtum shell opens a session in the VM.\" src=\"./assets/readme/hero-light.png\" width=\"100%\">\n  </picture>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://virtum.dev/en/\"><b>Website</b></a> &nbsp;·&nbsp;\n  <a href=\"https://virtum.dev/en/docs/installation\"><b>Documentation</b></a> &nbsp;·&nbsp;\n  <a href=\"https://virtum.dev/en/download\"><b>Download</b></a> &nbsp;·&nbsp;\n  <a href=\"./CHANGELOG.md\"><b>Changelog</b></a> &nbsp;·&nbsp;\n  <a href=\"./README.fr.md\"><b>Français</b></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/Marvinviverge/virtum/releases/latest\"><img alt=\"Release\" src=\"https://img.shields.io/github/v/release/Marvinviverge/virtum?color=007ec6\"></a>\n  <a href=\"https://github.com/Marvinviverge/virtum/actions/workflows/ci.yml\"><img alt=\"CI\" src=\"https://github.com/Marvinviverge/virtum/actions/workflows/ci.yml/badge.svg?branch=develop\"></a>\n  <a href=\"./LICENSE\"><img alt=\"License: Apache-2.0\" src=\"https://img.shields.io/badge/license-Apache--2.0-007ec6\"></a>\n  <img alt=\"Platform: Linux, KVM\" src=\"https://img.shields.io/badge/platform-Linux%20%C2%B7%20KVM-0f766e\">\n  <img alt=\"Made with Rust\" src=\"https://img.shields.io/badge/made%20with-Rust-dea584\">\n</p>\n\nVirtum runs local virtual machines and multi-VM labs with a Docker-like experience: `virtum run`, `virtum ps`, `virtum shell`, and a `Virtumfile` to describe a whole lab. VMs run on KVM and libvirt, on your own Linux machine.\n\n```bash\nvirtum run --os debian-13 --name web   # a Debian VM, ready in about a minute\nvirtum shell web                       # SSH session\nvirtum up                              # the lab described in ./Virtumfile\n```\n\n![Demo: virtum up creates a two-VM lab, nginx answers on the forwarded port, virtum shell opens a session in the VM](./assets/demo.en.gif)\n\n## What's new\n\n| Version | What it brings |\n| :--- | :--- |\n| [**1.4.2**](https://github.com/Marvinviverge/virtum/releases/tag/v1.4.2) · 2026-11-28 | **Ubuntu 22.04 and 26.04** validated: VMs start on QEMU older than 7.2. |\n| [**1.4.1**](https://github.com/Marvinviverge/virtum/releases/tag/v1.4.1) · 2026-11-26 | **Fedora and Arch Linux** validated; ports fixed on systems without `which`; shared folders on Arch. |\n| [**1.4.0**](https://github.com/Marvinviverge/virtum/releases/tag/v1.4.0) · 2026-11-24 | **Virtum in English or French**, help included, following the system language; `virtum config set language en` to choose. |\n| [**1.3.0**](https://github.com/Marvinviverge/virtum/releases/tag/v1.3.0) · 2026-11-23 | **Debian 13 and Ubuntu 26.04** by default; installation fixed on Debian 12; images pinned to dated versions. |\n| [**1.2.0**](https://github.com/Marvinviverge/virtum/releases/tag/v1.2.0) · 2026-11-22 | **Each VM's SSH host key pinned from creation**; a VM can no longer send sequences to your terminal. |\n| [**1.1.0**](https://github.com/Marvinviverge/virtum/releases/tag/v1.1.0) · 2026-11-20 | **Debian package** (`.deb`) with every release, with build provenance attestations. |\n\nFull history: [CHANGELOG.md](./CHANGELOG.md) (in French).\n\n## Why Virtum\n\n- **Simple**: one command for a VM, one YAML file for a lab. No Ruby Vagrantfile, no web console.\n- **Fast**: official cloud images, copy-on-write disks, machines created in parallel.\n- **Reproducible**: `plan` shows what will change",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Regrouper tout le code libvirt dans le moteur (#34)",
+    "Faire passer le diagnostic par la couche hyperviseur et compiler sur macOS (#33)",
+    "Faire passer la définition des VM, les partages et les ports par la couche hyperviseur (#32)",
+    "Faire passer les disques, les instantanés, les images et cloud-init par la couche hyperviseur (#31)",
+    "Faire passer le réseau, l'adresse IP et l'appartenance des VM par la couche hyperviseur (#30)",
+    "Ajouter la couche hyperviseur : état et cycle de vie des VM (#29)",
+    "Durcir la CI : paquets, scripts, liens et vraies VM (#27)",
+    "Démarrer les VM sur un QEMU antérieur à 7.2, et passer en 1.4.2 (#26)",
+    "Passer le guide de contribution par défaut en anglais (#25)",
+    "Ajouter une bannière et des badges en tête du README (#24)",
+    "Ajouter un code de conduite et un modèle de pull request (#23)"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Rust CLI that manages local KVM/libvirt virtual machines with Docker-like commands and a YAML Virtumfile describing multi-VM labs.\",\"problem_solved\":\"Gives Linux users a simpler way to create and manage local VMs and multi-VM labs than Vagrant or the libvirt tooling, without a Ruby DSL or web console.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Solo author shows steady development: 7 releases, 11 commits after launch, and CI, docs and a website. But there are zero outside issues, pull requests or contributors, 2 HN points, no comments, and only 12 stars. Real engineering, no evidence of independent users yet.\",\"key_risks\":[\"No outside users, issues or contributors since launch\",\"Single maintainer is the only commit author, so bus-factor risk\",\"Crowded space with Vagrant, Multipass, Lima and virt-manager\",\"Post-launch commits were concentrated on very few active days\"],\"durability_argument\":\"The author is clearly invested, with frequent releases, CI hardening and multi-distro validation, so the project will likely keep moving. Lasting traction depends on attracting users, and so far there is no sign of that.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4869,
+    "output_tokens": 440,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Rust CLI that manages local KVM/libvirt virtual machines with Docker-like commands and a YAML Virtumfile describing multi-VM labs.",
+  "problem_solved": "Gives Linux users a simpler way to create and manage local VMs and multi-VM labs than Vagrant or the libvirt tooling, without a Ruby DSL or web console.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Solo author shows steady development: 7 releases, 11 commits after launch, and CI, docs and a website. But there are zero outside issues, pull requests or contributors, 2 HN points, no comments, and only 12 stars. Real engineering, no evidence of independent users yet.",
+  "key_risks": [
+   "No outside users, issues or contributors since launch",
+   "Single maintainer is the only commit author, so bus-factor risk",
+   "Crowded space with Vagrant, Multipass, Lima and virt-manager",
+   "Post-launch commits were concentrated on very few active days"
+  ],
+  "durability_argument": "The author is clearly invested, with frequent releases, CI hardening and multi-distro validation, so the project will likely keep moving. Lasting traction depends on attracting users, and so far there is no sign of that.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

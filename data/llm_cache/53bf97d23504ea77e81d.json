@@ -1,0 +1,97 @@
+{
+ "repo": "insanai/sibuna",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:18+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "insanai/sibuna",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 41,
+   "stars_total": 48,
+   "forks_total": 2,
+   "new_stars_since_launch": 6,
+   "new_stars_first_48h": 1,
+   "first_48h_share_of_new_stars_percent": 17,
+   "stars_per_day_after_first_48h": 0.38,
+   "commits_before_launch": 877,
+   "commits_after_launch": 108,
+   "commits_after_first_48h": 4,
+   "active_days_after_launch": 3,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 2,
+   "outside_contributors_with_commits": 1,
+   "contributors_total": 2,
+   "top_contributor_share_percent": 76,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 9,
+   "releases_after_launch": 5,
+   "momentum_score": 43,
+   "momentum_rank_percentile": 71,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Sibuna a FOSS Distributed load balancer and web application firewall",
+   "repo_description": "Distributed load balancer and web application firewall. Sibuna routes TCP, UDP and HTTP across a cluster, supports HTTP/2, HTTP/3 and gRPC, and manages Let's Encrypt and internal TLS certificates.",
+   "readme_excerpt": "<h1 align=\"center\">sibuna</h1>\n<p align=\"center\">Distributed edge load balancer and web application firewall</p>\n<p align=\"center\">\n  <a href=\"#features\">Features</a> ·\n  <a href=\"#load-balancing\">Load balancing</a> ·\n  <a href=\"#beside-haproxy-and-envoy\">Benchmarks</a> ·\n  <a href=\"#quickstart\">Quickstart</a> ·\n  <a href=\"#console\">Console</a> ·\n  <a href=\"#how-it-works\">How it works</a> ·\n  <a href=\"#documentation\">Documentation</a>\n</p>\n\n<!-- language-navigation -->\n<p align=\"center\">\n  <a href=\"README.md\">English</a> · <a href=\"README.zh-CN.md\">简体中文</a> ·\n  <a href=\"README.ko.md\">한국어</a> · <a href=\"README.ja.md\">日本語</a> ·\n  <a href=\"README.es.md\">Español</a> · <a href=\"README.de.md\">Deutsch</a> ·\n  <a href=\"README.hi.md\">हिन्दी</a> · <a href=\"README.ar.md\">العربية</a>\n</p>\n\nSibuna routes TCP, UDP and HTTP to healthy servers from one edge node or a mesh. It can terminate TLS, inspect selected HTTP routes and help protect backends from DDoS floods.\n\n## Where we use Sibuna\n\n- **Public websites**\n\n  Serve browsers over HTTP/2 or HTTP/3, renew public certificates with Let's Encrypt and inspect requests before forwarding them to HTTP/1.1 replicas.\n- **Internal gRPC services**\n\n  Issue certificates for internal names with the local CA. Clients trust its root and call the service over TLS. An HTTP/2 backend carries gRPC messages and trailers.\n- **A cluster of edge nodes**\n\n  Distribute a checked routing configuration across the mesh. Nodes can share bans and learned affinity while each node forwards traffic to its own backend pools.\n\n[What is Sibuna?](https://insanai.github.io/sibuna/book/introduction.html)\n\n## Features\n\n- **One executable:** engine, embedded SQLite storage, browser solver and console assets.\n- **Native packages:** Linux, macOS, Windows, FreeBSD and OpenBSD. The browser solver uses WebAssembly.\n- **Browser challenges:** proof of sequential work (default) or Hashcash, followed by a signed session.\n- **Access policies:** allow, challenge, weigh or deny requests by address, path, headers and User-Agent.\n- **Load balancing:** TCP, UDP and HTTP in front of several servers, with TLS termination, automatic certificates and a cluster mode. See [Load balancing](#load-balancing).\n- **[DDoS protection at the edge](https://insanai.github.io/sibuna/book/operations.html#edge-admission-under-attack)** We can cap concurrent flows per client IP and frontend, limit admission of new addresses under pressure and reserve UDP capacity for confirmed flows. Floods that saturate the uplink require upstream filtering.\n- **TLS fingerprints:** match the JA4 fingerprint that a trusted ingress forwards, exactly or by prefix.\n- **Application inspection:** built-in checks for SQL injection, XSS, path traversal and command injection.\n- **Local rate limits:** control bursts and sustained traffic, with optional limits per rule.\n- **Operator console:** traffic, sampled country activity, recorded incidents and policy editing.\n- **Cluster support:** a separate build shares policies and reputation through PostgreSQL.\n\n## Load balancing\n\nSibuna 1.0.0-rc.7 includes edge mode. We can also [build the candidate from source](#build-from-source).\n\n```sh\nsibuna lb --bind :8080 --server 10.0.0.1:80 --server 10.0.0.2:80\nsibuna lb --tls auto --domain example.org --server 10.0.0.1:80\nsibuna lb --bind :8080 --server 10.0.0.1:80 --print-config > edge.jlv\nsibuna check -f edge.jlv\nsibuna --config-file edge.jlv\n```\n\n[Configuring Sibuna with Jlavi](https://insanai.github.io/sibun",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "site: add References bibliography section to post-quantum article",
+    "site: render article LaTeX with MathJax 4 and pair math card in two-column grid",
+    "site: render article math as MathML and refine prose style",
+    "site: add article on acting on the NSA post-quantum advisory today",
+    "docs: review, complete and polish native translations across all editions",
+    "release: note the PROXY refusal count in 1.0.0-rc.7",
+    "lb: count a refused PROXY connection before it ends",
+    "release: prepare 1.0.0-rc.7",
+    "site: say that routes take wildcard hosts, in every edition",
+    "readme: mention wildcard routing in every edition",
+    "sid: quote the wildcard in the summary of 0036",
+    "book: document wildcard routes and the health checks of PROXY frontends",
+    "sid: record the evidence, measurement and review of 0036",
+    "lb: begin the probes of proxy_v2 pools with a LOCAL header",
+    "lb: write a PROXY header for every pair of address families"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A single-binary distributed edge load balancer and web application firewall routing TCP, UDP and HTTP, with automatic TLS, browser challenges and cluster mode.\",\"problem_solved\":\"Gives operators one self-hosted tool for load balancing, certificate management and bot or DDoS filtering instead of combining HAProxy, Envoy and a separate WAF.\",\"category\":\"infrastructure or library\",\"verdict\":\"mixed\",\"rationale\":\"Development is heavy and steady (108 commits after launch, five releases), but it is essentially one author's work. There are no outside issues or pull requests, only 6 new stars, and 1 HN point with no comments. Real engineering, but no demonstrated external adoption yet.\",\"key_risks\":[\"No outside users have opened issues or pull requests after launch\",\"Commits after the first 48 hours are few (4) and fall on a single active day, suggesting bursty solo work\",\"Almost no HN traction (1 point, no comments), so discoverability is minimal\",\"Still a release candidate in a crowded space (HAProxy, Envoy, Caddy) with a security-critical surface needing trust\"],\"durability_argument\":\"The author is clearly committed (hundreds of commits, many releases, docs in eight languages), so the project will likely keep evolving. Durable adoption depends on attracting independent users, which has not happened yet.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4687,
+    "output_tokens": 481,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A single-binary distributed edge load balancer and web application firewall routing TCP, UDP and HTTP, with automatic TLS, browser challenges and cluster mode.",
+  "problem_solved": "Gives operators one self-hosted tool for load balancing, certificate management and bot or DDoS filtering instead of combining HAProxy, Envoy and a separate WAF.",
+  "category": "infrastructure or library",
+  "verdict": "mixed",
+  "rationale": "Development is heavy and steady (108 commits after launch, five releases), but it is essentially one author's work. There are no outside issues or pull requests, only 6 new stars, and 1 HN point with no comments. Real engineering, but no demonstrated external adoption yet.",
+  "key_risks": [
+   "No outside users have opened issues or pull requests after launch",
+   "Commits after the first 48 hours are few (4) and fall on a single active day, suggesting bursty solo work",
+   "Almost no HN traction (1 point, no comments), so discoverability is minimal",
+   "Still a release candidate in a crowded space (HAProxy, Envoy, Caddy) with a security-critical surface needing trust"
+  ],
+  "durability_argument": "The author is clearly committed (hundreds of commits, many releases, docs in eight languages), so the project will likely keep evolving. Durable adoption depends on attracting independent users, which has not happened yet.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

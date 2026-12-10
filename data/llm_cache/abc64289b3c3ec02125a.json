@@ -1,0 +1,90 @@
+{
+ "repo": "hongnoul/mangap",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:28:01+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "hongnoul/mangap",
+  "signals": {
+   "days_since_launch": 18,
+   "hn_points": 3,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 1,
+   "stars_total": 9,
+   "forks_total": 0,
+   "new_stars_since_launch": 8,
+   "new_stars_first_48h": 8,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 1026,
+   "commits_after_launch": 8,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 1,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 9,
+   "top_contributor_share_percent": 85,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 2,
+   "releases_after_launch": 0,
+   "momentum_score": 5,
+   "momentum_rank_percentile": 12,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Mangap, read manga in your terminal with real images",
+   "repo_description": "Read manga in your terminal. Real images via kitty graphics, live search, Anilist sync. Maintained fork of mangal.",
+   "readme_excerpt": "# mangap\n\n<p align=\"center\">\n  <img src=\"assets/mangap-logo.png\" alt=\"mangap\" width=\"200\" />\n</p>\n\n<p align=\"center\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-white?labelColor=black\" alt=\"MIT license\" /></a>\n  <a href=\"https://github.com/hongnoul/mangap/stargazers\"><img src=\"https://img.shields.io/github/stars/hongnoul/mangap?labelColor=black&color=white&logo=github&logoColor=black\" alt=\"GitHub stars\" /></a>\n  <a href=\"https://github.com/hongnoul/mangap/releases/latest\"><img src=\"https://img.shields.io/github/v/release/hongnoul/mangap?label=release&labelColor=black&color=white\" alt=\"latest stable release\" /></a>\n</p>\n\n<p align=\"center\"><img src=\"assets/demo.gif\" alt=\"mangap: search, open a chapter, and read pages in the terminal\" width=\"100%\" /></p>\n<p align=\"center\">Running in <a href=\"https://github.com/hongnoul/gwae\">gwae</a> on <a href=\"https://github.com/ghostty-org/ghostty\">Ghostty</a>, MacBook Pro M4</p>\n\nMaintained fork of [mangal](https://github.com/metafates/mangal), which is archived. Your mangal config, history, and Lua scrapers carry over on first run.\n\nRuns on macOS, Linux, and Windows, in any terminal that supports the kitty graphics protocol.\n\n## Install\n\n> Requires a terminal with kitty graphics: kitty, Ghostty, or WezTerm.\n\n```bash\nbrew install hongnoul/tap/mangap\n```\n\nor with Go:\n\n```bash\ngo install github.com/hongnoul/mangap@latest\n```\n\nBinaries for macOS, Linux, and Windows are on [Releases](https://github.com/hongnoul/mangap/releases).\n\n## Features\n\n| Feature | Default | What it does |\n| ------- | ------- | ------------ |\n| Infinite&nbsp;scroll | j / k | Pages continue across chapter boundaries in reading order |\n| Chapter&nbsp;jump | ctrl+j / ctrl+k | Next or previous chapter |\n| Direction | D | Toggles right-to-left and left-to-right. Default `rtl` (`reader.direction`) |\n| Live&nbsp;search | type | Results and cover thumbnails update per keystroke from a local catalog |\n| Bookmarks | automatic | Saves the exact page on exit and resumes there |\n| Source&nbsp;picker | ctrl+s | Lists sources with live RTT. ctrl+o cycles |\n| Downloads | ctrl+x | Browse, filter, read, and delete downloaded chapters |\n| Download&nbsp;all | ctrl+d | Downloads every chapter of the open manga after confirmation |\n| Viewer&nbsp;toggle | ctrl+r | Switches between the in-terminal reader and an external viewer |\n| Thumbnails | ctrl+t | Cover thumbnails on or off |\n| Anilist&nbsp;sync | `mangap integration anilist` | Marks read chapters on your Anilist list |\n\nList screens use `j`/`k` to move, `l` to open, `h` to go back. `q` leaves the reader. `ctrl+g` shows keybinds.\n\nDownloaded chapters open with `mangap view <folder|file.cbz>`.\n\n## Compared to\n\n| | mangap | [mangal](https://github.com/metafates/mangal) | [manga-tui](https://github.com/josueBarretogit/manga-tui) |\n| --- | --- | --- | --- |\n| Status | Maintained | Archived | Maintained |\n| Reads pages in the terminal | Yes, kitty graphics | No, hands off to an external viewer | Yes, kitty / iTerm2 / sixel |\n| Search | Live per keystroke with covers | Submit then list | Advanced filters |\n| Custom Lua scrapers | Yes (mangal-compatible) | Yes | No |\n| Download formats | cbz, pdf, zip, images | cbz, pdf, zip, images | cbz, epub, pdf, images |\n| Anilist sync | Yes | Yes | Yes |\n| Language | Go, single static binary | Go | Rust |\n\nPick manga-tui if you need iTerm2 or sixel terminals. Pick mangap if you are on kitty, Ghostty, or WezTerm, or have a mangal setup you wan",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "docs: comparison table, mangal migration pitch, llms.txt",
+    "docs: use PNG logo in README",
+    "docs: rename logo to bust GitHub image cache",
+    "docs: enlarge README logo",
+    "docs: logo is just the red ring and P, no character art",
+    "docs: logo gets red ring and P overlay like the hero art",
+    "docs: add braille hero logo to README",
+    "docs: update demo gif with latest recording"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A maintained Go fork of the archived mangal manga reader that displays pages inside kitty-graphics terminals, with live search, downloads and Anilist sync.\",\"problem_solved\":\"Gives terminal users a maintained manga reader with in-terminal images, replacing the archived mangal while keeping existing configs and Lua scrapers working.\",\"category\":\"end-user application\",\"verdict\":\"inflated\",\"rationale\":\"All 8 post-launch stars arrived in the first 48 hours, then none. No commits, releases or active days after that window, and the 8 post-launch commits were README and logo edits. No outside issues or pull requests, and no Hacker News comments.\",\"key_risks\":[\"Development stopped after launch; only cosmetic docs commits since\",\"No outside users, issues or pull requests so far\",\"Limited to kitty-graphics terminals, a narrow audience\",\"Fork inherits mangal's source-scraper fragility, which tends to need ongoing upkeep\"],\"durability_argument\":\"The fork fills a real gap since mangal is archived, but the project has gone quiet and shows no adoption beyond a brief star spike. Interest will likely fade unless the maintainer resumes active development.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4504,
+    "output_tokens": 425,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A maintained Go fork of the archived mangal manga reader that displays pages inside kitty-graphics terminals, with live search, downloads and Anilist sync.",
+  "problem_solved": "Gives terminal users a maintained manga reader with in-terminal images, replacing the archived mangal while keeping existing configs and Lua scrapers working.",
+  "category": "end-user application",
+  "verdict": "inflated",
+  "rationale": "All 8 post-launch stars arrived in the first 48 hours, then none. No commits, releases or active days after that window, and the 8 post-launch commits were README and logo edits. No outside issues or pull requests, and no Hacker News comments.",
+  "key_risks": [
+   "Development stopped after launch; only cosmetic docs commits since",
+   "No outside users, issues or pull requests so far",
+   "Limited to kitty-graphics terminals, a narrow audience",
+   "Fork inherits mangal's source-scraper fragility, which tends to need ongoing upkeep"
+  ],
+  "durability_argument": "The fork fills a real gap since mangal is archived, but the project has gone quiet and shows no adoption beyond a brief star spike. Interest will likely fade unless the maintainer resumes active development.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

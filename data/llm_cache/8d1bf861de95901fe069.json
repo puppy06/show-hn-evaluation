@@ -1,0 +1,99 @@
+{
+ "repo": "ruairidhflint/news-blocklist",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:29+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "ruairidhflint/news-blocklist",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 21,
+   "hn_comments": 11,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 0,
+   "stars_total": 24,
+   "forks_total": 1,
+   "new_stars_since_launch": 24,
+   "new_stars_first_48h": 21,
+   "first_48h_share_of_new_stars_percent": 88,
+   "stars_per_day_after_first_48h": 0.2,
+   "commits_before_launch": 10,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 1,
+   "outside_issues": 1,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 100,
+   "median_maintainer_response_hours": 4,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 17,
+   "momentum_rank_percentile": 27,
+   "inflation_flags": [
+    "spike_then_silence",
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: News Blocklist – a DNS blocklist of 14k news and current-affairs sites",
+   "repo_description": "A DNS blocklist of news and current-affairs sites worldwide: a curated core plus news outlets from Wikidata. Hosts, domains, adblock, wildcard and dnsmasq formats.",
+   "readme_excerpt": "# News Blocklist\n\nA DNS blocklist of news and current-affairs websites, for people who want a break from the news.\n\nIt covers newspapers, broadcasters' news sites, news agencies, news magazines, political\nnews and commentary, business news, local news and news aggregators, worldwide. Major and\nregional outlets are curated in this repository. The long tail of smaller news sites is\npulled from Wikidata, filtered automatically, checked against DNS, and refreshed every week.\n\nWorks with Pi-hole, AdGuard Home, uBlock Origin, AdGuard, dnsmasq, hosts files and any\nblocker that subscribes to a list by URL.\n\n<!-- stats:start -->\n| List | Sites | Hostnames (hosts format) |\n| --- | ---: | ---: |\n| `news` | 14,346 | 30,961 |\n| `news-lite` | 6,741 | 15,934 |\n<!-- stats:end -->\n\n## Choose a list\n\n| List | What's in it | Use it when |\n| --- | --- | --- |\n| **`news`** | Everything: the curated outlets plus news sites listed on Wikidata. | You want news gone, including local papers and niche outlets. **Recommended.** |\n| **`news-lite`** | The curated outlets plus the more popular news sites from Wikidata (domains in the Tranco top 200,000). | You want the major and regional names blocked with a list half the size, or you're editing a hosts file by hand. |\n\nBoth block the same major sites. `news` adds thousands of smaller ones.\n\n## Download\n\nEach list comes in five formats. Use the URL as-is to subscribe; lists update when the\ndata changes and at least weekly.\n\n<!-- links:start -->\n| Format | `news` | `news-lite` |\n| --- | --- | --- |\n| hosts | [hosts/news.txt](https://raw.githubusercontent.com/ruairidhflint/news-blocklist/main/lists/hosts/news.txt) | [hosts/news-lite.txt](https://raw.githubusercontent.com/ruairidhflint/news-blocklist/main/lists/hosts/news-lite.txt) |\n| domains | [domains/news.txt](https://raw.githubusercontent.com/ruairidhflint/news-blocklist/main/lists/domains/news.txt) | [domains/news-lite.txt](https://raw.githubusercontent.com/ruairidhflint/news-blocklist/main/lists/domains/news-lite.txt) |\n| wildcard | [wildcard/news.txt](https://raw.githubusercontent.com/ruairidhflint/news-blocklist/main/lists/wildcard/news.txt) | [wildcard/news-lite.txt](https://raw.githubusercontent.com/ruairidhflint/news-blocklist/main/lists/wildcard/news-lite.txt) |\n| adblock | [adblock/news.txt](https://raw.githubusercontent.com/ruairidhflint/news-blocklist/main/lists/adblock/news.txt) | [adblock/news-lite.txt](https://raw.githubusercontent.com/ruairidhflint/news-blocklist/main/lists/adblock/news-lite.txt) |\n| dnsmasq | [dnsmasq/news.txt](https://raw.githubusercontent.com/ruairidhflint/news-blocklist/main/lists/dnsmasq/news.txt) | [dnsmasq/news-lite.txt](https://raw.githubusercontent.com/ruairidhflint/news-blocklist/main/lists/dnsmasq/news-lite.txt) |\n<!-- links:end -->\n\n- **adblock**, **wildcard** and **dnsmasq** entries block a domain *and all its\n  subdomains*. Use one of these if your blocker supports it.\n- **hosts** and **domains** list exact hostnames, because a hosts file can't match\n  subdomains. Each site is expanded to the names people actually visit (`www.`, `m.`,\n  `amp.`, `edition.` and so on) using DNS checks.\n\n## How to use it\n\n**Pi-hole** · *Lists* (v6) or *Adlists* (v5) → add\n`https://raw.githubusercontent.com/ruairidhflint/news-blocklist/main/lists/adblock/news.txt`\n→ run *Update Gravity*. Pi-hole v6 (and v5 with FTL 5.22 or later) reads the adblock\nformat and blocks subdomains; on older versions use `lists/domains/news.txt`.\n\n**AdGuard Home*",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "I wish something like this existed in feeds too. It's usually the titles that get you."
+    },
+    {
+     "by_submitter": false,
+     "text": "You've missed one: news.ycombinator.com"
+    },
+    {
+     "by_submitter": false,
+     "text": "I’ll be honest, with my kind of PTSD it has become extremely tough for me to not get agitated and even angry about the current state of the world, and it shows also in my comments here. Tried to mediate, do some yoga, even went to a cat cafe to read news there and finally used a blocklist like this, but it seems you cannot escape getting blasted with bullshit unless you go full hermit mode. Even if I leave my devices at home there are screens and speakers everywhere. The only thing that really h"
+    }
+   ],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": [
+    "NextDNS"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A curated DNS blocklist of about 14k news sites, combining hand-picked outlets with Wikidata-sourced ones, published in five formats for Pi-hole, AdGuard, dnsmasq and hosts files.\",\"problem_solved\":\"Lets people who want a break from news block news and current-affairs sites network-wide without maintaining their own list.\",\"category\":\"content or curated list\",\"verdict\":\"mixed\",\"rationale\":\"Zero commits after launch and most new stars arrived in the first 48 hours, which is a classic spike-then-silence pattern. However, one outside person filed an issue (NextDNS support) and the maintainer replied within hours, and the README describes weekly automated refreshes. Evidence of real adoption is thin.\",\"key_risks\":[\"No commits since launch despite the claim of weekly refreshes; the automation may live outside the repo history or may be stalled\",\"Very small audience: only one outside person engaged and no outside pull requests\",\"Niche use case; star growth after the spike is near zero\",\"Maintenance relies on a single author\"],\"durability_argument\":\"A blocklist's value depends on ongoing updates, and the automated weekly refresh could keep it useful with little effort. But with no post-launch commits and a tiny niche audience, sustained community growth looks unlikely.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4540,
+    "output_tokens": 459,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A curated DNS blocklist of about 14k news sites, combining hand-picked outlets with Wikidata-sourced ones, published in five formats for Pi-hole, AdGuard, dnsmasq and hosts files.",
+  "problem_solved": "Lets people who want a break from news block news and current-affairs sites network-wide without maintaining their own list.",
+  "category": "content or curated list",
+  "verdict": "mixed",
+  "rationale": "Zero commits after launch and most new stars arrived in the first 48 hours, which is a classic spike-then-silence pattern. However, one outside person filed an issue (NextDNS support) and the maintainer replied within hours, and the README describes weekly automated refreshes. Evidence of real adoption is thin.",
+  "key_risks": [
+   "No commits since launch despite the claim of weekly refreshes; the automation may live outside the repo history or may be stalled",
+   "Very small audience: only one outside person engaged and no outside pull requests",
+   "Niche use case; star growth after the spike is near zero",
+   "Maintenance relies on a single author"
+  ],
+  "durability_argument": "A blocklist's value depends on ongoing updates, and the automated weekly refresh could keep it useful with little effort. But with no post-launch commits and a tiny niche audience, sustained community growth looks unlikely.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

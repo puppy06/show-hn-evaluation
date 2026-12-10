@@ -1,0 +1,110 @@
+{
+ "repo": "jolovicdev/shandu",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:07+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "jolovicdev/shandu",
+  "signals": {
+   "days_since_launch": 13,
+   "hn_points": 2,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 640,
+   "stars_total": 27,
+   "forks_total": 3,
+   "new_stars_since_launch": 14,
+   "new_stars_first_48h": 13,
+   "first_48h_share_of_new_stars_percent": 93,
+   "stars_per_day_after_first_48h": 0.09,
+   "commits_before_launch": 105,
+   "commits_after_launch": 38,
+   "commits_after_first_48h": 38,
+   "active_days_after_launch": 4,
+   "active_days_after_first_48h": 4,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 13,
+   "releases_after_launch": 1,
+   "momentum_score": 36,
+   "momentum_rank_percentile": 61,
+   "inflation_flags": [
+    "old_project_repost"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Shandu 4.0 – Local sleek deep research agent that audits every citation",
+   "repo_description": "Local open-source deep research agent (CLI & web UI). Searches web, arXiv, PubMed & PDFs, scores sources, and audits every citation. Any LiteLLM model.",
+   "readme_excerpt": "# Shandu\n\n[![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-3776ab?style=flat-square)](https://www.python.org/)\n[![License: MIT](https://img.shields.io/badge/license-MIT-4b5563?style=flat-square)](LICENSE)\n[![LiteLLM](https://img.shields.io/badge/models-LiteLLM-b45309?style=flat-square)](https://docs.litellm.ai/)\n\nLocal deep research agent for the terminal and browser. Give it a question and it breaks it into sub-questions, searches the web and scholarly indexes in parallel, reads full pages and PDFs, scores source credibility, writes a report sized to the evidence, and audits every cited sentence against the underlying text.\n\nRuns locally on [BlackGeorge](https://github.com/jolovicdev/blackgeorge) with any model [LiteLLM](https://docs.litellm.ai/) supports.\n\n![Finished Speculative Decoding report in the Shandu web GUI](assets/report.png)\n\n## Example reports\n\nUnedited reports from `deepseek/deepseek-flash` (non-thinking mode), with citation audit counts from each run:\n\n| Report | Depth | Sources | Citation audit | Cost |\n|---|---|---|---|---|\n| [Speculative decoding: draft models, Medusa, and EAGLE](examples/speculative-decoding-llms.md) | `deep` | 36 | 112 supported, 19 partial, 1 removed | $1.22 |\n| [HTTP/3 over QUIC vs HTTP/2 over TCP](examples/http3-quic-latency.md) | `standard` | 25 | 101 supported, 20 partial, 0 removed | $0.55 |\n| [SELECT and SOUL semaglutide cardiovascular trials](examples/glp1-cardiovascular-outcomes.md) | `standard` | 12 | 78 supported, 6 partial, 0 removed | $0.41 |\n\n## Install and quick start\n\nRequires Python 3.12 or newer.\n\n```bash\npipx install shandu\n```\n\n`pip install shandu` works as well. For the latest code from GitHub:\n\n```bash\npipx install \"git+https://github.com/jolovicdev/shandu.git@main\"\n```\n\nThe default model is `deepseek/deepseek-flash`. Grab a key from [platform.deepseek.com](https://platform.deepseek.com) and export it:\n\n```bash\nexport DEEPSEEK_API_KEY=your-key\n```\n\nRun a question from the terminal or open the web GUI:\n\n```bash\nshandu run \"How does HTTP/3 over QUIC compare to HTTP/2 over TCP?\"\nshandu gui\n```\n\nTo use another provider, set `SHANDU_MODEL` to its LiteLLM name (for example `anthropic/claude-sonnet-5.5`, `openai/gpt-6.2-astra`, or `openrouter/deepseek/deepseek-v4-flash`) and export that provider's key variable (`ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `OPENROUTER_API_KEY`, etc.). You can also run `shandu configure` to save defaults to `~/.shandu/config.json`, and `shandu info` to see what is active.\n\n## Why it works this way\n\nMost research tools either dump raw search snippets into one prompt or force every question into the same 3,000-word corporate template. Shandu splits planning, retrieval, verification, writing, and auditing into explicit stages backed by deterministic Python checks (full diagrams in [`ARCH.md`](ARCH.md)):\n\n1. **Research brief**: the lead agent turns your question (plus any `--clarify` answers and site/date filters) into 3 to 8 concrete sub-questions and picks a deliverable shape.\n2. **Parallel research**: subagents work the open sub-questions in parallel across web search and, when papers apply, arXiv, OpenAlex, and PubMed. Pages and PDFs are read whole rather than from search snippets.\n3. **Quote and credibility checks**: every page is classified (peer-reviewed, official, journalism, vendor, blog, etc.) and scored. Claims must include verbatim quotes; any quote not found on the page is dropped in code.\n4. **Coverage-driven loop**: code scores each sub",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Merge pull request #31 from jolovicdev/feat/4.0.1",
+    "chore: bump version to 4.0.1",
+    "fix: harden CLI, Rich output, Gradio UI, docs, and packaging",
+    "fix: harden lead planner, subagent extraction, researcher claims, and citation matching",
+    "fix: harden domain filters, scholarly queries, scraping, findings, and markdown rendering",
+    "fix: harden config API keys, bootstrap lifecycle, async runner, and orchestrator",
+    "fix: name the --model writer when report says the model is unknown",
+    "fix: keep code fenced in list items and quotes unlinked in the GUI",
+    "docs: say that the lead agent decides when a fixed-policy run stops",
+    "fix: keep whole event lines in logs written under FORCE_COLOR",
+    "fix: count a resumed run's iterations from where it stopped",
+    "fix: show the report steps only when the research loop really stops",
+    "fix: name the writer model's key variable when report --model is rejected",
+    "fix: report an unwritable --output as an error that names the stored report",
+    "fix: keep the saved config when cleaning a storage dir that holds it"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A local deep research agent (CLI and web UI) that searches web and scholarly sources, scores credibility, writes a report, and audits each citation, using any LiteLLM model.\",\"problem_solved\":\"Gives people who want AI-generated research reports a self-hosted option with verifiable, quote-checked citations instead of unsourced summaries.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Solo maintainer kept shipping after launch (38 commits, a new release), but all post-launch commits came from one author, with no outside issues or pull requests. Stars were 93% in the first 48 hours and have nearly stopped. The launch had 2 HN points and no comments.\",\"key_risks\":[\"No outside users or contributors: zero outside issues or pull requests after launch\",\"Star growth essentially stopped after the first 48 hours\",\"Single-author project; the 4.0.1 commits are mostly hardening fixes, which may be self-driven rather than user-driven\",\"Crowded space of deep-research agents, with no visible community traction\"],\"durability_argument\":\"The maintainer has worked on this for over 600 days, with 13 releases and continued fixes, so it will likely stay alive. Without outside users or contributors, growth beyond the author's own use is unproven.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4574,
+    "output_tokens": 456,
+    "stop_reason": "end_turn"
+   },
+   "problems": [
+    "these numbers are not in the dossier: 600. Quote exactly or use words"
+   ]
+  },
+  {
+   "response": "{\"what_it_is\":\"A local deep research agent (CLI and web UI) that searches web and scholarly sources, scores credibility, writes a report, and audits each citation, using any LiteLLM model.\",\"problem_solved\":\"Gives people who want AI-generated research reports a self-hosted option with verifiable, quote-checked citations instead of unsourced summaries.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Solo maintainer kept shipping after launch (38 commits, a new release), but all post-launch commits came from one author, with no outside issues or pull requests. Stars were 93% in the first 48 hours and have nearly stopped. The launch had 2 HN points and no comments.\",\"key_risks\":[\"No outside users or contributors: zero outside issues or pull requests after launch\",\"Star growth essentially stopped after the first 48 hours\",\"Single-author project; the 4.0.1 commits are mostly hardening fixes, which may be self-driven rather than user-driven\",\"Crowded space of deep-research agents, with no visible community traction\"],\"durability_argument\":\"The maintainer has worked on this for well over a year, with 13 releases and continued fixes, so it will likely stay alive. Without outside users or contributors, growth beyond the author's own use is unproven.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5071,
+    "output_tokens": 455,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "fixed_on_retry",
+ "result": {
+  "what_it_is": "A local deep research agent (CLI and web UI) that searches web and scholarly sources, scores credibility, writes a report, and audits each citation, using any LiteLLM model.",
+  "problem_solved": "Gives people who want AI-generated research reports a self-hosted option with verifiable, quote-checked citations instead of unsourced summaries.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "Solo maintainer kept shipping after launch (38 commits, a new release), but all post-launch commits came from one author, with no outside issues or pull requests. Stars were 93% in the first 48 hours and have nearly stopped. The launch had 2 HN points and no comments.",
+  "key_risks": [
+   "No outside users or contributors: zero outside issues or pull requests after launch",
+   "Star growth essentially stopped after the first 48 hours",
+   "Single-author project; the 4.0.1 commits are mostly hardening fixes, which may be self-driven rather than user-driven",
+   "Crowded space of deep-research agents, with no visible community traction"
+  ],
+  "durability_argument": "The maintainer has worked on this for well over a year, with 13 releases and continued fixes, so it will likely stay alive. Without outside users or contributors, growth beyond the author's own use is unproven.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

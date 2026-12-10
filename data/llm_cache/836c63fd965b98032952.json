@@ -1,0 +1,87 @@
+{
+ "repo": "0xthearchitect/beatbox",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:16+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "0xthearchitect/beatbox",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 2,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 28,
+   "stars_total": 13,
+   "forks_total": 0,
+   "new_stars_since_launch": 4,
+   "new_stars_first_48h": 4,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 22,
+   "commits_after_launch": 5,
+   "commits_after_first_48h": 4,
+   "active_days_after_launch": 4,
+   "active_days_after_first_48h": 3,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 6,
+   "releases_after_launch": 2,
+   "momentum_score": 20,
+   "momentum_rank_percentile": 32,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: BeatBox – a free cyber lab that runs on your own computer",
+   "repo_description": "🧊Disposable environments on your own computer",
+   "readme_excerpt": "<p align=\"center\">\n  <img src=\"assets/logo.svg\" width=\"96\" alt=\"\">\n</p>\n\n<h1 align=\"center\">BeatBox</h1>\n\n<p align=\"center\">\n  <b>Break the box. Beat the box.</b><br>\n  Build a sandbox, break it, see what happens.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/0xthearchitect/beatbox/releases\">Download</a> ·\n  <a href=\"#build-it-yourself\">Build it yourself</a> ·\n  <a href=\"#license\">License</a>\n</p>\n\n\nBeatBox is a lab for hands-on cybersecurity practice that runs on your own\ncomputer. Real machines, real networks, real services. Set them up, attack\nthem, defend them, and throw them away when you are done.\n\nA whole network of light PCs and servers takes about 8 MB, so it fits on a\nstudent laptop next to a 4 GB Windows machine.\n\n<img src=\"assets/start.png\" alt=\"BeatBox start screen\">\n\n## Machines\n\nBoot any operating system from an installer disc you already have. Each\nmachine is a real computer with its own kernel and its own disk, in a\nwindow of its own.\n\nFreeze it. Take a save point before you try something you might want to\nundo, and go back to it when it goes wrong. When you are finished, throw\nthe machine away. The disk you started from is never written to.\n\nhttps://github.com/user-attachments/assets/d5210dd9-5c82-453e-9711-5679008a1694\n\n## Networks\n\nCable machines to switches and routers, split them into VLANs, hide them\nbehind NAT, and give them names and addresses. A firewall decides who may\ntalk to whom, one rule at a time, top to bottom.\n\nLight PCs and light servers take a megabyte or two each, so a whole office\nfits on a laptop next to a few full machines. Then watch it: every\nconversation, the way it went through the network, and what the firewall\ndid to it.\n\nHow much memory? One Windows machine and a dozen light PCs take about\n4.3 GB: Windows takes the 4 GB you give it, the network and everything on\nit about 8 MB, and the BeatBox window about 200 MB. That fits on a laptop\nwith 8 GB if you close the browser first; 16 GB is comfortable.\n\nSave a network to a file, or start a new one from a template.\n\nNew to this? Start with a practice lab. Something in it is broken on\npurpose, and Check tells you when you have fixed it.\n\nhttps://github.com/user-attachments/assets/f1af788b-6c07-4ee9-a1d7-952d1a1efaf7\n\n## Servers\n\nPut services to work inside a machine: a website, a site behind nginx, a\nPostgreSQL database, an email inbox, names for the whole network. BeatBox\nchecks what the machine needs before it starts anything, and tells you what\nto install when something is missing. Need something else? Describe your\nown service.\n\nhttps://github.com/user-attachments/assets/53e1a289-0842-4e98-8593-1fc57d5ab2a6\n\n## Your disks stay yours\n\nBeatBox never downloads a disk, and never writes to the one you give it.\nEvery machine runs on a layer of its own on top of it, so breaking a\nmachine never breaks the disk.\n\nBeatBox speaks English and Portuguese.\n\n## Download\n\nGet the installer for your system from\n[Releases](https://github.com/0xthearchitect/beatbox/releases).\n\n| System | File |\n|---|---|\n| Ubuntu 22.04 or newer, Debian 12 | `.deb` |\n| Fedora, openSUSE | `.rpm` |\n| Any other Linux | `.AppImage` (install QEMU first) |\n| Windows 10 and 11 | `-setup.exe` |\n\nThe first time it opens, BeatBox checks your computer and offers to fix\nwhat is missing: QEMU, and access to hardware virtualisation (KVM on Linux,\nWindows Hypervisor Platform on Windows).\n\n## Build it yourself\n\nYou need [Rust](https://rustup.rs) (the version is picked from\n`rust-toolcha",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Release 0.1.5",
+    "A fifth practice lab, and routers that judge answers as a real firewall does",
+    "A fourth practice lab, and new networks that show whole at once",
+    "Programs, preparing a machine, copies of a service's data, and why a service does not answer",
+    "Release 0.1.4"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A desktop app that boots QEMU virtual machines and simulated light networks on a laptop for hands-on cybersecurity practice labs, with save points and disposable disks.\",\"problem_solved\":\"Lets students and learners practice attacking and defending realistic machines and networks locally, without cloud accounts or heavy VM setups.\",\"category\":\"end-user application\",\"verdict\":\"mixed\",\"rationale\":\"Solo author kept shipping after launch (five later commits, two releases, new practice labs), but all four new stars came in the first 48 hours, and there are no outside issues, pull requests, or contributors. Real development, no evidence of adoption yet.\",\"key_risks\":[\"Single maintainer; no outside users, issues or pull requests\",\"Star growth stopped after the first 48 hours\",\"Requires QEMU and hardware virtualization, which raises the barrier to adoption\",\"Crowded space of cyber labs and VM tools\"],\"durability_argument\":\"Steady solo releases and a clear learner audience suggest it may persist as the author's project, but without outside users or contributors, durability depends entirely on one person.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4264,
+    "output_tokens": 396,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A desktop app that boots QEMU virtual machines and simulated light networks on a laptop for hands-on cybersecurity practice labs, with save points and disposable disks.",
+  "problem_solved": "Lets students and learners practice attacking and defending realistic machines and networks locally, without cloud accounts or heavy VM setups.",
+  "category": "end-user application",
+  "verdict": "mixed",
+  "rationale": "Solo author kept shipping after launch (five later commits, two releases, new practice labs), but all four new stars came in the first 48 hours, and there are no outside issues, pull requests, or contributors. Real development, no evidence of adoption yet.",
+  "key_risks": [
+   "Single maintainer; no outside users, issues or pull requests",
+   "Star growth stopped after the first 48 hours",
+   "Requires QEMU and hardware virtualization, which raises the barrier to adoption",
+   "Crowded space of cyber labs and VM tools"
+  ],
+  "durability_argument": "Steady solo releases and a clear learner audience suggest it may persist as the author's project, but without outside users or contributors, durability depends entirely on one person.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

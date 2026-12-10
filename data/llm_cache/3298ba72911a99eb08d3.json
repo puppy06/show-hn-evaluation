@@ -1,0 +1,109 @@
+{
+ "repo": "scarif-labs/horus",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:05+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "scarif-labs/horus",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 5,
+   "hn_comments": 2,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 63,
+   "stars_total": 174,
+   "forks_total": 44,
+   "new_stars_since_launch": 25,
+   "new_stars_first_48h": 5,
+   "first_48h_share_of_new_stars_percent": 20,
+   "stars_per_day_after_first_48h": 1.41,
+   "commits_before_launch": 240,
+   "commits_after_launch": 2,
+   "commits_after_first_48h": 1,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 2,
+   "outside_contributors_with_commits": 1,
+   "contributors_total": 5,
+   "top_contributor_share_percent": 81,
+   "outside_people": 39,
+   "outside_issues": 62,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": 85,
+   "median_maintainer_response_hours": 55,
+   "releases_total": 6,
+   "releases_after_launch": 0,
+   "momentum_score": 62,
+   "momentum_rank_percentile": 83,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Horus – Turn an old Android phone into a box for coding agents",
+   "repo_description": "Run Claude Code, Codex, and OpenCode on Android in a real Alpine Linux workspace. No root or Termux required.",
+   "readme_excerpt": "<div align=\"center\">\n\n<p><img src=\"docs/readme/banner.png\" width=\"880\" alt=\"Horus: the Eye of Horus above the name HORUS and the Claude Code, Codex, OpenCode, and shell marks\"></p>\n\n<br>\n\n**Claude Code, Codex, and OpenCode in a real Linux terminal on your Android phone.**\n\nNo root. No Termux. Open source.\n\n<a href=\"https://f-droid.org/packages/com.scariflabs.horus/\"><img src=\"https://fdroid.gitlab.io/artwork/badge/get-it-on.png\" height=\"80\" alt=\"Get it on F-Droid\"></a>\n<a href=\"https://github.com/scarif-labs/horus/releases/latest\"><img src=\"docs/readme/get-apk-on-github.png\" height=\"80\" alt=\"Get the APK on GitHub\"></a>\n\n[![F-Droid](https://img.shields.io/f-droid/v/com.scariflabs.horus?label=F-Droid&color=80EB12&labelColor=0b0f0e)](https://f-droid.org/packages/com.scariflabs.horus/)\n[![GitHub release](https://img.shields.io/github/v/release/scarif-labs/horus?filter=v*&label=APK&color=80EB12&labelColor=0b0f0e)](https://github.com/scarif-labs/horus/releases/latest)\n[![Android 7.0+](https://img.shields.io/badge/Android-7.0%2B%20·%20arm64-80EB12?labelColor=0b0f0e)](https://f-droid.org/packages/com.scariflabs.horus/)\n[![MIT license](https://img.shields.io/badge/license-MIT-80EB12?labelColor=0b0f0e)](LICENSE)\n\n[Website](https://scariflabs.com/horus) · [Docs](https://scariflabs.com/horus/docs) · [CLI](cli/README.md) · [Issues](https://github.com/scarif-labs/horus/issues) · [Discussions](https://github.com/scarif-labs/horus/discussions)\n\n<br>\n\n<img src=\"docs/screenshots/launcher.png\" width=\"180\" alt=\"Horus home screen\">&nbsp;\n<img src=\"docs/screenshots/claude.png\" width=\"180\" alt=\"Claude Code running in Horus\">&nbsp;\n<img src=\"docs/screenshots/codex.png\" width=\"180\" alt=\"Codex editing and testing code in Horus\">&nbsp;\n<img src=\"docs/screenshots/ffmpeg.png\" width=\"180\" alt=\"ffmpeg encoding 1080p video in the Horus shell\">\n\n</div>\n\n<br>\n\nHorus gives your phone a full ARM64 Linux workspace (Alpine, or Debian if you\nprefer) and a proper terminal to drive it, then puts the coding agents one tap\naway. Pick Claude Code, Codex, OpenCode, or a plain zsh shell, point it at a\nproject, and let it work; sessions keep running with the screen off.\n\nFor the launch demo, Claude Code downloaded a film, installed ffmpeg, and cut\na trailer, while Codex trained a neural network from scratch to 97.97% on\nMNIST. Both ran on a budget phone from 2021.\n\n<p align=\"center\">𓋹 &nbsp; 𓊽 &nbsp; 𓌀 &nbsp; 𓂀 &nbsp; 𓌀 &nbsp; 𓊽 &nbsp; 𓋹</p>\n\n## 𓂻 Install\n\n1. **Get the app** from [F-Droid](https://f-droid.org/packages/com.scariflabs.horus/),\n   or download the APK from [GitHub Releases](https://github.com/scarif-labs/horus/releases/latest).\n   Both are the same F-Droid-signed file, so you can switch between them and\n   keep your data.\n2. **Open Horus, pick Alpine or Debian, and set a password.** It downloads\n   Linux (a few MB for Alpine, about 17 MB for Debian) and sets up the\n   workspace.\n3. **Tap an agent.** It installs on first open, and you sign in to your\n   account inside the agent itself.\n\nYou need an ARM64 phone on Android 7.0 or newer. New to all this? The\n[beginner's guide](https://scariflabs.com/horus/docs) starts from zero.\n\n## 𓋹 What you get\n\n<table>\n<tr><td>\n\n### 𓉐 A real Linux box\nAlpine Linux in app storage, or Debian 13 (experimental) for programs that\nneed glibc, checked against a pinned SHA-256 before it's unpacked. `git`,\n`curl`, `jq`, `rg`, `python3`, and Node arrive when you first need them, and\n`apk add` or `apt install` gets you the rest. You get your own u",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "My 2018 phone is running this."
+    },
+    {
+     "by_submitter": false,
+     "text": "Tried it on an old android I had lying around Any plans for ios?"
+    }
+   ],
+   "recent_commit_messages": [
+    "Resolve the guest's DNS through Android so Private DNS applies (#337)",
+    "Follow the default network in the guest resolver (#117)"
+   ],
+   "recent_outside_issue_titles": [
+    "Codex quit unexpectedly",
+    "Codex install failed",
+    "Codex quit unexpectedly",
+    "Linux shell install failed",
+    "Claude Code install failed",
+    "Claude Code quit unexpectedly",
+    "Linux shell install failed",
+    "Linux shell install failed",
+    "Linux shell install failed",
+    "Claude Code install failed",
+    "Codex install failed",
+    "Claude Code quit unexpectedly",
+    "Claude Code install failed",
+    "Linux shell install failed",
+    "Linux shell install failed"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An Android app that provides a rootless Alpine or Debian ARM64 Linux workspace and terminal, with one-tap launching of Claude Code, Codex and OpenCode.\",\"problem_solved\":\"Lets people run AI coding agents on an old or spare Android phone without root or Termux setup.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Many outside people (39) filed issues (62), which shows real installs, and maintainers respond to most of them. But development after launch is thin, with only 2 commits on 2 active days, no releases since launch, and no outside pull requests. Star growth is modest and steady.\",\"key_risks\":[\"Post-launch development is nearly absent while a large backlog of install and crash issues accumulates\",\"Issues are mostly failure reports, so many users may be hitting broken installs, and there are no outside pull requests to help\",\"Depends on third-party agent CLIs and Android quirks, which can break the app without any change on the maintainers' side\",\"Median maintainer response time of 55 hours may frustrate users as issue volume grows\"],\"durability_argument\":\"Real user demand is visible in the issue volume, F-Droid distribution and a mature pre-launch history, which favor longevity. But it will only last if the maintainers resume regular fixes and releases, since the current post-launch pace does not match the reported breakage.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4782,
+    "output_tokens": 479,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An Android app that provides a rootless Alpine or Debian ARM64 Linux workspace and terminal, with one-tap launching of Claude Code, Codex and OpenCode.",
+  "problem_solved": "Lets people run AI coding agents on an old or spare Android phone without root or Termux setup.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Many outside people (39) filed issues (62), which shows real installs, and maintainers respond to most of them. But development after launch is thin, with only 2 commits on 2 active days, no releases since launch, and no outside pull requests. Star growth is modest and steady.",
+  "key_risks": [
+   "Post-launch development is nearly absent while a large backlog of install and crash issues accumulates",
+   "Issues are mostly failure reports, so many users may be hitting broken installs, and there are no outside pull requests to help",
+   "Depends on third-party agent CLIs and Android quirks, which can break the app without any change on the maintainers' side",
+   "Median maintainer response time of 55 hours may frustrate users as issue volume grows"
+  ],
+  "durability_argument": "Real user demand is visible in the issue volume, F-Droid distribution and a mature pre-launch history, which favor longevity. But it will only last if the maintainers resume regular fixes and releases, since the current post-launch pace does not match the reported breakage.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

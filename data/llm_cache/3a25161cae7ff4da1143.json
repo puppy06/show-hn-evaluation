@@ -1,0 +1,99 @@
+{
+ "repo": "MacroMag-os/MacroMag-os",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:24:52+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "MacroMag-os/MacroMag-os",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 41,
+   "stars_total": 7,
+   "forks_total": 4,
+   "new_stars_since_launch": 3,
+   "new_stars_first_48h": 1,
+   "first_48h_share_of_new_stars_percent": 33,
+   "stars_per_day_after_first_48h": 0.15,
+   "commits_before_launch": 222,
+   "commits_after_launch": 93,
+   "commits_after_first_48h": 80,
+   "active_days_after_launch": 11,
+   "active_days_after_first_48h": 9,
+   "commit_authors_after_launch": 4,
+   "outside_contributors_with_commits": 1,
+   "contributors_total": 5,
+   "top_contributor_share_percent": 79,
+   "outside_people": 1,
+   "outside_issues": 0,
+   "outside_pull_requests": 1,
+   "outside_pull_requests_merged": 1,
+   "maintainer_response_rate_percent": 100,
+   "median_maintainer_response_hours": 12,
+   "releases_total": 12,
+   "releases_after_launch": 2,
+   "momentum_score": 70,
+   "momentum_rank_percentile": 89,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: MacroMag OS – Modular Linux Distro with a Rust Object Shell (VOS)",
+   "repo_description": "MacroMag OS 3.0 — Stable, lightweight x86_64 and ARM64 Linux desktop distribution with VOS Shell, MUR package manager, Docker Cloud, and Xfce, without GNU/systemd heavy tools write in Rust.",
+   "readme_excerpt": " # MacroMag OS: Modular Linux Distribution with Xfce by Adrian Morawski\n\n<p align=\"center\">\n  <img src=\"img.jpg\" alt=\"MacroMag OS Demo\" width=\"100%\">\n</p>\n\n\n[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24590073.svg)](https://doi.org/10.5281/zenodo.24590073) \n\n[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/16688/badge)](https://www.bestpractices.dev/projects/16688)\n\n[![MacroMag OS | AlternativeTo](https://alternativeto.net/static/badges/badge-compact-color.svg)](https://alternativeto.net/software/macromag-os/about/?utm_source=badge&utm_medium=referral)\n[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)\n[![Status: Active](https://img.shields.io/badge/Status-Released-orange.svg)](#)\n[![Language: Rust & C](https://img.shields.io/badge/Language-Rust%20%26%20C-dea584.svg)](#)\n[![Zero Telemetry](https://img.shields.io/badge/Telemetry-Zero-brightgreen.svg)](#)\n[![Build MacroMag ISO](https://github.com/MacroMag-os/MacroMag-32/actions/workflows/release.yml/badge.svg)](https://github.com/MacroMag-os/MacroMag-32/actions/workflows/release.yml)\n[![GitHub Stars](https://img.shields.io/github/stars/MacroMag-os/MacroMag-32?style=social)](https://github.com/MacroMag-os/MacroMag-32/stargazers)\n[![GitHub Forks](https://img.shields.io/github/forks/MacroMag-os/MacroMag-32?style=social)](https://github.com/MacroMag-os/MacroMag-32/network/members)\n[![GitHub Issues](https://img.shields.io/github/issues/MacroMag-os/MacroMag-32)](https://github.com/MacroMag-os/MacroMag-32/issues)\n[![Last Commit](https://img.shields.io/github/last-commit/MacroMag-os/MacroMag-32)](https://github.com/MacroMag-os/MacroMag-32/commits/main)\n[![Open Collective](https://img.shields.io/opencollective/all/macromag?label=Open%20Collective)](https://opencollective.com/macromag)\n\n## MacroMag OS 3.0 – Xfce Graphical Interface (GUI)\n\nMacroMag OS is now an official, lightweight Linux distribution featuring the Xfce desktop environment alongside the Virtual Object Shell (VOS).\n\n### What's New in Version 3.0\n* **Graphical User Interface (GUI):** Ships with the Xfce desktop environment, dock, login screen, file manager, and settings panel.\n* **Pre-installed Software:** Includes Chromium Browser, LibreOffice, GIMP, Text Editor, Validrive, and MUR & VOS terminals.\n* **Hardware & Connectivity:** Adds support for UEFI mode, Wi-Fi, and Bluetooth.\n* **Supported Architectures:** Available as ISO images for PC (`x86-64`) and Mobile (`arm64`).\n\n[Download MacroMag OS 3.0 Xfce ISO](https://macromag.org/iso.html)\n\n\n## Download ISO Images & Official Mirrors\n\nBootable `.iso` images (tested on real hardware and virtual machines) are available through our official channels:\n\n* **Official Website:** [macromag.org](https://macromag.org)\n* **Primary Releases (GitHub):** [Download Latest ISO (x86_64 & ARM64)](https://github.com/Macromag-os/Macromag-os)\n* **European Mirror (Codeberg):** [codeberg.org/Macromag-os/MacroMag-os](https://codeberg.org/Macromag-os/Macromag-os)\nMinimalist,Linux distribution (`x86_64` & `aarch64`) powered by a stripped-down Linux Kernel and the **Virtualized Object Shell (VOS)**, written in Rust and C to replace legacy GNU/POSIX utilities with typed in-memory object pipelines.\n\n## Website of Macromag\n**[Website](https://macromag.org)**\n\n## How to install tools\n\n**mur sync**    **mur install <pkg>**         **mur list**\n\n# MacroMag OS – UEFI Secure Boot Support\n\n## Technical Changes\n- **Bootloader:** Replaced ",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Add files via upload",
+    "Add files via upload",
+    "Delete grubx64.efi",
+    "Delete MOK.der",
+    "Delete efiboot.img",
+    "Add files via upload",
+    "Document UEFI Secure Boot support in README",
+    "Fix FAT32 volume label length (max 11 chars)",
+    "Fix YAML syntax in build-rpi-zero workflow",
+    "Add Raspberry Pi Zero WH (ARMv6) image builder and workflow",
+    "Change demo image in README",
+    "Rename hero.jpg to img.jpg",
+    "Rename Zrzut ekranu 2026-12-05 204537.png to hero.jpg",
+    "Add files via upload",
+    "Delete hero.jpg"
+   ],
+   "recent_outside_issue_titles": [
+    "Update README.md"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A small Linux distribution with an Xfce desktop, a Rust-based object shell (VOS), and its own package manager (MUR), shipped as x86_64 and ARM64 ISOs.\",\"problem_solved\":\"Offers a lightweight, GNU- and systemd-light desktop distro with typed object pipelines in place of traditional POSIX shell utilities, for hobbyists and alternative-OS users.\",\"category\":\"end-user application\",\"verdict\":\"mixed\",\"rationale\":\"Development continues well after launch (many commits on 9 active days beyond the first 48 hours, 12 releases, 2 since launch), but top contributor share is high and outside engagement is a single merged README pull request. Stars and HN reaction are negligible.\",\"key_risks\":[\"Only one outside contributor, and that pull request just edits the README\",\"Very little adoption evidence: few stars, one HN point, no comments, no outside issues\",\"Largely one author, and commit messages like 'Add files via upload' suggest binary-heavy, churny history\",\"README leans on badges and bold claims (stable, tested on real hardware) that are hard to verify\"],\"durability_argument\":\"Steady solo-led development and frequent releases suggest the author will keep working on it, but without real users or contributors the project may stay a personal effort. Distros are hard to grow without community.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":true,\"disagreement_reason\":\"A momentum score of 70 (89th percentile) overstates adoption: the score reflects the author's own steady commits, while independent evidence is one trivial README pull request and almost no stars or discussion.\"}",
+   "usage": {
+    "input_tokens": 4636,
+    "output_tokens": 532,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A small Linux distribution with an Xfce desktop, a Rust-based object shell (VOS), and its own package manager (MUR), shipped as x86_64 and ARM64 ISOs.",
+  "problem_solved": "Offers a lightweight, GNU- and systemd-light desktop distro with typed object pipelines in place of traditional POSIX shell utilities, for hobbyists and alternative-OS users.",
+  "category": "end-user application",
+  "verdict": "mixed",
+  "rationale": "Development continues well after launch (many commits on 9 active days beyond the first 48 hours, 12 releases, 2 since launch), but top contributor share is high and outside engagement is a single merged README pull request. Stars and HN reaction are negligible.",
+  "key_risks": [
+   "Only one outside contributor, and that pull request just edits the README",
+   "Very little adoption evidence: few stars, one HN point, no comments, no outside issues",
+   "Largely one author, and commit messages like 'Add files via upload' suggest binary-heavy, churny history",
+   "README leans on badges and bold claims (stable, tested on real hardware) that are hard to verify"
+  ],
+  "durability_argument": "Steady solo-led development and frequent releases suggest the author will keep working on it, but without real users or contributors the project may stay a personal effort. Distros are hard to grow without community.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": true,
+  "disagreement_reason": "A momentum score of 70 (89th percentile) overstates adoption: the score reflects the author's own steady commits, while independent evidence is one trivial README pull request and almost no stars or discussion."
+ }
+}

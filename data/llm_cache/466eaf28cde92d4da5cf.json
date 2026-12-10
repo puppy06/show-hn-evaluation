@@ -1,0 +1,91 @@
+{
+ "repo": "Illyism/next-fast-i18n",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:02+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "Illyism/next-fast-i18n",
+  "signals": {
+   "days_since_launch": 11,
+   "hn_points": 1,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 0,
+   "stars_total": 26,
+   "forks_total": 1,
+   "new_stars_since_launch": 27,
+   "new_stars_first_48h": 25,
+   "first_48h_share_of_new_stars_percent": 93,
+   "stars_per_day_after_first_48h": 0.21,
+   "commits_before_launch": 4,
+   "commits_after_launch": 4,
+   "commits_after_first_48h": 1,
+   "active_days_after_launch": 3,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 3,
+   "releases_after_launch": 2,
+   "momentum_score": 24,
+   "momentum_rank_percentile": 38,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: next-fast-i18n - 0-dep i18n for Next.js",
+   "repo_description": "Zero-dependency i18n for Next.js App Router (Next.js 15/16, React 19). 27x-39x faster than next-intl, 82% smaller client JS, 99% smaller RSC payload.",
+   "readme_excerpt": "# next-fast-i18n\n\n[![CI](https://github.com/Illyism/next-fast-i18n/actions/workflows/ci.yml/badge.svg)](https://github.com/Illyism/next-fast-i18n/actions/workflows/ci.yml)\n[![npm version](https://img.shields.io/npm/v/next-fast-i18n)](https://www.npmjs.com/package/next-fast-i18n)\n[![license](https://img.shields.io/npm/l/next-fast-i18n)](./LICENSE)\n[![zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)](./package.json)\n\nZero-dependency i18n for **Next.js 15/16 App Router** (React 19, TypeScript 7). A smaller, faster alternative to `next-intl` with full ICU parity across all locales, scoped RSC payloads, clean `308` routing, and deterministic CLDR formatting.\n\n![next-fast-i18n install command and benchmark results against next-intl](https://raw.githubusercontent.com/Illyism/next-fast-i18n/main/assets/next-fast-i18n-cover.png)\n\n- **17.5x to 27.6x faster rendering than `next-intl` even with AOT precompilation** (29x to 37x faster vs `next-intl` defaults; 17.5x faster in end-to-end React 19 `renderToString` SSR across 10 languages)\n- **Full ICU MessageFormat parity by default across all locales** (`{var}`, 6-form CLDR plurals via native `Intl.PluralRules` + `=N` + `offset:N`, `select`, `selectordinal`, inline `number`/`date`/`time` + skeletons, ICU apostrophe escaping, nested `t.rich()` / `t.markup()`, `t.raw()`, and `createFormatter` with `relativeTime`/`list`/`dateTimeRange`)\n- **Opt-in `/lite` subpath (`next-fast-i18n/lite`) for ultra-small bundles** (`2.66 KB` gz provider + hooks, `4.05 KB` gz full app with nav + deterministic CLDR formatter: 2x smaller than precompiled `next-intl`)\n- **Smaller client JS even with full ICU vs precompiled `next-intl`, with zero `next.config` plugin** (`5.16 KB` vs `5.23 KB` gz for provider + hooks; `7.10 KB` vs `7.92 KB` gz with `useFormatter` + navigation; `-58%` to `-84%` vs `next-intl` defaults)\n- **99% smaller RSC payload vs passing full dictionaries** (`0.55 KB` vs `67.2 KB`) via built-in `pickMessages()` and `<I18nMessages>` deep-merging (both libraries support manual slicing; `next-fast-i18n` includes deep-merge islands out of the box)\n- **Zero Alpine Docker `#418` hydration drift** with deterministic CLDR UTC date and integer formatters for `en`/`de`/`fr`/`it` and cached `Intl` fallback for all other locales\n- **Plain `308` URL-only routing** in Next.js 16 `proxy.ts` (`middleware.ts`) with no `next.config` plugin, no `307` cookie redirects, unconditional `x-locale` anti-spoofing, and open-redirect guards\n- **0 runtime dependencies** (`next` and `react` are optional peer dependencies)\n\nBuilt for [AgenturScout](https://agenturscout.ch) at [Magicspace](https://magicspace.agency).\n\n---\n\n## Why we built `next-fast-i18n`\n\nRunning [AgenturScout](https://agenturscout.ch) (a multilingual Next.js 16 directory in German, English, and French) surfaced four problems we kept hitting across Next.js i18n setups:\n\n1. **RSC payload bloat**: Passing a full locale dictionary into `<NextIntlClientProvider>` serialized 67 to 73 KB of JSON into every HTML response when client components only read 5 to 15 keys.\n2. **Per-request SSR overhead**: Re-parsing ICU syntax or re-creating per-render `Intl` memoizers on every SSR request added CPU time on pages with hundreds of translation calls.\n3. **Alpine Linux vs browser React `#418` errors**: Minimal Docker images ship different ICU data than Chrome and Safari (such as narrow no-break spaces `\\u202f` in French numbers or abbreviated month periods in Ger",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "Considering that Next.js is being used, I think bundle size is not important; if needed, I would use a framework like Solid to get a much smaller overall bundle size."
+    }
+   ],
+   "recent_commit_messages": [
+    "fix: guard protocol-relative path stripping and single-pass plural hash",
+    "chore: release v0.2.0",
+    "feat: add full 12-locale ICU parity, /lite subpath, and 3-way benchmarks",
+    "docs: add cover image"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A zero-dependency internationalization library for Next.js App Router that positions itself as a smaller, faster alternative to next-intl, with ICU message support and scoped RSC payloads.\",\"problem_solved\":\"Reduces i18n client bundle size, RSC payload bloat, SSR overhead and hydration mismatches for multilingual Next.js apps.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Development is real: three releases, two after launch, from one author, with a working CI badge. But 93 percent of new stars came in the first 48 hours, there are no outside issues or pull requests, a single contributor, and only one active day after the initial spike.\",\"key_risks\":[\"No outside users have filed issues or pull requests; adoption is unproven\",\"Author-run benchmark claims against next-intl are unverified by independent parties\",\"Single maintainer, with development activity tapering after launch\",\"Crowded space with a dominant incumbent; a lone HN comment questions the value of bundle-size savings in Next.js\"],\"durability_argument\":\"A focused tool built from a real production need (AgenturScout) may keep being maintained, but the star spike has faded and there is no sign yet of strangers using it. Durability hinges on whether the benchmark claims persuade next-intl users to try it.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4370,
+    "output_tokens": 459,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A zero-dependency internationalization library for Next.js App Router that positions itself as a smaller, faster alternative to next-intl, with ICU message support and scoped RSC payloads.",
+  "problem_solved": "Reduces i18n client bundle size, RSC payload bloat, SSR overhead and hydration mismatches for multilingual Next.js apps.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Development is real: three releases, two after launch, from one author, with a working CI badge. But 93 percent of new stars came in the first 48 hours, there are no outside issues or pull requests, a single contributor, and only one active day after the initial spike.",
+  "key_risks": [
+   "No outside users have filed issues or pull requests; adoption is unproven",
+   "Author-run benchmark claims against next-intl are unverified by independent parties",
+   "Single maintainer, with development activity tapering after launch",
+   "Crowded space with a dominant incumbent; a lone HN comment questions the value of bundle-size savings in Next.js"
+  ],
+  "durability_argument": "A focused tool built from a real production need (AgenturScout) may keep being maintained, but the star spike has faded and there is no sign yet of strangers using it. Durability hinges on whether the benchmark claims persuade next-intl users to try it.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

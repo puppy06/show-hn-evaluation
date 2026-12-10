@@ -1,0 +1,88 @@
+{
+ "repo": "marklyons/stackmaestro",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:28:23+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "marklyons/stackmaestro",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 1,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 0,
+   "stars_total": 0,
+   "forks_total": 0,
+   "new_stars_since_launch": 0,
+   "new_stars_first_48h": 0,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 20,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 0,
+   "momentum_rank_percentile": 2,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: StackMaestro – Local management of agent-generated stacks",
+   "repo_description": "Stack-aware Cursor/VS Code extension + MCP server for GitHub PR stacks",
+   "readme_excerpt": "# StackMaestro\n\nA stack-first view of your branches and PRs, inferred from git ancestry —\nno hand-maintained plan, no backend, no database. Coordination state\n(claims, agent identity, layer titles) lives in one file,\n`.git/stackmaestro/state.json`, shared across every worktree of a clone.\n\n[![Watch the StackMaestro demo](https://img.youtube.com/vi/KyPuRHNJK50/maxresdefault.jpg)](https://www.youtube.com/watch?v=KyPuRHNJK50)\n\nRead more: [StackMaestro: trying to make agent-written code understandable by humans](https://mklyons.com/blog/stackmaestro).\n\nThree ways to use it: a Cursor/VS Code sidebar, an MCP server for any\nagent's chat, and a standalone desktop app.\n\n## Prerequisites\n\n- **[GitHub CLI (`gh`)](https://cli.github.com), installed *and* authenticated**\n  (`gh auth login`) — required. StackMaestro shells out to it for every\n  PR/stack operation (`gh pr create`, `gh pr list`, `gh api .../stacks`);\n  without it, publishing and PR status just fail.\n- Node 20+, [pnpm](https://pnpm.io) (`corepack enable` picks up the\n  version this repo pins automatically)\n- A regular git repo with a GitHub remote\n\n## Build once\n\n```bash\ngit clone https://github.com/marklyons/stackmaestro && cd stackmaestro\npnpm install\npnpm -r build\n```\n\n## Install\n\n### Cursor / VS Code extension\n\n```bash\npnpm --filter stackmaestro package              # → apps/extension/stackmaestro-0.1.0.vsix\ncursor --install-extension apps/extension/stackmaestro-0.1.0.vsix\n```\n\nNo `cursor` on your PATH? Cmd+Shift+P → \"Shell Command: Install 'cursor'\ncommand in PATH\", or substitute `code`. Open any git repo afterward — the\nExplorer sidebar gets a \"StackMaestro\" section under your file tree.\n\n### MCP server (Claude Code, Cursor chat, any MCP client)\n\nClaude Code:\n```bash\nclaude mcp add --scope user stackmaestro -- node /absolute/path/to/stackmaestro/apps/mcp-server/dist/index.js\n```\n\nCursor — add to `~/.cursor/mcp.json`:\n```json\n{\n  \"mcpServers\": {\n    \"stackmaestro\": {\n      \"command\": \"node\",\n      \"args\": [\"/absolute/path/to/stackmaestro/apps/mcp-server/dist/index.js\"]\n    }\n  }\n}\n```\n\nExposes 9 tools: `list_stack`, `plan_feature`, `register_agent`,\n`claim_layer`, `release_layer`, `create_layer`, `ensure_worktree`,\n`publish_layer`, `sync_github_stack`.\n\n### Desktop app (standalone, no editor)\n\n```bash\npnpm --filter @stackmaestro/desktop package:app   # macOS only → apps/desktop/release/StackMaestro.app\nopen apps/desktop/release/StackMaestro.app\n```\n\nQuick iteration without a real app bundle: `pnpm --filter @stackmaestro/desktop start`.\n\n## How it works\n\n- **Stack = git ancestry.** A branch's parent is its closest real ancestor\n  by commit graph — no naming convention, no separate plan file.\n  `plan_feature`/`create_layer` also record the declared parent at\n  creation time, so a freshly-planned stack shows up correctly nested\n  before anyone's committed a line.\n- **Claims** mark \"someone's working on this layer\" — name, reason, 90\n  -minute TTL. A conflicting claim is rejected with who already holds it.\n- **Agent identity.** Call `register_agent` once (prompt, optional `lab`\n  for branding, optional `parentAgentId` if spawned by another agent)\n  before claiming anything. You get an `agentId` and a Greek-mythology\n  name, shown as a floating badge with a lab-colored icon, and a\n  \"subagent of X\" lineage tag when applicable.\n- **Publishing** pushes the branch, opens a draft PR against its stack\n  parent, and registers/extends it as a real GitHub stack (native\n  Stacked-PRs API) — link",
+   "top_hn_comments": [
+    {
+     "by_submitter": true,
+     "text": "Hi HN, this is a quick demo of a tool I built in attempt to work more easily with stacks. The idea is that if you build with the stack in mind from the very beginning, you can organize work more efficiently, and make your code more reviewable. I wrote a blog post on my thoughts here: https://mklyons.com/blog/stackmaestro"
+    }
+   ],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Cursor/VS Code extension, MCP server and desktop app that infer branch and PR stacks from git ancestry and coordinate agent claims on stack layers.\",\"problem_solved\":\"Helps developers working with multiple coding agents keep agent-written code organized as reviewable stacked pull requests.\",\"category\":\"developer tool\",\"verdict\":\"inflated\",\"rationale\":\"After launch there were no commits and no active development days. No outside person filed an issue or pull request. The repo has no stars, no forks and no releases, and the launch drew only one HN point and one comment, from the author. The momentum score of 0 and the no_post_launch_commits flag confirm there was no follow-through.\",\"key_risks\":[\"No development since launch; the author's 20 commits all predate the post\",\"Zero outside users, issues, pull requests or contributors\",\"Sole contributor; depends on GitHub's newer stacked-PR API and the gh CLI\",\"Install requires building from source, which limits adoption\"],\"durability_argument\":\"With no traction and no post-launch work, there is no evidence interest will persist. The idea is reasonable, but the project currently looks like a one-person demo that stalled after posting.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4331,
+    "output_tokens": 418,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Cursor/VS Code extension, MCP server and desktop app that infer branch and PR stacks from git ancestry and coordinate agent claims on stack layers.",
+  "problem_solved": "Helps developers working with multiple coding agents keep agent-written code organized as reviewable stacked pull requests.",
+  "category": "developer tool",
+  "verdict": "inflated",
+  "rationale": "After launch there were no commits and no active development days. No outside person filed an issue or pull request. The repo has no stars, no forks and no releases, and the launch drew only one HN point and one comment, from the author. The momentum score of 0 and the no_post_launch_commits flag confirm there was no follow-through.",
+  "key_risks": [
+   "No development since launch; the author's 20 commits all predate the post",
+   "Zero outside users, issues, pull requests or contributors",
+   "Sole contributor; depends on GitHub's newer stacked-PR API and the gh CLI",
+   "Install requires building from source, which limits adoption"
+  ],
+  "durability_argument": "With no traction and no post-launch work, there is no evidence interest will persist. The idea is reasonable, but the project currently looks like a one-person demo that stalled after posting.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

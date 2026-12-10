@@ -1,0 +1,92 @@
+{
+ "repo": "legend-of-alan/ghostmode",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:39+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "legend-of-alan/ghostmode",
+  "signals": {
+   "days_since_launch": 13,
+   "hn_points": 4,
+   "hn_comments": 4,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 10,
+   "stars_total": 15,
+   "forks_total": 1,
+   "new_stars_since_launch": 11,
+   "new_stars_first_48h": 10,
+   "first_48h_share_of_new_stars_percent": 91,
+   "stars_per_day_after_first_48h": 0.09,
+   "commits_before_launch": 132,
+   "commits_after_launch": 1,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 1,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 2,
+   "releases_after_launch": 1,
+   "momentum_score": 14,
+   "momentum_rank_percentile": 22,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Open-Sourced Code Mode to Cut ~60% of My Rust Agent's Token Burn",
+   "repo_description": "Code Mode for Rust agents: sandboxed execute and poll tools for agentic REPL loops.",
+   "readme_excerpt": "<p align=\"center\"><img src=\"assets/ghostmode-logo.png\" alt=\"Ghost Mode: Code Mode for Rust agents.\"></p>\n<p align=\"center\"><a href=\"https://github.com/legend-of-alan/ghostmode/actions/workflows/ci.yml\"><img src=\"https://img.shields.io/github/actions/workflow/status/legend-of-alan/ghostmode/ci.yml?branch=main&label=CI\" alt=\"CI\"></a> <a href=\"https://crates.io/crates/ghostmode\"><img src=\"https://img.shields.io/crates/v/ghostmode\" alt=\"crates.io\"></a> <a href=\"#license\"><img src=\"https://img.shields.io/badge/license-MIT-blue\" alt=\"License: MIT\"></a> <a href=\"https://github.com/sponsors/legend-of-alan\"><img src=\"https://img.shields.io/badge/sponsor-%E2%99%A5-db61a2?logo=githubsponsors\" alt=\"Sponsor\"></a></p>\n\n# Ghost Mode\n\nGhost Mode is a Rust library that brings Code Mode to agents. With normal tool calls, every result goes back to the model before it can ask for the next one. Ghost Mode lets the model write a short Python script that chains the calls itself, so intermediate results never go back to the model.\n\nThink about it like this: normal tool calling is like going back to the store 30 times to get 30 items. Code Mode is one trip with a shopping list.\n\nSay the model needs to know why a pull request's checks failed. Each step needs the one before it. The pull request gives the commit, the commit gives the check runs, and each failed run gives a log. With normal tool calls, that's a round trip to the model per step, and every full result goes through the model. With Ghost Mode, the model sends one script:\n\n```python\npr = get_pull_request(number=42)\nruns = list_check_runs(commit=pr[\"head_sha\"])\nfailed = [run for run in runs if run[\"conclusion\"] == \"failure\"]\n[{\"check\": run[\"name\"], \"log\": get_log(run_id=run[\"id\"])[-500:]} for run in failed]\n```\n\nThe script runs inside your process. The model only gets the last 500 characters of each failed log, not the pull request, every check run, and every full log.\n\n## Why Ghost Mode\n\n- **Fewer tokens.** Anthropic cut one workflow from 150,000 tokens to 2,000 (98.7% less) by having the agent write code against its tools instead of loading every tool definition up front ([post](https://www.anthropic.com/engineering/code-execution-with-mcp)). Cloudflare fits its whole API, 2,500+ endpoints, into about 1,000 tokens, where plain MCP tools would take 1.17 million ([post](https://blog.cloudflare.com/code-mode-mcp/)).\n- **API bills up to 70% lower.** Across eight models, code mode cut cost by 70.6% for GPT-5.4 and 40.7% on average ([benchmark](https://www.ijcaonline.org/archives/volume187/number136/mbat-ijca-2026-e10508249e55.pdf)). Intermediate results never reach the model, so you aren't billed for them as input on every later step.\n- **Fewer steps, better results.** Models have read way more code than tool-call JSON. Across 17 models, CodeAct's code actions needed up to 30% fewer actions and scored up to 20 points higher success than JSON or text tool calls ([paper](https://arxiv.org/abs/2402.01030)).\n\n> Savings depend on the model. In the eight-model benchmark, weaker models retried failed scripts until some runs cost more than plain tool calls, and Gemini models passed fewer tasks. A [pre-registered study](https://arxiv.org/abs/2611.19123) measured 70% to 90% fewer tokens with three open-weight models. In Ghost Mode, the `Limits` you build the `Sandbox` with cap how much any one result can add (40,000 characters by default).\n\nThose are other teams' Code Mode numbers. Ghost Mode brings the same idea to ",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "> by having the agent write code against its tools instead of loading every tool definition up front what does \"write code against its tools\" mean in practice?"
+    },
+    {
+     "by_submitter": false,
+     "text": "Hm, my claude code and codex always write scripts in python or js, depends on project, without any ghost modes..."
+    }
+   ],
+   "recent_commit_messages": [
+    "D: Bump the crate version to 0.1.1 [S] (#179)"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Rust library that lets LLM agents write short Python scripts chaining tool calls inside a sandbox, so intermediate results never return to the model.\",\"problem_solved\":\"Reduces token usage and round trips for Rust agent developers whose agents otherwise pass every tool result back through the model.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"Nearly all new stars (91 percent) arrived in the first 48 hours, with no commits after that window, no outside issues or pull requests, and one contributor. A crates.io release and 132 pre-launch commits show a real, maintained library, but no independent adoption yet.\",\"key_risks\":[\"No outside people have opened issues or pull requests, so real usage is unproven\",\"Development stopped after the first 48 hours, with only a version bump post-launch\",\"Code Mode is a known pattern; sandboxing depth and the ~60% savings claim are the author's own\",\"Heavy HN skepticism: commenters say existing agents already write scripts without this\"],\"durability_argument\":\"The concept is credible and published to crates.io, but with one maintainer, flat star growth and no external users, lasting interest depends on the author continuing to build and finding real adopters.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4277,
+    "output_tokens": 433,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Rust library that lets LLM agents write short Python scripts chaining tool calls inside a sandbox, so intermediate results never return to the model.",
+  "problem_solved": "Reduces token usage and round trips for Rust agent developers whose agents otherwise pass every tool result back through the model.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "Nearly all new stars (91 percent) arrived in the first 48 hours, with no commits after that window, no outside issues or pull requests, and one contributor. A crates.io release and 132 pre-launch commits show a real, maintained library, but no independent adoption yet.",
+  "key_risks": [
+   "No outside people have opened issues or pull requests, so real usage is unproven",
+   "Development stopped after the first 48 hours, with only a version bump post-launch",
+   "Code Mode is a known pattern; sandboxing depth and the ~60% savings claim are the author's own",
+   "Heavy HN skepticism: commenters say existing agents already write scripts without this"
+  ],
+  "durability_argument": "The concept is credible and published to crates.io, but with one maintainer, flat star growth and no external users, lasting interest depends on the author continuing to build and finding real adopters.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

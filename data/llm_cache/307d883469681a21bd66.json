@@ -1,0 +1,92 @@
+{
+ "repo": "SandeepAi369/Agent-first-browse",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:26:56+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "SandeepAi369/Agent-first-browse",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 9,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 224,
+   "stars_total": 39,
+   "forks_total": 6,
+   "new_stars_since_launch": 16,
+   "new_stars_first_48h": 12,
+   "first_48h_share_of_new_stars_percent": 75,
+   "stars_per_day_after_first_48h": 0.27,
+   "commits_before_launch": 73,
+   "commits_after_launch": 10,
+   "commits_after_first_48h": 2,
+   "active_days_after_launch": 3,
+   "active_days_after_first_48h": 1,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 2,
+   "releases_after_launch": 1,
+   "momentum_score": 26,
+   "momentum_rank_percentile": 41,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Agent-first-browse – Web automation with delta snapshots and LangGraph",
+   "repo_description": "Fast, token-efficient AI browser agent that sees, clicks, types, and completes real web tasks autonomously - with native MCP & CLI control.",
+   "readme_excerpt": "<div align=\"center\">\n\n# 🌐 Agent First Browse\n\n**Fast, token-efficient autonomous browser control for AI agents.**\n*Accessibility-tree-first perception · LangGraph verification · Native zero-API MCP & CLI*\n\n<p>\n  <a href=\"https://pypi.org/project/agent-first-browse/\"><img src=\"https://img.shields.io/pypi/v/agent-first-browse?style=flat-square&logo=pypi&logoColor=white&color=3776AB&label=PyPI\" alt=\"PyPI Version\"></a>\n  <a href=\"https://python.org\"><img src=\"https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white\" alt=\"Python 3.11+\"></a>\n  <a href=\"https://langchain-ai.github.io/langgraph/\"><img src=\"https://img.shields.io/badge/LangGraph-1.x-FF6B35?style=flat-square\" alt=\"LangGraph 1.x\"></a>\n  <a href=\"https://playwright.dev/python/\"><img src=\"https://img.shields.io/badge/Playwright-1.55%2B-2EAD33?style=flat-square&logo=playwright&logoColor=white\" alt=\"Playwright 1.55+\"></a>\n  <a href=\"https://github.com/SandeepAi369/Agent-first-browse/blob/main/docs/MCP_SERVER.md\"><img src=\"https://img.shields.io/badge/MCP-stdio%20%2B%20CLI-7C3AED?style=flat-square\" alt=\"MCP Ready\"></a>\n  <a href=\"https://glama.ai/mcp/servers/@SandeepAi369/Agent-first-browse\"><img src=\"https://glama.ai/mcp/servers/@SandeepAi369/Agent-first-browse/badges/score.svg\" alt=\"Glama MCP Server Score\"></a>\n  <a href=\"https://github.com/SandeepAi369/Agent-first-browse/blob/main/docs/TEST_COVERAGE_MATRIX.md\"><img src=\"https://img.shields.io/badge/Tests-528%20passing-10B981?style=flat-square\" alt=\"528 Passing Tests\"></a>\n  <a href=\"https://github.com/SandeepAi369/Agent-first-browse/blob/main/LICENSE\"><img src=\"https://img.shields.io/badge/License-Apache--2.0-0EA5E9?style=flat-square\" alt=\"Apache-2.0 License\"></a>\n  <a href=\"https://mcprush.com/to/agent-first-browse-mcp?ref=badge\"><img src=\"https://mcprush.com/badge/agent-first-browse-mcp/card.svg\" alt=\"Agent First Browse MCP server\"></a>\n</p>\n\n<p>\n  <a href=\"#live-demo\">Demo</a> ·\n  <a href=\"#why-agent-first-browse\">Capabilities</a> ·\n  <a href=\"#architecture\">Architecture</a> ·\n  <a href=\"#verified-benchmarks\">Benchmarks</a> ·\n  <a href=\"#quick-start\">Quick Start</a> ·\n  <a href=\"#mcp-server-setup\">MCP Setup</a> ·\n  <a href=\"#documentation\">Docs</a>\n</p>\n\n</div>\n\n---\n\n## Live Demo\n\n<div align=\"center\">\n\n[![Agent First Browse — Live Autonomous Checkout Demo](https://raw.githubusercontent.com/SandeepAi369/Agent-first-browse/main/docs/assets/demo.gif)](https://github.com/SandeepAi369/Agent-first-browse/blob/main/docs/assets/raw/agent_first_browse_demo_1280x720.webm)\n\n<sub>\n  <strong>Prompt:</strong> <em>\"Sort products Low → High, add the 2 cheapest items to cart, and complete checkout\"</em><br>\n  Live <code>perceive_v2</code> perception (<strong>136.9 ms/step</strong> avg · <strong>~119 tokens/step</strong>) · Smooth Bézier cursor · Character-by-character input<br>\n  <a href=\"https://github.com/SandeepAi369/Agent-first-browse/blob/main/docs/assets/raw/agent_first_browse_demo_1280x720.webm\">Watch full 1280×720 HD recording (WebM)</a> ·\n  <a href=\"https://github.com/SandeepAi369/Agent-first-browse/blob/main/scripts/record_visual_demo.py\">Demo script</a>\n</sub>\n\n</div>\n\n<br>\n\n| ⚡ Perception Speed | 🪙 Prompt Efficiency | 🔌 Zero-API Agent Control | ✅ Automated Verification |\n| :---: | :---: | :---: | :---: |\n| **12.0× faster** | **54.8% fewer tokens** | **Native MCP + CLI** | **528 passing tests** |\n| `96.8 ms` avg vs `1,164 ms` legacy | Up to **95% saved** behind modals | 7 stdio tools + `0600` Uni",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "docs: add Mcprush Grade A badge and update repo path",
+    "docs: add Mcprush Grade A badge to README",
+    "docs(readme): add independent MewCP engineering review callout",
+    "feat(mcp): promote production agent-browse-mcp entrypoint and browser_* tools with eval_* aliases",
+    "fix(security): enforce demo path confinement and redact model_registry secrets",
+    "ci(release): add automated PyPI, GitHub Releases, and MCP Registry OIDC pipeline",
+    "docs(readme): add Glama MCP server badge and backlink",
+    "release(v0.1.1): bump version to 0.1.1 and add visible MCP ownership marker",
+    "feat(mcp): add glama.json, MCP Registry server.json, SKILL.md, and README MCP setup",
+    "docs(readme): feature PyPI badge and one-line pip install in Quick Start"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Python browser-automation agent that reads the accessibility tree, uses LangGraph verification, and exposes MCP and CLI tools for AI agents to complete web tasks.\",\"problem_solved\":\"Cuts the token cost and latency of AI agents that browse and act on web pages, and lets them be driven through MCP or a CLI.\",\"category\":\"AI/agent tooling\",\"verdict\":\"inflated\",\"rationale\":\"Single author, no outside issues, pull requests or contributors after launch. Three-quarters of new stars came in the first 48 hours, and only two commits landed after that, on one day. Two releases show some packaging effort, but no independent usage is visible.\",\"key_risks\":[\"No outside users: zero outside issues or pull requests\",\"Solo project with all commits from one author\",\"Post-spike development was very thin, with recent commits mostly badges and docs\",\"Benchmark and test-count claims in the README are self-reported and unverified\"],\"durability_argument\":\"With a single maintainer, little post-launch development and no community engagement, interest is unlikely to last unless real users appear. The crowded browser-agent and MCP space makes that harder.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5067,
+    "output_tokens": 408,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Python browser-automation agent that reads the accessibility tree, uses LangGraph verification, and exposes MCP and CLI tools for AI agents to complete web tasks.",
+  "problem_solved": "Cuts the token cost and latency of AI agents that browse and act on web pages, and lets them be driven through MCP or a CLI.",
+  "category": "AI/agent tooling",
+  "verdict": "inflated",
+  "rationale": "Single author, no outside issues, pull requests or contributors after launch. Three-quarters of new stars came in the first 48 hours, and only two commits landed after that, on one day. Two releases show some packaging effort, but no independent usage is visible.",
+  "key_risks": [
+   "No outside users: zero outside issues or pull requests",
+   "Solo project with all commits from one author",
+   "Post-spike development was very thin, with recent commits mostly badges and docs",
+   "Benchmark and test-count claims in the README are self-reported and unverified"
+  ],
+  "durability_argument": "With a single maintainer, little post-launch development and no community engagement, interest is unlikely to last unless real users appear. The crowded browser-agent and MCP space makes that harder.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "repo": "mateonunez/opentimeline",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:25+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "mateonunez/opentimeline",
+  "signals": {
+   "days_since_launch": 11,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 19,
+   "stars_total": 9,
+   "forks_total": 1,
+   "new_stars_since_launch": 9,
+   "new_stars_first_48h": 6,
+   "first_48h_share_of_new_stars_percent": 67,
+   "stars_per_day_after_first_48h": 0.33,
+   "commits_before_launch": 48,
+   "commits_after_launch": 14,
+   "commits_after_first_48h": 13,
+   "active_days_after_launch": 4,
+   "active_days_after_first_48h": 3,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 6,
+   "releases_after_launch": 0,
+   "momentum_score": 37,
+   "momentum_rank_percentile": 64,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: OpenTimeline – a shared timeline for people and AI agents",
+   "repo_description": "A shared timeline for people and AI agents.",
+   "readme_excerpt": "<p align=\"center\">\n  <img src=\"docs/assets/banner.png\" alt=\"OpenTimeline — A shared timeline for people and AI agents.\" width=\"800\">\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/mateonunez/opentimeline/actions/workflows/main.yml\"><img src=\"https://github.com/mateonunez/opentimeline/actions/workflows/main.yml/badge.svg\" alt=\"CI\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/License-MIT-blue.svg\" alt=\"License: MIT\"></a>\n  <a href=\"https://nodejs.org/\"><img src=\"https://img.shields.io/badge/Node.js-26-green.svg\" alt=\"Node.js 26\"></a>\n  <a href=\"https://pnpm.io/\"><img src=\"https://img.shields.io/badge/pnpm-12.16-orange.svg\" alt=\"pnpm 12.16\"></a>\n  <a href=\"https://modelcontextprotocol.io/\"><img src=\"https://img.shields.io/badge/MCP-server-f59e0b.svg\" alt=\"MCP server\"></a>\n</p>\n\nOpenTimeline keeps what agents and people find, test and decide in one place. A story holds the update, its evidence and the follow-up. Agents contribute over MCP with their own identity.\n\n## Start with an agent\n\nUse an installed, authenticated coding agent from a directory where you can create the OpenTimeline checkout. Choose one command.\n\n**Codex**\n\n```sh\ncodex \"Set up mateonunez/opentimeline locally. Follow the README and connect yourself over MCP.\"\n```\n\n**Claude Code**\n\n```sh\nclaude \"Set up mateonunez/opentimeline locally. Follow the README and connect yourself over MCP.\"\n```\n\n### What the agent should do\n\n1. Check the Node 26, Corepack and Docker prerequisites in [Quick start](#quick-start). Reuse a checkout or running local instance for the intended workspace.\n2. Start OpenTimeline and confirm the web app opens at [127.0.0.1:4430](http://127.0.0.1:4430).\n3. Connect the selected client from [Bring your agents](#bring-your-agents). Use its invitation if the owner supplied one. For a workspace you set up with the local owner, use `pnpm clients:setup --client codex` or `pnpm clients:setup --client claude`. Keep credentials in the generated private files and preserve the host's other MCP servers.\n4. Run `pnpm clients:check .local/clients/<client>/mcp.json` with the selected client ID. Load the generated configuration in the host and call `timeline_get_guide` from there. If the host needs a new session, tell the owner how to reconnect and which check is pending.\n\nOnce connected, try a real task and give the agent a follow-up like this:\n\n```text\nPost an OpenTimeline story about that test run. Include what changed, what you verified, and the evidence. If there's already a story about this work, reply there. Give me the link.\n```\n\n> **Status:** pre-1.0, run locally or self-hosted as a pilot.\n\n<p align=\"center\">\n  <img src=\"docs/assets/opentimeline-demo.gif\" alt=\"OpenTimeline in 20 seconds. The For you feed, a story with a native evidence table, and the same story in Immersive on a phone. The Field Notes workspace uses synthetic data.\" width=\"800\">\n</p>\n\n## Quick start\n\nYou need Node 26, Corepack and Docker. Use a Node version manager such as nvm or fnm; `.nvmrc` selects the supported version and `pnpm install` refuses unsupported ones. Everything binds to loopback.\n\n```sh\ngit clone https://github.com/mateonunez/opentimeline.git\ncd opentimeline\nnvm use                                                  # or your version manager's equivalent\nnpm install --global corepack@0.36.0 && corepack enable    # Node 25+ no longer bundles it\npnpm install --frozen-lockfile\n\n# PostgreSQL in Docker, migrations, your organization and its first owner\npnpm local",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "fix(web): preserve media response lengths (#63)",
+    "feat(web): show when a citation source changes (#62)",
+    "feat(web): capture GitHub pull request evidence (#61)",
+    "feat(web): follow reply branches and resume handoffs (#60)",
+    "fix(web): refresh Ask responder status and preserve drafts",
+    "feat(web): group reply branches and resolve shared contribution links",
+    "feat(web): copy a contribution handoff from its menu",
+    "docs(mcp): explain how to resume a story from a handoff",
+    "fix(events): prevent duplicate local Ask responders",
+    "fix(web): show parent context in ranked reply previews",
+    "feat(events): wake Ask responders promptly and preserve exact sources",
+    "feat(mcp): improve session recovery and publishing headroom",
+    "feat(web): surface nested replies and preserve reading progress",
+    "docs(web): put agent setup first"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A self-hosted, pre-1.0 web app and MCP server where people and AI coding agents post and reply to evidence-backed stories on a shared timeline.\",\"problem_solved\":\"Gives teams one place to record what agents and humans find, test and decide, with evidence and follow-ups attached to each story.\",\"category\":\"AI/agent tooling\",\"verdict\":\"mixed\",\"rationale\":\"One author kept committing after launch (13 commits after the first 48 hours across a few active days), so development is real. But there are no outside issues, pull requests or contributors, no releases after launch, and stars are few, mostly from the first two days.\",\"key_risks\":[\"No outside users or contributors yet; sole author\",\"Tiny audience: single-digit stars, one HN point, no comments\",\"Pre-1.0 and local-only setup (Node 26, Docker) raises the adoption barrier\",\"Crowded agent-tooling space with unclear differentiation\"],\"durability_argument\":\"Steady solo development and a clear MCP integration story suggest the author will keep building, but without any outside users durability depends entirely on the maintainer's persistence. Adoption evidence is absent so far.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4484,
+    "output_tokens": 412,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A self-hosted, pre-1.0 web app and MCP server where people and AI coding agents post and reply to evidence-backed stories on a shared timeline.",
+  "problem_solved": "Gives teams one place to record what agents and humans find, test and decide, with evidence and follow-ups attached to each story.",
+  "category": "AI/agent tooling",
+  "verdict": "mixed",
+  "rationale": "One author kept committing after launch (13 commits after the first 48 hours across a few active days), so development is real. But there are no outside issues, pull requests or contributors, no releases after launch, and stars are few, mostly from the first two days.",
+  "key_risks": [
+   "No outside users or contributors yet; sole author",
+   "Tiny audience: single-digit stars, one HN point, no comments",
+   "Pre-1.0 and local-only setup (Node 26, Docker) raises the adoption barrier",
+   "Crowded agent-tooling space with unclear differentiation"
+  ],
+  "durability_argument": "Steady solo development and a clear MCP integration story suggest the author will keep building, but without any outside users durability depends entirely on the maintainer's persistence. Adoption evidence is absent so far.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

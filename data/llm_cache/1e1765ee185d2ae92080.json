@@ -1,0 +1,84 @@
+{
+ "repo": "athos2113/fillvisa-os",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:30+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "athos2113/fillvisa-os",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 115,
+   "stars_total": 22,
+   "forks_total": 8,
+   "new_stars_since_launch": 0,
+   "new_stars_first_48h": 0,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 38,
+   "commits_after_launch": 2,
+   "commits_after_first_48h": 2,
+   "active_days_after_launch": 2,
+   "active_days_after_first_48h": 2,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 10,
+   "releases_after_launch": 1,
+   "momentum_score": 17,
+   "momentum_rank_percentile": 26,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: I open-sourced USCIS form",
+   "repo_description": "Open-source platform for U.S. immigration forms. Fill DS-160 and USCIS forms in-browser, generate ready-to-review PDFs, and self-host anywhere.",
+   "readme_excerpt": "<a href=\"https://fillvisa.com/\" target=\"_blank\" rel=\"noopener\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" alt=\"Fillvisa\" srcset=\"https://github.com/athos2113/fillvisa-os/blob/main/assets/fillvisa_banner.png\" />\n    <img alt=\"Fillvisa\" src=\"https://github.com/athos2113/fillvisa-os/blob/main/assets/fillvisa_banner.png\" />\n  </picture>\n</a>\n\n<h4 align=\"center\">\n  <a href=\"https://fillvisa.com/demo\">Live Demo</a> |\n  <a href=\"https://github.com/athos2113/fillvisa-os/releases\">Download Latest Release</a> |\n  <a href=\"https://fillvisa.com\">Fillvisa Hosted</a> |\n  <a href=\"https://blog.fillvisa.com/blog\">Blog</a> |\n  <a href=\"https://changelog.fillvisa.com/\">Changelog</a> |\n  <a href=\"https://plus.fillvisa.com\">Fillvisa Plus</a>\n</h4>\n\n<div align=\"center\">\n  <h2>\n    An open-source platform for U.S. immigration forms. </br>\n    Transparent, browser-based, and privacy-first. </br>\n    <br />\n  </h2>\n</div>\n\n<br />\n<p align=\"center\">\n  <a href=\"https://github.com/athos2113/fillvisa-os/blob/master/LICENSE\">\n    <img alt=\"Fillvisa OS is released under the AGPL license.\" src=\"https://img.shields.io/badge/License-AGPL_v3-blue.svg\"  /></a>\n</p>\n\n<div align=\"center\">\n  <figure>\n    <a href=\"https://fillvisa.com\" target=\"_blank\" rel=\"noopener\">\n      <img src=\"https://github.com/athos2113/fillvisa-os/blob/main/assets/product_info.png\" alt=\"Product showcase\" />\n    </a>\n    <figcaption>\n      <p align=\"center\">\n        Prepare supported USCIS and U.S. immigration forms in English or Spanish, save your progress in your browser, and download completed PDFs for review.\n      </p>\n    </figcaption>\n  </figure>\n</div>\n\n## Immigration forms in your language\n\nFillvisa OS makes supported USCIS and U.S. immigration forms available through English and Spanish interfaces. Browse forms, read guidance, and complete your preparation in either language, with shared navigation and language menus that take you to the equivalent page.\n\n- **English and Spanish:** Localized form pages, instructions, validation messages, and PDF feedback.\n- **Switch languages as you work:** Continue with the same saved answers in the same browser.\n- **Prepare locally:** Your form answers stay in your browser, with no account required for the open-source core.\n- **Review official outputs:** Supported USCIS workflows generate completed PDFs. The official forms remain in English; switching the interface language does not translate your entered answers.\n- **DS-160 support:** Prepare your answers and use the bookmarklet to help transfer them to the official CEAC website.\n\nEnglish pages retain their existing URLs. Spanish pages are available under `/es/`.\n\n## Features\n\n- Free & open-source.\n- Multilingual USCIS and U.S. immigration form workflows in English and Spanish.\n- DS-160 support for nonimmigrant visa applications.\n- DS-160 bookmarklet that helps autofill the official CEAC website.\n- Family-based immigration form workflows.\n- USCIS official PDF output for supported PDF-based forms.\n- Ready-to-review completed PDFs.\n- Self-hostable static frontend.\n- No backend required for the open-source core.\n- Localized form-specific validation and guidance.\n- Public source code for transparency and auditability.\n- Forkable and customizable for community use.\n- AGPL-licensed open-source core.\n\n\n## Supported forms include:\n\nAvailable now:\n\n- AR-11: Aliens Change of Address Card.\n- DS-160: Online Nonimmigrant Visa Application.\n- G-1145: E-Notification of Application/Petition Acceptance.",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "Migrated ds-160 field validation from automate.html to maps folder",
+    "Migrated to Spanish + Releasing v2.0.0"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A browser-based, self-hostable open-source tool for filling DS-160 and USCIS immigration forms and generating review-ready PDFs, tied to a commercial hosted product.\",\"problem_solved\":\"Helps immigrants and visa applicants prepare U.S. immigration forms locally and privately without an account or backend.\",\"category\":\"end-user application\",\"verdict\":\"inflated\",\"rationale\":\"The launch drew almost no attention: one HN point, no comments, and zero new stars since launch. Only two commits landed afterward, all by the sole author, with no outside issues, pull requests or contributors. The one post-launch release shows solo activity, not adoption.\",\"key_risks\":[\"No outside users or contributors after launch\",\"Single maintainer; all post-launch commits from one author\",\"Open-source core appears to be a funnel for the commercial hosted product and Plus tier\",\"Immigration form accuracy and legal liability could deter adoption and contributions\"],\"durability_argument\":\"The project may be maintained as long as the commercial product needs it, but no independent community has formed. With no stars, comments or outside engagement after the post, nothing points to growing organic interest.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4357,
+    "output_tokens": 409,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A browser-based, self-hostable open-source tool for filling DS-160 and USCIS immigration forms and generating review-ready PDFs, tied to a commercial hosted product.",
+  "problem_solved": "Helps immigrants and visa applicants prepare U.S. immigration forms locally and privately without an account or backend.",
+  "category": "end-user application",
+  "verdict": "inflated",
+  "rationale": "The launch drew almost no attention: one HN point, no comments, and zero new stars since launch. Only two commits landed afterward, all by the sole author, with no outside issues, pull requests or contributors. The one post-launch release shows solo activity, not adoption.",
+  "key_risks": [
+   "No outside users or contributors after launch",
+   "Single maintainer; all post-launch commits from one author",
+   "Open-source core appears to be a funnel for the commercial hosted product and Plus tier",
+   "Immigration form accuracy and legal liability could deter adoption and contributions"
+  ],
+  "durability_argument": "The project may be maintained as long as the commercial product needs it, but no independent community has formed. With no stars, comments or outside engagement after the post, nothing points to growing organic interest.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

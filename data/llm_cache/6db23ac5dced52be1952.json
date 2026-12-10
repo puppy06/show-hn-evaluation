@@ -1,0 +1,88 @@
+{
+ "repo": "HenrysCat/esp32-cyd-ham-dashboard",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:28:14+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "HenrysCat/esp32-cyd-ham-dashboard",
+  "signals": {
+   "days_since_launch": 15,
+   "hn_points": 1,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 137,
+   "stars_total": 56,
+   "forks_total": 7,
+   "new_stars_since_launch": 3,
+   "new_stars_first_48h": 3,
+   "first_48h_share_of_new_stars_percent": 100,
+   "stars_per_day_after_first_48h": 0.0,
+   "commits_before_launch": 42,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 16,
+   "releases_after_launch": 0,
+   "momentum_score": 3,
+   "momentum_rank_percentile": 6,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: ESP32 ESP32-2432S028R CYD Ham Clock / Ham Radio Dashboard",
+   "repo_description": "A Ham Clock-inspired ham radio dashboard for the ESP32-2432S028R Cheap Yellow Display.",
+   "readme_excerpt": "# CYD Ham Dashboard\n\nA HamClock-inspired ham radio dashboard for the ESP32 Cheap Yellow Display, supporting both the 2.8\" ESP32-2432S028R and the 4.0\" 320x480 ST7796S variant from a single source tree.\n\n**[Flash it in your browser with the Web Flasher](https://henryscat.github.io/)**\n\nIt provides a touch-controlled landscape dashboard — 320x240 on the 2.8\" board, 480x320 on the 4.0\" — with UTC/local time, HamQSL propagation data, a greyline map, DX spots, Wi-Fi setup, and a local web settings page. The 4.0\" board uses the extra room rather than simply scaling up: larger text on the data pages, and twelve DX/POTA spots in place of eight.\n\n<a href=\"https://www.buymeacoffee.com/Henrys_Cat\" target=\"_blank\"><img src=\"https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png\" alt=\"Buy Me a Coffee\" style=\"height: 60px !important;width: 217px !important;\" ></a>\n\nhttps://github.com/user-attachments/assets/772c46cd-7d77-45ed-b29a-c5d189fbcf8b\n\n## Features\n\n- ESP32-2432S028R / CYD ILI9341 display support\n- XPT2046 touch navigation\n- Seven dashboard pages, plus an optional eighth:\n  - Clock\n  - HF Propagation from HamQSL\n  - VHF Conditions from HamQSL\n  - Greyline map with QTH marker, sun marker, terminator, sunrise/sunset, and day/night status\n  - PSKReporter reception reports for your callsign, plotted on the same world map\n  - ISS Tracker: current position and ground track on the same world map, plus upcoming passes (optional; hidden until a free N2YO API key is set)\n  - DX spots from JSON and/or a persistent Telnet DX Cluster connection\n  - POTA activator spots, with an optional distance filter from your locator\n- Captive portal Wi-Fi setup with up to five remembered networks; it automatically joins a saved network in range and switches off the hotspot a few seconds after connection (it can be switched back on from the web settings page if you need it again)\n- Local web settings page on the device IP\n- Hold the BOOT button on the back of the board for 5 seconds to factory reset all settings\n- Optional mDNS address: `http://cyd-ham.local/`\n- NTP time sync\n- Configurable callsign, locator, timezone, data URLs, refresh intervals, and brightness\n- Optional automatic page change, cycling only the pages you tick at your chosen interval\n- Optional night dimming, fading the backlight between a day and a night level across sunrise and sunset\n- Settings stored in ESP32 non-volatile preferences\n- No LVGL, SD card, or external filesystem required\n\n## Hardware\n\nThree tested targets, all ESP32-WROOM based with an XPT2046 resistive touch controller:\n\n| Board | Panel | PlatformIO env | Setup header |\n| --- | --- | --- | --- |\n| ESP32-2432S028R 2.8\" | ILI9341 320x240 | `esp32-2432s028r` | `include/User_Setup.h` |\n| ESP32-2432S028R 2.8\" | ST7789 320x240 | `esp32-2432s028r-st7789` | `include/User_Setup_ST7789.h` |\n| CYD 4.0\" | ST7796S 480x320 | `esp32-4in-st7796` | `include/User_Setup_ST7796.h` |\n\nTFT_eSPI binds its panel driver at compile time, so the board is chosen by the\nenvironment you build, not at runtime. Each environment force-includes its own\nsetup header, which carries the pins, the panel size, and the `DISPLAY_W` /\n`DISPLAY_H` values the page layouts are derived from. Everything board-specific\nlives in those headers rather than in the source.\n\n### 2.8\" wiring (ESP32-2432S028R)\n\n| Signal | GPIO |\n| --- | ---: |\n| TFT MISO | 12 |\n| TFT MOSI | 13 |\n| TFT SCLK | 14 |\n| TFT CS | 15 |\n| TFT DC | 2 |\n| TFT RST | -1 |\n| TFT backlight | 21 |\n| Touch SCLK | 25",
+   "top_hn_comments": [
+    {
+     "by_submitter": true,
+     "text": "A HamClock-inspired ham radio dashboard for the ESP32 Cheap Yellow Display, supporting both the 2.8\" ESP32-2432S028R and the 4.0\" 320x480 ST7796S variant from a single source tree."
+    }
+   ],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"Firmware for ESP32 Cheap Yellow Display boards that shows a ham radio dashboard with propagation data, greyline map, DX spots, and POTA spots.\",\"problem_solved\":\"Gives amateur radio operators a cheap standalone HamClock-style display for band conditions and spots without a Raspberry Pi or full computer.\",\"category\":\"end-user application\",\"verdict\":\"mixed\",\"rationale\":\"The project is mature, with 42 commits and 16 releases before launch, but nothing since the post: no commits, no outside issues or pull requests, and all 3 new stars came in the first 48 hours. Real prior work, zero visible post-launch follow-through.\",\"key_risks\":[\"No commits or releases since the Show HN post\",\"No outside issues or pull requests, so independent usage is unverified\",\"Single maintainer carries all the work\",\"Very niche audience of ham radio hobbyists with CYD hardware\"],\"durability_argument\":\"The 16 releases and web flasher show a polished, previously well-maintained niche tool that may keep working for its small audience. Without post-launch activity or outside engagement, there is no sign of growing momentum.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4338,
+    "output_tokens": 413,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "Firmware for ESP32 Cheap Yellow Display boards that shows a ham radio dashboard with propagation data, greyline map, DX spots, and POTA spots.",
+  "problem_solved": "Gives amateur radio operators a cheap standalone HamClock-style display for band conditions and spots without a Raspberry Pi or full computer.",
+  "category": "end-user application",
+  "verdict": "mixed",
+  "rationale": "The project is mature, with 42 commits and 16 releases before launch, but nothing since the post: no commits, no outside issues or pull requests, and all 3 new stars came in the first 48 hours. Real prior work, zero visible post-launch follow-through.",
+  "key_risks": [
+   "No commits or releases since the Show HN post",
+   "No outside issues or pull requests, so independent usage is unverified",
+   "Single maintainer carries all the work",
+   "Very niche audience of ham radio hobbyists with CYD hardware"
+  ],
+  "durability_argument": "The 16 releases and web flasher show a polished, previously well-maintained niche tool that may keep working for its small audience. Without post-launch activity or outside engagement, there is no sign of growing momentum.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "repo": "PhonePe/arnold",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:30:39+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "PhonePe/arnold",
+  "signals": {
+   "days_since_launch": 17,
+   "hn_points": 1,
+   "hn_comments": 1,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 7,
+   "stars_total": 49,
+   "forks_total": 11,
+   "new_stars_since_launch": 43,
+   "new_stars_first_48h": 33,
+   "first_48h_share_of_new_stars_percent": 77,
+   "stars_per_day_after_first_48h": 0.67,
+   "commits_before_launch": 500,
+   "commits_after_launch": 1,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 1,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 1,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 5,
+   "top_contributor_share_percent": 44,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 2,
+   "releases_after_launch": 0,
+   "momentum_score": 21,
+   "momentum_rank_percentile": 34,
+   "inflation_flags": [],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Arnold, a Self-hosted code review platform for GitLab and GitHub",
+   "repo_description": "Self-hosted code review platform over GitLab, GitHub MRs/PRs. Prioritised merge queue, a full review workspace, and AI review workflows that post inline findings back to the forge, using any OpenAI-compatible model you bring.",
+   "readme_excerpt": "# PhonePe Arnold\n\nAI-assisted code review for GitLab and GitHub. <br>Arnold gives reviewers a merge-request workspace (diffs, discussions,\ndraft reviews, a personal merge queue, review stats) and runs AI review workflows that post inline suggestions back to\nthe merge request or pull request.\n\n**Documentation:** <https://phonepe.github.io/arnold>\n\n![An Arnold AI review comment inline on a merge request diff](docs/docs/assets/screenshots/ai-comment-assessment.png)\n\n## Quick start\n\nRequires Docker (or Podman) with Compose.\n\n```bash\ngit clone https://github.com/PhonePe/arnold.git && cd arnold\ncp deploy/.env.example .env      # set GitLab/GitHub and LLM values as needed\ndocker compose up\n```\n\nOpen <http://localhost:3000>. The quick start uses development authentication and a local review worker; do not expose\nit as is.\n\n## Deployment\n\nReleases publish signed images to GitHub Container Registry:\n\n```bash\ndocker pull ghcr.io/phonepe/arnold-server:v1.0.0\ndocker pull ghcr.io/phonepe/arnold-ui:v1.0.0\ndocker pull ghcr.io/phonepe/arnold-runner:v1.0.0\n```\n\n| Concern        | Configuration                                                                       |\n|----------------|-------------------------------------------------------------------------------------|\n| Sign-in        | UI `auth.providers`; backend `auth.jwt.issuers`                                     |\n| GitLab         | Backend `gitlabConfiguration` (OAuth application, `api` scope)                      |\n| GitHub         | Backend `githubConfiguration` (GitHub App)                                          |\n| Review runners | Backend `runner.mode`: `LOCAL`, `GITLAB` or `GITHUB`                                |\n| Storage        | Aerospike (state); Elasticsearch (analytics, optional)                              |\n\nReference configs: [backend](arnold-backend/arnold-server/config/local.yml),\n[UI](arnold-ui/config/production.example.yaml). Secrets are read from environment variables. See the\n[production guide](https://phonepe.github.io/arnold/setup/production/) for the full checklist.\n\n## Documentation\n\n- [Documentation site](https://phonepe.github.io/arnold) (source in [docs/](docs/docs/index.md))\n- Module guides: [backend](arnold-backend/BACKEND.md), [UI](arnold-ui/README.md), [runner](arnold-runner/README.md)\n- [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)\n\n## License\n\nApache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).\n",
+   "top_hn_comments": [
+    {
+     "by_submitter": false,
+     "text": "share the details or error message so we can narrow down the issue. github also helps keep code, changes, and collaboration organized."
+    }
+   ],
+   "recent_commit_messages": [
+    "docs(site): add Open Graph tags for link previews"
+   ],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A self-hosted AI-assisted code review platform for GitLab and GitHub with a merge queue, review workspace, and LLM workflows that post inline findings.\",\"problem_solved\":\"Gives engineering teams a self-hosted, model-agnostic way to review merge requests and automate AI feedback without sending code to a hosted service.\",\"category\":\"developer tool\",\"verdict\":\"mixed\",\"rationale\":\"Backed by a company with substantial prior development (500 commits before launch, 2 releases, documentation site, license). But after launch there is one commit, no activity after the first 48 hours, no outside issues or pull requests, and 77 percent of new stars came in the first 48 hours.\",\"key_risks\":[\"No outside users have filed issues or pull requests since launch\",\"Development nearly stopped after the Show HN; only one docs commit landed\",\"Star growth is largely a launch spike, with a slow trickle afterward\",\"Company-backed internal tool may be maintained mainly for internal needs\"],\"durability_argument\":\"The project is mature, documented, and corporately backed, so it will likely persist, but there is no evidence yet of community adoption. Durability depends on PhonePe's internal use rather than outside momentum.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 3740,
+    "output_tokens": 430,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A self-hosted AI-assisted code review platform for GitLab and GitHub with a merge queue, review workspace, and LLM workflows that post inline findings.",
+  "problem_solved": "Gives engineering teams a self-hosted, model-agnostic way to review merge requests and automate AI feedback without sending code to a hosted service.",
+  "category": "developer tool",
+  "verdict": "mixed",
+  "rationale": "Backed by a company with substantial prior development (500 commits before launch, 2 releases, documentation site, license). But after launch there is one commit, no activity after the first 48 hours, no outside issues or pull requests, and 77 percent of new stars came in the first 48 hours.",
+  "key_risks": [
+   "No outside users have filed issues or pull requests since launch",
+   "Development nearly stopped after the Show HN; only one docs commit landed",
+   "Star growth is largely a launch spike, with a slow trickle afterward",
+   "Company-backed internal tool may be maintained mainly for internal needs"
+  ],
+  "durability_argument": "The project is mature, documented, and corporately backed, so it will likely persist, but there is no evidence yet of community adoption. Durability depends on PhonePe's internal use rather than outside momentum.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

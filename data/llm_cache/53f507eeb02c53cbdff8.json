@@ -1,0 +1,111 @@
+{
+ "repo": "hyper-elements/hyper-elements",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:24:44+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "hyper-elements/hyper-elements",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 4,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 456,
+   "stars_total": 669,
+   "forks_total": 46,
+   "new_stars_since_launch": null,
+   "new_stars_first_48h": null,
+   "first_48h_share_of_new_stars_percent": null,
+   "stars_per_day_after_first_48h": 8.24,
+   "commits_before_launch": 264,
+   "commits_after_launch": 9,
+   "commits_after_first_48h": 8,
+   "active_days_after_launch": 6,
+   "active_days_after_first_48h": 5,
+   "commit_authors_after_launch": 2,
+   "outside_contributors_with_commits": 2,
+   "contributors_total": 11,
+   "top_contributor_share_percent": 67,
+   "outside_people": 11,
+   "outside_issues": 5,
+   "outside_pull_requests": 10,
+   "outside_pull_requests_merged": 3,
+   "maintainer_response_rate_percent": 33,
+   "median_maintainer_response_hours": 254,
+   "releases_total": 100,
+   "releases_after_launch": 7,
+   "momentum_score": 75,
+   "momentum_rank_percentile": 92,
+   "inflation_flags": [
+    "old_project_repost"
+   ],
+   "has_license": true,
+   "data_gaps": [
+    "star history does not reach back to the launch; the launch spike is unknown"
+   ]
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: Hyper Elements – Agents build emails, PDFs, images with 70% less tokens",
+   "repo_description": "React components for emails, web pages, PDFs and images, plus a local JavaScript library and CLI to check existing HTML emails and preview Outlook, Gmail and Apple Mail. No React required for HTML email testing.",
+   "readme_excerpt": "<p align=\"center\">\n  <img src=\"./apps/website/public/favicon.svg\" alt=\"\" width=\"64\" height=\"64\" />\n</p>\n\n<h1 align=\"center\">Hyper Elements</h1>\n\n<p align=\"center\">\n  <strong>Build emails, web pages, PDFs, and images with React.</strong><br />\n  One set of elements for developers and AI agents.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://www.npmjs.com/package/@hyper-elements/react\"><img src=\"https://img.shields.io/npm/v/@hyper-elements/react.svg\" alt=\"npm version\" /></a>\n  <a href=\"https://www.npmjs.com/package/@hyper-elements/react\"><img src=\"https://img.shields.io/npm/dm/@hyper-elements/react.svg\" alt=\"Monthly downloads\" /></a>\n  <a href=\"https://github.com/hyper-elements/hyper-elements/actions/workflows/test.yml\"><img src=\"https://github.com/hyper-elements/hyper-elements/actions/workflows/test.yml/badge.svg\" alt=\"Tests\" /></a>\n  <a href=\"https://codecov.io/gh/hyper-elements/hyper-elements\"><img src=\"https://codecov.io/gh/hyper-elements/hyper-elements/branch/main/graph/badge.svg\" alt=\"Code coverage\" /></a>\n  <a href=\"./LICENSE\"><img src=\"https://img.shields.io/npm/l/@hyper-elements/react.svg\" alt=\"MIT license\" /></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"#quick-start\">Quick start</a> ·\n  <a href=\"#build-with-ai-agents\">AI agents</a> ·\n  <a href=\"#preview-and-test-emails-in-outlook-and-gmail-locally\">Test in email clients</a> ·\n  <a href=\"https://hyperelements.dev/templates\">Designs</a> ·\n  <a href=\"https://hyperelements.dev/docs\">Documentation</a> ·\n  <a href=\"https://hyperelements.dev\">Website</a>\n</p>\n\nHyper Elements is an open-source React library for generating content. Write a receipt, invoice, landing page, or social card with typed elements. The engine handles layout and the markup each output needs, including email tables and responsive web HTML.\n\n- **Reuse your work across formats.** Share content, styles, and components between an email, its web version, and a PDF.\n- **Keep every output on brand.** Define colors, fonts, sizes, and element styles once in a theme, and every email, page, PDF, and image that uses it follows.\n- **Give agents useful feedback.** Validate designs, inspect layouts as text, and get diagnostics that explain where a problem is and how to fix it.\n- **Test existing HTML emails locally.** Check and preview Outlook, Gmail and Apple Mail with the companion JavaScript library or CLI. Works with HTML from MJML, React Email or any email builder; no React required, no test sends, no account, nothing uploaded.\n- **Render in your own app.** Generate output on your server, with no browser, hosted service, or API key required.\n\n<p align=\"center\">\n  <img src=\"./apps/website/public/img/hyper-elements-overview.png\" alt=\"React components flow through Hyper Elements into email HTML and plain text, responsive web HTML, PDF documents, and PNG or SVG images.\" width=\"1000\" />\n</p>\n\n## Quick start\n\nIn a React project (React 18 or later):\n\n```bash\nnpm install @hyper-elements/react react react-dom\n```\n\nBuild an order update, then render the same content as an email and a web page:\n\n```tsx\nimport {\n  Button, Column, Email, Heading, Page, Text, render,\n} from \"@hyper-elements/react\";\n\nfunction OrderUpdate({ name }: { name: string }) {\n  return (\n    <Column style={{ padding: 32, gap: 16 }}>\n      <Heading level={1}>Thanks, {name}.</Heading>\n      <Text>Your order is on its way.</Text>\n      <Button\n        href=\"https://example.com/orders/10482\"\n        style={{ backgroundColor: \"#ef4638\", color: \"#ffffff\" }}\n      >\n        Track y",
+   "top_hn_comments": [],
+   "recent_commit_messages": [
+    "A security policy, a checklist box for AI help, and contributor guide updates (#458)",
+    "builder: list each web font's weights, so the builder keeps a block's weight (#359)",
+    "builder: a Table's lines, merged cells, border, width and ids go to the Unlayer editor's table (#339)",
+    "builder: keep what's hidden on phones or desktops, and draw HTML blocks as the design does (#349)",
+    "toDesign(): report what the editor changes when it loads a design (#358)",
+    "Templates' tests exit 0 and run on pull requests, and contributor guide fixes (#456)",
+    "Contributing: pull request guidelines, code standards, a PR template to match, and the rules in AGENTS.md (#454)",
+    "Website: a hero that fits every screen, and command output in color (#365)",
+    "Website: code in color, and the current star count (#364)"
+   ],
+   "recent_outside_issue_titles": [
+    "Let long Document content flow onto new pages (opt-in)",
+    "fix(core): reject non-finite image dimensions in email rendering",
+    "More dark previews (Gmail apps, Outlook) and previews for the Outlook mobile app",
+    "builder: keep the room a plain Row's children leave, so each child is as wide as Elements draws it",
+    "What Builder 2.0 needs from Hyper Elements",
+    "docs: fix Nodemailer SMTP options link",
+    "email-clients: a font only hidden text uses no longer makes a preview incomplete",
+    "Email Renderer Can Generate Infinite Image Height",
+    "Add first-class `dark` mode styles, theme tokens, and dark contrast checks",
+    "docs: add render-pdf guide to docs index and workspace concurrency tips",
+    "Templates: a hardware datasheet, a usage report email and an app store screenshot",
+    "builder: list each web font's weights, so the builder keeps a block's weight",
+    "toDesign(): report what the editor changes when it loads a design",
+    "builder: a Document's HTML blocks, Menu and Video in the editor's document mode",
+    "builder: keep what's hidden on phones or desktops, and draw HTML blocks as the design does"
+   ]
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"An MIT-licensed React library that renders emails, web pages, PDFs and images from shared components, plus a local library and CLI for checking and previewing HTML emails.\",\"problem_solved\":\"Lets developers and AI agents generate and test on-brand emails, PDFs and pages from one component set, without hosted services or test sends.\",\"category\":\"developer tool\",\"verdict\":\"genuine\",\"rationale\":\"An old project (456 days at launch) with 11 outside people filing issues and pull requests, 3 merged, plus 7 releases and commits on 5 active days after the first 48 hours. Stars keep arriving at a steady daily rate. This is follow-through, not a spike.\",\"key_risks\":[\"Maintainer response rate is low (33%) with a slow median reply of 254 hours\",\"Old project reposted, so the 669 total stars were not earned by this launch\",\"Only 4 HN points and no comments, so launch attention was minimal\",\"Top contributor accounts for 67% of commits, suggesting a small core team\"],\"durability_argument\":\"A long development history, frequent releases and a steady trickle of outside issues and PRs suggest an established niche tool. Slow maintainer responses may limit community growth.\",\"llm_confidence\":\"medium\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 5155,
+    "output_tokens": 427,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "An MIT-licensed React library that renders emails, web pages, PDFs and images from shared components, plus a local library and CLI for checking and previewing HTML emails.",
+  "problem_solved": "Lets developers and AI agents generate and test on-brand emails, PDFs and pages from one component set, without hosted services or test sends.",
+  "category": "developer tool",
+  "verdict": "genuine",
+  "rationale": "An old project (456 days at launch) with 11 outside people filing issues and pull requests, 3 merged, plus 7 releases and commits on 5 active days after the first 48 hours. Stars keep arriving at a steady daily rate. This is follow-through, not a spike.",
+  "key_risks": [
+   "Maintainer response rate is low (33%) with a slow median reply of 254 hours",
+   "Old project reposted, so the 669 total stars were not earned by this launch",
+   "Only 4 HN points and no comments, so launch attention was minimal",
+   "Top contributor accounts for 67% of commits, suggesting a small core team"
+  ],
+  "durability_argument": "A long development history, frequent releases and a steady trickle of outside issues and PRs suggest an established niche tool. Slow maintainer responses may limit community growth.",
+  "llm_confidence": "medium",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}

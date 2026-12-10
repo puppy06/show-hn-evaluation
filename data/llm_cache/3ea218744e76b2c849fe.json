@@ -1,0 +1,83 @@
+{
+ "repo": "zenkdom/php-webvpn",
+ "model": "claude-sonnet-5-5",
+ "requested_at": "2026-12-10T20:27:36+00:00",
+ "system_prompt_sha": "892e571b6f2f",
+ "dossier": {
+  "repo": "zenkdom/php-webvpn",
+  "signals": {
+   "days_since_launch": 16,
+   "hn_points": 1,
+   "hn_comments": 0,
+   "show_hn_posts_for_this_repo": 1,
+   "repo_age_at_launch_days": 0,
+   "stars_total": 12,
+   "forks_total": 1,
+   "new_stars_since_launch": 11,
+   "new_stars_first_48h": 5,
+   "first_48h_share_of_new_stars_percent": 45,
+   "stars_per_day_after_first_48h": 0.43,
+   "commits_before_launch": 2,
+   "commits_after_launch": 0,
+   "commits_after_first_48h": 0,
+   "active_days_after_launch": 0,
+   "active_days_after_first_48h": 0,
+   "commit_authors_after_launch": 0,
+   "outside_contributors_with_commits": 0,
+   "contributors_total": 1,
+   "top_contributor_share_percent": 100,
+   "outside_people": 0,
+   "outside_issues": 0,
+   "outside_pull_requests": 0,
+   "outside_pull_requests_merged": 0,
+   "maintainer_response_rate_percent": null,
+   "median_maintainer_response_hours": null,
+   "releases_total": 0,
+   "releases_after_launch": 0,
+   "momentum_score": 16,
+   "momentum_rank_percentile": 24,
+   "inflation_flags": [
+    "no_post_launch_commits"
+   ],
+   "has_license": true,
+   "data_gaps": []
+  },
+  "untrusted_text": {
+   "hn_title": "Show HN: PHP-WebVPN – Turn any shared PHP hosting into a stealth VPN and proxy",
+   "repo_description": "The World's First Serverless PHP Web VPN & Stealth Tunnel. Turn any shared PHP web hosting into a censorship-resistant stealth VPN & multi-protocol proxy (HTTP, HTTPS, SOCKS5, MTProto). Zero VPS required.",
+   "readme_excerpt": "# 🌐 PHP-WebVPN: The World's First Serverless PHP Web VPN & Stealth Tunnel\n\n[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)\n[![Python: 3.8+](https://img.shields.io/badge/Python-3.8%2B-brightgreen.svg)](https://python.org)\n[![PHP: 7.4 - 8.3+](https://img.shields.io/badge/PHP-7.4%20--%208.3%2B-purple.svg)](https://php.net)\n[![Protocols: HTTP | HTTPS | SOCKS5 | MTProto](https://img.shields.io/badge/Protocols-HTTP%20%7C%20HTTPS%20%7C%20SOCKS5%20%7C%20MTProto-orange.svg)]()\n[![DPI-Bypass: Stealth HTTPS Encapsulation](https://img.shields.io/badge/DPI--Bypass-Stealth%20HTTPS-red.svg)]()\n\n> **Turn ANY standard PHP web hosting into a censorship-resistant stealth VPN & multi-protocol proxy. Zero VPS needed. Zero server costs. Completely invisible to DPI firewalls.**\n\n---\n\n### 🔍 Discovery Tags & Keywords\n`php-vpn` • `web-vpn` • `stealth-vpn` • `anti-censorship` • `dpi-bypass` • `php-proxy` • `cpanel-vpn` • `shared-hosting-proxy` • `socks5-proxy` • `mtproto-proxy` • `telegram-proxy` • `webtunnel` • `http-tunnel` • `free-vpn` • `proxy-server`\n\n---\n\n## 💡 Why PHP-WebVPN?\n\nTraditional VPN protocols (OpenVPN, WireGuard, IPsec) and proxy tools (Shadowsocks, V2Ray) require dedicated Linux virtual private servers (VPS) with root access and open UDP/TCP ports. Furthermore, modern Deep Packet Inspection (DPI) systems actively detect and throttle or block their handshakes.\n\n**PHP-WebVPN solves this problem with a revolutionary serverless approach:**\n1. **Zero VPS Costs:** Runs on any cheap or free shared PHP web hosting (cPanel, DirectAdmin, Apache, Nginx, ByetHost, InfinityFree).\n2. **Stealth HTTPS Traffic Camouflage:** All network packets are encapsulated inside standard HTTPS POST requests. To internet service providers, firewalls, and DPI censors, your connection looks like ordinary browsing of a standard website.\n3. **Decoy Mode:** Direct visits without your secret authorization key return an authentic Apache `404 Not Found` page, keeping your endpoint hidden from automated scanners.\n4. **Transparent Windows System VPN:** Automatically configures Windows system proxy settings via native WinINet API. All web browsers (Chrome, Edge, Brave, Opera) work out of the box.\n5. **Dynamic SSL/TLS MITM Engine:** Generates on-the-fly domain certificates using a local User Root CA without requiring administrator privileges.\n6. **Multi-Protocol Telegram Support:** Built-in MTProto Proxy (`8443`) and SOCKS5 Obfuscated2 (`1080`) servers allow seamless 1-click connectivity on Android, iOS, and Desktop.\n7. **Round-Robin Load Balancing:** Chain multiple free or cheap PHP backends together into a resilient, high-speed proxy cluster with automatic failover.\n\n---\n\n## 🏗️ Architecture Overview\n\n```text\n+---------------------------------------------------------------------------------+\n|                                 CLIENT DEVICE                                   |\n|                                                                                 |\n|  +--------------------+        +--------------------+        +---------------+  |\n|  |   Web Browsers     |        |  Telegram Client   |        |  System Apps  |  |\n|  | (Chrome/Edge/etc.) |        | (Mobile & Desktop) |        | (HTTP/SOCKS)  |  |\n|  +---------+----------+        +---------+----------+        +-------+-------+  |\n|            |                             |                           |          |\n|            v                             v                           v          |\n|  +--",
+   "top_hn_comments": [],
+   "recent_commit_messages": [],
+   "recent_outside_issue_titles": []
+  }
+ },
+ "attempts": [
+  {
+   "response": "{\"what_it_is\":\"A Python client plus PHP script that tunnels HTTP, SOCKS5 and MTProto traffic through ordinary shared PHP web hosting disguised as HTTPS POST requests.\",\"problem_solved\":\"Lets users behind censorship firewalls get a proxy or VPN without renting a VPS with root access.\",\"category\":\"developer tool\",\"verdict\":\"inflated\",\"rationale\":\"Zero commits after launch, a single contributor, and no outside issues or pull requests. Only a few stars arrived, nearly half in the first 48 hours. The Show HN drew 1 point and no comments. The README is heavy on superlatives like 'World's First' and keyword stuffing.\",\"key_risks\":[\"No development since launch and no releases\",\"No outside users, issues or contributors\",\"Bold unverified claims (invisible to DPI, world's first) with no discussion to back them\",\"Shared-hosting tunnels may be easily blocked or violate host terms\"],\"durability_argument\":\"With no post-launch commits, no community engagement and a single author, there is no evidence of lasting interest. A genuine niche exists, but nothing here shows it being adopted or maintained.\",\"llm_confidence\":\"high\",\"disagrees_with_score\":false,\"disagreement_reason\":\"\"}",
+   "usage": {
+    "input_tokens": 4223,
+    "output_tokens": 414,
+    "stop_reason": "end_turn"
+   },
+   "problems": []
+  }
+ ],
+ "number_check": "clean",
+ "result": {
+  "what_it_is": "A Python client plus PHP script that tunnels HTTP, SOCKS5 and MTProto traffic through ordinary shared PHP web hosting disguised as HTTPS POST requests.",
+  "problem_solved": "Lets users behind censorship firewalls get a proxy or VPN without renting a VPS with root access.",
+  "category": "developer tool",
+  "verdict": "inflated",
+  "rationale": "Zero commits after launch, a single contributor, and no outside issues or pull requests. Only a few stars arrived, nearly half in the first 48 hours. The Show HN drew 1 point and no comments. The README is heavy on superlatives like 'World's First' and keyword stuffing.",
+  "key_risks": [
+   "No development since launch and no releases",
+   "No outside users, issues or contributors",
+   "Bold unverified claims (invisible to DPI, world's first) with no discussion to back them",
+   "Shared-hosting tunnels may be easily blocked or violate host terms"
+  ],
+  "durability_argument": "With no post-launch commits, no community engagement and a single author, there is no evidence of lasting interest. A genuine niche exists, but nothing here shows it being adopted or maintained.",
+  "llm_confidence": "high",
+  "disagrees_with_score": false,
+  "disagreement_reason": ""
+ }
+}
