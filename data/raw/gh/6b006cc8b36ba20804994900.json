@@ -1,0 +1,1 @@
+{"path": "/repos/run-llama/sentinel/contributors", "params": {"per_page": 100, "page": 1}, "kind": "json", "fetched_at": "2026-12-10T16:55:44+00:00", "data": [{"login": "hexapode", "id": 208554, "html_url": "https://github.com/hexapode", "type": "User", "user_view_type": "public", "site_admin": false, "contributions": 6}]}

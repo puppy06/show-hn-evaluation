@@ -1,0 +1,1 @@
+{"path": "/repos/batanus/lip-dictation/contributors", "params": {"per_page": 100, "page": 1}, "kind": "json", "fetched_at": "2026-12-10T16:55:15+00:00", "data": [{"login": "batanus", "id": 25244017, "html_url": "https://github.com/batanus", "type": "User", "user_view_type": "public", "site_admin": false, "contributions": 21}]}

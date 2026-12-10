@@ -1,0 +1,1 @@
+{"path": "/repos/codex-config/codexed/tags", "params": {"per_page": 100, "page": 1}, "kind": "json", "fetched_at": "2026-12-10T16:53:48+00:00", "data": [{"name": "v0.2.0", "commit": {"sha": "abfd8e1a0a11dad4994ce2d9563dae3cbe93d001"}}, {"name": "v0.1.0", "commit": {"sha": "54a1880b97c82fb833aaf4930b0d09209b8dfa75"}}]}

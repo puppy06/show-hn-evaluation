@@ -1,0 +1,1 @@
+{"path": "/repos/hendrikdemir/budget/contributors", "params": {"per_page": 100, "page": 1}, "kind": "json", "fetched_at": "2026-12-10T16:54:03+00:00", "data": [{"login": "hendrikdemir", "id": 32021952, "html_url": "https://github.com/hendrikdemir", "type": "User", "user_view_type": "public", "site_admin": false, "contributions": 133}]}

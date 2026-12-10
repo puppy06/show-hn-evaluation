@@ -1,0 +1,1 @@
+{"path": "/repos/claude-settings-xyz/claudia/tags", "params": {"per_page": 100, "page": 1}, "kind": "json", "fetched_at": "2026-12-10T16:54:05+00:00", "data": [{"name": "v0.2.0", "commit": {"sha": "cb3ac816dc4c27cc59b8c2c2f8a5e3defa9bf24a"}}, {"name": "v0.1.0", "commit": {"sha": "6c0f2c24d58a91f2e75e49f4fd391ca5845124b7"}}]}

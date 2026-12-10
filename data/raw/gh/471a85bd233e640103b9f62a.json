@@ -1,0 +1,1 @@
+{"path": "/repos/eoleedi/cowl/tags", "params": {"per_page": 100, "page": 1}, "kind": "json", "fetched_at": "2026-12-10T16:55:54+00:00", "data": [{"name": "v0.1.1", "commit": {"sha": "270b903ba0d2127bf8f3044a053dd39bdaf90c10"}}, {"name": "v0.1.0", "commit": {"sha": "c3b1610f13a142737a79dcfbcd2fef43c15503aa"}}]}

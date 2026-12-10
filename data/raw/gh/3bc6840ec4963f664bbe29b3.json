@@ -1,0 +1,1 @@
+{"path": "/repos/PhonePe/arnold/tags", "params": {"per_page": 100, "page": 1}, "kind": "json", "fetched_at": "2026-12-10T16:54:02+00:00", "data": [{"name": "v1.0.0", "commit": {"sha": "3aa9da19f77c14f0d1c53d2249b896993618bae3"}}, {"name": "v0.1.0", "commit": {"sha": "ef6027d19fcdcea8d7a316da3736e5d2a60dad7a"}}]}

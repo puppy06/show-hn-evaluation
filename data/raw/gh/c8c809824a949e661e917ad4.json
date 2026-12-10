@@ -1,0 +1,1 @@
+{"path": "/repos/sao-coding/sightline/tags", "params": {"per_page": 100, "page": 1}, "kind": "json", "fetched_at": "2026-12-10T16:54:41+00:00", "data": [{"name": "v0.2.0", "commit": {"sha": "6ad83f101074f70a89cb330e3051b42abfcfa46d"}}, {"name": "v0.1.0", "commit": {"sha": "91f2047c9f373093c1140e55613931e39df8b863"}}]}

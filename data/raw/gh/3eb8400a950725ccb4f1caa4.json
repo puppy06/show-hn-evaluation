@@ -1,0 +1,1 @@
+{"path": "/repos/hongnoul/mangap/tags", "params": {"per_page": 100, "page": 1}, "kind": "json", "fetched_at": "2026-12-10T16:53:45+00:00", "data": [{"name": "v0.1.1", "commit": {"sha": "b36bb5ee81258c02191da64fd0eb0f074961b601"}}, {"name": "v0.1.0", "commit": {"sha": "7de01c31b79a8d676d9a208a77765dddf92762e1"}}]}

@@ -3,16 +3,21 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 
 from . import config as C
+from . import env
+from .collect import collect_repo, fetch_metadata
 from .dedupe import dedupe_by_repo
+from .github_api import GitHubClient
 from .hn import (
     crosscheck_firebase,
     crosscheck_sample,
     extract_github_posts,
     fetch_window,
 )
-from .http_cache import CachedJSON, write_json
+from .http_cache import CachedJSON, now_iso, read_json, write_json
+from .screen import initial_screen, merge_by_repo_id
 
 
 def cmd_fetch_hn(args: argparse.Namespace) -> None:
@@ -54,6 +59,50 @@ def cmd_fetch_hn(args: argparse.Namespace) -> None:
     print(f"firebase cross-check: {funnel['firebase_with_problems']} of {len(checks)} with problems")
 
 
+def snapshot_ts(offline: bool) -> str:
+    """One timestamp for all GitHub data, written on the first fetch and reused afterwards."""
+    path = C.RAW / "snapshot.json"
+    if not path.exists():
+        if offline:
+            raise SystemExit("offline: data/raw/snapshot.json is missing")
+        write_json(path, {"snapshot_ts": now_iso()})
+    return read_json(path)["snapshot_ts"]
+
+
+def cmd_fetch_github(args: argparse.Namespace) -> None:
+    if not args.offline:
+        env.startup_check(github=True)
+    snap = snapshot_ts(args.offline)
+    gh = GitHubClient(offline=args.offline)
+    hn = CachedJSON(C.RAW / "hn", offline=args.offline)
+    entries = read_json(C.DATA / "window_repos.json")
+    with ThreadPoolExecutor(C.FETCH_WORKERS) as pool:
+        metas = list(pool.map(lambda e: fetch_metadata(gh, e), entries))
+    merged = merge_by_repo_id(entries, metas)
+    kept, dropped = initial_screen(merged)
+    print(f"snapshot {snap} | repos by name: {len(entries)} -> by id: {len(merged)} | "
+          f"assessed: {len(kept)} | screened out: {len(dropped)}", flush=True)
+    with ThreadPoolExecutor(C.FETCH_WORKERS) as pool:
+        bundles = list(pool.map(lambda e: collect_repo(gh, hn, e), kept))
+    failures = []
+    for b in bundles:
+        bad = {k: v["_status"] for k, v in b.items() if isinstance(v, dict) and "_status" in v}
+        if bad:
+            failures.append({"repo": b["entry"]["full_name"], "http_status": bad})
+    write_json(C.DATA / "repos.json", kept)
+    write_json(C.DATA / "screened_out.json", dropped)
+    write_json(C.DATA / "fetch_failures.json", failures)
+    funnel = read_json(C.DATA / "funnel.json")
+    funnel.update({
+        "unique_repos_by_id": len(merged),
+        "assessed_repos": len(kept),
+        "screened_out_repos": len(dropped),
+        "unavailable_repos": sum(e["status"] != "ok" for e in kept),
+    })
+    write_json(C.DATA / "funnel.json", funnel)
+    print(f"unavailable: {funnel['unavailable_repos']} | repos with a failed endpoint: {len(failures)}")
+
+
 def _todo(name: str):
     def run(_: argparse.Namespace) -> None:
         raise SystemExit(f"`{name}` not implemented yet")
@@ -66,7 +115,8 @@ def main() -> None:
     common.add_argument("--offline", action="store_true", help="use only cached responses under data/")
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("fetch-hn", parents=[common]).set_defaults(fn=cmd_fetch_hn)
-    for name in ("fetch-github", "signals", "score", "judge", "report", "all"):
+    sub.add_parser("fetch-github", parents=[common]).set_defaults(fn=cmd_fetch_github)
+    for name in ("signals", "score", "judge", "report", "all"):
         sub.add_parser(name, parents=[common]).set_defaults(fn=_todo(name))
     args = ap.parse_args()
     args.fn(args)

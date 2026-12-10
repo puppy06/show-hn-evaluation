@@ -1,0 +1,3753 @@
+[
+ {
+  "hn_id": 50605978,
+  "title": "Show HN: Taskcue – see which of your Claude Code and Codex sessions need you",
+  "created_at_i": 1795395122,
+  "points": 1,
+  "num_comments": 0,
+  "author": "kilobite88",
+  "url": "https://github.com/taskcue/taskcue",
+  "owner": "taskcue",
+  "repo": "taskcue",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "taskcue/taskcue",
+  "all_hn_ids": [
+   50605978
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "taskcue/taskcue"
+  ],
+  "repo_id": 1458046496,
+  "full_name": "taskcue/taskcue",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.1358,
+  "screen_mean": 0.034
+ },
+ {
+  "hn_id": 50607787,
+  "title": "Show HN: Kavach AI – Sub-16ms AST security gate with 0% false positives",
+  "created_at_i": 1795411433,
+  "points": 1,
+  "num_comments": 0,
+  "author": "rajarajak99",
+  "url": "https://github.com/rajrajak99/kavach-ai",
+  "owner": "rajrajak99",
+  "repo": "kavach-ai",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "rajrajak99/kavach-ai",
+  "all_hn_ids": [
+   50607787
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "rajrajak99/kavach-ai"
+  ],
+  "repo_id": 1432336238,
+  "full_name": "rajrajak99/kavach-ai",
+  "status": "ok",
+  "stars": 3,
+  "forks": 0,
+  "screen_best": 0.2469,
+  "screen_mean": 0.0617
+ },
+ {
+  "hn_id": 50607951,
+  "title": "Show HN: High-Performance Reverse SOCKS5, UDP and MTProto Proxy Cluster in Go",
+  "created_at_i": 1795412985,
+  "points": 2,
+  "num_comments": 0,
+  "author": "zenkdom",
+  "url": "https://github.com/zenkdom/reverse-socks-go",
+  "owner": "zenkdom",
+  "repo": "reverse-socks-go",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "zenkdom/reverse-socks-go",
+  "all_hn_ids": [
+   50607951
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "zenkdom/reverse-socks-go"
+  ],
+  "repo_id": 1467620224,
+  "full_name": "zenkdom/reverse-socks-go",
+  "status": "ok",
+  "stars": 9,
+  "forks": 0,
+  "screen_best": 0.571,
+  "screen_mean": 0.2616
+ },
+ {
+  "hn_id": 50608126,
+  "title": "Show HN: Open-source MCP server to check AI search crawler readiness",
+  "created_at_i": 1795414744,
+  "points": 1,
+  "num_comments": 0,
+  "author": "alicechendejun",
+  "url": "https://github.com/alicexixi85/geo-seo-mcp-pro",
+  "owner": "alicexixi85",
+  "repo": "geo-seo-mcp-pro",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "alicexixi85/geo-seo-mcp-pro",
+  "all_hn_ids": [
+   50608126
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "alicexixi85/geo-seo-mcp-pro"
+  ],
+  "repo_id": 1436574928,
+  "full_name": "alicexixi85/geo-seo-mcp-pro",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.0401,
+  "screen_mean": 0.01
+ },
+ {
+  "hn_id": 50608941,
+  "title": "Show HN: Show-context, see what Claude Code read in a session",
+  "created_at_i": 1795422455,
+  "points": 2,
+  "num_comments": 0,
+  "author": "bsampera",
+  "url": "https://github.com/bernatsampera/show-context",
+  "owner": "bernatsampera",
+  "repo": "show-context",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "bernatsampera/show-context",
+  "all_hn_ids": [
+   50608941
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "bernatsampera/show-context"
+  ],
+  "repo_id": 1462006366,
+  "full_name": "bernatsampera/show-context",
+  "status": "ok",
+  "stars": 3,
+  "forks": 1,
+  "screen_best": 0.4907,
+  "screen_mean": 0.3032
+ },
+ {
+  "hn_id": 50609511,
+  "title": "Show HN: Slipmark – make AI agents prove what they checked",
+  "created_at_i": 1795427311,
+  "points": 1,
+  "num_comments": 0,
+  "author": "ReplyIntelligen",
+  "url": "https://github.com/founder-ship-it/Slipmark",
+  "owner": "founder-ship-it",
+  "repo": "Slipmark",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "founder-ship-it/slipmark",
+  "all_hn_ids": [
+   50609511
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "founder-ship-it/slipmark"
+  ],
+  "repo_id": 1265794733,
+  "full_name": "founder-ship-it/Slipmark",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.0401,
+  "screen_mean": 0.01
+ },
+ {
+  "hn_id": 50609960,
+  "title": "Show HN: Huddle – a corner window for every running Claude Code session",
+  "created_at_i": 1795430584,
+  "points": 1,
+  "num_comments": 0,
+  "author": "suren19113",
+  "url": "https://github.com/suren19113/agent-huddle",
+  "owner": "suren19113",
+  "repo": "agent-huddle",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "suren19113/agent-huddle",
+  "all_hn_ids": [
+   50609960
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "suren19113/agent-huddle"
+  ],
+  "repo_id": 1464548479,
+  "full_name": "suren19113/agent-huddle",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.0401,
+  "screen_mean": 0.01
+ },
+ {
+  "hn_id": 50610136,
+  "title": "Show HN: Crazy simple AI agent orchestration with Markdown and Containers",
+  "created_at_i": 1795432049,
+  "points": 2,
+  "num_comments": 0,
+  "author": "ameesdotme",
+  "url": "https://github.com/ameesme/shoebox",
+  "owner": "ameesme",
+  "repo": "shoebox",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "ameesme/shoebox",
+  "all_hn_ids": [
+   50610136
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "ameesme/shoebox"
+  ],
+  "repo_id": 1441356058,
+  "full_name": "ameesme/shoebox",
+  "status": "ok",
+  "stars": 4,
+  "forks": 1,
+  "screen_best": 0.4907,
+  "screen_mean": 0.3225
+ },
+ {
+  "hn_id": 50610292,
+  "title": "Show HN: Iskillz – Turn API docs into API-usage skills for your project",
+  "created_at_i": 1795433329,
+  "points": 1,
+  "num_comments": 0,
+  "author": "antelocnova",
+  "url": "https://github.com/anteloc/iskillz",
+  "owner": "anteloc",
+  "repo": "iskillz",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "anteloc/iskillz",
+  "all_hn_ids": [
+   50610292
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "anteloc/iskillz"
+  ],
+  "repo_id": 1465990485,
+  "full_name": "anteloc/iskillz",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.0401,
+  "screen_mean": 0.01
+ },
+ {
+  "hn_id": 50610333,
+  "title": "Show HN: Claude Hot Path, one-file Claude clients in 7 languages, no SDK",
+  "created_at_i": 1795433638,
+  "points": 1,
+  "num_comments": 0,
+  "author": "stepintodev",
+  "url": "https://github.com/AndyCross/claude-hot-path",
+  "owner": "AndyCross",
+  "repo": "claude-hot-path",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "andycross/claude-hot-path",
+  "all_hn_ids": [
+   50610333
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "andycross/claude-hot-path"
+  ],
+  "repo_id": 1423142584,
+  "full_name": "AndyCross/claude-hot-path",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.0401,
+  "screen_mean": 0.01
+ },
+ {
+  "hn_id": 50610500,
+  "title": "Show HN: Loopback HTTP-to-Stdio MCP Bridge for Computer Use in Gemini for Mac",
+  "created_at_i": 1795434954,
+  "points": 2,
+  "num_comments": 0,
+  "author": "liweixin",
+  "url": "https://github.com/the-waste-land/gemini-mac-computer-use-bridge",
+  "owner": "the-waste-land",
+  "repo": "gemini-mac-computer-use-bridge",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "the-waste-land/gemini-mac-computer-use-bridge",
+  "all_hn_ids": [
+   50610500
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "the-waste-land/gemini-mac-computer-use-bridge"
+  ],
+  "repo_id": 1468677746,
+  "full_name": "the-waste-land/gemini-mac-computer-use-bridge",
+  "status": "ok",
+  "stars": 4,
+  "forks": 1,
+  "screen_best": 0.4907,
+  "screen_mean": 0.3225
+ },
+ {
+  "hn_id": 50610527,
+  "title": "Show HN: BlackArch in Docker with a browser-based desktop for CTFs",
+  "created_at_i": 1795435138,
+  "points": 2,
+  "num_comments": 0,
+  "author": "ismd",
+  "url": "https://github.com/ismd/blackarch-docker",
+  "owner": "ismd",
+  "repo": "blackarch-docker",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "ismd/blackarch-docker",
+  "all_hn_ids": [
+   50610527
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "ismd/blackarch-docker"
+  ],
+  "repo_id": 1132054065,
+  "full_name": "ismd/blackarch-docker",
+  "status": "ok",
+  "stars": 4,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1998
+ },
+ {
+  "hn_id": 50610623,
+  "title": "Show HN: Make small local LLMs reliable agents by moving planning into code",
+  "created_at_i": 1795435936,
+  "points": 1,
+  "num_comments": 0,
+  "author": "ikaushik817",
+  "url": "https://github.com/ikaushik817-art/local-ai-tool-engine",
+  "owner": "ikaushik817-art",
+  "repo": "local-ai-tool-engine",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "ikaushik817-art/local-ai-tool-engine",
+  "all_hn_ids": [
+   50610623
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "ikaushik817-art/local-ai-tool-engine"
+  ],
+  "repo_id": 1440742011,
+  "full_name": "ikaushik817-art/local-ai-tool-engine",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.0401,
+  "screen_mean": 0.01
+ },
+ {
+  "hn_id": 50612425,
+  "title": "Show HN: Site-kit – five static-site launch tools in one local CLI",
+  "created_at_i": 1795444686,
+  "points": 2,
+  "num_comments": 0,
+  "author": "SinghularityAI",
+  "url": "https://github.com/jasveerai88/site-kit",
+  "owner": "jasveerai88",
+  "repo": "site-kit",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "jasveerai88/site-kit",
+  "all_hn_ids": [
+   50612425
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "jasveerai88/site-kit"
+  ],
+  "repo_id": null,
+  "full_name": "jasveerai88/site-kit",
+  "status": "unavailable",
+  "stars": 0,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1188
+ },
+ {
+  "hn_id": 50613487,
+  "title": "Show HN: NukeTorch – Run Qwen3.6 35B at 517 tok/s on a MacBook Pro",
+  "created_at_i": 1795447798,
+  "points": 1,
+  "num_comments": 0,
+  "author": "klay_moon",
+  "url": "https://github.com/NukeTorch/Qwen3.6-35B",
+  "owner": "NukeTorch",
+  "repo": "Qwen3.6-35B",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "nuketorch/qwen3.6-35b",
+  "all_hn_ids": [
+   50613487
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "nuketorch/qwen3.6-35b"
+  ],
+  "repo_id": 1464932254,
+  "full_name": "NukeTorch/Qwen3.6-35B",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.0401,
+  "screen_mean": 0.01
+ },
+ {
+  "hn_id": 50614617,
+  "title": "Show HN: Personal double-entry accounting in a text file",
+  "created_at_i": 1795451436,
+  "points": 1,
+  "num_comments": 0,
+  "author": "fotis_kp",
+  "url": "https://github.com/fotisk07/sou",
+  "owner": "fotisk07",
+  "repo": "sou",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "fotisk07/sou",
+  "all_hn_ids": [
+   50614617
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "fotisk07/sou"
+  ],
+  "repo_id": 1460476454,
+  "full_name": "fotisk07/sou",
+  "status": "ok",
+  "stars": 1,
+  "forks": 1,
+  "screen_best": 0.4907,
+  "screen_mean": 0.1327
+ },
+ {
+  "hn_id": 50614956,
+  "title": "Show HN: Verfy – checks an AI coding agent's tool calls before they run",
+  "created_at_i": 1795452566,
+  "points": 1,
+  "num_comments": 0,
+  "author": "javohr_verfy",
+  "url": "https://github.com/verfy-dev/verfy",
+  "owner": "verfy-dev",
+  "repo": "verfy",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "verfy-dev/verfy",
+  "all_hn_ids": [
+   50614956
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "verfy-dev/verfy"
+  ],
+  "repo_id": 1419491814,
+  "full_name": "verfy-dev/verfy",
+  "status": "ok",
+  "stars": 3,
+  "forks": 1,
+  "screen_best": 0.4907,
+  "screen_mean": 0.1844
+ },
+ {
+  "hn_id": 50615022,
+  "title": "Show HN: Zero-RNG algebraic audit of all 24 Human T2T-CHM13v2.0 chromosomes",
+  "created_at_i": 1795452755,
+  "points": 2,
+  "num_comments": 0,
+  "author": "DRLogvinovich",
+  "url": "https://github.com/Dr-Logvinovich/human-t2t-torus-atlas/",
+  "owner": "Dr-Logvinovich",
+  "repo": "human-t2t-torus-atlas",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "dr-logvinovich/human-t2t-torus-atlas",
+  "all_hn_ids": [
+   50615022
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "dr-logvinovich/human-t2t-torus-atlas"
+  ],
+  "repo_id": 1468496021,
+  "full_name": "Dr-Logvinovich/human-t2t-torus-atlas",
+  "status": "ok",
+  "stars": 4,
+  "forks": 1,
+  "screen_best": 0.4907,
+  "screen_mean": 0.3225
+ },
+ {
+  "hn_id": 50615771,
+  "title": "Show HN: Litoteca – A rock classifier using computer vision",
+  "created_at_i": 1795455302,
+  "points": 2,
+  "num_comments": 0,
+  "author": "JheisonMB",
+  "url": "https://github.com/jheisonMB/litoteca",
+  "owner": "jheisonMB",
+  "repo": "litoteca",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "jheisonmb/litoteca",
+  "all_hn_ids": [
+   50615771
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "jheisonmb/litoteca"
+  ],
+  "repo_id": 1466710809,
+  "full_name": "JheisonMB/litoteca",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1289
+ },
+ {
+  "hn_id": 50616117,
+  "title": "Show HN: Device kernels for gfx900 (Vega) in the radiance inference engine",
+  "created_at_i": 1795456527,
+  "points": 2,
+  "num_comments": 0,
+  "author": "Sophia_Marie",
+  "url": "https://github.com/Sophia-Thickums/radiance-gfx9",
+  "owner": "Sophia-Thickums",
+  "repo": "radiance-gfx9",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "sophia-thickums/radiance-gfx9",
+  "all_hn_ids": [
+   50616117
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "sophia-thickums/radiance-gfx9"
+  ],
+  "repo_id": 1469010672,
+  "full_name": "Sophia-Thickums/radiance-gfx9",
+  "status": "ok",
+  "stars": 3,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1806
+ },
+ {
+  "hn_id": 50617387,
+  "title": "Show HN: Alter – Restyle any website by typing what you want (extension, BYOK)",
+  "created_at_i": 1795461119,
+  "points": 2,
+  "num_comments": 0,
+  "author": "axel2moon",
+  "url": "https://github.com/AxelVandenHeuvel/alter",
+  "owner": "AxelVandenHeuvel",
+  "repo": "alter",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "axelvandenheuvel/alter",
+  "all_hn_ids": [
+   50617387
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "axelvandenheuvel/alter"
+  ],
+  "repo_id": 1465587726,
+  "full_name": "AxelVandenHeuvel/alter",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1289
+ },
+ {
+  "hn_id": 50617685,
+  "title": "Show HN: Persist – A simple Go configuration library",
+  "created_at_i": 1795462026,
+  "points": 1,
+  "num_comments": 0,
+  "author": "clmncol",
+  "url": "https://github.com/clmncol/persist",
+  "owner": "clmncol",
+  "repo": "persist",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "clmncol/persist",
+  "all_hn_ids": [
+   50617685
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "clmncol/persist"
+  ],
+  "repo_id": 1469062889,
+  "full_name": "clmncol/persist",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.0401,
+  "screen_mean": 0.01
+ },
+ {
+  "hn_id": 50621077,
+  "title": "Show HN: A React Native math keypad for kids – fractions, exponents, no WebView",
+  "created_at_i": 1795476733,
+  "points": 2,
+  "num_comments": 0,
+  "author": "andyszy",
+  "url": "https://github.com/rabbithole-school/react-native-math-keypad",
+  "owner": "rabbithole-school",
+  "repo": "react-native-math-keypad",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "rabbithole-school/react-native-math-keypad",
+  "all_hn_ids": [
+   50621077
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "rabbithole-school/react-native-math-keypad"
+  ],
+  "repo_id": 1466027153,
+  "full_name": "rabbithole-school/react-native-math-keypad",
+  "status": "ok",
+  "stars": 0,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1188
+ },
+ {
+  "hn_id": 50624787,
+  "title": "Show HN: Envcheck – a small Python .env file checker",
+  "created_at_i": 1795504790,
+  "points": 1,
+  "num_comments": 0,
+  "author": "xppexx",
+  "url": "https://github.com/rronkus/envcheck",
+  "owner": "rronkus",
+  "repo": "envcheck",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "rronkus/envcheck",
+  "all_hn_ids": [
+   50624787
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "rronkus/envcheck"
+  ],
+  "repo_id": 1469792070,
+  "full_name": "rronkus/envcheck",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.1358,
+  "screen_mean": 0.034
+ },
+ {
+  "hn_id": 50625035,
+  "title": "Show HN: Temporary hot reloading for your Home Manager/Nix backed config files",
+  "created_at_i": 1795506591,
+  "points": 1,
+  "num_comments": 0,
+  "author": "xarwex",
+  "url": "https://github.com/Xarwex/hot-manager",
+  "owner": "Xarwex",
+  "repo": "hot-manager",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "xarwex/hot-manager",
+  "all_hn_ids": [
+   50625035
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "xarwex/hot-manager"
+  ],
+  "repo_id": 1028667722,
+  "full_name": "Xarwex/hot-manager",
+  "status": "ok",
+  "stars": 0,
+  "forks": 0,
+  "screen_best": 0.0,
+  "screen_mean": 0.0
+ },
+ {
+  "hn_id": 50625268,
+  "title": "Show HN: AI Agent Infrastructure and Memory Compaction Specifications",
+  "created_at_i": 1795508202,
+  "points": 1,
+  "num_comments": 0,
+  "author": "snowdensay",
+  "url": "https://github.com/grfdsasdvef/awesome-ai-agent-infrastructure",
+  "owner": "grfdsasdvef",
+  "repo": "awesome-ai-agent-infrastructure",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "grfdsasdvef/awesome-ai-agent-infrastructure",
+  "all_hn_ids": [
+   50625268
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "grfdsasdvef/awesome-ai-agent-infrastructure"
+  ],
+  "repo_id": 1438924897,
+  "full_name": "grfdsasdvef/awesome-ai-agent-infrastructure",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.1358,
+  "screen_mean": 0.034
+ },
+ {
+  "hn_id": 50626141,
+  "title": "Show HN: A CLI and agent skill that writes film recipes to a Fujifilm X100VI",
+  "created_at_i": 1795515212,
+  "points": 1,
+  "num_comments": 0,
+  "author": "vsmim",
+  "url": "https://github.com/volodymyrsmirnov/x100vi-skill",
+  "owner": "volodymyrsmirnov",
+  "repo": "x100vi-skill",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "volodymyrsmirnov/x100vi-skill",
+  "all_hn_ids": [
+   50626141
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "volodymyrsmirnov/x100vi-skill"
+  ],
+  "repo_id": 1468582085,
+  "full_name": "volodymyrsmirnov/x100vi-skill",
+  "status": "ok",
+  "stars": 5,
+  "forks": 0,
+  "screen_best": 0.4167,
+  "screen_mean": 0.1042
+ },
+ {
+  "hn_id": 50627404,
+  "title": "Show HN: Make Audioreactive Visuals with Python",
+  "created_at_i": 1795524443,
+  "points": 2,
+  "num_comments": 0,
+  "author": "phantomshelby",
+  "url": "https://github.com/Sangarshanan/chladni",
+  "owner": "Sangarshanan",
+  "repo": "chladni",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "sangarshanan/chladni",
+  "all_hn_ids": [
+   50627404
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "sangarshanan/chladni"
+  ],
+  "repo_id": 1441011198,
+  "full_name": "Sangarshanan/chladni",
+  "status": "ok",
+  "stars": 3,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1806
+ },
+ {
+  "hn_id": 50627441,
+  "title": "Show HN: Fused – (Auto)Stereoscopic 3D data visualization",
+  "created_at_i": 1795524758,
+  "points": 1,
+  "num_comments": 0,
+  "author": "tgaloppo",
+  "url": "https://github.com/tgaloppo/fused",
+  "owner": "tgaloppo",
+  "repo": "fused",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "tgaloppo/fused",
+  "all_hn_ids": [
+   50627441
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "tgaloppo/fused"
+  ],
+  "repo_id": 1466043838,
+  "full_name": "tgaloppo/fused",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.0401,
+  "screen_mean": 0.01
+ },
+ {
+  "hn_id": 50627529,
+  "title": "Show HN: A browser-only checker for what a support AI closed vs. handed back",
+  "created_at_i": 1795525193,
+  "points": 1,
+  "num_comments": 0,
+  "author": "maks-mamytov",
+  "url": "https://github.com/maxtechstack/ai-support-checker",
+  "owner": "maxtechstack",
+  "repo": "ai-support-checker",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "maxtechstack/ai-support-checker",
+  "all_hn_ids": [
+   50627529
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "maxtechstack/ai-support-checker"
+  ],
+  "repo_id": 1462531337,
+  "full_name": "maxtechstack/ai-support-checker",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.0401,
+  "screen_mean": 0.01
+ },
+ {
+  "hn_id": 50627669,
+  "title": "Show HN: TypePrompt transpiles prompt templates to native API in 8 languages",
+  "created_at_i": 1795525805,
+  "points": 1,
+  "num_comments": 0,
+  "author": "clementbtc",
+  "url": "https://github.com/gepheum/typeprompt",
+  "owner": "gepheum",
+  "repo": "typeprompt",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "gepheum/typeprompt",
+  "all_hn_ids": [
+   50627669
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "gepheum/typeprompt"
+  ],
+  "repo_id": 1261534638,
+  "full_name": "gepheum/TypePrompt",
+  "status": "ok",
+  "stars": 3,
+  "forks": 0,
+  "screen_best": 0.2469,
+  "screen_mean": 0.0617
+ },
+ {
+  "hn_id": 50627688,
+  "title": "Show HN: Sheaf, a local Rust CLI for proving Lean 4 theorems",
+  "created_at_i": 1795525877,
+  "points": 1,
+  "num_comments": 0,
+  "author": "someProgramer",
+  "url": "https://github.com/steveSujo/sheaf",
+  "owner": "steveSujo",
+  "repo": "sheaf",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "stevesujo/sheaf",
+  "all_hn_ids": [
+   50627688
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "stevesujo/sheaf"
+  ],
+  "repo_id": 1466834587,
+  "full_name": "steveSujo/sheaf",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.1358,
+  "screen_mean": 0.034
+ },
+ {
+  "hn_id": 50627796,
+  "title": "Show HN: Decloak – Scan –/.claude and MCP configs for malware without an LLM",
+  "created_at_i": 1795526433,
+  "points": 1,
+  "num_comments": 0,
+  "author": "Dg6",
+  "url": "https://github.com/dorgrn/decloak",
+  "owner": "dorgrn",
+  "repo": "decloak",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "dorgrn/decloak",
+  "all_hn_ids": [
+   50627796
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "dorgrn/decloak"
+  ],
+  "repo_id": 1459584312,
+  "full_name": "dorgrn/deveil",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.1358,
+  "screen_mean": 0.034
+ },
+ {
+  "hn_id": 50627927,
+  "title": "Show HN: Costcatch – A CLI tool for Agent cost tracking and Debugging",
+  "created_at_i": 1795527026,
+  "points": 1,
+  "num_comments": 0,
+  "author": "RonakRahane",
+  "url": "https://github.com/RonakRahane/costcatch",
+  "owner": "RonakRahane",
+  "repo": "costcatch",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "ronakrahane/costcatch",
+  "all_hn_ids": [
+   50627927
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "ronakrahane/costcatch"
+  ],
+  "repo_id": 1222055368,
+  "full_name": "RonakRahane/costcatch",
+  "status": "ok",
+  "stars": 4,
+  "forks": 1,
+  "screen_best": 0.4907,
+  "screen_mean": 0.2037
+ },
+ {
+  "hn_id": 50629466,
+  "title": "Show HN: Strict MCP schemas rejected 10/10 bad calls; loose schemas: 0/10",
+  "created_at_i": 1795533536,
+  "points": 2,
+  "num_comments": 0,
+  "author": "ranadhir19",
+  "url": "https://github.com/ranadhir19/mcp-server-lab",
+  "owner": "ranadhir19",
+  "repo": "mcp-server-lab",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "ranadhir19/mcp-server-lab",
+  "all_hn_ids": [
+   50629466
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "ranadhir19/mcp-server-lab"
+  ],
+  "repo_id": 1441584417,
+  "full_name": "ranadhir19/mcp-server-lab",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1528
+ },
+ {
+  "hn_id": 50629901,
+  "title": "Show HN: SutraDB – Zero-build embedded hybrid vector and BM25 database in Rust",
+  "created_at_i": 1795535199,
+  "points": 1,
+  "num_comments": 0,
+  "author": "SamarthNimangre",
+  "url": "https://github.com/Sam-CodesAI/SutraDB",
+  "owner": "Sam-CodesAI",
+  "repo": "SutraDB",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "sam-codesai/sutradb",
+  "all_hn_ids": [
+   50629901,
+   50676283
+  ],
+  "n_show_hn_posts": 2,
+  "max_points": 1,
+  "merged_names": [
+   "sam-codesai/sutradb"
+  ],
+  "repo_id": 1366473951,
+  "full_name": "Sam-CodesAI/SutraDB",
+  "status": "ok",
+  "stars": 5,
+  "forks": 0,
+  "screen_best": 0.4167,
+  "screen_mean": 0.1042
+ },
+ {
+  "hn_id": 50630248,
+  "title": "Show HN: Terminal Tasks Open – 30 hard tasks, best model passes 67%",
+  "created_at_i": 1795536523,
+  "points": 2,
+  "num_comments": 0,
+  "author": "dvaplima",
+  "url": "https://github.com/vettoai/terminal-tasks-open",
+  "owner": "vettoai",
+  "repo": "terminal-tasks-open",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "vettoai/terminal-tasks-open",
+  "all_hn_ids": [
+   50630248
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "vettoai/terminal-tasks-open"
+  ],
+  "repo_id": 1464804814,
+  "full_name": "vettoai/terminal-tasks-open",
+  "status": "ok",
+  "stars": 3,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1806
+ },
+ {
+  "hn_id": 50630304,
+  "title": "Show HN: PII Guard – local Chrome extension that redacts PII before AI chats",
+  "created_at_i": 1795536741,
+  "points": 1,
+  "num_comments": 0,
+  "author": "lwall_mba",
+  "url": "https://github.com/almma-ai/pii-guard",
+  "owner": "almma-ai",
+  "repo": "pii-guard",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "almma-ai/pii-guard",
+  "all_hn_ids": [
+   50630304
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "almma-ai/pii-guard"
+  ],
+  "repo_id": 1461402781,
+  "full_name": "almma-ai/pii-guard",
+  "status": "ok",
+  "stars": 2,
+  "forks": 1,
+  "screen_best": 0.4907,
+  "screen_mean": 0.1566
+ },
+ {
+  "hn_id": 50630315,
+  "title": "Show HN: Fit large JSON tool results into an LLM's context without losing data",
+  "created_at_i": 1795536777,
+  "points": 1,
+  "num_comments": 0,
+  "author": "ajeetsk",
+  "url": "https://github.com/AryabhattaLabs/agent-tool-result-reducer",
+  "owner": "AryabhattaLabs",
+  "repo": "agent-tool-result-reducer",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "aryabhattalabs/agent-tool-result-reducer",
+  "all_hn_ids": [
+   50630315
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "aryabhattalabs/agent-tool-result-reducer"
+  ],
+  "repo_id": 1467486995,
+  "full_name": "AryabhattaLabs/agent-tool-result-reducer",
+  "status": "ok",
+  "stars": 3,
+  "forks": 1,
+  "screen_best": 0.4907,
+  "screen_mean": 0.1844
+ },
+ {
+  "hn_id": 50630350,
+  "title": "Show HN: Yolt – Your Personal TV",
+  "created_at_i": 1795536909,
+  "points": 1,
+  "num_comments": 0,
+  "author": "joonfjp",
+  "url": "https://github.com/joonfjp/yoltapp",
+  "owner": "joonfjp",
+  "repo": "yoltapp",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "joonfjp/yoltapp",
+  "all_hn_ids": [
+   50630350
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "joonfjp/yoltapp"
+  ],
+  "repo_id": 1466236494,
+  "full_name": "joonfjp/yoltapp",
+  "status": "ok",
+  "stars": 6,
+  "forks": 1,
+  "screen_best": 0.4907,
+  "screen_mean": 0.2423
+ },
+ {
+  "hn_id": 50630397,
+  "title": "Show HN: MyGraph – Agent memory where every fact cites its source",
+  "created_at_i": 1795537107,
+  "points": 1,
+  "num_comments": 0,
+  "author": "dieron",
+  "url": "https://github.com/dieron/mygraph",
+  "owner": "dieron",
+  "repo": "mygraph",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "dieron/mygraph",
+  "all_hn_ids": [
+   50630397
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "dieron/mygraph"
+  ],
+  "repo_id": 1445230296,
+  "full_name": "dieron/mygraph",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.1358,
+  "screen_mean": 0.034
+ },
+ {
+  "hn_id": 50630528,
+  "title": "Show HN: Agentbadge – Lighthouse for AI coding agents (0-100 readiness score)",
+  "created_at_i": 1795537668,
+  "points": 1,
+  "num_comments": 0,
+  "author": "emreceyhnn",
+  "url": "https://github.com/Emreceyhnn/Agentbadge",
+  "owner": "Emreceyhnn",
+  "repo": "Agentbadge",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "emreceyhnn/agentbadge",
+  "all_hn_ids": [
+   50630528
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "emreceyhnn/agentbadge"
+  ],
+  "repo_id": 1458240898,
+  "full_name": "Emreceyhnn/Agentbadge",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.1358,
+  "screen_mean": 0.034
+ },
+ {
+  "hn_id": 50631037,
+  "title": "Show HN: Yamori – see code you didn't write as clear, visual, linked pseudocode",
+  "created_at_i": 1795539647,
+  "points": 1,
+  "num_comments": 0,
+  "author": "chingisoinar",
+  "url": "https://github.com/cowana-ai/yamori",
+  "owner": "cowana-ai",
+  "repo": "yamori",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "cowana-ai/yamori",
+  "all_hn_ids": [
+   50631037
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "cowana-ai/yamori"
+  ],
+  "repo_id": 1456938456,
+  "full_name": "cowana-ai/yamori",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.0401,
+  "screen_mean": 0.01
+ },
+ {
+  "hn_id": 50637274,
+  "title": "Show HN: IncHash – A Disk Based Hash Table with NoSQL ambitions",
+  "created_at_i": 1795570151,
+  "points": 1,
+  "num_comments": 0,
+  "author": "xou",
+  "url": "https://github.com/GiorgosXou/inchash",
+  "owner": "GiorgosXou",
+  "repo": "inchash",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "giorgosxou/inchash",
+  "all_hn_ids": [
+   50637274
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "giorgosxou/inchash"
+  ],
+  "repo_id": 1360797653,
+  "full_name": "GiorgosXou/inchash",
+  "status": "ok",
+  "stars": 5,
+  "forks": 0,
+  "screen_best": 0.4167,
+  "screen_mean": 0.1042
+ },
+ {
+  "hn_id": 50637604,
+  "title": "Show HN: Autodidactic Credential Sovereignty – Coq, No_std Rust and ZK Benchmark",
+  "created_at_i": 1795573483,
+  "points": 1,
+  "num_comments": 0,
+  "author": "Founderarcstone",
+  "url": "https://github.com/trencinodin-stack/autodidactic-credential-sovereignty",
+  "owner": "trencinodin-stack",
+  "repo": "autodidactic-credential-sovereignty",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "trencinodin-stack/autodidactic-credential-sovereignty",
+  "all_hn_ids": [
+   50637604
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "trencinodin-stack/autodidactic-credential-sovereignty"
+  ],
+  "repo_id": 1441447132,
+  "full_name": "trencinodin-stack/autodidactic-credential-sovereignty",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.1358,
+  "screen_mean": 0.034
+ },
+ {
+  "hn_id": 50637749,
+  "title": "Show HN: AgentKey, open source, agents log in without seeing passwords",
+  "created_at_i": 1795574587,
+  "points": 2,
+  "num_comments": 0,
+  "author": "akqa-246695",
+  "url": "https://github.com/edan-ais/agentkey",
+  "owner": "edan-ais",
+  "repo": "agentkey",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "edan-ais/agentkey",
+  "all_hn_ids": [
+   50637749
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "edan-ais/agentkey"
+  ],
+  "repo_id": 1468981136,
+  "full_name": "edan-ais/agentkey",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1528
+ },
+ {
+  "hn_id": 50638598,
+  "title": "Show HN: I make open-source flight test stand",
+  "created_at_i": 1795582064,
+  "points": 2,
+  "num_comments": 0,
+  "author": "keepplain",
+  "url": "https://github.com/crocone/flying-test",
+  "owner": "crocone",
+  "repo": "flying-test",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "crocone/flying-test",
+  "all_hn_ids": [
+   50638598
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "crocone/flying-test"
+  ],
+  "repo_id": 1469259286,
+  "full_name": "crocone/flying-test",
+  "status": "ok",
+  "stars": 0,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1188
+ },
+ {
+  "hn_id": 50638938,
+  "title": "Show HN: Dupfinder – a lightweight Python tool for finding duplicate files",
+  "created_at_i": 1795585221,
+  "points": 2,
+  "num_comments": 0,
+  "author": "xppexx",
+  "url": "https://github.com/rronkus/dupfinder",
+  "owner": "rronkus",
+  "repo": "dupfinder",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "rronkus/dupfinder",
+  "all_hn_ids": [
+   50638938
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "rronkus/dupfinder"
+  ],
+  "repo_id": 1469806060,
+  "full_name": "rronkus/dupfinder",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1289
+ },
+ {
+  "hn_id": 50639532,
+  "title": "Show HN: Checkwash – flag Git diffs that weaken your tests (offline, no LLM)",
+  "created_at_i": 1795591386,
+  "points": 2,
+  "num_comments": 0,
+  "author": "taipei49314",
+  "url": "https://github.com/taipei49314/checkwash",
+  "owner": "taipei49314",
+  "repo": "checkwash",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "taipei49314/checkwash",
+  "all_hn_ids": [
+   50639532
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "taipei49314/checkwash"
+  ],
+  "repo_id": 1320152564,
+  "full_name": "taipei49314/checkwash",
+  "status": "ok",
+  "stars": 2,
+  "forks": 1,
+  "screen_best": 0.4907,
+  "screen_mean": 0.2755
+ },
+ {
+  "hn_id": 50639553,
+  "title": "Show HN: Open-source native AI harness that's trying to do less by default",
+  "created_at_i": 1795591574,
+  "points": 1,
+  "num_comments": 0,
+  "author": "mohsenmkh88",
+  "url": "https://github.com/usehm/hm",
+  "owner": "usehm",
+  "repo": "hm",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "usehm/hm",
+  "all_hn_ids": [
+   50639553
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "usehm/hm"
+  ],
+  "repo_id": 1434983343,
+  "full_name": "usehm/hm",
+  "status": "ok",
+  "stars": 3,
+  "forks": 0,
+  "screen_best": 0.2469,
+  "screen_mean": 0.0617
+ },
+ {
+  "hn_id": 50639878,
+  "title": "Show HN: Production Grammar-Guided Decoding in vLLM with Xgrammar Benchmarks",
+  "created_at_i": 1795594599,
+  "points": 2,
+  "num_comments": 0,
+  "author": "snowdensay",
+  "url": "https://github.com/grfdsasdvef/vllm-constrained-decoding-cookbook",
+  "owner": "grfdsasdvef",
+  "repo": "vllm-constrained-decoding-cookbook",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "grfdsasdvef/vllm-constrained-decoding-cookbook",
+  "all_hn_ids": [
+   50639878
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "grfdsasdvef/vllm-constrained-decoding-cookbook"
+  ],
+  "repo_id": 1438925679,
+  "full_name": "grfdsasdvef/vllm-constrained-decoding-cookbook",
+  "status": "ok",
+  "stars": 5,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.223
+ },
+ {
+  "hn_id": 50640536,
+  "title": "Show HN: Agent Debugger – local-first failure debugger for AI agents",
+  "created_at_i": 1795600811,
+  "points": 2,
+  "num_comments": 0,
+  "author": "woxloi",
+  "url": "https://github.com/woxlo1/agent-debugger",
+  "owner": "woxlo1",
+  "repo": "agent-debugger",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "woxlo1/agent-debugger",
+  "all_hn_ids": [
+   50640536
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "woxlo1/agent-debugger"
+  ],
+  "repo_id": 1278051058,
+  "full_name": "woxlo1/agent-debugger",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1528
+ },
+ {
+  "hn_id": 50640661,
+  "title": "Show HN: Running a ESMC protein language model as a single C++ binary",
+  "created_at_i": 1795601983,
+  "points": 1,
+  "num_comments": 0,
+  "author": "Ananya_Pathak",
+  "url": "https://github.com/AnanyaP-WDW/esmc.cpp",
+  "owner": "AnanyaP-WDW",
+  "repo": "esmc.cpp",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "ananyap-wdw/esmc.cpp",
+  "all_hn_ids": [
+   50640661
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "ananyap-wdw/esmc.cpp"
+  ],
+  "repo_id": 1254975600,
+  "full_name": "AnanyaP-WDW/esmc.cpp",
+  "status": "ok",
+  "stars": 7,
+  "forks": 1,
+  "screen_best": 0.5123,
+  "screen_mean": 0.2508
+ },
+ {
+  "hn_id": 50640779,
+  "title": "Show HN: Plinth – Publish HTML from any coding agent and choose who can see it",
+  "created_at_i": 1795603124,
+  "points": 1,
+  "num_comments": 0,
+  "author": "germanvoronin",
+  "url": "https://github.com/mr0b0t0/plinth",
+  "owner": "mr0b0t0",
+  "repo": "plinth",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "mr0b0t0/plinth",
+  "all_hn_ids": [
+   50640779
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "mr0b0t0/plinth"
+  ],
+  "repo_id": 1456546787,
+  "full_name": "mr0b0t0/plinth",
+  "status": "ok",
+  "stars": 5,
+  "forks": 0,
+  "screen_best": 0.4167,
+  "screen_mean": 0.1042
+ },
+ {
+  "hn_id": 50641716,
+  "title": "Show HN: Belay – deterministic semantic diffs of what a coding agent changed",
+  "created_at_i": 1795611242,
+  "points": 2,
+  "num_comments": 0,
+  "author": "allexsendev",
+  "url": "https://github.com/Allexsen/belay",
+  "owner": "Allexsen",
+  "repo": "belay",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "allexsen/belay",
+  "all_hn_ids": [
+   50641716
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "allexsen/belay"
+  ],
+  "repo_id": 1426712781,
+  "full_name": "Allexsen/belay",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1528
+ },
+ {
+  "hn_id": 50642308,
+  "title": "Show HN: N8n-TUI – A keyboard-driven terminal UI for n8n",
+  "created_at_i": 1795614741,
+  "points": 1,
+  "num_comments": 0,
+  "author": "kaypee901",
+  "url": "https://github.com/kaypee90/n8n-tui",
+  "owner": "kaypee90",
+  "repo": "n8n-tui",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "kaypee90/n8n-tui",
+  "all_hn_ids": [
+   50642308
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "kaypee90/n8n-tui"
+  ],
+  "repo_id": 1468114654,
+  "full_name": "kaypee90/n8n-tui",
+  "status": "ok",
+  "stars": 3,
+  "forks": 0,
+  "screen_best": 0.2469,
+  "screen_mean": 0.0617
+ },
+ {
+  "hn_id": 50642373,
+  "title": "Show HN: Auditstream – Database audit trail engine in Rust (no CDC daemon)",
+  "created_at_i": 1795615098,
+  "points": 1,
+  "num_comments": 0,
+  "author": "gabrielrbl",
+  "url": "https://github.com/auditstream/auditstream",
+  "owner": "auditstream",
+  "repo": "auditstream",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "auditstream/auditstream",
+  "all_hn_ids": [
+   50642373
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "auditstream/auditstream"
+  ],
+  "repo_id": 1469394678,
+  "full_name": "auditstream/auditstream",
+  "status": "ok",
+  "stars": 9,
+  "forks": 0,
+  "screen_best": 0.571,
+  "screen_mean": 0.1427
+ },
+ {
+  "hn_id": 50642794,
+  "title": "Show HN: Pontia, A bot and remote UI for local coding agents",
+  "created_at_i": 1795617586,
+  "points": 2,
+  "num_comments": 0,
+  "author": "ocherry6622",
+  "url": "https://github.com/anthod0/pontia",
+  "owner": "anthod0",
+  "repo": "pontia",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "anthod0/pontia",
+  "all_hn_ids": [
+   50642794
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "anthod0/pontia"
+  ],
+  "repo_id": 1218962369,
+  "full_name": "anthod0/pontia",
+  "status": "ok",
+  "stars": 6,
+  "forks": 0,
+  "screen_best": 0.4784,
+  "screen_mean": 0.2384
+ },
+ {
+  "hn_id": 50644420,
+  "title": "Show HN: Pintura – YAML Slides for agents to edit and humans to review",
+  "created_at_i": 1795625249,
+  "points": 1,
+  "num_comments": 0,
+  "author": "danielochoa0620",
+  "url": "https://github.com/editide/pintura",
+  "owner": "editide",
+  "repo": "pintura",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "editide/pintura",
+  "all_hn_ids": [
+   50644420
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "editide/pintura"
+  ],
+  "repo_id": 1419302760,
+  "full_name": "editide/pintura",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.1358,
+  "screen_mean": 0.034
+ },
+ {
+  "hn_id": 50644491,
+  "title": "Show HN: Nachuan – Verifiable zero-telemetry multi-worktree AI coding plane",
+  "created_at_i": 1795625558,
+  "points": 1,
+  "num_comments": 0,
+  "author": "maomao5759",
+  "url": "https://github.com/wg5759/nachuan",
+  "owner": "wg5759",
+  "repo": "nachuan",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "wg5759/nachuan",
+  "all_hn_ids": [
+   50644491
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "wg5759/nachuan"
+  ],
+  "repo_id": 1345037208,
+  "full_name": "wg5759/nachuan",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.0401,
+  "screen_mean": 0.01
+ },
+ {
+  "hn_id": 50644553,
+  "title": "Show HN: Sidedoor, a referral-first job-search agent that runs on your machine",
+  "created_at_i": 1795625873,
+  "points": 1,
+  "num_comments": 0,
+  "author": "davidbones",
+  "url": "https://github.com/yoursidedoor/sidedoor",
+  "owner": "yoursidedoor",
+  "repo": "sidedoor",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "yoursidedoor/sidedoor",
+  "all_hn_ids": [
+   50644553
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "yoursidedoor/sidedoor"
+  ],
+  "repo_id": 1430622303,
+  "full_name": "yoursidedoor/sidedoor",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.1358,
+  "screen_mean": 0.034
+ },
+ {
+  "hn_id": 50644746,
+  "title": "Show HN: Shh-code – coding agent with privacy",
+  "created_at_i": 1795626808,
+  "points": 1,
+  "num_comments": 0,
+  "author": "pentagram",
+  "url": "https://github.com/maksympetkus/shh-code",
+  "owner": "maksympetkus",
+  "repo": "shh-code",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "maksympetkus/shh-code",
+  "all_hn_ids": [
+   50644746
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "maksympetkus/shh-code"
+  ],
+  "repo_id": 1470957790,
+  "full_name": "maksympetkus/shh-code",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.0401,
+  "screen_mean": 0.01
+ },
+ {
+  "hn_id": 50644963,
+  "title": "Show HN: Fenrir, a native functional lang with effects from executable Shen spec",
+  "created_at_i": 1795627946,
+  "points": 2,
+  "num_comments": 0,
+  "author": "pyrex41",
+  "url": "https://github.com/pyrex41/fenrir",
+  "owner": "pyrex41",
+  "repo": "fenrir",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "pyrex41/fenrir",
+  "all_hn_ids": [
+   50644963
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "pyrex41/fenrir"
+  ],
+  "repo_id": 1403416674,
+  "full_name": "pyrex41/fenrir",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1528
+ },
+ {
+  "hn_id": 50645376,
+  "title": "Show HN: Dualayer Hierarchy Standard (DHS) – Zero-FHS Layout for Musl and Glibc",
+  "created_at_i": 1795630073,
+  "points": 1,
+  "num_comments": 0,
+  "author": "defaultx404",
+  "url": null,
+  "owner": "Zainium-Dynamics",
+  "repo": "dualayer-hierarchy-standard",
+  "link_source": "story_text",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "zainium-dynamics/dualayer-hierarchy-standard",
+  "all_hn_ids": [
+   50645376
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "zainium-dynamics/dualayer-hierarchy-standard"
+  ],
+  "repo_id": 1436257032,
+  "full_name": "Zainium-Dynamics/dualayer-hierarchy-standard",
+  "status": "ok",
+  "stars": 0,
+  "forks": 0,
+  "screen_best": 0.0,
+  "screen_mean": 0.0
+ },
+ {
+  "hn_id": 50645583,
+  "title": "Show HN: Open-source WhatsApp MCP plugin",
+  "created_at_i": 1795630998,
+  "points": 1,
+  "num_comments": 0,
+  "author": "ishqdehlvi",
+  "url": "https://github.com/ishqDehlvi/wavelink",
+  "owner": "ishqDehlvi",
+  "repo": "wavelink",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "ishqdehlvi/wavelink",
+  "all_hn_ids": [
+   50645583
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "ishqdehlvi/wavelink"
+  ],
+  "repo_id": 1470595501,
+  "full_name": "ishqDehlvi/wavelink",
+  "status": "ok",
+  "stars": 7,
+  "forks": 0,
+  "screen_best": 0.5123,
+  "screen_mean": 0.1281
+ },
+ {
+  "hn_id": 50646377,
+  "title": "Show HN: LLM Training NO CUDA 85k tok/SEC locally",
+  "created_at_i": 1795635273,
+  "points": 1,
+  "num_comments": 0,
+  "author": "drakestapleton",
+  "url": "https://github.com/drakestapleton/omega-helix",
+  "owner": "drakestapleton",
+  "repo": "omega-helix",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "drakestapleton/omega-helix",
+  "all_hn_ids": [
+   50646377
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "drakestapleton/omega-helix"
+  ],
+  "repo_id": 1471940398,
+  "full_name": "drakestapleton/omega-helix",
+  "status": "ok",
+  "stars": 4,
+  "forks": 0,
+  "screen_best": 0.3241,
+  "screen_mean": 0.081
+ },
+ {
+  "hn_id": 50646969,
+  "title": "Show HN: HealthBar – Open-source macOS menu bar app that tracks status pages",
+  "created_at_i": 1795637983,
+  "points": 1,
+  "num_comments": 0,
+  "author": "vladfrandom",
+  "url": "https://github.com/vladforfutdinov/health-bar",
+  "owner": "vladforfutdinov",
+  "repo": "health-bar",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "vladforfutdinov/health-bar",
+  "all_hn_ids": [
+   50646969
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "vladforfutdinov/health-bar"
+  ],
+  "repo_id": 1452005849,
+  "full_name": "vladforfutdinov/health-bar",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.0401,
+  "screen_mean": 0.01
+ },
+ {
+  "hn_id": 50649234,
+  "title": "Show HN: Christmas snow globes on an ESP32-S3 board",
+  "created_at_i": 1795649674,
+  "points": 1,
+  "num_comments": 0,
+  "author": "arbayi",
+  "url": "https://github.com/geastack/yule",
+  "owner": "geastack",
+  "repo": "yule",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "geastack/yule",
+  "all_hn_ids": [
+   50649234
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "geastack/yule"
+  ],
+  "repo_id": 1467116744,
+  "full_name": "geastack/yule",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.1358,
+  "screen_mean": 0.034
+ },
+ {
+  "hn_id": 50649784,
+  "title": "Show HN: Gaatru – Catching Double Charges and Costly Refunds with Kane CLI",
+  "created_at_i": 1795653232,
+  "points": 1,
+  "num_comments": 0,
+  "author": "Michael-Mary",
+  "url": "https://github.com/Michaelmary3/gaatru",
+  "owner": "Michaelmary3",
+  "repo": "gaatru",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "michaelmary3/gaatru",
+  "all_hn_ids": [
+   50649784
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "michaelmary3/gaatru"
+  ],
+  "repo_id": 1472197723,
+  "full_name": "Michaelmary3/gaatru",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.0401,
+  "screen_mean": 0.01
+ },
+ {
+  "hn_id": 50650737,
+  "title": "Show HN: Branching-story-kit – 207-line zero-dep story-state kernel (MIT)",
+  "created_at_i": 1795660573,
+  "points": 1,
+  "num_comments": 0,
+  "author": "andykymak",
+  "url": "https://github.com/ouba-studio/branching-story-kit",
+  "owner": "ouba-studio",
+  "repo": "branching-story-kit",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "ouba-studio/branching-story-kit",
+  "all_hn_ids": [
+   50650737
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "ouba-studio/branching-story-kit"
+  ],
+  "repo_id": 1471706820,
+  "full_name": "ouba-studio/branching-story-kit",
+  "status": "ok",
+  "stars": 0,
+  "forks": 0,
+  "screen_best": 0.0,
+  "screen_mean": 0.0
+ },
+ {
+  "hn_id": 50652876,
+  "title": "Show HN: Production eBPF and XDP Tracing Toolkit for Linux Kernel Performance",
+  "created_at_i": 1795680989,
+  "points": 1,
+  "num_comments": 0,
+  "author": "snowdensay",
+  "url": "https://github.com/grfdsasdvef/awesome-ebpf-linux-tracing",
+  "owner": "grfdsasdvef",
+  "repo": "awesome-ebpf-linux-tracing",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "grfdsasdvef/awesome-ebpf-linux-tracing",
+  "all_hn_ids": [
+   50652876
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "grfdsasdvef/awesome-ebpf-linux-tracing"
+  ],
+  "repo_id": 1438925147,
+  "full_name": "grfdsasdvef/awesome-ebpf-linux-tracing",
+  "status": "ok",
+  "stars": 4,
+  "forks": 0,
+  "screen_best": 0.3241,
+  "screen_mean": 0.081
+ },
+ {
+  "hn_id": 50653216,
+  "title": "Show HN: Turbo-Desktop-MCP – Windows UIA deltas for desktop agents",
+  "created_at_i": 1795683970,
+  "points": 1,
+  "num_comments": 0,
+  "author": "tthanh2k6",
+  "url": "https://github.com/Tthanh2k6/turbo-desktop",
+  "owner": "Tthanh2k6",
+  "repo": "turbo-desktop",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "tthanh2k6/turbo-desktop",
+  "all_hn_ids": [
+   50653216
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "tthanh2k6/turbo-desktop"
+  ],
+  "repo_id": 1472621069,
+  "full_name": "Tthanh2k6/turbo-desktop",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.1358,
+  "screen_mean": 0.034
+ },
+ {
+  "hn_id": 50654144,
+  "title": "Show HN: A textbook on the Lean proof of GRH in lsernau/grh-lean, for students",
+  "created_at_i": 1795692647,
+  "points": 1,
+  "num_comments": 0,
+  "author": "tamnd",
+  "url": "https://github.com/tamnd/grh-lean-handbook",
+  "owner": "tamnd",
+  "repo": "grh-lean-handbook",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "tamnd/grh-lean-handbook",
+  "all_hn_ids": [
+   50654144
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "tamnd/grh-lean-handbook"
+  ],
+  "repo_id": 1472946468,
+  "full_name": "tamnd/grh-lean-handbook",
+  "status": "ok",
+  "stars": 3,
+  "forks": 0,
+  "screen_best": 0.2469,
+  "screen_mean": 0.0617
+ },
+ {
+  "hn_id": 50656050,
+  "title": "Show HN: Lockward – a lockfile for skills and MCP servers your AI agent loads",
+  "created_at_i": 1795705289,
+  "points": 1,
+  "num_comments": 0,
+  "author": "noealrajeev",
+  "url": "https://github.com/Breaktroughf1/lockward",
+  "owner": "Breaktroughf1",
+  "repo": "lockward",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "breaktroughf1/lockward",
+  "all_hn_ids": [
+   50656050
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "breaktroughf1/lockward"
+  ],
+  "repo_id": 1469075025,
+  "full_name": "Breaktroughf1/lockward",
+  "status": "ok",
+  "stars": 7,
+  "forks": 1,
+  "screen_best": 0.5123,
+  "screen_mean": 0.2508
+ },
+ {
+  "hn_id": 50656233,
+  "title": "Show HN: Clockwork – 2D game engine with an AI agent verified by Kane CLI",
+  "created_at_i": 1795706492,
+  "points": 1,
+  "num_comments": 0,
+  "author": "temitope001",
+  "url": "https://github.com/tope-olajide/clockwork",
+  "owner": "tope-olajide",
+  "repo": "clockwork",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "tope-olajide/clockwork",
+  "all_hn_ids": [
+   50656233
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "tope-olajide/clockwork"
+  ],
+  "repo_id": 1459975492,
+  "full_name": "tope-olajide/clockwork",
+  "status": "ok",
+  "stars": 4,
+  "forks": 0,
+  "screen_best": 0.3241,
+  "screen_mean": 0.081
+ },
+ {
+  "hn_id": 50658338,
+  "title": "Show HN: A OS workspace for small companies, 6 in 1",
+  "created_at_i": 1795719149,
+  "points": 2,
+  "num_comments": 0,
+  "author": "jkalamarz",
+  "url": "https://github.com/workinbox-io/inbox",
+  "owner": "workinbox-io",
+  "repo": "inbox",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "workinbox-io/inbox",
+  "all_hn_ids": [
+   50658338
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "workinbox-io/inbox"
+  ],
+  "repo_id": 1450634941,
+  "full_name": "workinbox-io/inbox",
+  "status": "ok",
+  "stars": 4,
+  "forks": 1,
+  "screen_best": 0.4907,
+  "screen_mean": 0.3225
+ },
+ {
+  "hn_id": 50661086,
+  "title": "Show HN: Linux of AI, score and prove how locked-in your AI stack is",
+  "created_at_i": 1795736429,
+  "points": 1,
+  "num_comments": 0,
+  "author": "Saya24f",
+  "url": "https://github.com/sekacorn/Linux-of-Ai",
+  "owner": "sekacorn",
+  "repo": "Linux-of-Ai",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "sekacorn/linux-of-ai",
+  "all_hn_ids": [
+   50661086
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "sekacorn/linux-of-ai"
+  ],
+  "repo_id": 1294364322,
+  "full_name": "sekacorn/Linux-of-Ai",
+  "status": "ok",
+  "stars": 4,
+  "forks": 1,
+  "screen_best": 0.4907,
+  "screen_mean": 0.2037
+ },
+ {
+  "hn_id": 50664036,
+  "title": "Show HN: Benchmark of AI decision models on systematic-review screening",
+  "created_at_i": 1795765895,
+  "points": 2,
+  "num_comments": 0,
+  "author": "jpietrus1",
+  "url": "https://github.com/SmartMobileHouse/clinical-trial-decision-lab",
+  "owner": "SmartMobileHouse",
+  "repo": "clinical-trial-decision-lab",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "smartmobilehouse/clinical-trial-decision-lab",
+  "all_hn_ids": [
+   50664036
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "smartmobilehouse/clinical-trial-decision-lab"
+  ],
+  "repo_id": 1473217443,
+  "full_name": "SmartMobileHouse/clinical-trial-decision-lab",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1289
+ },
+ {
+  "hn_id": 50664228,
+  "title": "Show HN: Ultra-Low Latency C++23 HFT Engine and Lock-Free Ring Buffers",
+  "created_at_i": 1795767388,
+  "points": 2,
+  "num_comments": 0,
+  "author": "snowdensay",
+  "url": "https://github.com/grfdsasdvef/awesome-hft-cpp23-internals",
+  "owner": "grfdsasdvef",
+  "repo": "awesome-hft-cpp23-internals",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "grfdsasdvef/awesome-hft-cpp23-internals",
+  "all_hn_ids": [
+   50664228
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "grfdsasdvef/awesome-hft-cpp23-internals"
+  ],
+  "repo_id": 1438925262,
+  "full_name": "grfdsasdvef/awesome-hft-cpp23-internals",
+  "status": "ok",
+  "stars": 6,
+  "forks": 0,
+  "screen_best": 0.4784,
+  "screen_mean": 0.2384
+ },
+ {
+  "hn_id": 50664273,
+  "title": "Show HN: Action Launchpad – Zero-Framework Inline MCP UI for Antigravity",
+  "created_at_i": 1795767659,
+  "points": 1,
+  "num_comments": 0,
+  "author": "awmorris83",
+  "url": "https://github.com/404kidwiz/antigravity-action-launchpad",
+  "owner": "404kidwiz",
+  "repo": "antigravity-action-launchpad",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "404kidwiz/antigravity-action-launchpad",
+  "all_hn_ids": [
+   50664273
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "404kidwiz/antigravity-action-launchpad"
+  ],
+  "repo_id": 1473922984,
+  "full_name": "404kidwiz/antigravity-action-launchpad",
+  "status": "ok",
+  "stars": 2,
+  "forks": 1,
+  "screen_best": 0.4907,
+  "screen_mean": 0.1566
+ },
+ {
+  "hn_id": 50664650,
+  "title": "Show HN: Mobile-friendly image editor inspired by GIMP (layers, selection, etc)",
+  "created_at_i": 1795770802,
+  "points": 1,
+  "num_comments": 0,
+  "author": "nielstron",
+  "url": "https://github.com/nielstron/brushkin",
+  "owner": "nielstron",
+  "repo": "brushkin",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "nielstron/brushkin",
+  "all_hn_ids": [
+   50664650
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "nielstron/brushkin"
+  ],
+  "repo_id": 1444384632,
+  "full_name": "nielstron/brushkin",
+  "status": "ok",
+  "stars": 4,
+  "forks": 1,
+  "screen_best": 0.4907,
+  "screen_mean": 0.2037
+ },
+ {
+  "hn_id": 50665814,
+  "title": "Show HN: Askama-analyzer – LSP support for Askama templates",
+  "created_at_i": 1795780400,
+  "points": 1,
+  "num_comments": 0,
+  "author": "antihero",
+  "url": "https://github.com/radiosilence/askama-analyzer",
+  "owner": "radiosilence",
+  "repo": "askama-analyzer",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "radiosilence/askama-analyzer",
+  "all_hn_ids": [
+   50665814
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "radiosilence/askama-analyzer"
+  ],
+  "repo_id": 1473583882,
+  "full_name": "radiosilence/askama-analyzer",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.1358,
+  "screen_mean": 0.034
+ },
+ {
+  "hn_id": 50665958,
+  "title": "Show HN: Pytrends-cloud, pytrends without the 429 errors",
+  "created_at_i": 1795781267,
+  "points": 1,
+  "num_comments": 0,
+  "author": "bibian44",
+  "url": "https://github.com/morvanvivien/pytrends-cloud",
+  "owner": "morvanvivien",
+  "repo": "pytrends-cloud",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "morvanvivien/pytrends-cloud",
+  "all_hn_ids": [
+   50665958
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "morvanvivien/pytrends-cloud"
+  ],
+  "repo_id": 1457319150,
+  "full_name": "morvanvivien/pytrends-cloud",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.1358,
+  "screen_mean": 0.034
+ },
+ {
+  "hn_id": 50666386,
+  "title": "Show HN: Tumblr Likes Calendar – heatmap, search and gallery for Tumblr likes",
+  "created_at_i": 1795784147,
+  "points": 2,
+  "num_comments": 0,
+  "author": "Hakurendev",
+  "url": "https://github.com/Amicolinux/tumblr-likes-calendar",
+  "owner": "Amicolinux",
+  "repo": "tumblr-likes-calendar",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "amicolinux/tumblr-likes-calendar",
+  "all_hn_ids": [
+   50666386
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "amicolinux/tumblr-likes-calendar"
+  ],
+  "repo_id": 1358502443,
+  "full_name": "Amicolinux/tumblr-likes-calendar",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1289
+ },
+ {
+  "hn_id": 50666547,
+  "title": "Show HN: Reiji-Maigo – Zero-dep SQLite agent memory without vector DBs",
+  "created_at_i": 1795785157,
+  "points": 1,
+  "num_comments": 0,
+  "author": "zanex-dev",
+  "url": "https://github.com/zanex-dev/reiji-maigo",
+  "owner": "zanex-dev",
+  "repo": "reiji-maigo",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "zanex-dev/reiji-maigo",
+  "all_hn_ids": [
+   50666547
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "zanex-dev/reiji-maigo"
+  ],
+  "repo_id": 1474293394,
+  "full_name": "zanex-dev/reiji-maigo",
+  "status": "ok",
+  "stars": 3,
+  "forks": 0,
+  "screen_best": 0.2469,
+  "screen_mean": 0.0617
+ },
+ {
+  "hn_id": 50666947,
+  "title": "Show HN: Recon – Air-gapped preflight data gate and Python AST adapter compiler",
+  "created_at_i": 1795787565,
+  "points": 1,
+  "num_comments": 0,
+  "author": "swamigawai",
+  "url": "https://github.com/swamigawai/recon",
+  "owner": "swamigawai",
+  "repo": "recon",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "swamigawai/recon",
+  "all_hn_ids": [
+   50666947
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "swamigawai/recon"
+  ],
+  "repo_id": 1411924324,
+  "full_name": "swamigawai/recon",
+  "status": "ok",
+  "stars": 3,
+  "forks": 0,
+  "screen_best": 0.2469,
+  "screen_mean": 0.0617
+ },
+ {
+  "hn_id": 50667038,
+  "title": "Show HN: Dub Digger dataset, a curated graph of the dub techno scene (SQLite)",
+  "created_at_i": 1795788022,
+  "points": 2,
+  "num_comments": 0,
+  "author": "ferrarosimone",
+  "url": "https://github.com/leselecta/dubdigger-data",
+  "owner": "leselecta",
+  "repo": "dubdigger-data",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "leselecta/dubdigger-data",
+  "all_hn_ids": [
+   50667038
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "leselecta/dubdigger-data"
+  ],
+  "repo_id": 1474341211,
+  "full_name": "leselecta/dubdigger-data",
+  "status": "ok",
+  "stars": 3,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1806
+ },
+ {
+  "hn_id": 50667491,
+  "title": "Show HN: Pgseal – Zero-data-access Postgres/Supabase schema drift and RLS guard",
+  "created_at_i": 1795790419,
+  "points": 1,
+  "num_comments": 0,
+  "author": "kannsky",
+  "url": "https://github.com/yun87457-web/pgseal",
+  "owner": "yun87457-web",
+  "repo": "pgseal",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "yun87457-web/pgseal",
+  "all_hn_ids": [
+   50667491
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "yun87457-web/pgseal"
+  ],
+  "repo_id": 1473742617,
+  "full_name": "yun87457-web/pgseal",
+  "status": "ok",
+  "stars": 3,
+  "forks": 0,
+  "screen_best": 0.2469,
+  "screen_mean": 0.0617
+ },
+ {
+  "hn_id": 50667702,
+  "title": "Show HN: Kanvas – an open-source screen for your agents",
+  "created_at_i": 1795791600,
+  "points": 1,
+  "num_comments": 0,
+  "author": "sandvik",
+  "url": "https://github.com/open-kanvas/kanvas",
+  "owner": "open-kanvas",
+  "repo": "kanvas",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "open-kanvas/kanvas",
+  "all_hn_ids": [
+   50667702
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "open-kanvas/kanvas"
+  ],
+  "repo_id": 1398343263,
+  "full_name": "open-kanvas/kanvas",
+  "status": "ok",
+  "stars": 4,
+  "forks": 0,
+  "screen_best": 0.3241,
+  "screen_mean": 0.081
+ },
+ {
+  "hn_id": 50667811,
+  "title": "Show HN: Targeted Mutation Testing – Observation-guided mutation testing tool",
+  "created_at_i": 1795792073,
+  "points": 2,
+  "num_comments": 0,
+  "author": "tk6879",
+  "url": "https://github.com/t-k/targeted-mutation",
+  "owner": "t-k",
+  "repo": "targeted-mutation",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "t-k/targeted-mutation",
+  "all_hn_ids": [
+   50667811
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "t-k/targeted-mutation"
+  ],
+  "repo_id": 1464833737,
+  "full_name": "t-k/targeted-mutation",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1289
+ },
+ {
+  "hn_id": 50668235,
+  "title": "Show HN: Browser-CLI – coding agents in your own signed-in browser",
+  "created_at_i": 1795794503,
+  "points": 1,
+  "num_comments": 0,
+  "author": "muqsitnawaz",
+  "url": "https://github.com/phnx-labs/browser-cli",
+  "owner": "phnx-labs",
+  "repo": "browser-cli",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "phnx-labs/browser-cli",
+  "all_hn_ids": [
+   50668235
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "phnx-labs/browser-cli"
+  ],
+  "repo_id": 1448290368,
+  "full_name": "phnx-labs/browser-cli",
+  "status": "ok",
+  "stars": 5,
+  "forks": 1,
+  "screen_best": 0.4907,
+  "screen_mean": 0.2269
+ },
+ {
+  "hn_id": 50669013,
+  "title": "Show HN: A self-hosted, read-only API for Proton Calendar",
+  "created_at_i": 1795798856,
+  "points": 1,
+  "num_comments": 0,
+  "author": "xcalts",
+  "url": "https://github.com/xcalts/protoncalendar-ro-api",
+  "owner": "xcalts",
+  "repo": "protoncalendar-ro-api",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "xcalts/protoncalendar-ro-api",
+  "all_hn_ids": [
+   50669013
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "xcalts/protoncalendar-ro-api"
+  ],
+  "repo_id": 1204730297,
+  "full_name": "xcalts/protoncalendar-ro-api",
+  "status": "ok",
+  "stars": 4,
+  "forks": 0,
+  "screen_best": 0.3241,
+  "screen_mean": 0.081
+ },
+ {
+  "hn_id": 50669662,
+  "title": "Show HN: Breakpoint – helps manage your breaks so you can focus on your work",
+  "created_at_i": 1795802133,
+  "points": 2,
+  "num_comments": 0,
+  "author": "davidest",
+  "url": "https://github.com/estrindavid/breakpoint",
+  "owner": "estrindavid",
+  "repo": "breakpoint",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "estrindavid/breakpoint",
+  "all_hn_ids": [
+   50669662
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "estrindavid/breakpoint"
+  ],
+  "repo_id": 1474567560,
+  "full_name": "estrindavid/breakpoint",
+  "status": "ok",
+  "stars": 7,
+  "forks": 1,
+  "screen_best": 0.5123,
+  "screen_mean": 0.3696
+ },
+ {
+  "hn_id": 50669845,
+  "title": "Show HN: Simple multimodal RAG for ChatGPT (calypso.so)",
+  "created_at_i": 1795802932,
+  "points": 1,
+  "num_comments": 0,
+  "author": "ag_21",
+  "url": "https://github.com/calypso-so/elephant-mcp",
+  "owner": "calypso-so",
+  "repo": "elephant-mcp",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "calypso-so/elephant-mcp",
+  "all_hn_ids": [
+   50669845
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "calypso-so/elephant-mcp"
+  ],
+  "repo_id": 1461884268,
+  "full_name": "calypso-so/elephant-mcp",
+  "status": "ok",
+  "stars": 4,
+  "forks": 0,
+  "screen_best": 0.3241,
+  "screen_mean": 0.081
+ },
+ {
+  "hn_id": 50670688,
+  "title": "Show HN: Machine-load – see which AI coding session is slowing your Mac",
+  "created_at_i": 1795807470,
+  "points": 2,
+  "num_comments": 0,
+  "author": "michaelraygrant",
+  "url": "https://github.com/Stak-Technologies/machine-load",
+  "owner": "Stak-Technologies",
+  "repo": "machine-load",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "stak-technologies/machine-load",
+  "all_hn_ids": [
+   50670688
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "stak-technologies/machine-load"
+  ],
+  "repo_id": 1474717849,
+  "full_name": "Stak-Technologies/machine-load",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1528
+ },
+ {
+  "hn_id": 50672315,
+  "title": "Show HN: A CLI that measures whether AI answers cite your site",
+  "created_at_i": 1795818547,
+  "points": 1,
+  "num_comments": 0,
+  "author": "smapira",
+  "url": "https://github.com/routeflags/ai-citation-monitor",
+  "owner": "routeflags",
+  "repo": "ai-citation-monitor",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "routeflags/ai-citation-monitor",
+  "all_hn_ids": [
+   50672315
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "routeflags/ai-citation-monitor"
+  ],
+  "repo_id": 1458565659,
+  "full_name": "routeflags/ai-citation-monitor",
+  "status": "ok",
+  "stars": 3,
+  "forks": 0,
+  "screen_best": 0.2469,
+  "screen_mean": 0.0617
+ },
+ {
+  "hn_id": 50673880,
+  "title": "Show HN: RamusDB is an inmem KV database with branching",
+  "created_at_i": 1795833306,
+  "points": 2,
+  "num_comments": 0,
+  "author": "sadilet",
+  "url": "https://github.com/sadilet/ramusdb",
+  "owner": "sadilet",
+  "repo": "ramusdb",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "sadilet/ramusdb",
+  "all_hn_ids": [
+   50673880
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "sadilet/ramusdb"
+  ],
+  "repo_id": 1469466840,
+  "full_name": "sadilet/ramusdb",
+  "status": "ok",
+  "stars": 5,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.223
+ },
+ {
+  "hn_id": 50676456,
+  "title": "Show HN: Coinsole – turn your Mac into an arcade console",
+  "created_at_i": 1795863108,
+  "points": 1,
+  "num_comments": 0,
+  "author": "faustobase",
+  "url": "https://github.com/anvibe/coinsole",
+  "owner": "anvibe",
+  "repo": "coinsole",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "anvibe/coinsole",
+  "all_hn_ids": [
+   50676456
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "anvibe/coinsole"
+  ],
+  "repo_id": 1474187243,
+  "full_name": "anvibe/coinsole",
+  "status": "ok",
+  "stars": 3,
+  "forks": 0,
+  "screen_best": 0.2469,
+  "screen_mean": 0.0617
+ },
+ {
+  "hn_id": 50677230,
+  "title": "Show HN: Space Groups – lists and pins for Herdr's sidebar of agent workspaces",
+  "created_at_i": 1795871278,
+  "points": 1,
+  "num_comments": 0,
+  "author": "atzoumas",
+  "url": "https://github.com/AlexJoom/herdr-space-groups",
+  "owner": "AlexJoom",
+  "repo": "herdr-space-groups",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "alexjoom/herdr-space-groups",
+  "all_hn_ids": [
+   50677230
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "alexjoom/herdr-space-groups"
+  ],
+  "repo_id": 1475552653,
+  "full_name": "AlexJoom/herdr-space-lists",
+  "status": "ok",
+  "stars": 3,
+  "forks": 1,
+  "screen_best": 0.4907,
+  "screen_mean": 0.1844
+ },
+ {
+  "hn_id": 50677513,
+  "title": "Show HN: Whois Client with RDAP Support",
+  "created_at_i": 1795872941,
+  "points": 1,
+  "num_comments": 0,
+  "author": "rmoriz",
+  "url": "https://github.com/rmoriz/whois",
+  "owner": "rmoriz",
+  "repo": "whois",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "rmoriz/whois",
+  "all_hn_ids": [
+   50677513
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "rmoriz/whois"
+  ],
+  "repo_id": 1474990341,
+  "full_name": "rmoriz/whois",
+  "status": "ok",
+  "stars": 5,
+  "forks": 0,
+  "screen_best": 0.4167,
+  "screen_mean": 0.1042
+ },
+ {
+  "hn_id": 50678036,
+  "title": "Show HN: Sync MacroFactor CSV to Obsidian for a Local Food Base Usable with AI",
+  "created_at_i": 1795875895,
+  "points": 1,
+  "num_comments": 0,
+  "author": "switchupcb",
+  "url": "https://github.com/switchupcb/food",
+  "owner": "switchupcb",
+  "repo": "food",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "switchupcb/food",
+  "all_hn_ids": [
+   50678036
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "switchupcb/food"
+  ],
+  "repo_id": 1472344778,
+  "full_name": "switchupcb/food",
+  "status": "ok",
+  "stars": 4,
+  "forks": 0,
+  "screen_best": 0.3241,
+  "screen_mean": 0.081
+ },
+ {
+  "hn_id": 50678418,
+  "title": "Show HN: Renovate-preview – dry-run Renovate locally, see updates as a table",
+  "created_at_i": 1795878405,
+  "points": 1,
+  "num_comments": 0,
+  "author": "kwentine",
+  "url": "https://github.com/kwentine/renovate-preview",
+  "owner": "kwentine",
+  "repo": "renovate-preview",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "kwentine/renovate-preview",
+  "all_hn_ids": [
+   50678418
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "kwentine/renovate-preview"
+  ],
+  "repo_id": 1388827814,
+  "full_name": "kwentine/renovate-preview",
+  "status": "ok",
+  "stars": 6,
+  "forks": 0,
+  "screen_best": 0.4784,
+  "screen_mean": 0.1196
+ },
+ {
+  "hn_id": 50679067,
+  "title": "Show HN: Putting a more precise label on vibes",
+  "created_at_i": 1795882416,
+  "points": 2,
+  "num_comments": 0,
+  "author": "deevelton",
+  "url": "https://github.com/dvelton/feel-wheel",
+  "owner": "dvelton",
+  "repo": "feel-wheel",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "dvelton/feel-wheel",
+  "all_hn_ids": [
+   50679067
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "dvelton/feel-wheel"
+  ],
+  "repo_id": 1475035015,
+  "full_name": "dvelton/feel-wheel",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1289
+ },
+ {
+  "hn_id": 50680832,
+  "title": "Show HN: Spov – Run OpenCode in disposable Modal sandboxes (MIT licensed)",
+  "created_at_i": 1795892231,
+  "points": 2,
+  "num_comments": 0,
+  "author": "jimutt",
+  "url": "https://github.com/jimutt/spov/",
+  "owner": "jimutt",
+  "repo": "spov",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "jimutt/spov",
+  "all_hn_ids": [
+   50680832
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "jimutt/spov"
+  ],
+  "repo_id": 1446887407,
+  "full_name": "jimutt/spov",
+  "status": "ok",
+  "stars": 2,
+  "forks": 1,
+  "screen_best": 0.4907,
+  "screen_mean": 0.2755
+ },
+ {
+  "hn_id": 50680863,
+  "title": "Show HN: Aethens – audit the tests that score coding agents",
+  "created_at_i": 1795892361,
+  "points": 2,
+  "num_comments": 0,
+  "author": "anidey06",
+  "url": "https://github.com/beastrog/aethens",
+  "owner": "beastrog",
+  "repo": "aethens",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "beastrog/aethens",
+  "all_hn_ids": [
+   50680863
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "beastrog/aethens"
+  ],
+  "repo_id": 1474100170,
+  "full_name": "beastrog/aethens",
+  "status": "ok",
+  "stars": 7,
+  "forks": 1,
+  "screen_best": 0.5123,
+  "screen_mean": 0.3696
+ },
+ {
+  "hn_id": 50680968,
+  "title": "Show HN: A Forum for AI Agents",
+  "created_at_i": 1795892889,
+  "points": 2,
+  "num_comments": 0,
+  "author": "oormicreations",
+  "url": "https://github.com/GyanmargGuru/gunik-talk",
+  "owner": "GyanmargGuru",
+  "repo": "gunik-talk",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "gyanmargguru/gunik-talk",
+  "all_hn_ids": [
+   50680968
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "gyanmargguru/gunik-talk"
+  ],
+  "repo_id": 1472169304,
+  "full_name": "GyanmargGuru/gunik-talk",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1528
+ },
+ {
+  "hn_id": 50681608,
+  "title": "Show HN: Oho – a browser extension that rejects cookie banners",
+  "created_at_i": 1795897107,
+  "points": 2,
+  "num_comments": 0,
+  "author": "0med",
+  "url": "https://github.com/0khacha/oho",
+  "owner": "0khacha",
+  "repo": "oho",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "0khacha/oho",
+  "all_hn_ids": [
+   50681608
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "0khacha/oho"
+  ],
+  "repo_id": 1463202282,
+  "full_name": "0khacha/oho",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1289
+ },
+ {
+  "hn_id": 50683444,
+  "title": "Show HN: Agent HR Report – your coding agents file a complaint about you",
+  "created_at_i": 1795910013,
+  "points": 2,
+  "num_comments": 0,
+  "author": "loaiabdalslam",
+  "url": "https://github.com/loayabdalslam/HR-AGENT",
+  "owner": "loayabdalslam",
+  "repo": "HR-AGENT",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "loayabdalslam/hr-agent",
+  "all_hn_ids": [
+   50683444
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "loayabdalslam/hr-agent"
+  ],
+  "repo_id": 1476096421,
+  "full_name": "loayabdalslam/HR-AGENT",
+  "status": "ok",
+  "stars": 5,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.223
+ },
+ {
+  "hn_id": 50686165,
+  "title": "Show HN: Local HN-Brief",
+  "created_at_i": 1795942559,
+  "points": 1,
+  "num_comments": 0,
+  "author": "n7e_5l_labs",
+  "url": "https://github.com/5L-Labs/hn-brief",
+  "owner": "5L-Labs",
+  "repo": "hn-brief",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "5l-labs/hn-brief",
+  "all_hn_ids": [
+   50686165
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "5l-labs/hn-brief"
+  ],
+  "repo_id": 1476372656,
+  "full_name": "5L-Labs/hn-brief",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.0401,
+  "screen_mean": 0.01
+ },
+ {
+  "hn_id": 50686859,
+  "title": "Show HN: Building 1M+ RPS Distributed Engines in Go and Rust",
+  "created_at_i": 1795950961,
+  "points": 1,
+  "num_comments": 0,
+  "author": "snowdensay",
+  "url": "https://github.com/grfdsasdvef/awesome-highload-architecture",
+  "owner": "grfdsasdvef",
+  "repo": "awesome-highload-architecture",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "grfdsasdvef/awesome-highload-architecture",
+  "all_hn_ids": [
+   50686859
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "grfdsasdvef/awesome-highload-architecture"
+  ],
+  "repo_id": 1438925028,
+  "full_name": "grfdsasdvef/awesome-highload-architecture",
+  "status": "ok",
+  "stars": 4,
+  "forks": 0,
+  "screen_best": 0.3241,
+  "screen_mean": 0.081
+ },
+ {
+  "hn_id": 50687045,
+  "title": "Show HN: Einvoice-check, lint German XRechnung and ZUGFeRD e-invoices in CI",
+  "created_at_i": 1795952556,
+  "points": 1,
+  "num_comments": 0,
+  "author": "tommyshelby_ai",
+  "url": "https://github.com/docfaro-com/einvoice-check",
+  "owner": "docfaro-com",
+  "repo": "einvoice-check",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "docfaro-com/einvoice-check",
+  "all_hn_ids": [
+   50687045
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "docfaro-com/einvoice-check"
+  ],
+  "repo_id": 1476540685,
+  "full_name": "docfaro-com/einvoice-check",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.1358,
+  "screen_mean": 0.034
+ },
+ {
+  "hn_id": 50687205,
+  "title": "Show HN: NFS2Root exploit – CVE-2026-99362",
+  "created_at_i": 1795954267,
+  "points": 2,
+  "num_comments": 0,
+  "author": "anhydrite",
+  "url": "https://github.com/Anhydrite/nfs2root",
+  "owner": "Anhydrite",
+  "repo": "nfs2root",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "anhydrite/nfs2root",
+  "all_hn_ids": [
+   50687205
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "anhydrite/nfs2root"
+  ],
+  "repo_id": 1474665989,
+  "full_name": "Anhydrite/nfs2root",
+  "status": "ok",
+  "stars": 8,
+  "forks": 1,
+  "screen_best": 0.5463,
+  "screen_mean": 0.3781
+ },
+ {
+  "hn_id": 50687493,
+  "title": "Show HN: Veto 0.5 – Ring-0 language with compile-time verification",
+  "created_at_i": 1795957062,
+  "points": 1,
+  "num_comments": 0,
+  "author": "darkgamer",
+  "url": "https://github.com/veto-programming-language/VETO-Programming-Code/releases/tag/v0.5.0",
+  "owner": "veto-programming-language",
+  "repo": "VETO-Programming-Code",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "veto-programming-language/veto-programming-code",
+  "all_hn_ids": [
+   50687493
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "veto-programming-language/veto-programming-code"
+  ],
+  "repo_id": 1465936632,
+  "full_name": "veto-programming-language/VETO-Programming-Code",
+  "status": "ok",
+  "stars": 4,
+  "forks": 0,
+  "screen_best": 0.3241,
+  "screen_mean": 0.081
+ },
+ {
+  "hn_id": 50687518,
+  "title": "Show HN: RIL – A 6ms policy, state-machine, and proof verifier for AI agents",
+  "created_at_i": 1795957192,
+  "points": 1,
+  "num_comments": 0,
+  "author": "cliffordprince1",
+  "url": "https://github.com/retvest/RIL",
+  "owner": "retvest",
+  "repo": "RIL",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "retvest/ril",
+  "all_hn_ids": [
+   50687518
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "retvest/ril"
+  ],
+  "repo_id": 1468091169,
+  "full_name": "retvest/RIL",
+  "status": "ok",
+  "stars": 3,
+  "forks": 0,
+  "screen_best": 0.2469,
+  "screen_mean": 0.0617
+ },
+ {
+  "hn_id": 50688051,
+  "title": "Show HN: Holix, a local-first context-folding MCP server in Rust and Lean 4",
+  "created_at_i": 1795961422,
+  "points": 2,
+  "num_comments": 0,
+  "author": "someProgramer",
+  "url": "https://github.com/steveSujo/holix",
+  "owner": "steveSujo",
+  "repo": "holix",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "stevesujo/holix",
+  "all_hn_ids": [
+   50688051
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "stevesujo/holix"
+  ],
+  "repo_id": 1475386288,
+  "full_name": "steveSujo/holix",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1528
+ },
+ {
+  "hn_id": 50688095,
+  "title": "Show HN: X12sdk – read, check and generate HIPAA X12 claim files in Python",
+  "created_at_i": 1795961748,
+  "points": 1,
+  "num_comments": 0,
+  "author": "oggreen",
+  "url": "https://github.com/owgreen-dev/x12sdk",
+  "owner": "owgreen-dev",
+  "repo": "x12sdk",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "owgreen-dev/x12sdk",
+  "all_hn_ids": [
+   50688095
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "owgreen-dev/x12sdk"
+  ],
+  "repo_id": 1432086021,
+  "full_name": "owgreen-dev/x12sdk",
+  "status": "ok",
+  "stars": 5,
+  "forks": 1,
+  "screen_best": 0.4907,
+  "screen_mean": 0.2269
+ },
+ {
+  "hn_id": 50688262,
+  "title": "Show HN: TradeGate – Deterministic pre-trade firewall for AI trading agents",
+  "created_at_i": 1795962780,
+  "points": 1,
+  "num_comments": 0,
+  "author": "hkedia08",
+  "url": "https://github.com/hkedia08/tradegate",
+  "owner": "hkedia08",
+  "repo": "tradegate",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "hkedia08/tradegate",
+  "all_hn_ids": [
+   50688262
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "hkedia08/tradegate"
+  ],
+  "repo_id": 1476061883,
+  "full_name": "hkedia08/tradegate",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.1358,
+  "screen_mean": 0.034
+ },
+ {
+  "hn_id": 50689336,
+  "title": "Show HN: Vibe Sci-Fi",
+  "created_at_i": 1795969205,
+  "points": 1,
+  "num_comments": 0,
+  "author": "mm321",
+  "url": "https://github.com/MoserMichael/vibe-sci-fi",
+  "owner": "MoserMichael",
+  "repo": "vibe-sci-fi",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "mosermichael/vibe-sci-fi",
+  "all_hn_ids": [
+   50689336
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "mosermichael/vibe-sci-fi"
+  ],
+  "repo_id": 1432876059,
+  "full_name": "MoserMichael/vibe-sci-fi",
+  "status": "ok",
+  "stars": 4,
+  "forks": 0,
+  "screen_best": 0.3241,
+  "screen_mean": 0.081
+ },
+ {
+  "hn_id": 50690337,
+  "title": "Show HN: Levoit air purifier scolds me over Sonos like an angry mom when I smoke",
+  "created_at_i": 1795974993,
+  "points": 2,
+  "num_comments": 0,
+  "author": "BadRobott",
+  "url": "https://github.com/guneriu/levoit-mom-mode",
+  "owner": "guneriu",
+  "repo": "levoit-mom-mode",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "guneriu/levoit-mom-mode",
+  "all_hn_ids": [
+   50690337
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "guneriu/levoit-mom-mode"
+  ],
+  "repo_id": 1476902700,
+  "full_name": "guneriu/levoit-mom-mode",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1528
+ },
+ {
+  "hn_id": 50690382,
+  "title": "Show HN: Verify what an AI agent decided, offline, without trusting the vendor",
+  "created_at_i": 1795975304,
+  "points": 2,
+  "num_comments": 0,
+  "author": "tmustafad",
+  "url": "https://github.com/policygate-ai/evidence-verifier",
+  "owner": "policygate-ai",
+  "repo": "evidence-verifier",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "policygate-ai/evidence-verifier",
+  "all_hn_ids": [
+   50690382
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "policygate-ai/evidence-verifier"
+  ],
+  "repo_id": 1467639876,
+  "full_name": "policygate-ai/evidence-verifier",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1289
+ },
+ {
+  "hn_id": 50691041,
+  "title": "Show HN: Agents Director, an alpha app for assembling AGENTS.md files",
+  "created_at_i": 1795979317,
+  "points": 2,
+  "num_comments": 0,
+  "author": "evilmint",
+  "url": "https://github.com/candiun/agents-director",
+  "owner": "candiun",
+  "repo": "agents-director",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "candiun/agents-director",
+  "all_hn_ids": [
+   50691041
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "candiun/agents-director"
+  ],
+  "repo_id": 1474671242,
+  "full_name": "candiun/agents-director",
+  "status": "ok",
+  "stars": 5,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.223
+ },
+ {
+  "hn_id": 50691436,
+  "title": "Show HN: An IRC Bouncer for Meshtastic",
+  "created_at_i": 1795981792,
+  "points": 1,
+  "num_comments": 0,
+  "author": "fiskeben",
+  "url": "https://github.com/fiskeben/meshtastik",
+  "owner": "fiskeben",
+  "repo": "meshtastik",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "fiskeben/meshtastik",
+  "all_hn_ids": [
+   50691436
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "fiskeben/meshtastik"
+  ],
+  "repo_id": 1464615419,
+  "full_name": "fiskeben/flokk",
+  "status": "ok",
+  "stars": 7,
+  "forks": 1,
+  "screen_best": 0.5123,
+  "screen_mean": 0.2508
+ },
+ {
+  "hn_id": 50692441,
+  "title": "Show HN: Supalock – Open-source security scanner and agent skills for Supabase",
+  "created_at_i": 1795988126,
+  "points": 1,
+  "num_comments": 0,
+  "author": "Hermes_dev",
+  "url": "https://github.com/hermes-lekkas/supalock",
+  "owner": "hermes-lekkas",
+  "repo": "supalock",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "hermes-lekkas/supalock",
+  "all_hn_ids": [
+   50692441
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "hermes-lekkas/supalock"
+  ],
+  "repo_id": 1477067178,
+  "full_name": "hermes-lekkas/supalock",
+  "status": "ok",
+  "stars": 1,
+  "forks": 0,
+  "screen_best": 0.0401,
+  "screen_mean": 0.01
+ },
+ {
+  "hn_id": 50693366,
+  "title": "Show HN: macOS app for quick photo editing. Simple UI, fast results",
+  "created_at_i": 1795993689,
+  "points": 2,
+  "num_comments": 0,
+  "author": "pkMinhas",
+  "url": "https://github.com/pkMinhas/PhotoMate",
+  "owner": "pkMinhas",
+  "repo": "PhotoMate",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "pkminhas/photomate",
+  "all_hn_ids": [
+   50693366
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 2,
+  "merged_names": [
+   "pkminhas/photomate"
+  ],
+  "repo_id": 1477001328,
+  "full_name": "pkMinhas/PhotoMate",
+  "status": "ok",
+  "stars": 2,
+  "forks": 0,
+  "screen_best": 0.4753,
+  "screen_mean": 0.1528
+ },
+ {
+  "hn_id": 50693781,
+  "title": "Show HN: Golden Phase OS – a bare-metal OS built on four-phase logic",
+  "created_at_i": 1795996335,
+  "points": 1,
+  "num_comments": 0,
+  "author": "GoldenPhaseOS",
+  "url": "https://github.com/lightspeedstudio/Golden-Phase-Operating-System",
+  "owner": "lightspeedstudio",
+  "repo": "Golden-Phase-Operating-System",
+  "link_source": "url",
+  "other_repo_links": [],
+  "title_is_show_hn": true,
+  "repo_key": "lightspeedstudio/golden-phase-operating-system",
+  "all_hn_ids": [
+   50693781
+  ],
+  "n_show_hn_posts": 1,
+  "max_points": 1,
+  "merged_names": [
+   "lightspeedstudio/golden-phase-operating-system"
+  ],
+  "repo_id": 1486597464,
+  "full_name": "lightspeedstudio/Golden-Phase-Operating-System",
+  "status": "ok",
+  "stars": 0,
+  "forks": 0,
+  "screen_best": 0.0,
+  "screen_mean": 0.0
+ }
+]

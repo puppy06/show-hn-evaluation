@@ -16,5 +16,9 @@
   "user or organisation page, no repository": 1
  },
  "firebase_checked": 20,
- "firebase_with_problems": 0
+ "firebase_with_problems": 0,
+ "unique_repos_by_id": 325,
+ "assessed_repos": 200,
+ "screened_out_repos": 125,
+ "unavailable_repos": 1
 }

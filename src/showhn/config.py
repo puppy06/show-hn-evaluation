@@ -24,8 +24,10 @@ GITHUB_API = "https://api.github.com"
 # Narrowing rule if the window is unusually large (task says "top ~200 by initial screen").
 MAX_REPOS = 200
 
-# Star timeline: above this many stars, sample stargazer pages instead of fetching all.
-STAR_FULL_FETCH_LIMIT = 3000
+# Commit history is read in full from this many days before the post; older commits are only counted.
+PRE_LAUNCH_DAYS = 7
+MAX_COMMIT_PAGES = 20
+FETCH_WORKERS = 6
 
 # Score weights (placeholder; finalize in Phase 4 and justify in README).
 WEIGHTS = {

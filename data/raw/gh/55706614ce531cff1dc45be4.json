@@ -1,0 +1,1 @@
+{"path": "/repos/adriantips/boltossource/tags", "params": {"per_page": 100, "page": 1}, "kind": "json", "fetched_at": "2026-12-10T16:56:05+00:00", "data": [{"name": "v0.1.0", "commit": {"sha": "259ed3671b3b98f5d3351269c63018d81a421aad"}}, {"name": "Images/Downloads", "commit": {"sha": "a2cbcbd5c34e7ada70675962eb70b51a17ad0e91"}}]}
