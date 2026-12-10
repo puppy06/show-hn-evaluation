@@ -21,7 +21,7 @@ ALGOLIA_MAX_HITS = 1000  # hard cap per query; slice below this
 
 GITHUB_API = "https://api.github.com"
 
-# Narrowing rule if the window is unusually large (task says "top ~200 by initial screen").
+# Above this many repositories, an initial screen narrows the set (see screen.py).
 MAX_REPOS = 200
 
 # Commit history is read in full from this many days before the post; older commits are only counted.

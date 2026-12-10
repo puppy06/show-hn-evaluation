@@ -11,7 +11,7 @@
     "anthropic": "2.19.0",
     "jsonschema": "4.26.0"
   },
-  "code_git_sha": "2bedefd9a0d3be68c80b5f6d26f545333eda08b2",
+  "code_git_sha": "608239a1bfd06dd5cd746f7da6ca061d1459a512",
   "counts": {
     "n_slices": 28,
     "max_slice_hits": 97,

@@ -9,7 +9,7 @@ from .repo_urls import repo_key
 def dedupe_by_repo(linked: list[dict]) -> list[dict]:
     """Group posts by case-insensitive owner/repo. Primary = earliest post; keep all post ids.
 
-    Phase 2 must additionally merge groups whose GitHub numeric repo id matches (renames/transfers).
+    screen.merge_by_repo_id later merges groups that share a GitHub repo id (renames/transfers).
     """
     groups: dict[str, list[dict]] = defaultdict(list)
     for p in linked:
