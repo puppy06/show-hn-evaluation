@@ -5,6 +5,8 @@ import argparse
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
+import pandas as pd
+
 from . import config as C
 from . import env
 from .collect import collect_repo, fetch_metadata
@@ -18,6 +20,9 @@ from .hn import (
 )
 from .http_cache import CachedJSON, now_iso, read_json, write_json
 from .screen import initial_screen, merge_by_repo_id
+from .signals import compute_repo_signals
+from .stars import parse_ts
+from .tables import write_table
 
 
 def cmd_fetch_hn(args: argparse.Namespace) -> None:
@@ -103,6 +108,17 @@ def cmd_fetch_github(args: argparse.Namespace) -> None:
     print(f"unavailable: {funnel['unavailable_repos']} | repos with a failed endpoint: {len(failures)}")
 
 
+def cmd_signals(args: argparse.Namespace) -> None:
+    snap = parse_ts(snapshot_ts(offline=True))
+    gh = GitHubClient(offline=True)
+    hn = CachedJSON(C.RAW / "hn", offline=True)
+    entries = read_json(C.DATA / "repos.json")
+    rows = [compute_repo_signals(collect_repo(gh, hn, e), snap) for e in entries]
+    write_table(pd.DataFrame(rows), C.DATA / "signals.csv")
+    complete = sum(bool(r.get("star_timeline_complete")) for r in rows)
+    print(f"signals for {len(rows)} repos | complete star timeline: {complete}")
+
+
 def _todo(name: str):
     def run(_: argparse.Namespace) -> None:
         raise SystemExit(f"`{name}` not implemented yet")
@@ -116,7 +132,8 @@ def main() -> None:
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("fetch-hn", parents=[common]).set_defaults(fn=cmd_fetch_hn)
     sub.add_parser("fetch-github", parents=[common]).set_defaults(fn=cmd_fetch_github)
-    for name in ("signals", "score", "judge", "report", "all"):
+    sub.add_parser("signals", parents=[common]).set_defaults(fn=cmd_signals)
+    for name in ("score", "judge", "report", "all"):
         sub.add_parser(name, parents=[common]).set_defaults(fn=_todo(name))
     args = ap.parse_args()
     args.fn(args)

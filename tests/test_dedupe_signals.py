@@ -1,4 +1,4 @@
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 from showhn import config as C
 from showhn.dedupe import dedupe_by_repo
@@ -26,9 +26,10 @@ def test_dedupe_keeps_earliest_and_all_ids():
 
 
 def test_star_buckets_spike():
-    stars = ["2026-11-24T13:00:00Z"] * 9 + ["2026-11-30T00:00:00Z"] + ["2026-11-20T00:00:00Z"]
-    b = star_buckets(stars, T)
-    assert b["stars_pre"] == 1 and b["stars_d0_2"] == 9 and b["stars_d3_14"] == 1
+    stars = [T + timedelta(hours=1)] * 9 + [T + timedelta(days=5)]
+    b = star_buckets(stars, T, T + timedelta(days=12), T, total=11)
+    assert b["stars_pre"] == 1 and b["stars_first_48h"] == 9 and b["stars_d3_14"] == 1
+    assert abs(b["post_spike_per_day"] - 0.1) < 1e-9  # one star over the 10 days after the spike
     assert abs(b["spike_share"] - 0.9) < 1e-9
 
 
