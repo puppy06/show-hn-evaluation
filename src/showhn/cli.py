@@ -19,10 +19,11 @@ from .hn import (
     fetch_window,
 )
 from .http_cache import CachedJSON, now_iso, read_json, write_json
+from .score import score, sensitivity, sensitivity_markdown
 from .screen import initial_screen, merge_by_repo_id
 from .signals import compute_repo_signals
 from .stars import parse_ts
-from .tables import write_table
+from .tables import read_table, write_table
 
 
 def cmd_fetch_hn(args: argparse.Namespace) -> None:
@@ -119,6 +120,21 @@ def cmd_signals(args: argparse.Namespace) -> None:
     print(f"signals for {len(rows)} repos | complete star timeline: {complete}")
 
 
+def cmd_score(_: argparse.Namespace) -> None:
+    signals = read_table(C.DATA / "signals.csv")
+    scored = score(signals)
+    write_table(scored, C.DATA / "scored.csv")
+    table = sensitivity(signals)
+    C.OUT.mkdir(exist_ok=True)
+    n = int((signals["status"] != "unavailable").sum())
+    (C.OUT / "sensitivity.md").write_text(sensitivity_markdown(table, n), encoding="utf-8", newline="\n")
+    flags = Counter(f for fs in scored["inflation_flags"] for f in fs)
+    print(f"scored {len(scored)} repos | confidence: {dict(Counter(scored['confidence']))}")
+    print(f"flags: {dict(flags.most_common())}")
+    print(f"sensitivity: min spearman {table['spearman'].min():.3f}, "
+          f"min top-10 overlap {table['top10_overlap'].min()}/10")
+
+
 def _todo(name: str):
     def run(_: argparse.Namespace) -> None:
         raise SystemExit(f"`{name}` not implemented yet")
@@ -133,7 +149,8 @@ def main() -> None:
     sub.add_parser("fetch-hn", parents=[common]).set_defaults(fn=cmd_fetch_hn)
     sub.add_parser("fetch-github", parents=[common]).set_defaults(fn=cmd_fetch_github)
     sub.add_parser("signals", parents=[common]).set_defaults(fn=cmd_signals)
-    for name in ("score", "judge", "report", "all"):
+    sub.add_parser("score", parents=[common]).set_defaults(fn=cmd_score)
+    for name in ("judge", "report", "all"):
         sub.add_parser(name, parents=[common]).set_defaults(fn=_todo(name))
     args = ap.parse_args()
     args.fn(args)

@@ -29,13 +29,25 @@ PRE_LAUNCH_DAYS = 7
 MAX_COMMIT_PAGES = 20
 FETCH_WORKERS = 6
 
-# Score weights (placeholder; finalize in Phase 4 and justify in README).
+# Score weights. Development that continues after launch week and the number of people doing it are
+# the hardest things to fake, so they weigh most; stars are easy to spike and weigh less.
 WEIGHTS = {
     "sustained_activity": 0.30,
     "contributor_breadth": 0.25,
     "outside_engagement": 0.20,
     "star_retention": 0.15,
     "hygiene": 0.10,
+}
+
+# Flag thresholds.
+ATTENTION_POINTS = 50          # HN points that count as a loud launch
+ATTENTION_STARS = 50           # stars since the post that count as a loud launch
+MIN_STARS_FOR_SPIKE_SHARE = 10  # below this the 48h share is noise
+MIN_STARS_FOR_SPIKE_FLAG = 20
+# Flags that the LLM verdict can never override.
+HARD_FLAGS = {
+    "unavailable", "spike_then_silence", "attention_without_adoption", "single_commit_dump",
+    "old_repo_no_new_activity", "fork_or_archived",
 }
 
 BOT_SUFFIXES = ("[bot]",)

@@ -10,8 +10,9 @@ from __future__ import annotations
 from datetime import datetime, timedelta
 
 MAX_PAGES = 3
-# A feed this long may have been cut off (the API returns slightly fewer than 300 when it truncates).
-CAP_THRESHOLD = 250
+# GitHub filters events out of pages, so a truncated feed can be well short of 300 and any page can be
+# short of 100. A feed that does not reach back to the post is only trusted as whole when it is this small.
+CAP_THRESHOLD = 90
 RETENTION_DAYS = 30
 
 
@@ -26,9 +27,9 @@ def fetch_events(gh, full_name: str) -> list | dict:
         data = gh.events_page(full_name, page)
         if isinstance(data, dict):
             return out if page > 1 else data
-        out += data
-        if len(data) < 100:
+        if not data:
             break
+        out += data
     return out
 
 

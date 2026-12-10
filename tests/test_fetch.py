@@ -2,7 +2,7 @@ from datetime import datetime, timedelta, timezone
 
 from showhn.sanitize import slim
 from showhn.screen import initial_screen, merge_by_repo_id
-from showhn.stars import timeline
+from showhn.stars import fetch_events, timeline
 
 POST = datetime(2026, 11, 24, 12, tzinfo=timezone.utc)
 SNAP = POST + timedelta(days=12)
@@ -57,3 +57,16 @@ def test_sanitize_drops_emails_and_secrets():
     out = slim({"email": "a@b.com", "url": "x", "html_url": "y",
                 "message": "token ghp_" + "a" * 30 + " from a@b.com"})
     assert out == {"html_url": "y", "message": "token [redacted] from [email]"}
+
+
+def test_truncated_feed_well_short_of_300_is_still_partial():
+    events = [_ev("WatchEvent", 11 - i / 100) for i in range(197)]
+    assert not timeline(events, POST, SNAP)["complete"]
+
+
+def test_short_pages_do_not_stop_pagination():
+    class Client:
+        def events_page(self, name, page):
+            return [_ev("PushEvent", page)] * {1: 100, 2: 97, 3: 95}[page]
+
+    assert len(fetch_events(Client(), "a/b")) == 292
