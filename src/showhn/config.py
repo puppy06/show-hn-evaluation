@@ -51,5 +51,11 @@ HARD_FLAGS = {
     "old_repo_no_new_activity", "fork_or_archived",
 }
 
+# Final rank = momentum_score + MAX_ADJUSTMENT x (+1 genuine, 0 mixed, -1 inflated) x confidence weight.
+MAX_ADJUSTMENT = 10
+CONFIDENCE_WEIGHT = {"high": 1.0, "medium": 0.7, "low": 0.4}
+# Used only if the model declines a repository: below this score the verdict is "inflated", else "mixed".
+NO_LLM_INFLATED_BELOW = 25
+
 BOT_SUFFIXES = ("[bot]",)
 BOT_LOGINS = {"dependabot", "renovate", "github-actions", "copilot", "claude"}

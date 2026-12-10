@@ -1,0 +1,38 @@
+{
+  "window_start": "2026-11-23T00:00:00+00:00",
+  "window_end_exclusive": "2026-11-30T00:00:00+00:00",
+  "github_snapshot_ts": "2026-12-10T16:53:24+00:00",
+  "hn_query_ts": "2026-12-10T16:47:21+00:00",
+  "llm_model": "claude-sonnet-5-5",
+  "python": "3.10.5",
+  "packages": {
+    "requests": "2.34.2",
+    "pandas": "2.3.3",
+    "anthropic": "2.19.0",
+    "jsonschema": "4.26.0"
+  },
+  "code_git_sha": "2bedefd9a0d3be68c80b5f6d26f545333eda08b2",
+  "counts": {
+    "n_slices": 28,
+    "max_slice_hits": 97,
+    "show_hn_posts": 1028,
+    "posts_with_null_url": 19,
+    "github_linked_posts": 327,
+    "linked_via_url": 323,
+    "linked_via_story_text": 4,
+    "unique_repos_by_name": 325,
+    "excluded_links": 78,
+    "firebase_checked": 20,
+    "firebase_with_problems": 0,
+    "unique_repos_by_id": 325,
+    "assessed_repos": 200,
+    "screened_out_repos": 125,
+    "unavailable_repos": 1
+  },
+  "verdicts": {
+    "genuine": 27,
+    "inflated": 60,
+    "mixed": 112,
+    "unverifiable": 1
+  }
+}

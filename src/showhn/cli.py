@@ -22,6 +22,9 @@ from .hn import (
 )
 from .http_cache import CachedJSON, now_iso, read_json, write_json
 from .judge import judge_repo
+from .memo import check, render, word_count
+from .rank import rank
+from .report import write_outputs
 from .score import score, sensitivity, sensitivity_markdown
 from .screen import initial_screen, merge_by_repo_id
 from .signals import compute_repo_signals
@@ -155,33 +158,56 @@ def build_dossiers() -> list[dict]:
 
 
 def cmd_judge(args: argparse.Namespace) -> None:
-    client = None
-    if not args.offline:
+    client, model = None, None
+    if args.offline:
+        model = read_json(C.DATA / "llm_meta.json")["model"]  # the model the cache was built with
+    else:
         env.startup_check(anthropic=True)
         client = anthropic.Anthropic(max_retries=8, timeout=120)
+        model = env.model_name()
     dossiers = build_dossiers()
     if args.limit:
         dossiers = dossiers[: args.limit]
     with ThreadPoolExecutor(C.LLM_WORKERS) as pool:
-        records = list(pool.map(lambda d: judge_repo(d, client, offline=args.offline), dossiers))
+        records = list(pool.map(lambda d: judge_repo(d, client, model, offline=args.offline), dossiers))
     judgments = {
         r["repo"]: {**r["result"], "number_check": r["number_check"], "model": r["model"]}
         for r in records if r["result"]
     }
     write_json(C.DATA / "judgments.json", dict(sorted(judgments.items())))
+    write_json(C.DATA / "llm_meta.json", {"model": model})
     failed = [r["repo"] for r in records if not r["result"]]
     usage = [a["usage"] for r in records for a in r["attempts"]]
-    print(f"judged {len(judgments)} of {len(records)} | failed: {failed}")
+    print(f"judged {len(judgments)} of {len(records)} | no verdict from model: {failed}")
     print(f"verdicts: {dict(Counter(j['verdict'] for j in judgments.values()))}")
     print(f"number check: {dict(Counter(r['number_check'] for r in records))}")
-    print(f"api calls: {len(usage)} | input tokens: {sum(u['input_tokens'] for u in usage)} | "
+    print(f"calls recorded in cache: {len(usage)} | input tokens: {sum(u['input_tokens'] for u in usage)} | "
           f"output tokens: {sum(u['output_tokens'] for u in usage)}")
 
 
-def _todo(name: str):
-    def run(_: argparse.Namespace) -> None:
-        raise SystemExit(f"`{name}` not implemented yet")
-    return run
+def cmd_report(_: argparse.Namespace) -> None:
+    signals = read_table(C.DATA / "signals.csv")
+    scored = read_table(C.DATA / "scored.csv")
+    ranked = rank(scored, read_json(C.DATA / "judgments.json"))
+    write_outputs(ranked, read_json(C.DATA / "funnel.json"), snapshot_ts(offline=True),
+                  read_json(C.DATA / "llm_meta.json")["model"])
+    memo = render(signals, scored)
+    (C.OUT / "memo.md").write_text(memo, encoding="utf-8", newline="\n")
+    problems = check(memo, signals, scored)
+    if problems:
+        raise SystemExit("memo check failed: " + "; ".join(problems))
+    print(f"ranked {len(ranked)} repos | verdicts: {dict(Counter(ranked['verdict']))}")
+    print(f"memo ok ({word_count(memo)} words)")
+
+
+def cmd_all(args: argparse.Namespace) -> None:
+    """Run every step. Cached responses are reused, so a rerun only fetches what is missing."""
+    if not args.offline:
+        env.startup_check(github=True, anthropic=True)
+    args.limit = None
+    for step in (cmd_fetch_hn, cmd_fetch_github, cmd_signals, cmd_score, cmd_judge, cmd_report):
+        print(f"== {step.__name__.removeprefix('cmd_').replace('_', '-')}", flush=True)
+        step(args)
 
 
 def main() -> None:
@@ -196,8 +222,8 @@ def main() -> None:
     judge = sub.add_parser("judge", parents=[common])
     judge.add_argument("--limit", type=int, help="judge only the first N repos (for testing)")
     judge.set_defaults(fn=cmd_judge)
-    for name in ("report", "all"):
-        sub.add_parser(name, parents=[common]).set_defaults(fn=_todo(name))
+    sub.add_parser("report", parents=[common]).set_defaults(fn=cmd_report)
+    sub.add_parser("all", parents=[common]).set_defaults(fn=cmd_all)
     args = ap.parse_args()
     args.fn(args)
 
