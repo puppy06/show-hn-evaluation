@@ -32,6 +32,7 @@ def test_invalid(url):
 
 
 def test_story_text():
+    assert find_repo_in_text("Check out github.com/a/b for code") == ("a", "b")
     assert find_repo_in_text("Check out https://github.com/a/b for code") == ("a", "b")
     assert find_repo_in_text("see https://github.com/sponsors/x then https://github.com/c/d") == ("c", "d")
     assert find_repo_in_text(None) is None

@@ -18,6 +18,7 @@ RESERVED_OWNERS = {
 
 _NAME = re.compile(r"^[A-Za-z0-9_.-]+$")
 _LINK = re.compile(r"https?://[^\s\"'<>]+", re.IGNORECASE)
+_BARE_LINK = re.compile(r"(?<![A-Za-z0-9])(?:www\.)?github\.com/[^\s\"'<>]+", re.IGNORECASE)
 _TRAILING_PUNCT = ".,;:!?)]}*_`"
 # HN shortens long link text with "...", so keep the href and drop the anchor text.
 _ANCHOR = re.compile(r"<a\s[^>]*?href=\"([^\"]*)\"[^>]*>.*?</a>", re.IGNORECASE | re.DOTALL)
@@ -83,8 +84,13 @@ def github_links_in_text(text: str | None) -> list[str]:
         return []
     out: list[str] = []
     plain = _ANCHOR.sub(r" \1 ", text)
-    for m in _LINK.finditer(html.unescape(plain)):
-        url = m.group(0).rstrip(_TRAILING_PUNCT)
+    plain = html.unescape(plain)
+    matches = [(m.start(), m.group(0), False) for m in _LINK.finditer(plain)]
+    matches += [(m.start(), m.group(0), True) for m in _BARE_LINK.finditer(plain)]
+    for _, raw, bare in sorted(matches, key=lambda item: item[0]):
+        url = raw.rstrip(_TRAILING_PUNCT)
+        if bare:
+            url = "https://" + url
         if is_github_like(url) and url not in out:
             out.append(url)
     return out
