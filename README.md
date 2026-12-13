@@ -92,6 +92,13 @@ one.
 | Fill the memo's figures and verify them | DETERMINISTIC | No hand-typed numbers |
 | Memo prose | Written once, as a template | Argument is authored; figures are injected by code |
 
+**Which launches the memo discusses is an authored judgment, not computed.** The repositories named in
+`src/showhn/memo.py` (the "most misleading" launch, the runner-up and the two counterexamples) were chosen when the
+memo was written. Code verifies them but does not choose them: `report` fails unless `attention_gap()` still ranks
+the two main picks first and second, and unless the loudest launch is still the named counterexample. If the data
+stopped supporting the choice, the memo would not be published. Running on a different window means rewriting
+`templates/memo.md`.
+
 ## Assumptions
 
 - **Window:** `2026-11-23T00:00:00Z <= created_at < 2026-11-30T00:00:00Z`.
