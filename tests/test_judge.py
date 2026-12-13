@@ -53,6 +53,11 @@ def test_persistent_invented_number_is_removed(tmp_path):
     assert r["number_check"] == "sentences_removed" and r["result"]["rationale"] == "Real activity continues."
 
 
+def test_valid_flawed_then_malformed_gives_no_result(tmp_path):
+    r = judge_repo(DOSSIER, FakeClient(answer("It has 999 commits."), "nope"), model="m", cache_dir=tmp_path)
+    assert r["result"] is None
+
+
 def test_malformed_twice_gives_no_result(tmp_path):
     r = judge_repo(DOSSIER, FakeClient("nope", "{}"), model="m", cache_dir=tmp_path)
     assert r["result"] is None

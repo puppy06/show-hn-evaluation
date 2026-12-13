@@ -147,22 +147,32 @@ def judge_repo(dossier: dict, client=None, model: str | None = None, offline: bo
         raise OfflineMiss(f"offline and no cached judgment for {dossier['repo']}")
     messages = [{"role": "user", "content": user_message(dossier)}]
     attempts, result, first_bad_numbers = [], None, []
+    number_check = "clean"
     for attempt in range(2):
         text, usage = call_model(client, model, system, messages)
+        parsed = None
         try:
             parsed = parse_result(text)
             problems = problems_with(parsed, dossier)
-            result = parsed
         except (ValueError, ValidationError) as e:
-            parsed, problems = None, [f"invalid output: {str(e)[:200]}"]
+            problems = [f"invalid output: {str(e)[:200]}"]
         attempts.append({"response": text, "usage": usage, "problems": problems})
         if not problems:
+            result = parsed
             break
         if attempt == 0:
             first_bad_numbers = check_numbers(parsed, dossier) if parsed else []
             messages += [{"role": "assistant", "content": text or "{}"},
                          {"role": "user", "content": "Revise your JSON. Problems: " + "; ".join(problems)}]
-    number_check = "fixed_on_retry" if first_bad_numbers else "clean"
+        elif parsed:
+            # A malformed or unusable second response must not leave a first-attempt result behind.
+            if check_numbers(parsed, dossier):
+                result = strip_unsupported(parsed, dossier)
+                number_check = "sentences_removed"
+            else:
+                result = None
+    if number_check == "clean":
+        number_check = "fixed_on_retry" if first_bad_numbers else "clean"
     if result and check_numbers(result, dossier):
         result = strip_unsupported(result, dossier)
         number_check = "sentences_removed"
